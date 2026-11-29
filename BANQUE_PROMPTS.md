@@ -1033,6 +1033,23 @@ Chaque chapitre = cours → au moins un exercice → correction détaillée.
    assureurs. Assemblage et contrôles par `assemble.mjs` (≥ 1 000 mots par chapitre, 3 exercices, 10 QCM sans `*` ni `$`,
    descriptions de 100 à 160 caractères, `$` appariés, liens `/cours/` existants et commités). Liens ajoutés dans les guides
    blog des masters Économétrie et Banque-assurance.
+   Précédent : `ajoute 2 cours left` (2026-11-29) → écartés pour recoupement : Marketing stratégique (`marketing_cours` ch. 3 et 8,
+   `managementstrat_cours` ch. 5 à 7), Tests d'hypothèses et Théorie des sondages (`echantillonnage_cours` ch. 2 et 6), Techniques
+   du commerce international et Paiements internationaux (`logistiqueint_cours`). Une filière de la maquette Mohammedia se range dans
+   la filière la plus proche de `LICENCE_FILIERES`, avec les deux intitulés dans l'en-tête : « Commerce international et
+   logistique » → `eil`, « Comptabilité – Finance – Fiscalité » → `gff`. Modules retenus : `achatsint_cours` « Achats et
+   Approvisionnements Internationaux » (S5, `filiere: "eil"`, `category: "management"`, 6 ch. : fonction achats et levier, ABC et
+   Kraljic, sourcing et grille pondérée, coût total de possession, négociation et contrat, suivi et évaluation des fournisseurs ;
+   le coût rendu de `logistiqueint_cours` ch. 7 et la liquidation de `droitdouanier_cours` ch. 3 sont rappelés et liés, pas
+   réécrits) et `fintech_cours` « Fintech et Innovations Financières » (S6, `filiere: "gff"`, `category: "finance"`, 6 ch. :
+   modèles et écosystème, paiements et établissements de paiement, financement collaboratif, blockchain et crypto-actifs,
+   néobanques et assurtech, régulation et regtech ; l'IA reste légère, le module « IA et e-finance » restant à écrire). Repères
+   vérifiés : plafonds de la loi 15-18 sur la FAQ de l'AMMC (par projet 450 000 / 3 M / 5 M DH, par contributeur personne
+   physique 250 000 / 300 000 / 500 000 DH, cumul 1 M, investisseurs providentiels hors plafonds ; BAM pour don et prêt, AMMC
+   pour investissement ; promotion immobilière exclue) ; 13,8 millions de comptes de paiement fin 2024 (BAM) ; acquisition ouverte
+   le 1er mai 2025 ; Morocco Fintech Center constitué le 15 janvier 2025. Projet de loi sur les crypto-actifs : présenté comme
+   **non publié** au Bulletin officiel, avec « à vérifier » (calendrier non confirmé) ; aucun taux de commission commerçant réel
+   n'est cité (taux marqués hypothétiques).
 2. Plan calqué sur le programme national du module (chapitres réellement enseignés en FSJES).
 3. Rédiger `content` selon la convention ci-dessus (cours complet, pas un résumé).
 4. Si demandé ou si c'est un module prioritaire : faire aussi [K2](#k2--compléter-un-cours-par-chapitres).
