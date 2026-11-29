@@ -1050,6 +1050,28 @@ Chaque chapitre = cours → au moins un exercice → correction détaillée.
    le 1er mai 2025 ; Morocco Fintech Center constitué le 15 janvier 2025. Projet de loi sur les crypto-actifs : présenté comme
    **non publié** au Bulletin officiel, avec « à vérifier » (calendrier non confirmé) ; aucun taux de commission commerçant réel
    n'est cité (taux marqués hypothétiques).
+   Précédent : `ajoute 2 cours left` (2026-11-29, deuxième passage) → écartés pour recoupement, en plus des précédents : Transport
+   international de marchandises et Fondamentaux de la logistique (`logistiqueint_cours`, `rologistique_cours`), Cadre juridique du
+   commerce international (Incoterms et crédit documentaire déjà dans `logistiqueint_cours`), IA et e-finance / IA et e-banque
+   (`fintech_cours` ch. 5 et 6, `iaro_cours` ch. 8, scoring de `creditbancaire_cours` ch. 5), Finance et risques (`risquebancaire_cours`).
+   Modules retenus, rangés tous deux en `filiere: "eco_appliquee"` (S6, `parcours: "economie"`, `category: "economie"`) :
+   `politiquesstruct_cours` « Politiques Économiques Structurelles » (6 ch. : conjoncturel et structurel avec croissance potentielle,
+   politique industrielle et charte 03-22, concurrence et HHI, marché du travail par les flux, capital humain et innovation, réformes de
+   l'État et économie politique des réformes) et `ecoenvironnement_cours` « Économie de l'Environnement » (« Économie et environnement » de
+   la filière Politiques économiques et territoires ; 6 ch. : pollution optimale et VET, évaluation et ACB avec Ramsey, norme contre taxe,
+   permis et MACF, pêche-Hotelling-eau, durabilité et climat). Les externalités (`microapprof_cours` ch. 8) et la croissance
+   (`macroapprof_cours`) sont rappelées et liées, pas réécrites. Repères vérifiés en ligne : CDN de juin 2021 (45,5 % dont 18,3 %
+   inconditionnels, par rapport au tendanciel ; CDN 2035 soumise en septembre 2025) ; MACF définitif au 1er janvier 2026, six secteurs,
+   premières obligations financières en 2027 (CESE : 3,7 % des échanges avec l'UE concernés, dont 2,9 % d'engrais) ; les 52 % de 2030 sont
+   une part de **capacité** renouvelable (39,6 % à 46 % en 2025 selon l'organisme) ; seuils de la loi 40-21 (1,2 milliard de DH mondial,
+   400 millions au Maroc, 40 % de part de marché ; le caractère cumulatif ou alternatif est renvoyé au texte) ; charte 03-22 : prime
+   territoriale de 10 % (liste A) ou 15 % (liste B), cumul plafonné à 30 % du primable ; HCP 2025 : chômage 13 %, 37,2 % chez les 15-24 ans,
+   20,5 % chez les femmes (méthode changée en 2026) ; NMD (mai 2021) : PIB par habitant doublé, 45 % d'activité féminine, 80 % d'emploi
+   formel en 2035 ; aide sociale directe depuis décembre 2023 (500 DH minimum, environ 25 milliards de DH en 2024) ; dotation en eau de 600
+   à 650 m³ par habitant selon les sources ; dessalement d'environ 1,3 milliard de m³ en 2030 (ministère). Non écrit faute de sources
+   concordantes : taux de la prime commune (les exercices prennent des taux marqués hypothétiques), prix de la bouteille de butane.
+   `MOTIFS` : jamais « environnement » seul (il désigne aussi l'environnement de l'entreprise) ; ces intitulés sont rares dans les sujets
+   (13 sujets liés pour les politiques structurelles, 8 pour l'environnement). Lien ajouté dans le guide blog du master Économétrie.
 2. Plan calqué sur le programme national du module (chapitres réellement enseignés en FSJES).
 3. Rédiger `content` selon la convention ci-dessus (cours complet, pas un résumé).
 4. Si demandé ou si c'est un module prioritaire : faire aussi [K2](#k2--compléter-un-cours-par-chapitres).
