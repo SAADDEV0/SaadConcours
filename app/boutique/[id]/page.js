@@ -10,7 +10,8 @@ import { fitTitle, clampDescription } from "../../_shared/seoText";
 import { accrocheCourte, boutiqueNiveau, commandeHref, contenuCahier, coursLieHref, formatPrix, isProduitAchetable, isProduitVisible, produitImage, remisePct, trierProduits } from "../../../lib/boutique";
 import { fsjesModule } from "../../../lib/fsjesChapitres";
 import { droitModule, droitOuvert, isDroitPublie } from "../../../lib/droit";
-import ProduitClient, { ShareButton } from "./ProduitClient";
+import ProduitClient, { ApercuGalerie, ShareButton } from "./ProduitClient";
+import APERCUS from "../../../lib/boutiqueApercus.json";
 import { Icon } from "../../_shared/icons";
 
 const SITE_URL = "https://www.saadconcours.space";
@@ -226,6 +227,7 @@ export default async function ProduitPage(props) {
   const cover = produitImage(p.couverture);
   const descriptionHtml = renderMarkdownWithMath(marked, p.description || "");
   const ar = p.langue === "ar";
+  const apercu = (APERCUS[p.id] || []).map((x) => ({ ...x, image: produitImage(x.image), mini: produitImage(x.mini) }));
   const c = contenuCahier(p);
   const t = textes(ar, c, p, cours);
   const chiffres = [
@@ -366,6 +368,14 @@ export default async function ProduitPage(props) {
                   </a>
                 )}
                 <ul className="shop-reassure">
+                  {apercu.length > 0 && (
+                    <li>
+                      <Icon name="eye" size={15} />{" "}
+                      <a href="#apercu" {...rtl}>
+                        {ar ? `تصفح ${apercu.length} صفحات من الدفتر` : `Feuilleter ${apercu.length} pages du cahier`}
+                      </a>
+                    </li>
+                  )}
                   <li>
                     <Icon name="message" size={15} /> Le message avec le nom du cahier est déjà écrit
                   </li>
@@ -392,6 +402,18 @@ export default async function ProduitPage(props) {
                   </li>
                 ))}
               </ul>
+            </section>
+          )}
+
+          {apercu.length > 0 && (
+            <section className="bac-group" id="apercu" {...rtl}>
+              <h2 className="bac-section-title">{ar ? "تصفح الدفتر" : "Feuillette le cahier"}</h2>
+              <p className="shop-intro">
+                {ar
+                  ? `${apercu.length} صفحات من الدفتر كما ستتوصل به. اضغط على صفحة لتكبيرها.`
+                  : `${apercu.length} pages du cahier, telles que tu les recevras. Touche une page pour l'agrandir.`}
+              </p>
+              <ApercuGalerie pages={apercu} ar={ar} titre={p.titre} />
             </section>
           )}
 

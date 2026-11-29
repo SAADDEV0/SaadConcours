@@ -58,6 +58,100 @@ export function ShareButton({ titre, prix }) {
   );
 }
 
+// Quelques pages du cahier en images filigranées (lib/boutiqueApercus.json,
+// scripts/apercu-cahiers.py). Chaque vignette est un lien vers la grande image :
+// sans JavaScript, elle s'ouvre seule ; avec, une visionneuse page par page.
+export function ApercuGalerie({ pages, ar, titre }) {
+  const [ouverte, setOuverte] = useState(-1);
+  const dlgRef = useRef(null);
+  const n = pages.length;
+
+  useEffect(() => {
+    const dlg = dlgRef.current;
+    if (!dlg) return;
+    if (ouverte >= 0 && !dlg.open) dlg.showModal();
+    if (ouverte < 0 && dlg.open) dlg.close();
+  }, [ouverte]);
+
+  useEffect(() => {
+    if (ouverte < 0) return;
+    // Précharge la page suivante pour que « Suivante » soit immédiat.
+    const suivante = pages[(ouverte + 1) % n];
+    if (suivante) new window.Image().src = suivante.image;
+    const onKey = (e) => {
+      if (e.key === "ArrowRight") setOuverte((i) => (ar ? (i - 1 + n) % n : (i + 1) % n));
+      if (e.key === "ArrowLeft") setOuverte((i) => (ar ? (i + 1) % n : (i - 1 + n) % n));
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [ouverte, n, ar, pages]);
+
+  const ouvrir = (i) => (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    setOuverte(i);
+  };
+  const p = ouverte >= 0 ? pages[ouverte] : null;
+  const txt = ar
+    ? { page: "صفحة", prec: "السابقة", suiv: "التالية", fermer: "إغلاق", sur: "من" }
+    : { page: "Page", prec: "Précédente", suiv: "Suivante", fermer: "Fermer", sur: "sur" };
+
+  return (
+    <>
+      <ul className="shop-apercu">
+        {pages.map((pg, i) => (
+          <li key={pg.image}>
+            <a href={pg.image} onClick={ouvrir(i)} aria-label={`${pg.legende} (${txt.page} ${pg.page})`}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={pg.mini} alt={`${titre} : ${pg.legende}`} loading="lazy" decoding="async" width="400" height="566" />
+              <span className="shop-apercu-zoom" aria-hidden="true">
+                <Icon name="eye" size={16} />
+              </span>
+            </a>
+            <span className="shop-apercu-leg">
+              <strong>{pg.legende}</strong>
+              <span>
+                {txt.page} {pg.page}
+              </span>
+            </span>
+          </li>
+        ))}
+      </ul>
+      <dialog
+        ref={dlgRef}
+        className="shop-apercu-dlg"
+        onClose={() => setOuverte(-1)}
+        onClick={(e) => e.target === e.currentTarget && setOuverte(-1)}
+        dir={ar ? "rtl" : undefined}
+        lang={ar ? "ar" : undefined}
+      >
+        {p && (
+          <div className="shop-apercu-box">
+            <div className="shop-apercu-bar">
+              <span>
+                <strong>{p.legende}</strong> · {txt.page} {p.page} · {ouverte + 1} {txt.sur} {n}
+              </span>
+              <button type="button" className="reset-btn shop-apercu-x" onClick={() => setOuverte(-1)} aria-label={txt.fermer}>
+                <Icon name="x" size={20} />
+              </button>
+            </div>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={p.image} alt={`${titre} : ${p.legende}`} width="1000" height="1414" />
+            <div className="shop-apercu-nav">
+              <button type="button" className="sp-btn" onClick={() => setOuverte((ouverte - 1 + n) % n)}>
+                {txt.prec}
+              </button>
+              <button type="button" className="sp-btn" onClick={() => setOuverte((ouverte + 1) % n)}>
+                {txt.suiv}
+              </button>
+            </div>
+          </div>
+        )}
+      </dialog>
+    </>
+  );
+}
+
 // Compte une vue de la fiche (une fois par session) et chaque clic sur
 // « Commander » : c'est ce qui permet de voir dans l'admin quels cahiers
 // attirent et lesquels donnent lieu à une demande sur WhatsApp.
