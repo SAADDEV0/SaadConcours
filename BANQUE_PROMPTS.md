@@ -1095,6 +1095,26 @@ Chaque chapitre = cours → au moins un exercice → correction détaillée.
    `sed`, `\l` dans le remplacement met en minuscule : corriger ces lignes par Node ou par l'outil d'édition. `MOTIFS` : 17 sujets
    liés au développement régional (économie et gouvernance territoriales, collectivités territoriales), 6 aux statistiques
    territoriales. Lien ajouté dans le guide blog du master Économétrie.
+   Précédent : `ajoute 2 cours left` (2026-11-30, deuxième passage) → les deux derniers modules sans renvoi de la filière Politiques
+   économiques et territoires, rangés en `filiere: "eco_appliquee"` (`parcours: "economie"`) : `finlocales_cours` « Finances Locales »
+   (S5, `category: "economie"`, 6 ch. : cadre et fédéralisme financier avec Oates-Tiebout et taux de dépendance, budget en deux parties et
+   règle d'or, cycle vote-visa-arrêté, ressources-recouvrement-potentiel fiscal, épargnes de gestion/brute/nette et capacité de
+   désendettement, emprunt-capacité d'emprunt-prospective) et `mgtpublic_cours` « Management Public et Gouvernance Territoriale » (S6,
+   `category: "management"`, 6 ch. : Weber-Niskanen-NGP, gouvernance territoriale et coopération intercommunale avec partage des coûts,
+   performance et loi organique 130-13, contrôle de gestion public et coût complet d'un service, participation-pétitions-Arnstein-loi 31-13,
+   évaluation avec contrefactuel et coût-efficacité). Angle propre, avec renvois : taxes locales calculées dans `fiscalite2_cours` ch. 8,
+   ressources des régions et péréquation dans `devregional_cours` ch. 6, collectivités et contrôle dans `organisation-administrative-s2`,
+   ordonnateur-comptable et Cour des comptes dans `finances-publiques-s3`, modes de gestion dans `action-administrative-s3` (Droit).
+   Ces deux cours servent aussi de renvoi pour « Finance locale » et « Gouvernance territoriale » de la licence de Droit public (à
+   signaler, pas à réécrire). Textes vérifiés par `pdftotext` sur les PDF d'adala : loi organique 113-14 (articles 78, 119-125 pétitions
+   100/200/400 signataires et associations de plus de 3 ans, 130-131 sociétés de développement local à 34 % au moins et majorité publique,
+   133-134, 152-204 : deux parties équilibrées, excédent en deuxième partie, recettes d'équipement jamais en contrepartie du
+   fonctionnement, vote au 15 novembre, visa au 20 novembre, refus sous 15 jours, résultat arrêté au 31 janvier) ; loi organique 130-13
+   (article 39 programme et projet de performance, article 66 rapport annuel de performance et audit de performance, article 69 :
+   entrée en vigueur 2016, article 39 en 2018, rapports en 2020). Part des collectivités dans la TVA : 30 % depuis 1986, 32 % par la loi de
+   finances 2025 (presse et déclarations ministérielles concordantes ; le texte du PLF 2026 ne fixe pas le taux). Seuils d'analyse
+   financière (10 % d'épargne brute, durée de désendettement) présentés comme conventions, pas comme règles marocaines. `MOTIFS` : 6
+   sujets liés aux finances locales, 7 au management public. Lien ajouté dans le guide blog du master Économétrie.
 2. Plan calqué sur le programme national du module (chapitres réellement enseignés en FSJES).
 3. Rédiger `content` selon la convention ci-dessus (cours complet, pas un résumé).
 4. Si demandé ou si c'est un module prioritaire : faire aussi [K2](#k2--compléter-un-cours-par-chapitres).
