@@ -1072,6 +1072,29 @@ Chaque chapitre = cours → au moins un exercice → correction détaillée.
    concordantes : taux de la prime commune (les exercices prennent des taux marqués hypothétiques), prix de la bouteille de butane.
    `MOTIFS` : jamais « environnement » seul (il désigne aussi l'environnement de l'entreprise) ; ces intitulés sont rares dans les sujets
    (13 sujets liés pour les politiques structurelles, 8 pour l'environnement). Lien ajouté dans le guide blog du master Économétrie.
+   Précédent : `ajoute 2 cours left` (2026-11-30) → écartés pour recoupement, en plus des précédents : Politiques budgétaires et
+   fiscales (solde, dette et soutenabilité déjà dans `ecomaroc_cours` ch. 7, multiplicateur et IS-LM dans `macro_cours`, loi de
+   finances dans `finances-publiques-s3`), Politiques monétaires et financières (`ecomonetaire_cours` ch. 6). Deux modules S5 de la
+   filière Politiques économiques et territoires, rangés en `filiere: "eco_appliquee"` (`parcours: "economie"`), avec un partage net
+   des notions pour éviter le doublon entre eux : `devregional_cours` « Planification et Développement Régional » (`category:
+   "economie"`, 6 ch. : disparités et convergence σ/β, localisation Weber-Thünen-Christaller-Reilly, agglomération et modèle
+   centre-périphérie de Krugman, base économique et multiplicateur régional, planification et loi organique 111-14, politiques
+   régionales-péréquation-double différence) et `statterritoriales_cours` « Statistiques Territoriales » (`category: "quant"`,
+   6 ch. : sources et TAAM, Williamson-Gini-Theil décomposé, QL-Krugman-Herfindahl-Hoover, shift-share, Moran-Geary-LISA-Hansen,
+   indicateurs composites et Alkire-Foster). Les mesures fines (Gini, Theil, indices de spécialisation, shift-share) ne sont que dans
+   le second ; le premier n'utilise que le PIB par habitant relatif et le coefficient de variation, et renvoie au second. Repères
+   vérifiés : texte de la loi organique 111-14 (PDF français d'adala, `pdftotext`) : PDR établi la première année du mandat pour
+   six ans, actualisable à partir de la troisième année (art. 83), SRAT (art. 88), compétences propres (art. 82), 5 % de l'IS, 5 % de
+   l'IR et 20 % de la taxe sur les contrats d'assurance + crédits du budget général vers 10 milliards de DH à l'horizon 2021
+   (art. 188), FMNS (art. 229, Chef du gouvernement) et FSIR (art. 234-235, ministre de l'Intérieur), AREP ; RGPH 2024 : 36 828 330
+   habitants, 0,85 % par an, urbanisation 62,8 % (60,4 % en 2014), Casablanca-Settat 20,9 % de la population ; comptes régionaux
+   HCP 2023 : 32,2 / 15,7 / 10,6 % du PIB (58,5 % à trois) ; pauvreté multidimensionnelle 2024 : 6,8 % (3,0 % urbain, 13,1 % rural,
+   environ 72 % des pauvres en milieu rural ; la presse mélange souvent pauvreté et vulnérabilité, 8,1 %) ; PRDTS 2017-2023 :
+   environ 50 milliards de DH. Non écrit faute de source sûre : un plancher de transferts aux régions du projet de loi organique
+   031-26 (2026, non adopté). Dans un tableau Markdown, une valeur absolue s'écrit `\lvert … \rvert` (un `|` casse la ligne) ; en
+   `sed`, `\l` dans le remplacement met en minuscule : corriger ces lignes par Node ou par l'outil d'édition. `MOTIFS` : 17 sujets
+   liés au développement régional (économie et gouvernance territoriales, collectivités territoriales), 6 aux statistiques
+   territoriales. Lien ajouté dans le guide blog du master Économétrie.
 2. Plan calqué sur le programme national du module (chapitres réellement enseignés en FSJES).
 3. Rédiger `content` selon la convention ci-dessus (cours complet, pas un résumé).
 4. Si demandé ou si c'est un module prioritaire : faire aussi [K2](#k2--compléter-un-cours-par-chapitres).
