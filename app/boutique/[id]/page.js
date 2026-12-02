@@ -13,6 +13,7 @@ import { droitModule, droitOuvert, isDroitPublie } from "../../../lib/droit";
 import ProduitClient, { ApercuGalerie, ShareButton } from "./ProduitClient";
 import APERCUS from "../../../lib/boutiqueApercus.json";
 import { Icon } from "../../_shared/icons";
+import { MASTER_HUBS, masterHref } from "../../../lib/concoursHubs";
 
 const SITE_URL = "https://www.saadconcours.space";
 
@@ -37,6 +38,13 @@ function coursDe(p, coursList) {
 // La requête des étudiants d'abord : « cahier de préparation » + module +
 // semestre. Sans le suffixe du modèle de app/layout.js, pour garder ces 65
 // caractères au nom du module (seoText.js).
+// Page des sujets de la filière d'un cahier de Master (/concours/master/cca) ;
+// /concours/master n'existe pas, on retombe sur la liste filtrée.
+function hubMaster(p) {
+  const hub = MASTER_HUBS.find((h) => (p.filieres || []).includes(h.filiere));
+  return hub ? masterHref(hub) : "/concours?niveau=master";
+}
+
 function titreSeo(p, cours) {
   // Cahier de concours de Master : « Préparation concours Master CCA PDF : … ».
   if (p.niveau === "master" && p.matiere) {
@@ -154,7 +162,7 @@ function textes(ar, c, p, cours) {
         [
           "Les sujets ne sont-ils pas déjà gratuits sur le site ?",
           <>
-            Si : les sujets des concours restent en accès libre dans les <a href="/concours/master">concours de Master</a>. Le cahier y ajoute les corrigés expliqués pas à pas, l&apos;essentiel de chaque
+            Si : les sujets des concours restent en accès libre dans les <a href={hubMaster(p)}>concours du {p.matiere}</a>. Le cahier y ajoute les corrigés expliqués pas à pas, l&apos;essentiel de chaque
             module, les questions qui reviennent et les QCM corrigés.
           </>,
         ],
