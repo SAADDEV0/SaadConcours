@@ -1,5 +1,51 @@
 [
   {
+    "id": "cahier-preparation-concours-master-cca",
+    "titre": "Cahier de préparation — Réussir le concours du Master CCA",
+    "sousTitre": "20 concours CCA corrigés et expliqués, les 9 modules classés du plus important au moins important et 450 QCM corrigés, pour les concours écrits comme pour les concours QCM.",
+    "niveau": "master",
+    "matiere": "Master CCA",
+    "filieres": [
+      "Comptabilité, Contrôle & Audit (CCA)"
+    ],
+    "description": "Ce cahier prépare le **concours d'accès au Master Comptabilité, Contrôle et Audit (CCA)** des FSJES et des ENCG, et des masters voisins (Finance, Contrôle et Audit ; Audit et Contrôle de Gestion). Il est construit à partir de **83 sujets de concours CCA** de 22 établissements : on a compté ce qui tombe vraiment, module par module, pour te dire où mettre ton temps.\n\nLes **9 modules du concours** sont classés du plus important au moins important : comptabilité générale, fiscalité des entreprises, comptabilité analytique, contrôle de gestion, comptabilité approfondie et des sociétés, analyse financière, audit, mathématiques financières et choix d'investissement, droit des sociétés. Chaque module suit le même plan : l'essentiel à savoir, la logique à comprendre, les formules nécessaires, les astuces du concours, les questions qui reviennent et 50 QCM corrigés.\n\nLes **50 QCM de chaque module** reprennent surtout les questions qui reviennent dans les concours QCM, chacune avec une explication et, quand elle est déjà tombée, le concours d'où elle vient. Les règles fiscales sont celles de **2026** (IS, IR, TVA, cotisation minimale) et toutes les écritures suivent le plan comptable marocain (CGNC).\n\nLa dernière partie réunit **20 vrais concours CCA corrigés et expliqués** pas à pas : 11 concours pratiques (Mohammedia, Fès, Marrakech, Rabat-Souissi, Aïn Chock, ENCG Fès…) et 9 concours entièrement en QCM (Agadir, Aït Melloul, Settat, Béni Mellal…). Seuls des sujets complets ont été retenus. À la fin : un **mémo de la veille** et les conseils pour le jour J.\n\nLes sujets restent gratuits sur le site, dans les [concours de Master](/concours/master), et chaque module renvoie vers son cours complet, gratuit lui aussi. Le cahier y ajoute les corrigés, la méthode et l'entraînement, dans un seul PDF à lire sur ton téléphone ou à imprimer.",
+    "sommaire": [
+      "Bienvenue, ton plan de révision en 30, 14 ou 7 jours",
+      "Partie 0 · Le concours CCA en chiffres",
+      "Module 1 · Comptabilité générale",
+      "Module 2 · Fiscalité des entreprises",
+      "Module 3 · Comptabilité analytique",
+      "Module 4 · Contrôle de gestion",
+      "Module 5 · Comptabilité approfondie et des sociétés",
+      "Module 6 · Analyse financière",
+      "Module 7 · Audit",
+      "Module 8 · Mathématiques financières et choix d'investissement",
+      "Module 9 · Droit des sociétés",
+      "Partie 10 · 20 concours CCA corrigés et expliqués",
+      "Le mémo de la veille et le jour J"
+    ],
+    "pointsForts": [
+      "20 vrais concours CCA corrigés pas à pas : 11 concours pratiques et 9 concours QCM, de onze facultés et écoles",
+      "Les 9 modules classés par poids réel dans les concours, calculé sur 83 sujets",
+      "Pour chaque module : l'essentiel, la logique, les formules et les astuces du concours",
+      "Les questions qui reviennent le plus, avec la façon d'y répondre",
+      "450 QCM corrigés et expliqués, 50 par module, surtout ceux qui reviennent dans les concours QCM",
+      "Fiscalité à jour 2026 et écritures conformes au CGNC",
+      "Un plan de révision en 30, 14 ou 7 jours et un mémo de la veille"
+    ],
+    "prix": 130,
+    "prixBarre": null,
+    "devise": "MAD",
+    "pages": 231,
+    "format": "PDF",
+    "couverture": "images/boutique/cahier-preparation-concours-master-cca/couverture-v2.webp",
+    "apercu": "",
+    "badge": "Nouveau",
+    "vedette": true,
+    "available": true,
+    "dateAjout": "2026-12-02"
+  },
+  {
     "id": "cahier-introduction-etude-droit-s1",
     "titre": "Cahier de préparation — Introduction à l'étude du droit (S1)",
     "sousTitre": "Le module expliqué en français simple, 160 QCM corrigés, 12 cas pratiques et 3 examens blancs pour réussir l'examen du S1.",

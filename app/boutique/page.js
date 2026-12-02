@@ -24,9 +24,9 @@ export async function generateMetadata() {
   const { produits, groupes } = await donnees();
   const semestres = groupes.filter((g) => g.code).map((g) => g.code);
   return {
-    title: "Cahiers de préparation FSJES en PDF",
+    title: "Cahiers de préparation FSJES et Master en PDF",
     description: clampDescription(
-      `${produits.length} cahiers de préparation en PDF pour la Licence FSJES${semestres.length ? ` (${semestres.join(", ")})` : ""} : le module en français simple, QCM corrigés, exercices et examens blancs.`
+      `${produits.length} cahiers de préparation en PDF pour la Licence FSJES${semestres.length ? ` (${semestres.join(", ")})` : ""} et les concours de Master : le module en français simple, QCM corrigés, exercices et examens blancs.`
     ),
     alternates: { canonical: `${SITE_URL}/boutique` },
     ...(produits.length ? {} : { robots: { index: false, follow: true } }),
@@ -40,9 +40,11 @@ async function donnees() {
   const [boutique, coursFsjes, droit] = await Promise.all([getAllBoutique(), getAllCours().catch(() => []), getAllDroit().catch(() => [])]);
   const cours = [...coursFsjes, ...droit];
   const semestreDe = (p) => cours.find((c) => c.id === p.cours)?.semestre || "";
-  const produits = trierProduits(boutique.filter(isProduitVisible)).map((p) => ({ ...p, semestre: semestreDe(p) }));
+  // Les cahiers des concours de Master ont leur propre section (et leur filtre, à côté de S6).
+  const produits = trierProduits(boutique.filter(isProduitVisible)).map((p) => ({ ...p, semestre: p.niveau === "master" ? "Master" : semestreDe(p) }));
   const groupes = [
     ...LICENCE_SEMESTRES.map((s) => ({ code: s.code, titre: `Cahiers de préparation du ${s.label.toLowerCase()}`, list: produits.filter((p) => p.semestre === s.code) })),
+    { code: "Master", titre: "Cahiers de préparation aux concours de Master", list: produits.filter((p) => p.semestre === "Master") },
     { code: "", titre: "Autres cahiers", list: produits.filter((p) => !p.semestre) },
   ].filter((g) => g.list.length);
   return { produits, groupes };

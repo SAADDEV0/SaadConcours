@@ -38,6 +38,11 @@ function coursDe(p, coursList) {
 // semestre. Sans le suffixe du modèle de app/layout.js, pour garder ces 65
 // caractères au nom du module (seoText.js).
 function titreSeo(p, cours) {
+  // Cahier de concours de Master : « Préparation concours Master CCA PDF : … ».
+  if (p.niveau === "master" && p.matiere) {
+    const nom = `Préparation concours ${p.matiere}`;
+    return fitTitle([`${nom} : corrigés et QCM en PDF`, `${nom} : corrigés et QCM`, `${nom} PDF`, nom, p.titre]);
+  }
   if (!cours) return p.titre;
   if (p.langue === "ar") {
     const nom = `دفتر التحضير ${p.matiere} ${cours.semestre}`;
@@ -49,6 +54,12 @@ function titreSeo(p, cours) {
 
 function descriptionSeo(p, cours) {
   const accroche = accrocheCourte(p);
+  if (p.niveau === "master" && p.matiere) {
+    const c = contenuCahier(p);
+    const contenu = [c.concours && `${c.concours} concours corrigés et expliqués`, c.qcm && `${c.qcm} QCM corrigés`, c.chapitres && `les ${c.chapitres} modules classés par importance`].filter(Boolean);
+    const liste = contenu.length > 1 ? `${contenu.slice(0, -1).join(", ")} et ${contenu[contenu.length - 1]}` : contenu[0] || p.sousTitre;
+    return clampDescription(`Préparation au concours du ${p.matiere} en PDF à ${formatPrix(p.prix, p.devise)} : ${liste}. Commande sur WhatsApp.`);
+  }
   if (!cours || !accroche) return clampDescription(p.sousTitre || `Cahier de préparation ${boutiqueNiveau(p.niveau)?.long || ""} en PDF.`);
   if (p.langue === "ar") return clampDescription(`دفتر التحضير لامتحان ${p.matiere} (${cours.semestre}) بصيغة PDF بثمن ${formatPrix(p.prix, p.devise)}: ${p.sousTitre} يطلب عبر واتساب.`);
   return clampDescription(`${p.matiere} (Licence FSJES ${cours.semestre}) : cahier de préparation en PDF à ${formatPrix(p.prix, p.devise)}, ${accroche}. En français simple, commande sur WhatsApp.`);
@@ -101,6 +112,58 @@ function textes(ar, c, p, cours) {
           "عندي مشكل في الطلب.",
           <>
             راسلنا على واتساب في الرقم <bdi dir="ltr">+212 7 13 87 53 27</bdi>، في محادثة الطلب نفسها.
+          </>,
+        ],
+      ],
+    };
+  }
+  // Cahier de concours de Master : des modules au lieu des chapitres, et des concours corrigés.
+  if (p.niveau === "master") {
+    return {
+      chiffres: "Le cahier en chiffres",
+      pages: () => "pages",
+      chapitres: (n) => (n > 1 ? "modules du programme" : "module"),
+      qcm: "QCM corrigés et expliqués",
+      concours: (n) => (n > 1 ? "concours corrigés et expliqués" : "concours corrigé"),
+      points: "Ce que tu trouveras dedans",
+      parcours: "Comment est fait le cahier",
+      parcoursIntro: "Le cahier suit la préparation du concours du début à la fin, en trois temps.",
+      etapes: [
+        ["Avant de commencer", "Tu t'organises et tu sais ce que le concours demande vraiment."],
+        [`Le programme en ${c.chapitres} modules`, "Du module qui pèse le plus au moins important, chacun construit sur le même plan."],
+        ["Les concours corrigés", "Tu t'entraînes sur de vrais sujets, puis tu relis l'essentiel la veille."],
+      ],
+      blocs: "Dans chaque module, le même plan",
+      blocsIntro: "Tous les modules sont construits de la même façon : tu sais toujours où chercher.",
+      reviser: "Comment réviser avec le cahier",
+      conseils: [
+        c.planRevision && ["calendar", "Un plan en 30, 14 ou 7 jours", "Au début du cahier, un plan de révision jour par jour : 30 jours si tu t'y prends tôt, 14 ou 7 jours si le concours approche."],
+        ["phone", "Sur ton téléphone ou imprimé", `Un seul PDF${p.pages ? ` de ${p.pages} pages` : ""}, à lire sur téléphone, tablette ou ordinateur, ou à imprimer.`],
+        ["book-open", "Avec les cours gratuits", "À la fin de chaque module, le lien vers le cours complet sur le site, pour revoir un point en détail."],
+      ].filter(Boolean),
+      presentation: "Présentation détaillée",
+      commander: "Comment commander",
+      etapesCommande: [
+        ["message", "Commande sur WhatsApp", "Le message avec le nom du cahier est déjà écrit."],
+        ["coins", "Paie", "Nous t'indiquons dans la conversation les moyens de paiement disponibles."],
+        ["send", "Reçois ton PDF", "Le cahier t'est envoyé dans la conversation WhatsApp après le paiement."],
+      ],
+      faq: "Questions fréquentes",
+      questionsFaq: [
+        ["Comment je reçois le cahier ?", "Clique sur « Commander sur WhatsApp » : le message avec le nom du cahier est déjà écrit. Après le paiement, le PDF t'est envoyé directement dans la conversation WhatsApp."],
+        [
+          "Les sujets ne sont-ils pas déjà gratuits sur le site ?",
+          <>
+            Si : les sujets des concours restent en accès libre dans les <a href="/concours/master">concours de Master</a>. Le cahier y ajoute les corrigés expliqués pas à pas, l&apos;essentiel de chaque
+            module, les questions qui reviennent et les QCM corrigés.
+          </>,
+        ],
+        ["Il prépare aux concours écrits et aux concours QCM ?", "Oui. Le cahier contient des concours pratiques (comptabilité, fiscalité, analytique, gestion) et des concours entièrement en QCM, tous corrigés et expliqués."],
+        ["Je peux l'imprimer ?", "Oui. C'est un PDF : tu peux le lire sur ton téléphone ou l'imprimer. Il est réservé à ton usage personnel."],
+        [
+          "J'ai un problème avec ma commande.",
+          <>
+            Écris-nous sur WhatsApp au +212 7 13 87 53 27, dans la conversation de ta commande, ou depuis la page <a href="/contact">Contact</a>.
           </>,
         ],
       ],
@@ -233,6 +296,7 @@ export default async function ProduitPage(props) {
   const chiffres = [
     p.pages && ["file", p.pages, t.pages(p.pages)],
     c.chapitres > 0 && ["layers", c.chapitres, t.chapitres(c.chapitres)],
+    c.concours && t.concours && ["trophy", c.concours, t.concours(c.concours)],
     c.qcm && ["check-circle", c.qcm, t.qcm],
     c.questions && ["message", c.questions, t.questions],
     c.exercices && ["briefcase", c.exercices, t.exercices(c.exercices)],

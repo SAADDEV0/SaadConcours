@@ -1,6 +1,6 @@
 # Aperçu des cahiers de préparation : quelques pages du PDF en images filigranées.
 #
-# Usage : python scripts/apercu-cahiers.py [--pdf "G:/My Drive/pdf"] [--ids id1,id2] [--version 1]
+# Usage : python scripts/apercu-cahiers.py [--ids id1,id2] [--fichier docs/cahier-x/cahier.pdf] [--pdf dossier] [--version 1]
 #
 # Pour chaque cahier de public/data/boutique.json, retrouve son PDF (par le titre),
 # lit les signets du PDF et choisit 6 pages : sommaire, lexique, l'essentiel du
@@ -40,6 +40,11 @@ LEGENDES = {
         "cas": "Un cas corrigé pas à pas",
         "exercice": "Un exercice corrigé pas à pas",
         "definitions": "Les définitions à réciter",
+        "chiffres": "Le concours en chiffres",
+        "essentiel_module": "L'essentiel du module 1",
+        "formules": "Les formules à retenir",
+        "qcm_module": "Les QCM du module",
+        "corrige": "Un concours corrigé pas à pas",
     },
     "ar": {
         "sommaire": "الفهرس",
@@ -75,7 +80,7 @@ def trouver_pdf(p, pdfs):
     sem = semestre(p["titre"]) or semestre(p["id"])
     meilleur, score = None, 0
     for f in pdfs:
-        nom = os.path.splitext(os.path.basename(f))[0]
+        f, nom = f if isinstance(f, tuple) else (f, os.path.splitext(os.path.basename(f))[0])
         if sem and semestre(nom) != sem:
             continue
         m = mots(nom)
@@ -95,6 +100,29 @@ def choisir_pages(doc):
             pages.append((cle, page))
 
     niv1 = [(i, t, pg) for i, (lv, t, pg) in enumerate(toc) if lv == 1]
+
+    # Cahier de concours de Master : des « Module N · » et des « Concours N · ». Six pages :
+    # sommaire, le concours en chiffres, l'essentiel, les formules et les QCM du module 1,
+    # puis une page du corrigé du concours 1 (jamais le corrigé des QCM).
+    if any(re.match(r"Module 1\b", t) for _, t, _ in niv1):
+        ajoute("sommaire", next((pg for _, t, pg in niv1 if re.search(r"sommaire", t, re.I)), None))
+        ajoute("chiffres", next((pg for _, t, pg in niv1 if re.search(r"en chiffres", t, re.I)), None))
+        for k, (i, t, pg) in enumerate(niv1):
+            if not re.match(r"Module 1\b", t):
+                continue
+            fin = niv1[k + 1][0] if k + 1 < len(niv1) else len(toc)
+            enfants = [(x[1], x[2]) for x in toc[i + 1 : fin] if x[0] == 2]
+            ajoute("essentiel_module", next((p for e, p in enfants if re.search(r"essentiel", e, re.I)), None))
+            ajoute("formules", next((p for e, p in enfants if re.search(r"formules", e, re.I)), None))
+            q = next((p for e, p in enfants if re.search(r"qcm", e, re.I)), None)
+            ajoute("qcm_module", q + 1 if q else None)
+        for k, (i, t, pg) in enumerate(niv1):
+            if re.match(r"Concours 1\b", t):
+                c = next((x[2] for x in toc[i + 1 :] if x[0] == 2 and re.search(r"corrig", x[1], re.I)), None)
+                ajoute("corrige", c + 1 if c else None)
+                break
+        return pages
+
     ajoute("sommaire", next((pg for _, t, pg in niv1 if re.search(r"sommaire|الفهرس", t, re.I)), None))
     ajoute("lexique", next((pg for _, t, pg in niv1 if re.search(r"\bmots\b|lexique|termes|مصطلح", t, re.I)), None))
 
@@ -163,24 +191,44 @@ def rendre(doc, n, largeur):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--pdf", default="G:/My Drive/pdf")
+    # Les PDF ne sont plus copiés dans G:\My Drive\pdf (2026-12-02 : seul stockage = Drive saadconcours.space).
+    # Par défaut : les cahier.pdf construits dans docs/cahier-*/ ; --fichier pour un PDF précis (avec un seul --ids),
+    # --pdf pour un dossier de PDF nommés comme la boutique (ex. téléchargés depuis le Drive saadconcours.space).
+    ap.add_argument("--pdf", default="")
+    ap.add_argument("--fichier", default="")
     ap.add_argument("--ids", default="")
     ap.add_argument("--version", default="1")
     ap.add_argument("--essai", action="store_true", help="affiche le choix des pages sans rien écrire")
     a = ap.parse_args()
 
     produits = json.load(open(BOUTIQUE, encoding="utf-8"))
-    pdfs = sorted(glob.glob(os.path.join(a.pdf, "*.pdf")))
     manifeste = json.load(open(MANIFESTE, encoding="utf-8")) if os.path.exists(MANIFESTE) else {}
     voulus = set(filter(None, a.ids.split(",")))
+    if a.fichier and len(voulus) != 1:
+        sys.exit("--fichier va avec un seul --ids")
+    if a.pdf:
+        pdfs = sorted(glob.glob(os.path.join(a.pdf, "*.pdf")))
+    else:
+        # docs/cahier-x/cahier.pdf : le titre du PDF (métadonnées) sert de nom pour le retrouver
+        pdfs = []
+        for f in sorted(glob.glob(os.path.join(RACINE, "docs", "cahier-*", "cahier.pdf"))):
+            with pymupdf.open(f) as d:
+                titre = (d.metadata or {}).get("title") or ""
+            # « Cahier de préparation · Microéconomie (S1) » → « Microéconomie (S1) »
+            parts = [x.strip() for x in titre.split("·") if x.strip() and plat(x.strip()) not in (plat("Cahier de préparation"), plat("دفتر التحضير"))]
+            if parts:
+                pdfs.append((f, parts[0]))
+    # Dans docs/, un titre doit correspondre presque mot pour mot : les 15 cahiers d'octobre n'y ont pas de
+    # source, et un seuil bas leur prendrait le PDF d'un autre cahier (« droit » / « introduction » en commun).
+    seuil = 0.3 if a.pdf else 0.95
     erreurs = 0
 
     for p in produits:
         if voulus and p["id"] not in voulus:
             continue
-        f, score = trouver_pdf(p, pdfs)
-        if not f or score < 0.3:
-            print(f"!! {p['id']} : PDF introuvable (meilleur : {f}, {score:.2f})")
+        f, score = (a.fichier, 1.0) if a.fichier else trouver_pdf(p, pdfs)
+        if not f or score < seuil:
+            print(f"!! {p['id']} : PDF introuvable (meilleur : {f}, {score:.2f}) : passer --fichier, ou --pdf avec le PDF téléchargé du Drive saadconcours.space")
             erreurs += 1
             continue
         doc = pymupdf.open(f)

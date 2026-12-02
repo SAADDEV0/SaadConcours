@@ -11,27 +11,27 @@ import { Icon } from "./icons";
 // chapitre n'est vu que par ceux qui lisent jusqu'au bout. Volontairement
 // discret (pas de bandeau ni de bouton, demande de Saad du 2026-11-08 : « trop
 // de boutons »).
-export function CahierLien({ cahier }) {
+export function CahierLien({ cahier, label }) {
   if (!cahier) return null;
   const ar = cahier.langue === "ar";
   return (
     <a className="sp-cahier-lien" href={`/boutique/${encodeURIComponent(cahier.id)}`} dir={ar ? "rtl" : undefined} lang={ar ? "ar" : undefined}>
       <Icon name="book-open" size={15} />
-      {ar ? "دفتر التحضير" : "Cahier de préparation"} · {formatPrix(cahier.prix, cahier.devise)}
+      {label || (ar ? "دفتر التحضير" : "Cahier de préparation")} · {formatPrix(cahier.prix, cahier.devise)}
     </a>
   );
 }
 
 // Carte de la colonne latérale (sticky sur ordinateur) : couverture, titre et
 // prix, un seul lien, sans bouton.
-export function CahierSide({ cahier }) {
+export function CahierSide({ cahier, titre }) {
   if (!cahier) return null;
   const href = `/boutique/${encodeURIComponent(cahier.id)}`;
   const cover = produitImage(cahier.couverture);
   const ar = cahier.langue === "ar";
   return (
     <div className="bac-side-card sp-cahier-side" dir={ar ? "rtl" : undefined} lang={ar ? "ar" : undefined}>
-      <div className="bac-side-title">{ar ? "حضّر امتحانك" : "Préparer l'examen"}</div>
+      <div className="bac-side-title">{titre || (ar ? "حضّر امتحانك" : "Préparer l'examen")}</div>
       <a className="sp-cahier-side-row" href={href}>
         {cover && (
           // eslint-disable-next-line @next/next/no-img-element

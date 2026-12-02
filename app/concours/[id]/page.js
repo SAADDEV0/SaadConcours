@@ -1,6 +1,8 @@
 import { notFound } from "next/navigation";
 import { marked } from "marked";
-import { getPublicConcours, getCorrigeFile, getCorrigeIdsLocal, getSettings } from "@/lib/store";
+import { getAllBoutique, getPublicConcours, getCorrigeFile, getCorrigeIdsLocal, getSettings } from "@/lib/store";
+import { cahierDuConcours } from "@/lib/boutique";
+import { CahierLien, CahierSide } from "../../_shared/CahierCours";
 import { chromeHtml, footerHtml, partnerZoneHtml, pub } from "../../_shared/chrome";
 import CommunauteCta from "../../_shared/CommunauteCta";
 import { ARABE_RE, concoursCardHtml } from "../../_shared/concoursCard";
@@ -191,6 +193,9 @@ export default async function ConcoursDetailPage(props) {
   if (!c) notFound();
 
   const settings = await getSettings().catch(() => null);
+  // Cahier de préparation du concours (Master CCA…) : une ligne sous le titre et
+  // la carte de la colonne, comme sur les pages de chapitre. Rien de plus (discret).
+  const cahier = isMaster(c) ? cahierDuConcours(await getAllBoutique().catch(() => []), c) : null;
 
   const arabe = c.langue === "ar";
   const sens = arabe ? { dir: "rtl", lang: "ar" } : {};
@@ -295,6 +300,7 @@ export default async function ConcoursDetailPage(props) {
             {difficulteHtml(c.difficulte) && <span dangerouslySetInnerHTML={{ __html: difficulteHtml(c.difficulte) }} />}
             {corrigeMd && <span className="sp-detail-corrige">Corrigé disponible</span>}
           </div>
+          <CahierLien cahier={cahier} label={cahier?.matiere ? `Cahier de préparation au concours du ${cahier.matiere}` : undefined} />
           {estSujetOfficiel(c) && (
             <p className="sp-detail-modules">
               <strong>Sujet officiel</strong> {officielDe(c)}
@@ -491,6 +497,7 @@ export default async function ConcoursDetailPage(props) {
             </div>
           </div>
           <div className="sp-aside-sticky">
+            <CahierSide cahier={cahier} titre="Préparer le concours" />
             <nav className="sp-aside-card sp-toc" aria-label="Sur cette page">
               <h2 className="sp-aside-title">Sur cette page</h2>
               <a href="#section-enonce">Énoncé</a>
