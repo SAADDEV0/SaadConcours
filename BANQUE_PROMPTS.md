@@ -1395,6 +1395,18 @@ son titre et sa description en arabe. Relire en `npm run dev` avant de committer
   en vigueur le 22 août 2025 ; délits jusqu'à 5 ans ferme, 4 peines, exclusions, pas en récidive). `MOTIFS_DROIT_AR` :
   criminologie, victimologie, sciences criminelles, politique criminelle. Premier jet du ch. 6 à 907 mots : ajouter une
   section suffit (facteurs situationnels et rôle de la victime).
+- **Fiche absente de `droit.json`** (2026-12-03, « ajoute 2 cours left … le contenu dois etre marocaine non francais ») :
+  `responsabilite-civile-s3` (`prive`) et `droit-environnement-s3` (`public`), cochés dans « courses titles left.md »,
+  ajoutés en fin de `droit.json` (nouvelles fiches, `parcours: ""`). **Droit marocain seulement** : jamais le Code civil
+  ni le Code de l'environnement français. **La traduction française du DOC (adala.justice.gov.ma) a des erreurs** :
+  art. 106 (version de la loi 04-19 : 5 ans / 15 ans pour les mines / 20 ans, la traduction dit 3 / 15) et art. 769
+  (10 ans + 30 jours) ; vérifier sur le **texte arabe** du BO et le signaler dans le cours. Textes vérifiés sur leur PDF
+  officiel : DOC 77-106 ; dahir du 2 octobre 1984 réformé par la loi 70-24 (calculs refaits par `node`) ; loi 11-03
+  art. 63-79 (art. 63 = dommages **corporels ou matériels** seulement ; transaction **après** jugement définitif) ;
+  loi-cadre 99-12 ; loi 49-17 (en vigueur avec ses textes d'application, art. 32 ; amendes art. 26-30) ; décret
+  2-14-782 modifié par le 2-25-432 (BO 7480 du 5 février 2026). `MOTIFS_DROIT` : responsabilité civile ou délictuelle,
+  accidents de la circulation, indemnisation ; droit / protection de l'environnement, développement durable (au
+  2026-12-03, aucun sujet de Master Droit n'a ces épreuves : liens prêts pour les prochains).
 - Droit marocain : textes en vigueur (Constitution 2011, DOC, Code de commerce et réformes, Code
   pénal, procédure civile et pénale, lois organiques) ; vérifier chaque article cité.
 - **Fait au lancement** (2026-10-17) : `RESUME` + `SECTIONS` de l'accueil (un lien par semestre,
