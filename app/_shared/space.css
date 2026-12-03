@@ -1398,3 +1398,34 @@ div.sp-row-module{opacity:.6;}
   .sp-list-tools .sp-filter-btn{justify-content:center;}
   .sp-list-tools .sp-sort select{width:100%;}
 }
+
+/* Bande des universités (accueil, BandeUniversites.js) : défilement lent et
+   continu, pause au survol ; immobile avec prefers-reduced-motion. */
+.uni-band{max-width:var(--w-wide); margin:64px auto 0; padding:0 var(--gutter);}
+.uni-band-title{margin:0 0 16px; text-align:center; font-size:.82rem; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--text-faint);}
+.uni-marquee{
+  overflow:hidden; padding:6px 0;
+  -webkit-mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+          mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+.uni-track{display:flex; width:max-content; animation:uni-defile calc(var(--uni-n, 8) * 4s) linear infinite;}
+.uni-marquee:hover .uni-track, .uni-marquee:focus-within .uni-track{animation-play-state:paused;}
+.uni-set{display:flex; align-items:center; gap:18px; padding-right:18px;}
+.uni-logo{
+  flex:none; display:inline-grid; place-items:center; height:88px; min-width:140px; padding:8px 16px;
+  border-radius:16px; background:#fff; border:1px solid var(--border);
+}
+.uni-logo img{display:block; height:70px; width:auto; max-width:200px; object-fit:contain;}
+a.uni-logo{transition:border-color .15s ease, transform .15s ease;}
+a.uni-logo:hover{border-color:var(--accent); transform:translateY(-2px);}
+@keyframes uni-defile{ from{transform:translateX(0);} to{transform:translateX(-50%);} }
+@media (max-width:640px){
+  .uni-band{margin-top:44px;}
+  .uni-logo{height:72px; min-width:112px; padding:6px 12px; border-radius:12px;}
+  .uni-logo img{height:58px; max-width:160px;}
+}
+@media (prefers-reduced-motion:reduce){
+  .uni-track{animation:none; width:auto;}
+  .uni-set{flex-wrap:wrap; justify-content:center;}
+  .uni-set[aria-hidden="true"], .uni-set > [aria-hidden="true"]{display:none;}
+}

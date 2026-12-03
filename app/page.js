@@ -12,6 +12,7 @@ import { fsjesModule } from "../lib/fsjesChapitres";
 import { ESPACES_ACTIFS, espaceClass } from "../lib/espaces";
 import HomeClient from "./HomeClient";
 import AdSlot from "./_shared/AdSlot";
+import BandeUniversites from "./_shared/BandeUniversites";
 import { Icon } from "./_shared/icons";
 import { ICONE_WHATSAPP, lienChaine } from "./_shared/ChaineWhatsapp";
 import { PCGE, PCGE_HUB, pcgeClasseHref, pcgeNbComptes } from "../lib/planComptable";
@@ -245,6 +246,7 @@ export default async function HomePage() {
               </div>
             </dl>
           </div>
+          <BandeUniversites concours={allConcours} />
         </section>
 
         <section className="hx-levels" aria-labelledby="hxLevelsTitle">
