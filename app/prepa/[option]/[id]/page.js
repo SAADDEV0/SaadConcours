@@ -130,9 +130,11 @@ export default async function PrepaModulePage(props) {
                 <a className="sp-btn primary" href={prepaChapitreHref(c, chapitres[0])} data-resume-link={href}>
                   Commencer le chapitre 1 <Icon name="arrow-right" size={18} />
                 </a>
-                <button type="button" className="sp-btn" id="coursPdfBtn">
-                  <Icon name="file-pdf" size={18} />
-                  Cours complet en PDF
+                <button type="button" className="sp-btn sp-btn-pdf" id="coursPdfBtn">
+                  <span className="sp-btn-pdf-ic">
+                    <Icon name="file-pdf" size={18} />
+                  </span>
+                  Télécharger le cours (PDF)
                 </button>
               </div>
             </div>
@@ -177,10 +179,6 @@ export default async function PrepaModulePage(props) {
                   Chapitres du cours
                 </h2>
                 <div className="bac-unite">
-                  <div className="bac-unite-head">
-                    <span className="bac-unite-num">{c.module}</span>
-                    <h3>Cours et exercices corrigés</h3>
-                  </div>
                   <ol className="bac-chap-list">
                     {chapitres.map((ch) => (
                       <li key={ch.slug}>

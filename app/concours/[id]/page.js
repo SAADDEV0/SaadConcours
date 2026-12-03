@@ -270,17 +270,15 @@ export default async function ConcoursDetailPage(props) {
 
       <div className="bac-space">
       <div className="bac-wrap">
-        <nav className="cd-breadcrumb" aria-label="Fil d'Ariane">
-          <a href="/">Accueil</a> <span>/</span> <a href={niveau.href}>{niveau.label === "Master" ? "Concours Master" : `Concours ${niveau.label}`}</a>{" "}
-          <span>/</span> <span>{filAriane(c)}</span>
+        {/* Refonte 2026-12 : une seule colonne de lecture. Retour à la liste
+           en haut, l'en-tête (titre, une ligne d'infos), les actions (PDF,
+           partager), puis Énoncé · Scan · Corrigé dans un sélecteur collant.
+           Le fil d'Ariane reste dans le JSON-LD. */}
+        <nav className="cd-back" aria-label="Fil d'Ariane">
+          <a href={niveau.href}>‹ {niveau.label === "Master" ? "Sujets de Master" : `Concours ${niveau.label}`}</a>
         </nav>
 
-        {/* Deux colonnes sur grand écran : la fiche, et à droite le résumé
-           du sujet (PDF, partage, sommaire) puis la colonne publicitaire.
-           En dessous de 1100 px, la colonne disparaît : ses actions sont
-           déjà dans l'en-tête et la barre d'onglets collante. */}
-        <div className="sp-layout">
-        <div className="sp-layout-main sp-detail">
+        <div className="sp-detail sp-detail-v2">
         <div className="bac-chap-hero sp-detail-hero">
           <div className="bac-eyebrow">{niveau.long}</div>
           {/* Sujet en arabe : intitulé arabe du master (isolé par <bdi>),
@@ -299,58 +297,56 @@ export default async function ConcoursDetailPage(props) {
             <span>{c.annee}</span>
             {difficulteHtml(c.difficulte) && <span dangerouslySetInnerHTML={{ __html: difficulteHtml(c.difficulte) }} />}
             {corrigeMd && <span className="sp-detail-corrige">Corrigé disponible</span>}
+            {hasImages && (
+              <span>
+                Scan · {c.images.length} page{c.images.length > 1 ? "s" : ""}
+              </span>
+            )}
+          </div>
+          {(estSujetOfficiel(c) || c.modules?.length > 0) && (
+            <p className="sp-detail-modules">
+              {estSujetOfficiel(c) && (
+                <>
+                  <strong>Sujet officiel</strong> {officielDe(c)}
+                  {c.modules?.length > 0 && " "}
+                </>
+              )}
+              {c.modules?.length > 0 && (
+                <>
+                  <strong>Matières :</strong> {c.modules.join(", ")}.
+                </>
+              )}
+            </p>
+          )}
+          {/* Actions : sous l'en-tête sur ordinateur, barre fixée en bas de
+             l'écran (sous le pouce) sur téléphone. */}
+          <div className="cd-actionbar">
+            <DownloadPdfButton concours={fullConcours} className="sp-btn primary" label="Télécharger le PDF" />
+            <ShareButton concours={shareInfo} />
           </div>
           <CahierLien cahier={cahier} label={cahier?.matiere ? `Cahier de préparation au concours du ${cahier.matiere}` : undefined} />
-          {estSujetOfficiel(c) && (
-            <p className="sp-detail-modules">
-              <strong>Sujet officiel</strong> {officielDe(c)}
-            </p>
-          )}
-          {c.modules?.length > 0 && (
-            <p className="sp-detail-modules">
-              <strong>Matières :</strong> {c.modules.join(", ")}
-            </p>
-          )}
-          <div className="sp-detail-body sp-hide-wide">
-            {hasImages && (
-              <a className="sp-scan-link" href="#section-images">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={pub(c.images[0])} alt="" width={46} height={60} loading="lazy" />
-                <span>
-                  <strong>Sujet original scanné</strong>
-                  <span>
-                    {c.images.length} page{c.images.length > 1 ? "s" : ""} · voir les scans
-                  </span>
-                </span>
-              </a>
-            )}
-            <div className="sp-hero-actions cd-head-actions">
-              <ShareButton concours={shareInfo} />
-            </div>
-          </div>
         </div>
 
         {/* Barre collante : sections du sujet et PDF, toujours à portée de
            doigt pendant la lecture. Le « Corrigé » est à l'encre rouge. */}
         <nav
-          className="bac-tab-labels sp-anchor-tabs has-pdf"
+          className="bac-tab-labels sp-anchor-tabs"
           style={{ "--tabs": 1 + (hasImages ? 1 : 0) + (corrigeHtml ? 1 : 0) }}
           aria-label="Sections du sujet"
         >
           <a className="bac-tab-label" href="#section-enonce">
-            <Icon name="file-pen" size={18} /> Énoncé
+            Énoncé
           </a>
           {hasImages && (
             <a className="bac-tab-label" href="#section-images">
-              <Icon name="image" size={18} /> Scan
+              Scan
             </a>
           )}
           {corrigeHtml && (
             <a className="bac-tab-label sp-tab-corrige" href="#section-corrige">
-              <Icon name="check-circle" size={18} /> Corrigé
+              Corrigé
             </a>
           )}
-          <DownloadPdfButton concours={fullConcours} className="sp-tab-pdf" label="PDF" />
         </nav>
 
         <div className="cd-card" id="section-enonce">
@@ -452,67 +448,7 @@ export default async function ConcoursDetailPage(props) {
             />
           </section>
         )}
-        </div>
-
-        <aside className="sp-layout-aside" aria-label="Résumé du sujet">
-          <div className="sp-aside-card">
-            <h2 className="sp-aside-title">Ce sujet</h2>
-            <dl className="sp-facts">
-              <div>
-                <dt>Établissement</dt>
-                <dd>{c.etablissement}</dd>
-              </div>
-              {c.ville && (
-                <div>
-                  <dt>Ville</dt>
-                  <dd>{c.ville}</dd>
-                </div>
-              )}
-              <div>
-                <dt>Session</dt>
-                <dd>{c.annee}</dd>
-              </div>
-              {difficulteHtml(c.difficulte) && (
-                <div>
-                  <dt>Difficulté</dt>
-                  <dd dangerouslySetInnerHTML={{ __html: difficulteHtml(c.difficulte) }} />
-                </div>
-              )}
-              <div>
-                <dt>Corrigé</dt>
-                <dd className={corrigeMd ? "is-corrige" : undefined}>{corrigeMd ? "Disponible" : "Pas encore"}</dd>
-              </div>
-              {hasImages && (
-                <div>
-                  <dt>Scan original</dt>
-                  <dd>
-                    {c.images.length} page{c.images.length > 1 ? "s" : ""}
-                  </dd>
-                </div>
-              )}
-            </dl>
-            <div className="sp-aside-actions">
-              <DownloadPdfButton concours={fullConcours} label="Télécharger le PDF" />
-              <ShareButton concours={shareInfo} />
-            </div>
-          </div>
-          <div className="sp-aside-sticky">
-            <CahierSide cahier={cahier} titre="Préparer le concours" />
-            <nav className="sp-aside-card sp-toc" aria-label="Sur cette page">
-              <h2 className="sp-aside-title">Sur cette page</h2>
-              <a href="#section-enonce">Énoncé</a>
-              {hasImages && <a href="#section-images">Sujet original scanné</a>}
-              {corrigeHtml && (
-                <a className="is-corrige" href="#section-corrige">
-                  Corrigé
-                </a>
-              )}
-              {modulesLies.length > 0 && <a href="#section-modules">Réviser les matières</a>}
-              {related.length > 0 && <a href="#section-similaires">Concours similaires</a>}
-            </nav>
-            <AdSlot settings={settings} placement="sidebar" />
-          </div>
-        </aside>
+        <CahierSide cahier={cahier} titre="Préparer le concours" />
         </div>
       </div>
       </div>

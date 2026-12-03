@@ -6,7 +6,7 @@ import "./globals.css";
 import "./bac/bac.css";
 import "./_shared/space.css";
 import Script from "next/script";
-import { IBM_Plex_Sans_Arabic, Literata, Noto_Naskh_Arabic, Plus_Jakarta_Sans } from "next/font/google";
+import { Inter, Inter_Tight, Literata } from "next/font/google";
 import DuaToast from "./_shared/DuaToast";
 import { fabHtml } from "./_shared/boutonFlottant";
 import { getSettings } from "@/lib/store";
@@ -15,11 +15,20 @@ import { adsForPlacement, partnerAdsOptions, publicPartnerAdsConfig, reservation
 // Police du site, téléchargée au build et servie par le site lui-même
 // (next/font) : pas de requête vers Google au chargement, pas de saut de
 // mise en page (métriques de repli ajustées), exposée en --font-sans.
-const jakarta = Plus_Jakarta_Sans({
+// Refonte 2026-12 : Inter pour l'interface, Inter Tight pour les titres
+// (--font-display), dans l'esprit des interfaces d'Apple.
+const inter = Inter({
   subsets: ["latin", "latin-ext"],
   weight: ["400", "500", "600", "700"],
   display: "swap",
   variable: "--font-sans",
+});
+
+const interTight = Inter_Tight({
+  subsets: ["latin", "latin-ext"],
+  weight: ["600", "700"],
+  display: "swap",
+  variable: "--font-display",
 });
 
 // Police de lecture des textes longs (cours, énoncés, corrigés, articles),
@@ -33,24 +42,8 @@ const literata = Literata({
   variable: "--font-read",
 });
 
-// Polices arabes (cours de droit en arabe…) : IBM Plex Sans Arabic pour
-// l'interface, Noto Naskh Arabic pour la lecture des textes longs.
-// Pas de préchargement : seules les pages en arabe les affichent.
-const plexArabic = IBM_Plex_Sans_Arabic({
-  subsets: ["arabic"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-  preload: false,
-  variable: "--font-ar-sans",
-});
-
-const naskhArabic = Noto_Naskh_Arabic({
-  subsets: ["arabic"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-  preload: false,
-  variable: "--font-ar-read",
-});
+// Police arabe : Noto Sans Arabic, servie depuis public/fonts et déclarée dans
+// globals.css (« SC Arabe »), limitée aux lettres arabes. Voir globals.css.
 
 const SITE_URL = "https://www.saadconcours.space";
 const SITE_NAME = "SaadConcours";
@@ -207,7 +200,7 @@ export default async function RootLayout({ children }) {
     // data-scroll-behavior: globals.css sets scroll-behavior:smooth on <html>;
     // since Next 16 the router only switches it off during a navigation when
     // this attribute asks it to, as Next 15 always did (instant jump to top).
-    <html lang="fr" data-scroll-behavior="smooth" className={`${jakarta.variable} ${literata.variable} ${plexArabic.variable} ${naskhArabic.variable}`} suppressHydrationWarning>
+    <html lang="fr" data-scroll-behavior="smooth" className={`${inter.variable} ${interTight.variable} ${literata.variable}`} suppressHydrationWarning>
       <head>
         {/* Applies the saved light/dark choice before the first paint.
            chromeScript() also sets data-theme, but only from a useEffect

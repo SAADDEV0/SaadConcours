@@ -119,7 +119,9 @@ function Sidebar({ open, onNavigate, onSearch }) {
                 aria-current={current?.href === item.href ? "page" : undefined}
                 onClick={(e) => (confirmLeave() ? onNavigate() : e.preventDefault())}
               >
-                <Icon name={item.icon} />
+                <span className={`ax-nav-ic esp-c-${item.couleur || "indigo"}`} aria-hidden="true">
+                  <Icon name={item.icon} />
+                </span>
                 {item.label}
                 {badge?.n > 0 && (
                   <span className={`ax-nav-count ${badge.tone}`} title={`${badge.n} ${badge.title}`}>

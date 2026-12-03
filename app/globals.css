@@ -16,177 +16,172 @@
    - --green                  seulement une bonne réponse de QCM ;
    - --hl (surligneur)        en fond uniquement : « Nouveau », recherche ;
    - --amber                  avertissements.
-   Pas de dégradé (sauf le logo), pas de halo, pas de teinte par catégorie.
-   Chaque espace a en plus une couleur de repère qui teinte ses pages
-   (voir « Couleurs d'espace » et « Couleur de page » plus bas).
+   Chaque niveau a en plus sa couleur de repère, et chaque matière la
+   sienne (voir « Couleurs des niveaux » plus bas et « Couleurs des
+   matières » dans space.css) : le site est un site d'école, il doit être
+   gai sans être criard.
    Contrastes vérifiés (WCAG AA, 4,5:1) dans les deux thèmes.
 
    Échelles :
-   - texte   --fs-xs … --fs-3xl (base 15 px, suit le réglage du navigateur) ;
+   - texte   --fs-xs … --fs-3xl (base 16 px, suit le réglage du navigateur) ;
    - espaces --sp-1 (4) … --sp-9 (96) ;
-   - rayons  --radius-sm (6), --radius (10), --radius-lg (14), 999px ;
+   - rayons  --radius-sm (8), --radius (12), --radius-lg (18), 999px ;
    - largeurs --w-read (lecture), --w-page (pages), --w-wide (chrome) ;
    - ruptures 560 (téléphone), 860 (header mobile), 1024 (menu), 1180.
    ===================================================================== */
 
-/* 93.75 % = 15px avec le réglage par défaut du navigateur, mais suit la
-   taille de police choisie par l'élève (un `15px` fixe l'écrasait). */
-html{scroll-behavior:smooth; font-size:93.75%;}
+/* 100 % = 16px par défaut (15px avant la refonte) : le texte respire, et suit
+   toujours la taille de police choisie par l'élève. */
+html{scroll-behavior:smooth; font-size:100%;}
 
+/* ---------- Jetons (refonte 2026-12, « en plus léger ») ----------
+   Esprit des interfaces d'Apple : fond gris groupé, surfaces blanches sans
+   bordure appuyée, noir doux, une encre indigo, le rouge des corrigés.
+   Sombre = bleu nuit doux (#181a22, surfaces #22252f), pas un noir pur : le
+   noir fatiguait les yeux et rendait le site trop sombre (Saad, 2026-12-03).
+   Pas d'ombre sur les cartes : le fond suffit à les détacher. */
 :root{
-  --bg:#13141f; --bg-elev:#191b29; --bg-card:#1d2031; --bg-inset:#25283b;
-  --border:#2d3148; --border-strong:#3d4262;
-  --text:#eceef8; --text-dim:#b2b6cd; --text-faint:#9297b2;
-  --accent:#9ea5ff; --accent-dim:#2f3372; --accent-fill:#4f46e5; --accent-ink:#c7cbff;
-  --red:#ff8f86; --red-dim:#3d2030;
-  --green:#5fd38d; --green-dim:#183632;
-  --amber:#f0b94d; --amber-dim:#3b3020;
+  --bg:#181a22; --bg-elev:#1f2129; --bg-card:#252833; --bg-inset:#2f3340;
+  --border:#333746; --border-strong:#434859;
+  --text:#f4f5f9; --text-dim:#c9ccd8; --text-faint:#a0a4b6;
+  --accent:#a9afff; --accent-dim:#30346a; --accent-fill:#5a52f0; --accent-ink:#cdd0ff;
+  --red:#ff8f86; --red-dim:#45262c;
+  --green:#5fd38d; --green-dim:#1d3d33;
+  --amber:#f0b94d; --amber-dim:#433722;
   --hl:#ffe45c;
-  /* Bande teintée (sections alternées de l'accueil) : une touche d'encre
-     dans le fond, pas une couleur de plus. */
-  --bg-band:color-mix(in srgb, var(--accent-fill) 7%, var(--bg));
+  --bg-band:#1c1e27;
+  --glass:rgba(31,33,41,.82);
   /* Anciens noms encore lus par la console (admin.css) : alignés sur l'encre. */
   --violet:var(--accent); --violet-dim:var(--accent-dim); --violet-ink:var(--accent-ink);
 
-  --fs-xs:.75rem; --fs-sm:.8667rem; --fs-base:1rem; --fs-md:1.0667rem; --fs-lg:1.2rem;
-  --fs-xl:1.4667rem; --fs-2xl:clamp(1.5rem, 1.25rem + 1vw, 1.9rem); --fs-3xl:clamp(1.85rem, 1.35rem + 2.1vw, 2.75rem);
-  --lh-tight:1.18; --lh-snug:1.35; --lh-body:1.6;
+  --fs-xs:.75rem; --fs-sm:.8125rem; --fs-base:1rem; --fs-md:1.0625rem; --fs-lg:1.25rem;
+  --fs-xl:1.5rem; --fs-2xl:clamp(1.6rem, 1.3rem + 1.1vw, 2.1rem); --fs-3xl:clamp(2rem, 1.4rem + 2.4vw, 3rem);
+  --lh-tight:1.08; --lh-snug:1.3; --lh-body:1.6;
   --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:24px; --sp-6:32px; --sp-7:48px; --sp-8:64px; --sp-9:96px;
-  --w-read:740px; --w-page:1180px; --w-wide:1180px; --gutter:24px;
+  --w-read:720px; --w-page:1240px; --w-wide:1280px; --gutter:24px;
 
-  --radius-sm:6px; --radius:10px; --radius-lg:14px;
-  --shadow:0 1px 2px rgba(5,6,15,.45);
-  --shadow-md:0 1px 2px rgba(5,6,15,.4), 0 8px 24px -12px rgba(5,6,15,.6);
-  --shadow-pop:0 20px 50px -12px rgba(5,6,15,.7);
-  --shadow-hover:var(--shadow);
-  --font: var(--font-sans, ui-sans-serif), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --radius-sm:8px; --radius:12px; --radius-lg:18px;
+  --shadow:none;
+  --shadow-md:0 1px 2px rgba(0,0,0,.4), 0 10px 30px -14px rgba(0,0,0,.7);
+  --shadow-pop:0 24px 60px -16px rgba(0,0,0,.8);
+  --shadow-hover:none;
+  /* « SC Arabe » en tête : elle ne couvre que les lettres arabes
+     (unicode-range), le latin passe à Inter. Ainsi l'arabe glissé dans une
+     page en français (titres de chapitres, « القانون ») a la même police
+     que les cours en arabe, jamais Arial ou Tahoma, petites et fines. */
+  --font: "SC Arabe", var(--font-sans, ui-sans-serif), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-head: "SC Arabe", var(--font-display, var(--font-sans, ui-sans-serif)), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-reading: var(--font-read, Georgia), Georgia, "Times New Roman", serif;
   --font-mono: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
   /* Hauteur du header collant, lue par tout ce qui colle en dessous
      (onglets, sommaires). Passe à 0 quand le header se replie (mobile). */
-  --header-h:65px;
-  /* Ancienne barre d'onglets du bas (retirée) : gardé à 0, encore lu par
-     les éléments ancrés en bas (toast, barre de validation des QCM). */
+  --header-h:56px;
   --tabbar-h:0px;
-  --focus-ring:0 0 0 3px color-mix(in srgb, var(--accent) 40%, transparent);
+  --focus-ring:0 0 0 4px color-mix(in srgb, var(--accent) 35%, transparent);
   color-scheme:dark;
 }
 @media (prefers-color-scheme: light){
   :root:not([data-theme="dark"]){
-    --bg:#f6f7f9; --bg-elev:#ffffff; --bg-card:#ffffff; --bg-inset:#f0f1f5;
-    --border:#e3e6ec; --border-strong:#cfd4dd;
-    --text:#14161c; --text-dim:#4a5160; --text-faint:#5f6878;
-    --accent:#4338ca; --accent-dim:#e8e9ff; --accent-fill:#4338ca; --accent-ink:#3730a3;
-    --red:#c0262d; --red-dim:#fbeaea;
-    --green:#17803d; --green-dim:#e0f3e6;
+    --bg:#f5f5f7; --bg-elev:#ffffff; --bg-card:#ffffff; --bg-inset:#f0f0f3;
+    --border:#e6e6eb; --border-strong:#d2d2d7;
+    --text:#1d1d1f; --text-dim:#48484d; --text-faint:#6e6e73;
+    --accent:#4338ca; --accent-dim:#ecebff; --accent-fill:#4338ca; --accent-ink:#3730a3;
+    --red:#c0262d; --red-dim:#fdecec;
+    --green:#17803d; --green-dim:#e3f4e8;
     --amber:#8a5a00; --amber-dim:#fdf3dc;
-    --bg-band:#eef0fa;
-    --shadow:0 1px 2px rgba(16,24,40,.06);
-    --shadow-md:0 1px 2px rgba(16,24,40,.05), 0 8px 24px -12px rgba(16,24,40,.18);
-    --shadow-pop:0 20px 50px -12px rgba(16,24,40,.28);
+    --bg-band:#ffffff;
+    --glass:rgba(255,255,255,.8);
+    --shadow-md:0 1px 2px rgba(0,0,0,.04), 0 10px 30px -14px rgba(0,0,0,.14);
+    --shadow-pop:0 24px 60px -16px rgba(0,0,0,.25);
     color-scheme:light;
   }
 }
 :root[data-theme="light"]{
-  --bg:#f6f7f9; --bg-elev:#ffffff; --bg-card:#ffffff; --bg-inset:#f0f1f5;
-  --border:#e3e6ec; --border-strong:#cfd4dd;
-  --text:#14161c; --text-dim:#4a5160; --text-faint:#5f6878;
-  --accent:#4338ca; --accent-dim:#e8e9ff; --accent-fill:#4338ca; --accent-ink:#3730a3;
-  --red:#c0262d; --red-dim:#fbeaea;
-  --green:#17803d; --green-dim:#e0f3e6;
+  --bg:#f5f5f7; --bg-elev:#ffffff; --bg-card:#ffffff; --bg-inset:#f0f0f3;
+  --border:#e6e6eb; --border-strong:#d2d2d7;
+  --text:#1d1d1f; --text-dim:#48484d; --text-faint:#6e6e73;
+  --accent:#4338ca; --accent-dim:#ecebff; --accent-fill:#4338ca; --accent-ink:#3730a3;
+  --red:#c0262d; --red-dim:#fdecec;
+  --green:#17803d; --green-dim:#e3f4e8;
   --amber:#8a5a00; --amber-dim:#fdf3dc;
-  --bg-band:#eef0fa;
-  --shadow:0 1px 2px rgba(16,24,40,.06);
-  --shadow-md:0 1px 2px rgba(16,24,40,.05), 0 8px 24px -12px rgba(16,24,40,.18);
-  --shadow-pop:0 20px 50px -12px rgba(16,24,40,.28);
+  --bg-band:#ffffff;
+  --glass:rgba(255,255,255,.8);
+  --shadow-md:0 1px 2px rgba(0,0,0,.04), 0 10px 30px -14px rgba(0,0,0,.14);
+  --shadow-pop:0 24px 60px -16px rgba(0,0,0,.25);
   color-scheme:light;
 }
 /* Pas de bloc [data-theme="dark"] : le sombre est la valeur de :root, et les
    deux blocs clairs ci-dessus excluent data-theme="dark". */
-/* ---------- Couleurs des espaces ----------
-   L'indigo reste la couleur de la marque et des actions. Chaque espace a en
-   plus sa couleur de repère (lib/espaces.js, champ `couleur`) : surtitre,
-   repère, chiffres et bouton de sa section sur l'accueil, liseré dans « Je
-   prépare… », soulignement dans le header et la barre d'espace. Elle dit où
-   l'on est ; elle ne décore pas. Jamais de rouge (réservé aux corrections)
-   ni de vert (bonne réponse). Contrastes AA : texte --c-* sur fond clair,
-   sur --esp-tint et sur --accent-dim de la page (mélange à --c-dim-pct,
-   le plus exigeant : en clair, le texte --c-* est donc un cran plus foncé
-   que --c-*-fill — à 13 %, #c2410c n'y faisait que 4:1) ; texte blanc sur
-   --c-*-fill.
+
+/* ---------- Couleurs des niveaux (retour 2026-12-03) ----------
+   Site éducatif : chaque niveau a sa couleur, comme les intercalaires d'un
+   classeur. Bac orange, Prépa bleu ciel, Licence vert d'eau, Master indigo
+   (lib/espaces.js, champ `couleur`). Elle repère le niveau dans le header,
+   la barre du niveau, le menu, le pied de page et l'accueil, et repeint le
+   contenu de ses pages (liens, boutons, pastilles, numéros de chapitre).
+   Jamais de rouge (corrigés) ni de vert (bonne réponse) comme couleur de
+   niveau. Contrastes AA : texte --c-* sur fond clair et sur --c-*-tint ;
+   texte blanc sur --c-*-fill.
    Une classe .esp-c-<couleur> pose --esp (texte), --esp-fill (fond plein)
-   et --esp-tint (fond de section). */
+   et --esp-tint (fond léger). */
 :root{
-  --c-orange:#fdba74; --c-orange-fill:#c2410c; --c-orange-tint:color-mix(in srgb, #c2410c 9%, var(--bg));
-  --c-teal:#5eead4; --c-teal-fill:#0f766e; --c-teal-tint:color-mix(in srgb, #0f766e 11%, var(--bg));
-  --c-gold:#fcd34d; --c-gold-fill:#a16207; --c-gold-tint:color-mix(in srgb, #a16207 10%, var(--bg));
-  --c-rose:#f9a8d4; --c-rose-fill:#be185d; --c-rose-tint:color-mix(in srgb, #be185d 9%, var(--bg));
-  --c-sky:#7dd3fc; --c-sky-fill:#0369a1; --c-sky-tint:color-mix(in srgb, #0369a1 11%, var(--bg));
-  --c-violet:#d8b4fe; --c-violet-fill:#7e22ce; --c-violet-tint:color-mix(in srgb, #7e22ce 10%, var(--bg));
-  --c-indigo-tint:color-mix(in srgb, var(--accent-fill) 10%, var(--bg));
-  --c-dim-pct:30%;
+  --c-orange:#fdba74; --c-orange-fill:#ea580c; --c-orange-tint:color-mix(in srgb, #ea580c 16%, var(--bg-card));
+  --c-teal:#5eead4; --c-teal-fill:#0d9488; --c-teal-tint:color-mix(in srgb, #0d9488 18%, var(--bg-card));
+  --c-gold:#fcd34d; --c-gold-fill:#ca8a04; --c-gold-tint:color-mix(in srgb, #ca8a04 16%, var(--bg-card));
+  --c-rose:#f9a8d4; --c-rose-fill:#db2777; --c-rose-tint:color-mix(in srgb, #db2777 16%, var(--bg-card));
+  --c-sky:#7dd3fc; --c-sky-fill:#0284c7; --c-sky-tint:color-mix(in srgb, #0284c7 18%, var(--bg-card));
+  --c-violet:#d8b4fe; --c-violet-fill:#9333ea; --c-violet-tint:color-mix(in srgb, #9333ea 16%, var(--bg-card));
+  --c-green:#86efac; --c-green-fill:#16a34a; --c-green-tint:color-mix(in srgb, #16a34a 16%, var(--bg-card));
+  --c-indigo:#a5abff; --c-indigo-fill:#5a52f0; --c-indigo-tint:color-mix(in srgb, #5a52f0 18%, var(--bg-card));
 }
 @media (prefers-color-scheme: light){
   :root:not([data-theme="dark"]){
-    --c-orange:#9a3412; --c-orange-tint:#fff5ee;
-    --c-teal:#115e59; --c-teal-tint:#edf8f5;
-    --c-gold:#854d0e; --c-gold-tint:#fdf8e7;
-    --c-rose:#9d174d; --c-rose-tint:#fdf1f6;
-    --c-sky:#075985; --c-sky-tint:#edf6fc;
-    --c-violet:#7e22ce; --c-violet-tint:#f7f0fd;
-    --c-indigo-tint:#f0f1fd;
-    --c-dim-pct:13%;
+    --c-orange:#c2410c; --c-orange-tint:#fff1e6;
+    --c-teal:#0f766e; --c-teal-tint:#e3f7f3;
+    --c-gold:#a16207; --c-gold-tint:#fdf6dc;
+    --c-rose:#be185d; --c-rose-tint:#fdeef5;
+    --c-sky:#0369a1; --c-sky-tint:#e4f3fc;
+    --c-violet:#7e22ce; --c-violet-tint:#f4ebfe;
+    --c-green:#15803d; --c-green-tint:#e6f7ec;
+    --c-indigo:#4338ca; --c-indigo-tint:#ecebff;
   }
 }
 :root[data-theme="light"]{
-  --c-orange:#9a3412; --c-orange-tint:#fff5ee;
-  --c-teal:#115e59; --c-teal-tint:#edf8f5;
-  --c-gold:#854d0e; --c-gold-tint:#fdf8e7;
-  --c-rose:#9d174d; --c-rose-tint:#fdf1f6;
-  --c-sky:#075985; --c-sky-tint:#edf6fc;
-  --c-violet:#7e22ce; --c-violet-tint:#f7f0fd;
-  --c-indigo-tint:#f0f1fd;
-  --c-dim-pct:13%;
+  --c-orange:#c2410c; --c-orange-tint:#fff1e6;
+  --c-teal:#0f766e; --c-teal-tint:#e3f7f3;
+  --c-gold:#a16207; --c-gold-tint:#fdf6dc;
+  --c-rose:#be185d; --c-rose-tint:#fdeef5;
+  --c-sky:#0369a1; --c-sky-tint:#e4f3fc;
+  --c-violet:#7e22ce; --c-violet-tint:#f4ebfe;
+  --c-green:#15803d; --c-green-tint:#e6f7ec;
+  --c-indigo:#4338ca; --c-indigo-tint:#ecebff;
 }
-:root[data-theme="dark"]{
-  --c-orange:#fdba74; --c-orange-tint:color-mix(in srgb, #c2410c 9%, var(--bg));
-  --c-teal:#5eead4; --c-teal-tint:color-mix(in srgb, #0f766e 11%, var(--bg));
-  --c-gold:#fcd34d; --c-gold-tint:color-mix(in srgb, #a16207 10%, var(--bg));
-  --c-rose:#f9a8d4; --c-rose-tint:color-mix(in srgb, #be185d 9%, var(--bg));
-  --c-sky:#7dd3fc; --c-sky-tint:color-mix(in srgb, #0369a1 11%, var(--bg));
-  --c-violet:#d8b4fe; --c-violet-tint:color-mix(in srgb, #7e22ce 10%, var(--bg));
-  --c-indigo-tint:color-mix(in srgb, var(--accent-fill) 10%, var(--bg));
-  --c-dim-pct:30%;
-}
-.esp-c-indigo{--esp:var(--accent); --esp-fill:var(--accent-fill); --esp-tint:var(--c-indigo-tint);}
+.esp-c-indigo{--esp:var(--c-indigo); --esp-fill:var(--c-indigo-fill); --esp-tint:var(--c-indigo-tint);}
 .esp-c-orange{--esp:var(--c-orange); --esp-fill:var(--c-orange-fill); --esp-tint:var(--c-orange-tint);}
 .esp-c-teal{--esp:var(--c-teal); --esp-fill:var(--c-teal-fill); --esp-tint:var(--c-teal-tint);}
 .esp-c-gold{--esp:var(--c-gold); --esp-fill:var(--c-gold-fill); --esp-tint:var(--c-gold-tint);}
 .esp-c-rose{--esp:var(--c-rose); --esp-fill:var(--c-rose-fill); --esp-tint:var(--c-rose-tint);}
 .esp-c-sky{--esp:var(--c-sky); --esp-fill:var(--c-sky-fill); --esp-tint:var(--c-sky-tint);}
 .esp-c-violet{--esp:var(--c-violet); --esp-fill:var(--c-violet-fill); --esp-tint:var(--c-violet-tint);}
-/* Couleur de page. Une page d'espace (ou d'outil coloré : QCM) porte sa
-   couleur sur tout son contenu, pas seulement dans le header : chromeHtml()
-   pose data-couleur sur #topProgressBar et, ici, le contenu (.bac-space,
-   .cd-view) reçoit cette couleur à la place de l'indigo — liens, boutons,
-   onglet actif, pastilles, chiffres, repères et bandeau d'en-tête (bac.css).
-   Le chrome (header, menu, pied de page) reste indigo : c'est la marque.
-   Navigateur sans :has() : la page reste indigo. Rouge et vert inchangés. */
+.esp-c-green{--esp:var(--c-green); --esp-fill:var(--c-green-fill); --esp-tint:var(--c-green-tint);}
+/* Couleur de page : chromeHtml() pose data-couleur sur #topProgressBar ; le
+   contenu de la page (tout sauf le header et le pied de page, qui gardent la
+   marque) prend la couleur du niveau à la place de l'indigo. Navigateur sans
+   :has() : la page reste indigo. Rouge et vert inchangés. */
 body:has(#topProgressBar[data-couleur="orange"]){--pg:var(--c-orange); --pg-fill:var(--c-orange-fill); --pg-tint:var(--c-orange-tint);}
 body:has(#topProgressBar[data-couleur="teal"]){--pg:var(--c-teal); --pg-fill:var(--c-teal-fill); --pg-tint:var(--c-teal-tint);}
 body:has(#topProgressBar[data-couleur="gold"]){--pg:var(--c-gold); --pg-fill:var(--c-gold-fill); --pg-tint:var(--c-gold-tint);}
 body:has(#topProgressBar[data-couleur="rose"]){--pg:var(--c-rose); --pg-fill:var(--c-rose-fill); --pg-tint:var(--c-rose-tint);}
 body:has(#topProgressBar[data-couleur="sky"]){--pg:var(--c-sky); --pg-fill:var(--c-sky-fill); --pg-tint:var(--c-sky-tint);}
 body:has(#topProgressBar[data-couleur="violet"]){--pg:var(--c-violet); --pg-fill:var(--c-violet-fill); --pg-tint:var(--c-violet-tint);}
-:is(.bac-space, .cd-view){--page-tint:var(--c-indigo-tint);}
-body:has(#topProgressBar[data-couleur]:not([data-couleur="indigo"])) :is(.bac-space, .cd-view){
-  --accent:var(--pg); --accent-ink:var(--pg); --accent-fill:var(--pg-fill);
-  --accent-dim:color-mix(in srgb, var(--pg-fill) var(--c-dim-pct), var(--bg));
+:is(.bac-space, .cd-view){--page-tint:var(--bg-band);}
+body:has(#topProgressBar[data-couleur]:not([data-couleur="indigo"])) :is(.bac-space, .cd-view, main, .espace-bar, .sheet:not(.menu-sheet)){
+  --accent:var(--pg); --accent-ink:var(--pg); --accent-fill:var(--pg-fill); --accent-dim:var(--pg-tint);
   --page-tint:var(--pg-tint);
-  --focus-ring:0 0 0 3px color-mix(in srgb, var(--pg) 40%, transparent);
+  --focus-ring:0 0 0 4px color-mix(in srgb, var(--pg-fill) 35%, transparent);
 }
-/* Repère rond devant le nom d'un espace (menu, barre d'espace, pied de page). */
-.esp-dot{display:inline-block; flex-shrink:0; width:8px; height:8px; border-radius:50%; background:var(--esp-fill, var(--accent-fill)); margin-right:8px; vertical-align:1px;}
+/* Repère rond devant le nom d'un niveau (header, menu, barre, pied de page). */
+.esp-dot{display:inline-block; flex-shrink:0; width:8px; height:8px; border-radius:50%; background:var(--esp-fill, var(--accent-fill)); margin-right:7px; vertical-align:1px;}
 
 /* Admin palette tokens and all .ax-* rules live in app/admin/admin.css,
  * imported only by the admin route — keeps this stylesheet, which every
@@ -218,7 +213,8 @@ a{color:var(--accent); text-underline-offset:2px;}
 /* Surligneur : encre foncée dans les deux thèmes, comme « Nouveau » — le
    --text clair du sombre tombait à 2:1 sur le jaune. */
 ::selection{background:color-mix(in srgb, var(--hl) 55%, transparent); color:#16181d;}
-h1,h2,h3,h4{letter-spacing:-.015em; text-wrap:balance;}
+h1,h2,h3,h4{font-family:var(--font-head); letter-spacing:-.022em; text-wrap:balance;}
+h1{letter-spacing:-.028em;}
 p{text-wrap:pretty;}
 mark{background:color-mix(in srgb, var(--hl) 70%, transparent); color:#16181d; padding:0 .1em; border-radius:2px;}
 img{max-width:100%;}
@@ -232,13 +228,14 @@ html.sheet-open, html.sheet-open body{overflow:hidden;}
 #contenu{display:block; scroll-margin-top:var(--header-h);}
 
 
-/* ---------- Header ---------- */
-/* Une ligne : logo · espaces | outils · recherche · thème. La page active est
-   soulignée, comme un onglet. Les espaces viennent de lib/espaces.js. */
+/* ---------- Header ----------
+   Une ligne, en verre dépoli : logo · les 4 niveaux en sélecteur segmenté ·
+   plan comptable · recherche · thème · menu. Les niveaux viennent de
+   lib/espaces.js ; le reste des outils est dans le menu. */
 header.site-header{
   position:sticky; top:0; z-index:50;
-  background:var(--bg-elev);
-  border-bottom:1px solid var(--border);
+  background:var(--glass); -webkit-backdrop-filter:saturate(180%) blur(20px); backdrop-filter:saturate(180%) blur(20px);
+  border-bottom:1px solid color-mix(in srgb, var(--border-strong) 70%, transparent);
   padding:env(safe-area-inset-top, 0px) var(--gutter) 0;
   transition:transform .2s ease;
 }
@@ -246,234 +243,199 @@ header.site-header{
 html.header-hidden{--header-h:0px;}
 html.header-hidden header.site-header{transform:translateY(-100%);}
 @media (prefers-reduced-motion: reduce){ header.site-header{transition:none;} }
-.header-inner{max-width:var(--w-wide); margin:0 auto; height:64px; display:flex; align-items:stretch; gap:28px;}
+.header-inner{max-width:var(--w-wide); margin:0 auto; height:56px; display:flex; align-items:center; gap:20px;}
 
-.brand{display:flex; align-items:center; gap:10px; text-decoration:none; flex-shrink:0;}
-.brand-logo{width:32px; height:32px; border-radius:9px; flex-shrink:0; display:block;}
+.brand{display:flex; align-items:center; gap:9px; text-decoration:none; flex-shrink:0;}
+.brand-logo{width:28px; height:28px; border-radius:8px; flex-shrink:0; display:block;}
 .brand-text{display:flex; flex-direction:column; line-height:1.1;}
-.brand-name{font-weight:800; font-size:1.1rem; letter-spacing:-.02em; white-space:nowrap;}
+.brand-name{font-family:var(--font-head); font-weight:700; font-size:1.06rem; letter-spacing:-.02em; white-space:nowrap;}
 .brand-saad{color:var(--text);}
-.brand-concours{color:var(--accent);}
-.brand-tagline{font-size:.75rem; font-weight:600; letter-spacing:.05em; text-transform:uppercase; color:var(--text-faint); white-space:nowrap; margin-top:3px;}
+.brand-concours{color:var(--text);}
+.brand-tagline{display:none;}
 
-.site-nav{display:flex; align-items:stretch; gap:2px;}
+/* Sélecteur des niveaux (ordinateur). */
+.site-nav{display:flex; align-items:center; gap:2px; margin:0 auto; padding:3px; border-radius:999px; background:color-mix(in srgb, var(--text) 7%, transparent);}
 .nav-link{
-  position:relative; display:flex; align-items:center; padding:0 12px; text-decoration:none;
-  color:var(--text-dim); font-size:.93rem; font-weight:600; white-space:nowrap;
-  transition:color .15s ease;
+  display:flex; align-items:center; height:32px; padding:0 16px; border-radius:999px; text-decoration:none;
+  color:var(--text-dim); font-size:.875rem; font-weight:500; white-space:nowrap; transition:color .15s ease, background-color .15s ease;
 }
 .nav-link:hover{color:var(--text);}
-.nav-link::after{
-  content:""; position:absolute; left:12px; right:12px; bottom:-1px; height:3px; border-radius:3px 3px 0 0;
-  background:var(--esp-fill, var(--accent)); transform:scaleX(0); transition:transform .18s ease;
-}
-.nav-link.active{color:var(--text);}
-.nav-link.active::after{transform:scaleX(1);}
-.site-nav-sep{align-self:center; width:1px; height:22px; margin:0 10px; background:var(--border);}
+.nav-link.active{color:var(--text); font-weight:600; background:var(--bg-card); box-shadow:0 1px 3px rgba(0,0,0,.12), 0 0 0 .5px rgba(0,0,0,.04);}
+:root:not([data-theme="light"]) .nav-link.active{background:#3a3e4d;}
+@media (prefers-color-scheme: light){ :root:not([data-theme="dark"]) .nav-link.active{background:#fff;} }
+.site-nav-sep{display:none;}
 
-.header-actions{display:flex; align-items:center; gap:10px; margin-left:auto; flex-shrink:0;}
+.header-actions{display:flex; align-items:center; gap:6px; flex-shrink:0;}
+.header-tool{font-size:.875rem; font-weight:500; color:var(--text-dim); text-decoration:none; padding:0 10px; white-space:nowrap;}
+.header-tool:hover, .header-tool.active{color:var(--text);}
 
 /* Recherche du header (ordinateur) : envoie vers /recherche?q=… ; « / » la
    met au point (chrome.js). */
-.search-box{position:relative; display:flex; align-items:center; width:290px;}
-.search-box-ic{position:absolute; left:12px; color:var(--text-faint); pointer-events:none;}
+.search-box{position:relative; display:flex; align-items:center; width:200px;}
+.search-box-ic{position:absolute; left:11px; color:var(--text-faint); pointer-events:none;}
 .search-box input{
-  width:100%; height:40px; padding:0 34px 0 36px; border-radius:var(--radius); border:1px solid var(--border);
-  background:var(--bg-inset); color:var(--text); font:inherit; font-size:.88rem;
-  transition:border-color .15s ease, background-color .15s ease;
+  width:100%; height:34px; padding:0 30px 0 32px; border-radius:999px; border:none;
+  background:color-mix(in srgb, var(--text) 7%, transparent); color:var(--text); font:inherit; font-size:.875rem;
+  transition:background-color .15s ease, width .2s ease;
 }
-.search-box input:hover{border-color:var(--border-strong);}
-.search-box input:focus{background:var(--bg-card);}
+.search-box input:focus{background:var(--bg-card); box-shadow:var(--focus-ring);}
 .search-box input::placeholder{color:var(--text-faint);}
 .search-box-kbd{
-  position:absolute; right:9px; min-width:20px; height:20px; padding:0 5px; border-radius:5px; border:1px solid var(--border-strong);
-  background:var(--bg-card); color:var(--text-faint); font:600 .72rem/18px var(--font); text-align:center; pointer-events:none;
+  position:absolute; right:9px; min-width:18px; height:18px; padding:0 4px; border-radius:5px; border:1px solid var(--border-strong);
+  color:var(--text-faint); font:600 .7rem/16px var(--font); text-align:center; pointer-events:none;
 }
 .search-box input:focus ~ .search-box-kbd{display:none;}
 
-.theme-toggle, .nav-toggle-btn{
-  height:40px; border-radius:var(--radius); border:1px solid var(--border); background:transparent;
+.theme-toggle, .nav-toggle-btn, .search-btn{
+  height:34px; min-width:34px; border-radius:999px; border:none; background:transparent;
   color:var(--text-dim); cursor:pointer; display:flex; align-items:center; justify-content:center; gap:6px;
-  flex-shrink:0; font:inherit; font-size:.88rem; font-weight:600; transition:border-color .15s ease, color .15s ease;
+  flex-shrink:0; font:inherit; font-size:.875rem; font-weight:500; text-decoration:none; transition:background-color .15s ease, color .15s ease;
 }
-.theme-toggle{width:40px;}
-.theme-toggle:hover, .nav-toggle-btn:hover{border-color:var(--border-strong); color:var(--text);}
-.nav-toggle-btn{display:none; padding:0 12px;}
+.theme-toggle:hover, .nav-toggle-btn:hover, .search-btn:hover{background:color-mix(in srgb, var(--text) 7%, transparent); color:var(--text);}
+.nav-toggle-btn{padding:0 10px;}
+.search-btn{display:none;}
 
 @media (max-width:1180px){
-  .header-inner{gap:18px;}
-  .nav-link{padding:0 9px;}
-  .nav-link::after{left:9px; right:9px;}
-  .site-nav-sep{margin:0 6px;}
-  /* 180 et non 210 : le header a débordé de quelques pixels juste au-dessus
-     de 1024 px (2026-10-24). */
-  .search-box{width:180px;}
-  .brand-tagline{display:none;}
+  .header-tool{display:none;}
+  .search-box{width:170px;}
 }
-@media (max-width:1024px){
-  .site-nav{display:none;}
-  .nav-toggle-btn{display:flex;}
-  .search-box{width:260px;}
-  .brand-tagline{display:block;}
+@media (max-width:1000px){
+  .search-box{display:none;}
+  .search-btn{display:flex;}
 }
 @media (max-width:860px){
   :root{--gutter:16px;}
-  .header-inner{height:56px; gap:10px; align-items:center;}
-  /* La barre de recherche laisse place au bouton loupe (.search-btn). */
-  .search-box{display:none;}
-  .header-actions{gap:8px;}
+  .site-nav{display:none;}
+  .header-inner{justify-content:space-between; gap:8px;}
+  .header-actions{gap:2px;}
+  .header-actions .theme-toggle{display:none;}
 }
-@media (max-width:380px){ .brand-tagline{display:none;} }
-@media (max-width:340px){
-  .nav-toggle-btn span{display:none;}
-  .nav-toggle-btn{width:40px; padding:0;}
-}
+@media (max-width:340px){ .nav-toggle-btn span{display:none;} }
 
 
-/* ---------- Barre d'espace ---------- */
-/* Sous le header, sur toute page d'un espace : son nom puis ses onglets
-   (lib/espaces.js). Défile de côté sur téléphone, ne colle pas. */
-.espace-bar{background:var(--bg-elev); border-bottom:1px solid var(--border); padding:0 var(--gutter);}
+/* ---------- Barre du niveau ----------
+   Sous le header, sur toute page d'un niveau : son nom à gauche, ses onglets
+   à droite (cours, sujets, cahiers), comme la barre locale d'une page
+   produit. Défile de côté sur téléphone, ne colle pas. */
+.espace-bar{background:var(--bg-band); border-bottom:1px solid var(--border); padding:0 var(--gutter);}
 .espace-bar-inner{
-  max-width:var(--w-wide); margin:0 auto; height:46px; display:flex; align-items:stretch; gap:18px;
+  max-width:var(--w-wide); margin:0 auto; height:52px; display:flex; align-items:center; gap:24px;
   overflow-x:auto; scrollbar-width:none;
 }
 .espace-bar-inner::-webkit-scrollbar{display:none;}
 .espace-bar-name{
-  display:flex; align-items:center; flex-shrink:0; padding-right:18px; margin:11px 0; border-right:1px solid var(--border);
-  font-weight:700; font-size:.9rem; color:var(--text); text-decoration:none; white-space:nowrap;
+  flex-shrink:0; font-family:var(--font-head); font-weight:700; font-size:1.1rem; letter-spacing:-.02em;
+  color:var(--text); text-decoration:none; white-space:nowrap; margin-right:auto;
 }
-.espace-bar-name:hover{color:var(--esp, var(--accent));}
-.espace-bar-tabs{display:flex; align-items:stretch; gap:2px;}
+.espace-bar-tabs{display:flex; align-items:center; gap:4px;}
 .espace-bar-tab{
-  position:relative; display:flex; align-items:center; padding:0 10px; white-space:nowrap; text-decoration:none;
-  font-size:.88rem; font-weight:600; color:var(--text-dim);
+  display:flex; align-items:center; height:32px; padding:0 12px; border-radius:999px; white-space:nowrap; text-decoration:none;
+  font-size:.875rem; font-weight:500; color:var(--text-dim);
 }
 .espace-bar-tab:hover{color:var(--text);}
-.espace-bar-tab.active{color:var(--esp, var(--accent));}
-.espace-bar-tab.active::after{content:""; position:absolute; left:10px; right:10px; bottom:0; height:2px; border-radius:2px 2px 0 0; background:var(--esp-fill, var(--accent));}
-.espace-bar{border-top:3px solid var(--esp-fill, transparent);}
-@media (max-width:560px){
-  .espace-bar-inner{height:44px; gap:12px;}
-  .espace-bar-name{padding-right:12px; font-size:.86rem;}
-  .espace-bar-tab{font-size:.84rem; padding:0 8px;}
+.espace-bar-tab.active{color:var(--text); font-weight:600; background:color-mix(in srgb, var(--text) 8%, transparent);}
+@media (max-width:640px){
+  .espace-bar-inner{height:auto; padding:10px 0; gap:14px;}
+  .espace-bar-name{font-size:1rem;}
+  .espace-bar-tab{padding:0 11px; font-size:.84rem;}
 }
 
 
-/* ---------- Feuilles (menu du téléphone, filtres) ---------- */
+/* ---------- Feuilles (menu, filtres, infos) ---------- */
 /* Voir openSheet()/closeSheet() dans chrome.js. .sheet est une feuille à
    toutes les largeurs ; .sheet-m ne le devient qu'en dessous de 860px et
    reste un bloc normal de la page sur ordinateur (colonne de filtres). */
 .sheet-backdrop{
-  position:fixed; inset:0; z-index:85; background:rgba(8,10,14,.5);
-  opacity:0; visibility:hidden; transition:opacity .2s ease, visibility .2s;
+  position:fixed; inset:0; z-index:85; background:rgba(0,0,0,.38);
+  opacity:0; visibility:hidden; transition:opacity .22s ease, visibility .22s;
 }
 .sheet-backdrop.is-open{opacity:1; visibility:visible;}
 .sheet{
   position:fixed; left:0; right:0; bottom:0; z-index:90;
   max-height:min(88vh, 780px); overflow-y:auto; overscroll-behavior:contain;
-  background:var(--bg-elev); border-top:1px solid var(--border);
-  border-radius:var(--radius-lg) var(--radius-lg) 0 0; box-shadow:var(--shadow-pop);
+  background:var(--bg); border-radius:20px 20px 0 0; box-shadow:var(--shadow-pop);
   padding:4px 16px calc(18px + env(safe-area-inset-bottom, 0px));
-  transform:translateY(102%); visibility:hidden; transition:transform .24s ease, visibility .24s;
+  transform:translateY(102%); visibility:hidden; transition:transform .3s cubic-bezier(.2,.8,.2,1), visibility .3s;
 }
 .sheet.is-open{transform:none; visibility:visible;}
+.sheet::before{content:""; display:block; width:36px; height:5px; border-radius:9px; background:var(--border-strong); margin:6px auto 2px;}
 .sheet-head{
   position:sticky; top:0; z-index:1; display:flex; align-items:center; justify-content:space-between; gap:12px;
-  margin:0 -16px 6px; padding:10px 8px 8px 16px; background:var(--bg-elev); border-bottom:1px solid var(--border);
+  margin:0 -16px 6px; padding:8px 8px 8px 20px; background:var(--bg);
 }
-.sheet-title{font-weight:700; font-size:1rem;}
+.sheet-title{font-family:var(--font-head); font-weight:700; font-size:1.15rem; letter-spacing:-.02em;}
 .sheet-close{
-  width:40px; height:40px; display:flex; align-items:center; justify-content:center; border:none; border-radius:var(--radius);
-  background:none; color:var(--text-dim); cursor:pointer;
+  width:32px; height:32px; display:flex; align-items:center; justify-content:center; border:none; border-radius:50%;
+  background:color-mix(in srgb, var(--text) 9%, transparent); color:var(--text-dim); cursor:pointer;
 }
-.sheet-close:hover{background:var(--bg-inset); color:var(--text);}
+.sheet-close:hover{color:var(--text);}
 @media (prefers-reduced-motion: reduce){ .sheet, .sheet-backdrop{transition:none;} }
 
-/* Le menu. Téléphone : panneau plein écran qui glisse depuis la droite —
-   c'est toute la navigation du mobile (recherche, espaces, outils, thème).
-   À partir de 640px : panneau sous le header, à droite. */
+/* Le menu. Téléphone : panneau plein écran. À partir de 640px : panneau sous
+   le header, à droite. Groupes en listes groupées, comme les Réglages. */
 .menu-sheet{padding-top:0;}
-.menu-sheet .sheet-head{padding:8px 8px 8px 16px;}
-.menu-brand{display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--text); font-weight:700; font-size:.95rem;}
-.menu-brand .brand-logo{width:28px; height:28px; border-radius:8px;}
+.menu-sheet::before{display:none;}
+.menu-brand{display:flex; align-items:center; gap:9px; text-decoration:none; color:var(--text); font-family:var(--font-head); font-weight:700; font-size:1rem;}
+.menu-brand .brand-logo{width:26px; height:26px; border-radius:7px;}
 @media (max-width:639px){
   .menu-sheet{
-    top:0; bottom:0; left:0; right:0; max-height:none; height:100%; height:100dvh; border-radius:0; border-top:none;
+    top:0; bottom:0; left:0; right:0; max-height:none; height:100%; height:100dvh; border-radius:0;
     padding:0 16px calc(28px + env(safe-area-inset-bottom, 0px));
-    transform:translateX(100%); transition:transform .26s cubic-bezier(.2,.8,.2,1), visibility .26s;
+    transform:translateY(100%);
   }
   .menu-sheet.is-open{transform:none;}
-  .menu-sheet .sheet-head{padding-top:calc(8px + env(safe-area-inset-top, 0px)); min-height:56px;}
+  .menu-sheet .sheet-head{padding-top:calc(10px + env(safe-area-inset-top, 0px)); min-height:56px;}
 }
 @media (min-width:640px){
   .menu-sheet{
-    left:auto; right:16px; bottom:auto; top:calc(var(--header-h) + 8px); width:400px; max-height:calc(100vh - var(--header-h) - 24px);
-    border:1px solid var(--border); border-radius:var(--radius-lg); padding-bottom:12px;
-    transform:translateY(-6px); opacity:0; transition:transform .18s ease, opacity .18s ease, visibility .18s;
+    left:auto; right:16px; bottom:auto; top:calc(var(--header-h) + 8px); width:380px; max-height:calc(100vh - var(--header-h) - 24px);
+    border-radius:var(--radius-lg); padding-bottom:14px; border:1px solid var(--border);
+    transform:translateY(-6px) scale(.98); transform-origin:top right; opacity:0; transition:transform .18s ease, opacity .18s ease, visibility .18s;
   }
   .menu-sheet.is-open{opacity:1; transform:none;}
 }
-.menu-search{position:relative; margin:12px 0 4px;}
-.menu-search-ic{position:absolute; left:14px; top:50%; transform:translateY(-50%); color:var(--text-faint); pointer-events:none;}
+.menu-search{position:relative; margin:4px 0 6px;}
+.menu-search-ic{position:absolute; left:12px; top:50%; transform:translateY(-50%); color:var(--text-faint); pointer-events:none;}
 .menu-search input{
-  width:100%; height:50px; padding:0 14px 0 44px; border-radius:var(--radius); border:1px solid var(--border);
-  background:var(--bg-inset); color:var(--text); font:inherit; font-size:1rem;
+  width:100%; height:44px; padding:0 14px 0 40px; border-radius:var(--radius); border:none;
+  background:color-mix(in srgb, var(--text) 8%, transparent); color:var(--text); font:inherit; font-size:1rem;
 }
 .menu-search input::placeholder{color:var(--text-faint);}
-.menu-label{margin:18px 0 6px; padding:0 4px; font-size:.8rem; font-weight:700; letter-spacing:.09em; text-transform:uppercase; color:var(--text-faint);}
+.menu-label{margin:20px 0 6px; padding:0 14px; font-size:.8125rem; font-weight:500; color:var(--text-faint);}
+.menu-list{background:var(--bg-card); border-radius:var(--radius); overflow:hidden;}
 .menu-group{padding:0;}
 .menu-group + .menu-group{border-top:1px solid var(--border);}
 .menu-espace{
-  position:relative; display:flex; flex-direction:column; gap:2px; padding:12px 12px 12px 18px; border-radius:var(--radius);
-  text-decoration:none; color:var(--text); min-height:56px;
+  position:relative; display:flex; align-items:center; gap:12px; padding:11px 14px; min-height:50px;
+  text-decoration:none; color:var(--text);
 }
-/* Liseré de la couleur de l'espace, comme « Je prépare… » sur l'accueil. */
-.menu-espace::before{content:""; position:absolute; left:4px; top:14px; bottom:14px; width:3px; border-radius:3px; background:var(--esp-fill, var(--accent-fill));}
-.menu-group-outils .menu-espace{padding-left:12px;}
-.menu-group-outils .menu-espace::before{display:none;}
-.menu-group-outils .menu-espace + .menu-espace{border-top:1px solid var(--border); border-radius:0;}
-.menu-espace:hover{background:var(--bg-inset);}
-.menu-espace.active{background:var(--esp-tint, var(--accent-dim));}
-.menu-espace-name{font-weight:700; font-size:1.02rem;}
-.menu-espace-name .esp-dot{display:none;}
-.menu-espace-desc{font-size:.82rem; color:var(--text-dim); line-height:1.4;}
-.menu-sublinks{display:flex; flex-wrap:wrap; gap:6px; padding:0 12px 12px 18px;}
-/* Sous-liens seulement pour l'espace de la page : le menu reste court, le
-   nom d'un autre espace mène à son hub. */
+.menu-espace::after{content:"›"; margin-left:auto; color:var(--text-faint); font-size:1.3rem; line-height:1;}
+.menu-espace-text{display:flex; flex-direction:column; gap:1px; min-width:0;}
+.menu-espace:hover{background:color-mix(in srgb, var(--text) 4%, transparent);}
+.menu-espace.active .menu-espace-name{color:var(--accent);}
+.menu-espace-name{font-weight:600; font-size:1rem;}
+.menu-espace-desc{font-size:.8125rem; color:var(--text-faint); line-height:1.35; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+.menu-list > .menu-espace + .menu-espace{border-top:1px solid var(--border);}
+.menu-sublinks{display:flex; flex-wrap:wrap; gap:6px; padding:0 14px 12px;}
+/* Sous-liens seulement pour le niveau de la page : le menu reste court. */
 .menu-group:not(:has(.menu-espace.active)) .menu-sublinks{display:none;}
-@media (max-width:639px){ .menu-espace-desc{white-space:nowrap; overflow:hidden; text-overflow:ellipsis;} }
 .menu-sublink{
-  display:inline-flex; align-items:center; min-height:36px; padding:0 13px; border-radius:999px; border:1px solid var(--border);
-  font-size:.84rem; font-weight:600; color:var(--text-dim); text-decoration:none; background:var(--bg-card);
+  display:inline-flex; align-items:center; min-height:32px; padding:0 12px; border-radius:999px;
+  font-size:.84rem; font-weight:500; color:var(--text-dim); text-decoration:none; background:color-mix(in srgb, var(--text) 7%, transparent);
 }
-.menu-sublink:hover{border-color:var(--border-strong); color:var(--text);}
-.menu-sublink.active{border-color:var(--esp-fill, var(--accent)); color:var(--esp, var(--accent));}
-.menu-foot{display:flex; flex-direction:column; gap:14px; margin-top:20px; padding-top:16px; border-top:1px solid var(--border);}
+.menu-sublink:hover{color:var(--text);}
+.menu-sublink.active{background:var(--text); color:var(--bg);}
+.menu-foot{display:flex; flex-direction:column; gap:14px; margin-top:20px;}
 .menu-theme{
   display:flex; align-items:center; gap:12px; width:100%; min-height:48px; padding:0 14px; border-radius:var(--radius);
-  border:1px solid var(--border); background:var(--bg-card); color:var(--text); font:inherit; font-size:.95rem; font-weight:600; cursor:pointer;
+  border:none; background:var(--bg-card); color:var(--text); font:inherit; font-size:1rem; font-weight:500; cursor:pointer;
 }
-.menu-theme:hover{border-color:var(--border-strong);}
 .menu-theme .ic{color:var(--text-dim);}
-.menu-foot-links{display:flex; gap:20px; padding:0 4px; font-size:.88rem;}
-.menu-foot-links a{color:var(--text-dim); text-decoration:none;}
+.menu-foot-links{display:flex; flex-wrap:wrap; gap:6px 20px; padding:0 14px; font-size:.875rem;}
+.menu-foot-links a{color:var(--text-faint); text-decoration:none;}
 .menu-foot-links a:hover{color:var(--text);}
 /* Sur ordinateur le thème est dans le header : pas de doublon dans le menu. */
 @media (min-width:861px){ .menu-theme{display:none;} }
-
-/* Bouton de recherche du header (téléphone : la barre de recherche du header
-   est masquée sous 860px). */
-.search-btn{
-  display:none; width:40px; height:40px; align-items:center; justify-content:center; flex-shrink:0;
-  border-radius:var(--radius); border:1px solid var(--border); color:var(--text-dim); text-decoration:none;
-}
-.search-btn:hover{border-color:var(--border-strong); color:var(--text);}
-@media (max-width:860px){
-  .search-btn{display:flex;}
-  /* Le thème passe dans le menu : header = logo, recherche, menu. */
-  .header-actions .theme-toggle{display:none;}
-}
 
 
 /* ---------- Chargement ---------- */
@@ -772,38 +734,36 @@ a.pa-banner-text:hover .pa-text-cta{filter:brightness(1.08);}
 /* Marque, une colonne par espace (lib/espaces.js), puis le site : la grille
    accueille un espace de plus sans retouche. */
 footer.site-footer{
-  margin-top:var(--sp-8); padding:48px var(--gutter) 26px; font-size:.88rem; color:var(--text-dim);
-  border-top:1px solid var(--border); background:var(--bg-elev);
+  margin-top:var(--sp-8); padding:40px var(--gutter) 24px; font-size:.8125rem; color:var(--text-faint);
+  background:var(--bg); border-top:1px solid var(--border);
 }
 .footer-inner{
-  max-width:var(--w-wide); margin:0 auto; display:grid; gap:32px;
-  grid-template-columns:minmax(240px, 1.5fr) repeat(auto-fit, minmax(150px, 1fr));
+  max-width:var(--w-wide); margin:0 auto; display:grid; gap:28px;
+  grid-template-columns:minmax(220px, 1.4fr) repeat(auto-fit, minmax(140px, 1fr));
 }
-.footer-brand .brand{margin-bottom:14px;}
-.footer-brand .brand-tagline{display:block;}
-.footer-brand p{margin:0 0 16px; max-width:330px; line-height:1.6;}
-.footer-social{display:flex; gap:10px;}
+.footer-brand .brand{margin-bottom:12px;}
+.footer-brand p{margin:0 0 14px; max-width:320px; line-height:1.55;}
+.footer-social{display:flex; gap:6px;}
 .footer-social-link{
-  width:36px; height:36px; border-radius:var(--radius); display:flex; align-items:center; justify-content:center;
-  color:var(--text-dim); border:1px solid var(--border); transition:color .15s ease, border-color .15s ease;
+  width:32px; height:32px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+  color:var(--text-dim); background:color-mix(in srgb, var(--text) 7%, transparent); transition:color .15s ease;
 }
-.footer-social-link svg{width:16px; height:16px;}
-.footer-social-link:hover{color:var(--accent); border-color:var(--accent);}
-.footer-col-title{margin:0 0 14px; font-size:.86rem; font-weight:700; color:var(--text); letter-spacing:0;}
+.footer-social-link svg{width:15px; height:15px;}
+.footer-social-link:hover{color:var(--text);}
+.footer-col-title{margin:0 0 10px; font-size:.8125rem; font-weight:600; color:var(--text); letter-spacing:0;}
 .footer-col-title a{color:inherit; text-decoration:none;}
-.footer-col-title a:hover{color:var(--accent);}
-.footer-col ul{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:10px;}
-.footer-col a{color:var(--text-dim); text-decoration:none;}
-.footer-col a:hover{color:var(--accent);}
+.footer-col ul{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px;}
+.footer-col a{color:var(--text-faint); text-decoration:none;}
+.footer-col a:hover{color:var(--text); text-decoration:underline;}
 .footer-bottom{
-  max-width:var(--w-wide); margin:36px auto 0; padding-top:18px; border-top:1px solid var(--border);
-  display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 20px; font-size:.78rem; color:var(--text-faint);
+  max-width:var(--w-wide); margin:32px auto 0; padding-top:16px; border-top:1px solid var(--border);
+  display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 20px; font-size:.75rem; color:var(--text-faint);
 }
-.footer-bottom a{color:var(--text-faint); text-decoration:underline; text-underline-offset:2px;}
-.footer-bottom a:hover{color:var(--text-dim);}
+.footer-bottom a{color:var(--text-faint); text-decoration:none;}
+.footer-bottom a:hover{color:var(--text); text-decoration:underline;}
 @media (max-width:860px){
-  footer.site-footer{padding:36px var(--gutter) 22px;}
-  .footer-inner{grid-template-columns:1fr 1fr; gap:28px 20px;}
+  footer.site-footer{padding:32px var(--gutter) 22px;}
+  .footer-inner{grid-template-columns:1fr 1fr; gap:24px 20px;}
   .footer-brand{grid-column:1 / -1;}
 }
 
@@ -967,6 +927,30 @@ body:has(.wa-fab:not(.wa-fab-apercu)) footer.site-footer{padding-bottom:calc(22p
 .avis-utile-down[aria-pressed="true"]{border-color:var(--amber); background:var(--amber-dim); color:var(--amber);}
 .wa-fab:hover{filter:brightness(.92); transform:translateY(-2px);}
 .wa-fab:focus-visible{outline:none; box-shadow:0 0 0 3px #fff, 0 0 0 6px var(--fab-ring, #25d366);}
+/* WhatsApp aux couleurs de la marque (refonte 2026-12) : le logo blanc dans
+   son rond vert, sur une pastille claire bordée ; avec le texte (grand écran
+   ou survol), le texte s'écrit en encre sur la pastille. Ombre douce teintée
+   de vert, aucune animation en boucle. */
+.wa-fab.wa-fab-marque{
+  height:58px; min-width:58px; padding:4px 18px 4px 4px; gap:10px;
+  background:var(--bg-card); color:var(--text) !important; font-size:.9rem; font-weight:650;
+  border:1px solid var(--border);
+  box-shadow:0 12px 28px -12px rgba(18,140,74,.55), 0 2px 6px rgba(15,23,42,.10);
+}
+.wa-fab.wa-fab-marque svg{
+  width:48px; height:48px; padding:11px; box-sizing:border-box; border-radius:50%;
+  background:linear-gradient(160deg, #3ee07f, #1fb855); color:#fff;
+  box-shadow:inset 0 -2px 0 rgba(0,0,0,.08);
+}
+.wa-fab.wa-fab-marque.wa-fab-rond{padding:4px;}
+.wa-fab.wa-fab-marque:hover{filter:none; transform:translateY(-2px); box-shadow:0 16px 32px -12px rgba(18,140,74,.6), 0 2px 6px rgba(15,23,42,.12);}
+.wa-fab.wa-fab-marque:focus-visible{box-shadow:0 0 0 3px var(--bg), 0 0 0 6px #25d366;}
+@media (max-width:1619px){
+  .wa-fab.wa-fab-marque:not(.wa-fab-apercu){width:58px; padding:4px;}
+}
+@media (min-width:641px) and (max-width:1619px) and (hover:hover){
+  .wa-fab.wa-fab-marque:not(.wa-fab-apercu):is(:hover, :focus-visible){width:auto; padding:4px 18px 4px 4px;}
+}
 @media (max-width:640px){
   /* Premier écran : le rond masquait l'action principale (PDF d'une fiche,
      flèches de « Je prépare… »). chrome.js pose .fab-ready après un
@@ -997,26 +981,101 @@ body:has(.wa-fab) .bac-edit-fab{bottom:calc(80px + var(--tabbar-h) + env(safe-ar
 .dua-toast-close:hover{color:var(--text); background:var(--bg-inset);}
 @media (prefers-reduced-motion:reduce){ .dua-toast{transition:none;} }
 
+/* Noto Sans Arabic (SIL OFL), sous-ensemble arabe, police variable 100-900,
+   servie par le site (public/fonts, cache immuable : changer le nom du
+   fichier pour une nouvelle version). La plage unicode limitée aux lettres
+   arabes permet de la placer en tête de toutes les piles (--font,
+   --font-head) : téléchargée seulement quand la page montre de l'arabe. */
+@font-face{
+  font-family:"SC Arabe"; font-style:normal; font-weight:100 900; font-display:swap;
+  src:url("/fonts/noto-sans-arabic-v1.woff2") format("woff2");
+  unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
 /* Écriture arabe : police dédiée, interligne plus large (les lettres
    descendent plus bas que le latin), pas d'italique ni d'espacement
-   de lettres qui casseraient les liaisons. */
+   de lettres qui casseraient les liaisons. Refonte 2026-12 (« plus
+   visible ») : Noto Sans Arabic partout, un cran plus grande que le latin
+   (à taille égale, l'arabe paraît plus petit) et en poids 500 dans les
+   textes de lecture, où le 400 paraissait gris et fin. */
 :root{
-  --font-ar: var(--font-ar-sans, "Segoe UI"), "Noto Sans Arabic", Tahoma, sans-serif;
-  --font-ar-reading: var(--font-ar-read, "Traditional Arabic"), "Noto Naskh Arabic", "Amiri", serif;
+  --font-ar: "SC Arabe", var(--font-sans, ui-sans-serif), "Segoe UI", Tahoma, sans-serif;
+  --font-ar-reading: var(--font-ar);
 }
 :lang(ar), [dir="rtl"]{font-family:var(--font-ar); letter-spacing:0; line-height:1.85;}
+/* Bouts d'arabe dans une page en français (titres de cartes, onglet
+   « Droit · القانون ») : un peu plus grands pour rester à la hauteur du latin. */
+:lang(fr) :lang(ar):not(:has(*)){font-size:1.08em;}
 :lang(ar) :is(em, i, cite){font-style:normal; font-weight:600;}
 :is(.enonce-content, .cours-content, .bac-md, .eval-q-text, .bac-qcm-q legend, .bac-qcm-choix):is(:lang(ar), [dir="rtl"]),
 :is(:lang(ar), [dir="rtl"]) :is(.enonce-content, .cours-content, .bac-md, .eval-q-text, .bac-qcm-choix){
-  font-family:var(--font-ar-reading); font-size:1.12em; line-height:2; word-spacing:.04em;
+  font-family:var(--font-ar-reading); font-size:1.14em; font-weight:500; line-height:2; word-spacing:.05em; color:var(--text);
 }
-/* Le texte courant d'un bloc de lecture en arabe hérite de ce bloc (Naskh,
+/* Le texte courant d'un bloc de lecture en arabe hérite de ce bloc (police,
    interligne 2). Sans cette règle, :lang(ar) ci-dessus touchait aussi chaque
-   <p>, <li>, <strong> du bloc et y remettait la police d'interface : Naskh
-   n'était jamais affichée (ni même téléchargée). Pas de <span> : KaTeX en
-   pose partout et a besoin de ses propres polices. */
+   <p>, <li>, <strong> du bloc et y remettait la police d'interface. Pas de
+   <span> : KaTeX en pose partout et a besoin de ses propres polices. */
 :is(.enonce-content, .cours-content, .bac-md, .eval-q-text, .bac-qcm-choix):lang(ar) :is(div, section, details, figure, p, ul, ol, li, dl, dd, dt, blockquote, strong, b, em, i, u, a, mark, figcaption){
   font-family:inherit; line-height:inherit;
 }
-:is(:lang(ar), [dir="rtl"]) :is(h1, h2, h3, h4){font-family:var(--font-ar); line-height:1.5; letter-spacing:0;}
+:is(.enonce-content, .cours-content, .bac-md, .eval-q-text, .bac-qcm-choix):lang(ar) :is(strong, b){font-weight:700;}
+:is(:lang(ar), [dir="rtl"]) :is(h1, h2, h3, h4){font-family:var(--font-ar); font-weight:700; line-height:1.5; letter-spacing:0;}
 :is(:lang(ar), [dir="rtl"]) :is(code, pre){font-family:var(--font-mono);}
+
+
+/* =====================================================================
+   Couleurs et icônes (2026-12-03) — « un site d'école, facile à lire ».
+   Chaque niveau, onglet et outil porte une icône (lib/espaces.js, `icone`)
+   et la couleur de son niveau (.esp-c-*). L'icône dit ce que c'est avant
+   même de lire ; la couleur dit où l'on est.
+   ===================================================================== */
+/* Pastille d'icône : carré arrondi teinté, icône dans la couleur. */
+.ico-badge{
+  display:inline-flex; align-items:center; justify-content:center; flex-shrink:0;
+  width:34px; height:34px; border-radius:10px;
+  background:var(--esp-tint, var(--accent-dim)); color:var(--esp, var(--accent));
+}
+
+/* Header : chaque niveau avec son icône ; l'actif prend sa couleur. */
+.nav-link{gap:6px;}
+.nav-link .ic{color:var(--esp, var(--text-faint)); opacity:.9;}
+.nav-link.active{color:var(--esp, var(--text));}
+.nav-link:hover .ic{opacity:1;}
+.header-tool{display:inline-flex; align-items:center; gap:6px;}
+.header-tool .ic{color:var(--esp, var(--accent));}
+@media (max-width:1180px){ .header-tool{display:none;} }
+
+/* Barre du niveau : liseré et nom dans la couleur, onglets avec icône. */
+.espace-bar{border-top:3px solid var(--esp-fill, transparent); background:color-mix(in srgb, var(--esp-fill, var(--accent-fill)) 5%, var(--bg-band));}
+.espace-bar-name{display:inline-flex; align-items:center; gap:10px; color:var(--esp, var(--text));}
+.espace-bar-name .ico-badge{width:30px; height:30px; border-radius:9px; background:var(--esp-fill); color:#fff;}
+.espace-bar-tab{gap:6px;}
+.espace-bar-tab .ic{opacity:.75;}
+.espace-bar-tab.active{color:var(--esp, var(--text)); background:var(--esp-tint, color-mix(in srgb, var(--text) 8%, transparent));}
+.espace-bar-tab.active .ic{opacity:1;}
+@media (max-width:640px){ .espace-bar-name .ico-badge{width:26px; height:26px;} }
+
+/* Menu : une pastille colorée par niveau et par outil. */
+.menu-espace{gap:12px;}
+.menu-espace.active .menu-espace-name{color:var(--esp, var(--accent));}
+.menu-espace.active .ico-badge{background:var(--esp-fill); color:#fff;}
+.menu-sublink{display:inline-flex; align-items:center; gap:5px;}
+.menu-sublink.active{background:var(--esp-fill, var(--text)); color:#fff;}
+
+/* Pied de page : un point de couleur devant chaque niveau. */
+.footer-col-title a{display:inline-flex; align-items:center;}
+
+/* Fond coloré du haut de page, comme l'accueil (Saad, 2026-12-03) : deux
+   halos doux derrière l'en-tête de chaque page. Pages d'un niveau : dans la
+   couleur du niveau (--pg-fill) ; autres pages : orange, bleu ciel et vert
+   d'eau, comme l'accueil. Il défile avec la page et s'efface après ~700 px. */
+body{
+  --glow-1:20%; --glow-2:16%; --glow-3:9%;
+  background-image:
+    radial-gradient(56rem 26rem at 4% 2rem, color-mix(in srgb, var(--pg-fill, var(--c-orange-fill)) var(--glow-1), transparent), transparent 70%),
+    radial-gradient(50rem 26rem at 96% 4rem, color-mix(in srgb, var(--pg-fill, var(--c-sky-fill)) var(--glow-2), transparent), transparent 70%),
+    radial-gradient(56rem 22rem at 50% 34rem, color-mix(in srgb, var(--pg-fill, var(--c-teal-fill)) var(--glow-3), transparent), transparent 70%);
+  background-repeat:no-repeat;
+}
+/* En sombre, un cran plus fort : sur le bleu nuit, 20 % se voit à peine. */
+:root:not([data-theme="light"]) body{--glow-1:28%; --glow-2:22%; --glow-3:12%;}
+@media (prefers-color-scheme: light){ :root:not([data-theme="dark"]) body{--glow-1:20%; --glow-2:16%; --glow-3:9%;} }

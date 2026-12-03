@@ -172,6 +172,10 @@ export function fabHtml(settings, { apercu = false } = {}) {
   if (!c) return "";
   const titre = c.label ? `${c.label} : ${c.reseau.label}` : c.reseau.label;
   const externe = /^https?:/.test(c.href) ? ' target="_blank" rel="noopener"' : "";
-  const classes = ["wa-fab", c.label ? "" : "wa-fab-rond", apercu ? "wa-fab-apercu" : ""].filter(Boolean).join(" ");
+  // WhatsApp à sa couleur d'origine : logo blanc dans un rond vert, posé sur
+  // une pastille blanche (globals.css, .wa-fab-marque). Le texte reste foncé
+  // sur blanc : lisible, alors que le blanc sur le vert ne faisait que 2:1.
+  const marque = c.reseau.key === "whatsapp" && c.bg === c.reseau.color;
+  const classes = ["wa-fab", c.label ? "" : "wa-fab-rond", marque ? "wa-fab-marque" : "", apercu ? "wa-fab-apercu" : ""].filter(Boolean).join(" ");
   return `<a class="${classes}" href="${esc(c.href)}"${externe} aria-label="${esc(titre)}" title="${esc(titre)}" style="--fab-bg:${esc(c.bg)};--fab-ring:${esc(c.ring)};--fab-fg:${encreSur(c.bg)}">${c.reseau.icon}${c.label ? `<span class="wa-fab-label">${esc(c.label)}</span>` : ""}</a>`;
 }

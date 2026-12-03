@@ -22,27 +22,39 @@ export function CahierLien({ cahier, label }) {
   );
 }
 
-// Carte de la colonne latérale (sticky sur ordinateur) : couverture, titre et
-// prix, un seul lien, sans bouton.
+// Annonce en tête de la colonne latérale (au-dessus du sommaire, demande de
+// Saad du 2026-12-03), sticky sur ordinateur : couverture, titre, prix et
+// « Voir le cahier », le tout un seul lien vers la fiche. Pas de bouton
+// d'achat ni d'animation : une carte teintée, rien qui clignote. Sur
+// téléphone, la colonne passe sous le contenu (bac.css), l'annonce aussi.
 export function CahierSide({ cahier, titre }) {
   if (!cahier) return null;
   const href = `/boutique/${encodeURIComponent(cahier.id)}`;
   const cover = produitImage(cahier.couverture);
   const ar = cahier.langue === "ar";
   return (
-    <div className="bac-side-card sp-cahier-side" dir={ar ? "rtl" : undefined} lang={ar ? "ar" : undefined}>
-      <div className="bac-side-title">{titre || (ar ? "حضّر امتحانك" : "Préparer l'examen")}</div>
-      <a className="sp-cahier-side-row" href={href}>
+    <a className="bac-side-card sp-cahier-side" href={href} dir={ar ? "rtl" : undefined} lang={ar ? "ar" : undefined}>
+      <span className="sp-cahier-side-kicker">
+        <Icon name="library" size={15} />
+        {titre || (ar ? "دفتر التحضير" : "Cahier de préparation")}
+      </span>
+      <span className="sp-cahier-side-row">
         {cover && (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={cover} alt="" width={52} height={69} loading="lazy" decoding="async" />
+          <img src={cover} alt="" width={56} height={75} loading="lazy" decoding="async" />
         )}
         <span>
           <strong>{cahier.titre}</strong>
-          <em>{formatPrix(cahier.prix, cahier.devise)} · PDF</em>
+          <em>
+            <b>{formatPrix(cahier.prix, cahier.devise)}</b> · PDF
+          </em>
         </span>
-      </a>
-    </div>
+      </span>
+      <span className="sp-cahier-side-cta">
+        {ar ? "اطلع على الدفتر" : "Voir le cahier"}
+        <Icon name={ar ? "arrow-left" : "arrow-right"} size={16} />
+      </span>
+    </a>
   );
 }
 

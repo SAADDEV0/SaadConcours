@@ -4,7 +4,7 @@ import { useEffect } from "react";
 import { chromeScript, queueTrackEvent } from "../_shared/chrome";
 import { downloadConcoursPdf } from "../_shared/concoursPdf";
 import { FILIERE_CATEGORIES, categoryOptions, subFiliereOptions } from "../../lib/taxonomy";
-import { concoursCardHtml, compareConcoursRecents, anneeNum } from "../_shared/concoursCard";
+import { concoursCardHtml, concoursGroupsHtml, compareConcoursRecents, anneeNum, anneeLabel } from "../_shared/concoursCard";
 import { difficulteNote } from "../_shared/format";
 
 // Tris proposés par le <select id="sortSelect"> (ConcoursListing.js).
@@ -238,8 +238,16 @@ export default function ConcoursExplorer({ initialData, pageSize = 24 }) {
     // feuille (téléphone) et pastilles des filtres actifs au-dessus de la
     // liste : un filtre posé reste visible, et se retire d'un geste.
     function syncFilterPanel() {
-      const label = `${filtered.length} résultat${filtered.length > 1 ? "s" : ""}`;
-      const actifs = FILTER_SELECTS.filter((id) => $(id).value);
+      const label = `${filtered.length} sujet${filtered.length > 1 ? "s" : ""}`;
+      // Pastilles de catégorie : suivent le <select> du panneau.
+      const cat = $("#filterCategorie").value;
+      document.querySelectorAll(".sp-cat-chip").forEach((b) => {
+        const on = (b.dataset.cat || "") === cat;
+        b.classList.toggle("active", on);
+        b.setAttribute("aria-pressed", String(on));
+      });
+      // La catégorie a ses pastilles : elle ne compte pas dans le badge.
+      const actifs = FILTER_SELECTS.filter((id) => id !== "#filterCategorie" && $(id).value);
       document.querySelectorAll(".sp-filter-badge").forEach((b) => {
         b.textContent = String(actifs.length);
         b.hidden = actifs.length === 0;
@@ -264,8 +272,36 @@ export default function ConcoursExplorer({ initialData, pageSize = 24 }) {
       $("#moreCount").textContent = `(${restants} restant${restants > 1 ? "s" : ""})`;
     }
 
+    // Groupes par année seulement quand la liste est triée par année.
+    function groupe() {
+      const sort = $("#sortSelect").value;
+      return sort === "recents" || sort === "anciens";
+    }
+
+    // Ajoute des lignes à la liste : dans le groupe de leur année (créé au
+    // besoin) quand la liste est groupée, sinon dans une liste unique.
+    function appendRows(grid, items) {
+      if (!groupe()) {
+        let rows = grid.querySelector(":scope > .sp-year-group > .sp-rows");
+        if (!rows) {
+          grid.insertAdjacentHTML("beforeend", '<section class="sp-year-group"><div class="sp-rows"></div></section>');
+          rows = grid.querySelector(":scope > .sp-year-group > .sp-rows");
+        }
+        rows.insertAdjacentHTML("beforeend", items.map((c) => concoursCardHtml(c)).join(""));
+        return;
+      }
+      let rest = items;
+      const last = grid.lastElementChild;
+      if (last && rest.length && last.dataset.annee === anneeLabel(rest[0])) {
+        const same = [];
+        while (rest.length && anneeLabel(rest[0]) === last.dataset.annee) same.push(rest.shift());
+        last.querySelector(".sp-rows").insertAdjacentHTML("beforeend", same.map((c) => concoursCardHtml(c, { annee: false })).join(""));
+      }
+      if (rest.length) grid.insertAdjacentHTML("beforeend", concoursGroupsHtml(rest));
+    }
+
     function renderGrid() {
-      $("#resultsCount").textContent = `${filtered.length} résultat${filtered.length > 1 ? "s" : ""}`;
+      $("#resultsCount").textContent = `${filtered.length} sujet${filtered.length > 1 ? "s" : ""}`;
       syncFilterPanel();
       const grid = $("#grid");
       shown = pageSize;
@@ -274,10 +310,8 @@ export default function ConcoursExplorer({ initialData, pageSize = 24 }) {
         syncMore();
         return;
       }
-      grid.innerHTML = filtered
-        .slice(0, shown)
-        .map((c) => concoursCardHtml(c))
-        .join("");
+      grid.innerHTML = "";
+      appendRows(grid, filtered.slice(0, shown));
       wireDownloadButtons();
       syncMore();
     }
@@ -288,8 +322,8 @@ export default function ConcoursExplorer({ initialData, pageSize = 24 }) {
     $("#moreBtn").onclick = () => {
       const grid = $("#grid");
       const suivants = filtered.slice(shown, shown + pageSize);
-      grid.insertAdjacentHTML("beforeend", suivants.map((c) => concoursCardHtml(c)).join(""));
-      const premier = grid.children[shown];
+      appendRows(grid, suivants);
+      const premier = grid.querySelectorAll(".sp-row")[shown];
       shown += suivants.length;
       wireDownloadButtons();
       syncMore();
@@ -384,6 +418,14 @@ export default function ConcoursExplorer({ initialData, pageSize = 24 }) {
         fillFiliereSelect("");
         $("#searchInput").value = "";
         applyFilters();
+      });
+      // Pastilles de catégorie : posent la catégorie du panneau.
+      document.querySelectorAll(".sp-cat-chip").forEach((b) => {
+        b.onclick = () => {
+          $("#filterCategorie").value = b.dataset.cat || "";
+          fillFiliereSelect($("#filterCategorie").value);
+          applyFilters();
+        };
       });
       // Pastille d'un filtre actif : la toucher retire ce filtre. Propriété
       // plutôt qu'addEventListener : l'effet tourne deux fois en StrictMode.

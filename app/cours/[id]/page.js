@@ -8,7 +8,7 @@ import JsonLd from "../../_shared/JsonLd";
 import MathScripts from "../../_shared/MathScripts";
 import CoursDetailClient from "./CoursDetailClient";
 import ConcoursLies from "../../_shared/ConcoursLies";
-import CahierCours from "../../_shared/CahierCours";
+import CahierCours, { CahierSide } from "../../_shared/CahierCours";
 import AdSlot from "../../_shared/AdSlot";
 import ChaineWhatsapp, { ICONE_WHATSAPP, lienChaine } from "../../_shared/ChaineWhatsapp";
 import { fitTitle, clampDescription, DESCRIPTION_MAX } from "../../_shared/seoText";
@@ -248,9 +248,11 @@ export default async function CoursModulePage(props) {
                     Commencer le chapitre 1 <Icon name="arrow-right" size={18} />
                   </a>
                 )}
-                <button type="button" className="sp-btn" id="coursPdfBtn">
-                  <Icon name="file-pdf" size={18} />
-                  Cours complet en PDF
+                <button type="button" className="sp-btn sp-btn-pdf" id="coursPdfBtn">
+                  <span className="sp-btn-pdf-ic">
+                    <Icon name="file-pdf" size={18} />
+                  </span>
+                  Télécharger le cours (PDF)
                 </button>
                 {cahier && (
                   <a className="sp-btn" href={`/boutique/${encodeURIComponent(cahier.id)}`}>
@@ -270,6 +272,7 @@ export default async function CoursModulePage(props) {
 
           <div className="bac-mat-layout">
             <aside className="bac-side">
+              <CahierSide cahier={cahier} />
               <div className="bac-side-card">
                 <div className="bac-side-title">Sommaire</div>
                 <a href="#chapitres" className="bac-side-link">
@@ -286,11 +289,6 @@ export default async function CoursModulePage(props) {
                 {sujets.length > 0 && (
                   <a href="#concours" className="bac-side-link">
                     Sujets de concours <span>{sujets.length}</span>
-                  </a>
-                )}
-                {cahier && (
-                  <a href="#cahier" className="bac-side-link">
-                    Cahier de préparation <span>{formatPrix(cahier.prix, cahier.devise)}</span>
                   </a>
                 )}
               </div>
@@ -325,19 +323,13 @@ export default async function CoursModulePage(props) {
                 </h2>
                 {groupesParPartie(chapitres).map((g) => (
                   <div key={g.cle} className="bac-unite">
-                    <div className="bac-unite-head">
-                      {g.partie ? (
-                        <>
-                          <span className="bac-unite-num">Partie {g.partie.numero}</span>
-                          <h3>{g.partie.titre}</h3>
-                        </>
-                      ) : (
-                        <>
-                          <span className="bac-unite-num">{c.module}</span>
-                          <h3>Cours, exercices, résumé et QCM</h3>
-                        </>
-                      )}
-                    </div>
+                    {/* Un en-tête seulement pour les modules découpés en parties. */}
+                    {g.partie && (
+                      <div className="bac-unite-head">
+                        <span className="bac-unite-num">Partie {g.partie.numero}</span>
+                        <h3>{g.partie.titre}</h3>
+                      </div>
+                    )}
                     <ol className="bac-chap-list">
                       {g.chapitres.map((ch) => (
                         <li key={ch.slug}>

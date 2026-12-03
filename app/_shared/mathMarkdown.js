@@ -63,9 +63,57 @@ export function emojiToIcons(html) {
   );
 }
 
+// Titres à emoji des contenus (« ## ✏️ EXERCICE 3 — … », « ## ⚠️ Les pièges
+// à éviter », « ## ✅ CORRECTION 3 », « ## 🗺️ PLAN DU COURS ») rendus comme
+// des encadrés typographiques (refonte 2026-12) : l'emoji disparaît, le titre
+// reçoit une classe .md-h-<genre>, et les capitales d'en-tête (« EXERCICE 3 »)
+// passent en casse normale, sigles gardés (TVA, CPC…). Les pièges et les
+// corrections sont en plus encadrés jusqu'au titre suivant de même niveau.
+const HEADING_KIND = { "✏": "exo", "✍": "exo", "✅": "ok", "✔": "ok", "⚠": "warn", "🗺": "plan", "📝": "memo", "🧾": "memo", "📌": "memo", "💡": "memo" };
+const SIGLES = new Set(["TVA", "CPC", "PCGE", "CGNC", "BFR", "CAF", "QCM", "PIB", "IS", "IR", "TD", "ESG", "ENCG", "FSJES", "CNAEM", "ECT", "ECS", "BTS", "DH", "MAD", "SA", "SARL", "ETIC", "EBE", "ROI", "VAN", "TRI", "IPC", "BAM", "UE", "ONU", "OMC", "FMI", "RH"]);
+const MAJ_RE = /^[A-ZÀ-ÖØ-Þ0-9'’ .,\-]+$/u;
+
+function casseNormale(seg) {
+  if (!MAJ_RE.test(seg) || !/[A-ZÀ-ÖØ-Þ]{4}/u.test(seg)) return seg;
+  let premier = true;
+  return seg.replace(/[A-ZÀ-ÖØ-Þ'’]+/gu, (w) => {
+    const brut = w.replace(/['’]/g, "");
+    if (SIGLES.has(brut) || /^S[1-6]$/.test(brut)) {
+      premier = false;
+      return w;
+    }
+    const bas = w.toLocaleLowerCase("fr");
+    const out = premier ? bas.charAt(0).toLocaleUpperCase("fr") + bas.slice(1) : bas;
+    premier = false;
+    return out;
+  });
+}
+
+export function emojiHeadings(html) {
+  const out = String(html || "").replace(/<h([1-4])([^>]*)>\s*(\p{Extended_Pictographic})️?\s*([^<]*)/gu, (m, n, attrs, emoji, reste) => {
+    const kind = HEADING_KIND[emoji] || "plain";
+    const [tete, ...suite] = reste.split(/(\s+[—–:-]\s+)/);
+    const texte = casseNormale(tete) + suite.map((x, i) => (i % 2 ? casseNormale(x) : x)).join("");
+    return `<h${n}${attrs} class="md-h md-h-${kind}">${texte}`;
+  });
+  // Encadrés : un titre « pièges » ou « correction » et tout ce qui le suit
+  // jusqu'au prochain titre de même niveau ou plus haut.
+  const titres = [...out.matchAll(/<h([1-4])([^>]*)>/g)].map((t) => ({ i: t.index, n: Number(t[1]), kind: (t[2].match(/md-h-(warn|ok|memo)(?![a-z])/) || [])[1] }));
+  let res = "";
+  let pos = 0;
+  titres.forEach((t, k) => {
+    if (!t.kind || t.i < pos) return;
+    const fin = titres.slice(k + 1).find((u) => u.n <= t.n);
+    const j = fin ? fin.i : out.length;
+    res += out.slice(pos, t.i) + `<div class="md-box md-box-${t.kind}">` + out.slice(t.i, j) + "</div>";
+    pos = j;
+  });
+  return res + out.slice(pos);
+}
+
 export function renderMarkdownWithMath(markedInstance, md, options) {
   const { text, restore } = protectMath(md);
-  return emojiToIcons(restore(markedInstance.parse(text, options)));
+  return emojiToIcons(emojiHeadings(restore(markedInstance.parse(text, options))));
 }
 
 const KATEX_DELIMITERS = [

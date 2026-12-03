@@ -160,8 +160,8 @@ export default function ConcoursDetailClient({ concours }) {
 
   return (
     <div className="cd-actions">
-      <a className="reset-btn" style={{ width: "auto", textDecoration: "none", display: "inline-flex", alignItems: "center" }} href="/concours">
-        ← Retour à tous les concours
+      <a className="cd-back-link" href="/concours">
+        ‹ Tous les sujets de Master
       </a>
     </div>
   );

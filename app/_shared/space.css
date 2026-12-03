@@ -706,12 +706,25 @@
 /* Ligne discrète sous le titre du chapitre (CahierLien). */
 .sp-cahier-lien{display:inline-flex; align-items:center; gap:6px; margin:-8px 0 18px; font-size:.86rem; font-weight:600; color:var(--accent); text-decoration:none;}
 .sp-cahier-lien:hover{text-decoration:underline;}
-/* Carte de la colonne latérale (CahierSide). */
-.sp-cahier-side-row{display:flex; align-items:center; gap:10px; padding:4px 2px; color:var(--text); text-decoration:none;}
-.sp-cahier-side-row img{flex:none; width:52px; height:auto; border-radius:4px; border:1px solid var(--border);}
-.sp-cahier-side-row strong{display:block; font-size:.86rem; line-height:1.3;}
-.sp-cahier-side-row em{display:block; margin-top:3px; font-style:normal; font-size:.8rem; color:var(--text-faint);}
-.sp-cahier-side-row:hover strong{color:var(--accent);}
+/* Annonce du cahier en tête de la colonne latérale (CahierSide) : une carte
+   teintée de la couleur de la page, toute cliquable. */
+.bac-side-card.sp-cahier-side{
+  display:flex; flex-direction:column; gap:10px; padding:14px; text-decoration:none; color:var(--text);
+  background:linear-gradient(150deg, color-mix(in srgb, var(--accent) 12%, var(--bg-card)), var(--bg-card) 70%);
+  border-color:color-mix(in srgb, var(--accent) 30%, var(--border));
+  transition:border-color .15s ease, transform .15s ease, box-shadow .15s ease;
+}
+.bac-side-card.sp-cahier-side:hover{border-color:var(--accent); transform:translateY(-1px); box-shadow:0 10px 24px -16px color-mix(in srgb, var(--accent) 70%, transparent);}
+.sp-cahier-side-kicker{display:inline-flex; align-items:center; gap:6px; align-self:flex-start; padding:3px 10px 3px 8px; border-radius:999px; background:var(--accent-fill, var(--accent)); color:#fff; font-size:.75rem; font-weight:700;}
+.sp-cahier-side-row{display:flex; align-items:center; gap:12px; color:var(--text);}
+.sp-cahier-side-row img{flex:none; width:56px; height:auto; border-radius:5px; border:1px solid var(--border); box-shadow:0 4px 10px -6px rgba(0,0,0,.35);}
+.sp-cahier-side-row strong{display:block; font-size:.9rem; line-height:1.35; font-weight:650;}
+.sp-cahier-side-row em{display:block; margin-top:4px; font-style:normal; font-size:.8rem; color:var(--text-faint);}
+.sp-cahier-side-row em b{color:var(--text); font-weight:700;}
+.sp-cahier-side-cta{display:inline-flex; align-items:center; gap:6px; font-size:.86rem; font-weight:650; color:var(--accent);}
+.sp-cahier-side:hover .sp-cahier-side-cta .ic{transform:translateX(2px);}
+.sp-cahier-side[dir="rtl"]:hover .sp-cahier-side-cta .ic{transform:translateX(-2px);}
+.sp-cahier-side-cta .ic{transition:transform .15s ease;}
 @media (max-width:560px){
   .sp-cahier{gap:12px; padding:14px;}
   .sp-cahier-cover, .sp-cahier.compact .sp-cahier-cover{width:64px;}
@@ -742,3 +755,611 @@
 
 /* Cahier en arabe (قانون الأسرة) : pas d'espacement entre lettres, il casse les liaisons. */
 .sp-cahier:lang(ar) .sp-cahier-kicker{letter-spacing:0; text-transform:none; font-size:.8rem;}
+
+
+/* =====================================================================
+   Refonte 2026-12 « en plus léger » — composants partagés.
+   Placée en fin de feuille (après bac.css et le reste de space.css) : elle
+   redessine les composants communs à toutes les pages sans changer leur
+   balisage. Principes : grands titres posés sur le fond gris, listes
+   groupées blanches sans bordure (comme les Réglages de l'iPhone), pastilles
+   grises, une seule encre pour l'action, aucune majuscule espacée.
+   ===================================================================== */
+
+/* ---------- En-têtes de page : grand titre sur le fond ---------- */
+.bac-wrap{padding-top:36px;}
+.bac-hero, .bac-mat-hero, .bac-chap-hero{padding:0 0 8px; margin-bottom:24px; border-bottom:none;}
+.bac-wrap > .bac-hero:first-child{margin-top:0; padding-top:0; padding-bottom:8px; background:none; box-shadow:none; clip-path:none;}
+.bac-mat-hero::after, .bac-chap-hero::after{display:none;}
+.bac-hero h1, .bac-mat-hero h1{font-size:var(--fs-3xl); font-weight:700; line-height:1.06; letter-spacing:-.03em; margin:0 0 10px;}
+.bac-chap-hero h1{font-size:clamp(1.75rem, 1.35rem + 1.5vw, 2.4rem); font-weight:700; line-height:1.1; letter-spacing:-.028em;}
+.bac-hero p, .bac-mat-hero p{font-size:1.0625rem; color:var(--text-dim);}
+.bac-hero-stats{font-size:.9375rem; color:var(--text-faint);}
+.bac-stat strong{color:var(--text-dim); font-weight:600;}
+.bac-eyebrow{font-size:.875rem; font-weight:500; letter-spacing:0; text-transform:none; color:var(--text-faint);}
+.bac-eyebrow a:hover{color:var(--text);}
+@media (max-width:560px){
+  .bac-wrap{padding-top:22px;}
+  .bac-hero h1, .bac-mat-hero h1{font-size:2rem;}
+}
+
+/* ---------- Titres de section ---------- */
+.bac-section-title, .bac-semestre-title{font-family:var(--font-head); font-size:1.375rem; font-weight:700; letter-spacing:-.022em; margin:0 0 12px;}
+.bac-section-title::before{display:none;}
+.bac-semestre-code{background:none; border:none; color:var(--text-faint); padding:0; min-width:0; font-size:1rem; font-weight:600;}
+.bac-side-title, .sp-card-kicker, .menu-label{letter-spacing:0; text-transform:none;}
+.bac-side-title{font-size:.8125rem; font-weight:500; color:var(--text-faint);}
+.sp-card-kicker{font-size:.8125rem; font-weight:500;}
+
+/* ---------- Surfaces : blanches, sans bordure, rayon généreux ---------- */
+.bac-mat-card, .bac-side-card, .bac-unite, .sp-rows, .sp-annexe, .fs-sommaire, .bac-pager-btn,
+.bac-qcm-q, .bac-exam, .cta-communaute > div, .sp-concours-list a, .bac-empty{
+  border-color:transparent; border-radius:var(--radius-lg);
+}
+.bac-mat-card{padding:16px 18px; transition:background-color .15s ease, transform .15s ease;}
+a.bac-mat-card:hover{border-color:transparent; background:var(--bg-card); transform:translateY(-1px); box-shadow:var(--shadow-md);}
+a.bac-mat-card:hover .bac-mat-name{color:var(--text);}
+.bac-mat-name{font-weight:600; font-size:1.0625rem; letter-spacing:-.01em;}
+.bac-mat-desc{color:var(--text-faint);}
+.bac-mat-grid{gap:10px;}
+.bac-badge, .bac-soon, .bac-res-chip, .bac-filiere-chip, .bac-nat-fil{border-color:transparent;}
+.bac-dispo{background:var(--accent-dim);}
+.bac-pager-btn:hover{border-color:transparent; box-shadow:var(--shadow-md);}
+.bac-empty{border:1px dashed var(--border-strong);}
+
+/* Listes de chapitres : groupées, numéros discrets. */
+.bac-unite-head{background:none; border-bottom:1px solid var(--border); padding:14px 18px 10px;}
+.bac-unite-num{font-size:.8125rem; font-weight:500; letter-spacing:0; text-transform:none; color:var(--text-faint);}
+.bac-unite-head h3{font-size:1.0625rem;}
+.bac-chap-list li + li{border-top:none; box-shadow:inset 58px 1px 0 var(--bg-card), inset 0 1px 0 var(--border);}
+.bac-chap-row{padding:12px 18px; min-height:54px;}
+.bac-chap-row:hover{background:color-mix(in srgb, var(--text) 3%, transparent);}
+.bac-chap-row:hover .bac-chap-title{color:var(--text);}
+.bac-chap-row::after{content:"›"; color:var(--text-faint); font-size:1.3rem; line-height:1; margin-left:4px;}
+.bac-chap-num{width:26px; height:26px; border:none; background:color-mix(in srgb, var(--text) 7%, transparent); color:var(--text-dim);}
+.bac-chap-row:hover .bac-chap-num{color:var(--text);}
+.bac-chap-title{font-weight:500; font-size:1rem;}
+.bac-chap-row.is-read .bac-chap-num{background:var(--accent-dim); color:var(--accent);}
+.sp-read-mark{background:var(--accent-dim); color:var(--accent);}
+
+/* Colonne latérale (sommaire d'un module, liens) */
+.bac-side-link{font-weight:500;}
+.bac-side-link:hover{background:color-mix(in srgb, var(--text) 5%, transparent); color:var(--text);}
+.bac-side-chaps a.active{background:color-mix(in srgb, var(--text) 7%, transparent);}
+.bac-side-chaps a.active span{color:var(--text);}
+
+/* ---------- Pastilles (semestres, années, catégories) ---------- */
+.bac-year-tab, .sp-cat-chip{
+  min-height:34px; padding:0 14px; border:none; border-radius:999px; font-weight:500; font-size:.875rem;
+  background:color-mix(in srgb, var(--text) 7%, transparent); color:var(--text);
+}
+.bac-year-tab:hover, .sp-cat-chip:hover{background:color-mix(in srgb, var(--text) 11%, transparent); color:var(--text);}
+.bac-year-tab.active, .sp-cat-chip.active{background:var(--text); color:var(--bg) !important; border-color:var(--text);}
+
+/* ---------- Boutons : pilules ---------- */
+.sp-btn, .dl-btn, .bac-qcm-btn{border-radius:999px; min-height:44px; font-weight:600; font-size:.9375rem; padding:0 20px;}
+.sp-btn{border:none; background:color-mix(in srgb, var(--text) 8%, transparent); color:var(--text);}
+.sp-btn:hover{background:color-mix(in srgb, var(--text) 12%, transparent);}
+.sp-btn.primary{background:var(--accent-fill); border:none;}
+.sp-btn.primary:hover{background:color-mix(in srgb, var(--accent-fill) 88%, #000);}
+.bac-qcm-btn.secondary{border:none; background:color-mix(in srgb, var(--text) 8%, transparent);}
+
+/* ---------- Onglets segmentés (chapitre : Cours · Exercices · Résumé · QCM) ---------- */
+.bac-tabs > .bac-tab-labels, .sp-anchor-tabs{border:none; border-radius:11px; padding:3px; background:color-mix(in srgb, var(--text) 8%, var(--bg)); -webkit-backdrop-filter:blur(16px); backdrop-filter:blur(16px);}
+.bac-tab-label{min-height:36px; border-radius:8px; font-weight:500; font-size:.875rem;}
+.bac-tab-label .ic{display:none;}
+#tab-cours:checked ~ .bac-tab-labels .bac-tab-label-cours,
+#tab-exercices:checked ~ .bac-tab-labels .bac-tab-label-exercices,
+#tab-resume:checked ~ .bac-tab-labels .bac-tab-label-resume,
+#tab-qcm:checked ~ .bac-tab-labels .bac-tab-label-qcm,
+.sp-anchor-tabs .bac-tab-label.active{background:var(--bg-card); border-color:transparent; font-weight:600; box-shadow:0 1px 3px rgba(0,0,0,.12), 0 0 0 .5px rgba(0,0,0,.04);}
+@media (max-width:560px){
+  .bac-tabs > .bac-tab-labels .bac-tab-label, .sp-anchor-tabs .bac-tab-label{flex-direction:row; font-size:.8125rem; min-height:34px;}
+}
+
+/* ---------- Choix de la licence (Économie-gestion / Droit) : segmenté ---------- */
+.lic-switch-q{display:none;}
+.lic-switch-cards{display:inline-grid; grid-template-columns:auto auto; gap:2px; padding:3px; border-radius:12px; background:color-mix(in srgb, var(--text) 8%, transparent); max-width:100%;}
+.bac-space a.lic-switch-card{border:none; padding:8px 16px; border-radius:9px; background:transparent; gap:10px;}
+.bac-space a.lic-switch-card:hover{transform:none; background:color-mix(in srgb, var(--text) 4%, transparent);}
+.bac-space a.lic-switch-card.on{background:var(--bg-card); box-shadow:0 1px 3px rgba(0,0,0,.12);}
+.lic-switch-ic, .lic-switch-etat{display:none;}
+.lic-switch-titre{font-weight:600; font-size:.9375rem;}
+.lic-switch-sous{font-size:.75rem; color:var(--text-faint);}
+@media (max-width:560px){
+  .lic-switch-cards{display:grid; width:100%;}
+  .bac-space a.lic-switch-card{flex-direction:row; align-items:center; padding:8px 10px;}
+}
+
+/* ---------- Filtres des listes de cours et du blog ---------- */
+.sp-filters select, .sp-filters input, .sp-sort select, .sp-field select, .sp-field input{
+  border:none; background:var(--bg-card); border-radius:10px; min-height:40px;
+}
+.sp-reset, .sp-sheet-btn, .sp-filter-btn{border:none; border-radius:999px; background:color-mix(in srgb, var(--text) 7%, transparent);}
+
+/* ---------- Listes groupées (sujets, articles, résultats) ---------- */
+.sp-rows{background:var(--bg-card); border:none; border-radius:var(--radius-lg); overflow:hidden;}
+.sp-row{
+  grid-template-columns:minmax(0,1fr) auto auto auto; gap:2px 12px; min-height:62px; padding:11px 16px 11px 18px;
+  border-top:none; box-shadow:inset 18px 1px 0 var(--bg-card), inset 0 1px 0 var(--border);
+}
+.sp-rows > .sp-row:first-child, .sp-rows > [hidden] + .sp-row{box-shadow:none;}
+.sp-row:hover{background:color-mix(in srgb, var(--text) 3%, var(--bg-card));}
+.sp-row:hover .sp-row-title{color:var(--text);}
+.sp-row-title{font-weight:600; font-size:1rem; letter-spacing:-.008em;}
+.sp-row-meta{font-size:.84rem; color:var(--text-faint);}
+.sp-row-year{font-weight:500; font-size:.9375rem; color:var(--text-faint);}
+.sp-row-chev{color:var(--text-faint); font-size:1.4rem; line-height:1; opacity:.8;}
+.sp-row .sp-diff, .sp-row-meta .sp-diff{display:none;}
+.sp-flag{border:none; padding:0; color:var(--text-faint); font-weight:500;}
+.sp-row .sp-flag{padding-left:16px;}
+.sp-le-badge{color:var(--accent); font-weight:500;}
+.home-new{display:inline-block; margin-left:8px; padding:1px 7px; border-radius:999px; font-size:.72rem; font-weight:600; vertical-align:2px; background:var(--accent-dim); color:var(--accent-ink);}
+
+/* ---------- Liste des sujets : outils, pastilles, groupes par année ---------- */
+.sp-listing{max-width:880px;}
+.sp-list-tools{display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:12px;}
+.sp-list-tools .sp-search{flex:1 1 280px; margin:0;}
+.sp-search input{border:none; border-radius:12px; min-height:44px; background:var(--bg-card);}
+.sp-search input:focus{box-shadow:var(--focus-ring);}
+.sp-filter-btn{display:inline-flex !important; min-height:44px; padding:0 16px; font-weight:500; font-size:.9375rem; color:var(--text);}
+.sp-sort select{min-height:44px; padding:0 12px; font-size:.9375rem; border-radius:12px;}
+.sp-cat-chips{display:flex; gap:6px; flex-wrap:wrap; margin:0 0 8px;}
+@media (max-width:700px){
+  .sp-cat-chips{flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; margin-right:calc(-1 * var(--gutter)); padding-right:var(--gutter);}
+  .sp-cat-chips::-webkit-scrollbar{display:none;}
+  .sp-cat-chip{flex:0 0 auto; white-space:nowrap;}
+  .sp-sort{order:3;}
+}
+.sp-listing .sp-results-head{margin:12px 0 0; min-height:24px;}
+.sp-listing .sp-active-filters{margin:0;}
+.sp-active-chip{border:none; background:var(--accent-dim);}
+.sp-count{font-size:.8125rem; color:var(--text-faint);}
+.sp-groups{display:flex; flex-direction:column;}
+.sp-year-group{margin-top:8px;}
+.sp-year{font-family:var(--font); font-size:.8125rem; font-weight:500; color:var(--text-faint); margin:18px 0 8px 18px; letter-spacing:0;}
+.sp-groups > .sp-empty{margin-top:12px;}
+.sp-empty{border:none; background:var(--bg-card);}
+.sp-see-also{display:flex; flex-wrap:wrap; align-items:center; gap:6px 18px; margin-top:28px; font-size:.9375rem;}
+.sp-see-also span{color:var(--text-faint);}
+.sp-see-also a{color:var(--accent); text-decoration:none;}
+.sp-see-also a:hover{text-decoration:underline;}
+
+/* Panneau de filtres : feuille du bas, centrée et plus étroite sur ordinateur. */
+.sp-filter-sheet{max-width:560px; margin:0 auto;}
+@media (min-width:640px){
+  .sp-filter-sheet{bottom:auto; top:50%; left:50%; right:auto; width:min(560px, calc(100vw - 32px)); border-radius:var(--radius-lg); transform:translate(-50%, -46%); opacity:0; transition:transform .22s ease, opacity .22s ease, visibility .22s;}
+  .sp-filter-sheet.is-open{transform:translate(-50%, -50%); opacity:1;}
+  .sp-filter-sheet::before{display:none;}
+}
+.sp-fields{background:var(--bg-card); border-radius:var(--radius); padding:4px 16px;}
+.sp-fields .sp-field{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.6fr); align-items:center; gap:12px; margin:0; padding:8px 0; font-weight:500; font-size:.9375rem; color:var(--text);}
+.sp-fields .sp-field + .sp-field{border-top:1px solid var(--border);}
+.sp-fields .sp-field select{background:color-mix(in srgb, var(--text) 6%, transparent); font-size:.9375rem; min-height:38px;}
+.sp-sheet-actions{display:grid; grid-template-columns:auto 1fr; gap:8px; margin-top:14px;}
+@media (max-width:420px){ .sp-fields .sp-field{grid-template-columns:1fr; gap:6px;} }
+
+/* ---------- Divers ---------- */
+.sp-about{border-top:none; margin-top:48px; padding-top:0;}
+.sp-about h2{font-size:1.0625rem;}
+.sp-about p{color:var(--text-faint); font-size:.9375rem;}
+.cta-communaute > div{border:none;}
+.sp-resume{border:none; border-radius:var(--radius-lg);}
+.sp-concours-list a:hover{border-color:transparent; box-shadow:var(--shadow-md);}
+.hub-chips a{border:none;}
+
+/* ---------- Boutons secondaires communs (.reset-btn, .share-btn, .dl-btn) ---------- */
+.dl-btn{border:none; border-radius:999px;}
+.reset-btn, .share-btn{border:none; border-radius:999px; background:color-mix(in srgb, var(--text) 8%, transparent);}
+.reset-btn:hover, .share-btn:hover{background:color-mix(in srgb, var(--text) 12%, transparent);}
+.share-panel{border:none; border-radius:14px; padding:6px;}
+
+/* ---------- Page d'un sujet : une colonne de lecture ---------- */
+.sp-detail-v2{max-width:760px; margin:0 auto;}
+.cd-back{max-width:760px; margin:0 auto 14px;}
+.cd-back a, .cd-back-link{color:var(--accent); text-decoration:none; font-size:.9375rem; font-weight:500;}
+.cd-back a:hover, .cd-back-link:hover{text-decoration:underline;}
+.sp-detail-v2 .sp-detail-hero{margin-bottom:18px;}
+.sp-detail-v2 .sp-detail-meta{font-size:.9375rem; color:var(--text-faint);}
+.sp-detail-v2 .sp-detail-meta .sp-diff-dots{display:none;}
+.sp-detail-v2 .sp-detail-meta .sp-diff-label::after{content:" ";}
+.sp-detail-v2 .sp-detail-meta .sp-diff, .sp-detail-v2 .sp-detail-meta .sp-diff-val{color:var(--text-faint); font-weight:400;}
+.sp-detail-v2 .sp-detail-modules{font-size:.875rem; color:var(--text-faint); max-width:68ch;}
+.sp-detail-v2 .sp-detail-modules strong{color:var(--text-dim); font-weight:500;}
+.cd-actionbar{display:flex; gap:8px; margin:18px 0 4px;}
+.cd-actionbar > .sp-btn{flex:0 0 auto;}
+.cd-actionbar .ic{width:17px; height:17px;}
+.sp-detail-v2 .sp-anchor-tabs{max-width:420px; margin:0 0 16px;}
+.sp-detail-v2 .cd-card{border:none; padding:28px 32px; margin-bottom:16px; border-radius:20px;}
+.sp-detail-v2 .cd-card > h2{font-size:1.375rem; margin:0 0 16px;}
+.sp-detail-v2 .enonce-content{font-size:1.0625rem;}
+.sp-reveal > summary{border:none; background:var(--red-dim); border-radius:14px; padding:18px;}
+.sp-reveal > summary:hover{background:color-mix(in srgb, var(--red) 16%, var(--bg-card));}
+.sp-reveal[open] > summary{background:none; padding:6px; margin-bottom:12px;}
+.sp-detail-v2 .cd-actions{margin:20px 0;}
+@media (max-width:640px){
+  /* Téléphone : PDF et Partager dans une barre fixée en bas, sous le pouce. */
+  .cd-actionbar{
+    position:fixed; left:0; right:0; bottom:0; z-index:40; margin:0;
+    padding:10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+    background:var(--glass); -webkit-backdrop-filter:saturate(180%) blur(20px); backdrop-filter:saturate(180%) blur(20px);
+    border-top:1px solid var(--border);
+  }
+  .cd-actionbar > .sp-btn{flex:1 1 0;}
+  .cd-actionbar .share-wrap{flex:0 0 auto;}
+  .cd-actionbar .share-panel{top:auto; bottom:calc(100% + 8px); left:auto; right:0;}
+  body:has(.cd-actionbar) footer.site-footer{padding-bottom:calc(90px + env(safe-area-inset-bottom, 0px));}
+  .sp-detail-v2 .cd-card{padding:20px 18px; border-radius:16px;}
+  .sp-detail-v2 .sp-anchor-tabs{max-width:none;}
+}
+
+/* ---------- Accueil (refonte 2026-12) : trois blocs ---------- */
+.hx-wrap{max-width:var(--w-page); margin:0 auto; padding:0 var(--gutter);}
+.hx-hero{background:var(--bg-band); padding:72px 0 56px; text-align:center;}
+.hx-hero h1{font-size:clamp(2.1rem, 1.3rem + 3vw, 3.3rem); font-weight:700; line-height:1.05; letter-spacing:-.035em; margin:0 auto 16px; max-width:22ch;}
+.hx-lead{font-size:clamp(1.0625rem, 1rem + .35vw, 1.3rem); line-height:1.5; color:var(--text-faint); margin:0 auto 28px; max-width:44ch;}
+.hx-search{position:relative; display:flex; align-items:center; gap:8px; max-width:620px; margin:0 auto; padding:6px 6px 6px 48px; border-radius:16px; background:var(--bg-inset);}
+:root:not([data-theme="light"]) .hx-search{background:var(--bg-card);}
+@media (prefers-color-scheme: light){ :root:not([data-theme="dark"]) .hx-search{background:#f0f0f3;} }
+.hx-search > .ic-wrap{position:absolute; left:17px; top:50%; transform:translateY(-50%); color:var(--text-faint);}
+.hx-search input{flex:1; min-width:0; height:46px; border:none; background:none; color:var(--text); font:inherit; font-size:1.0625rem; outline:none;}
+.hx-search:focus-within{box-shadow:var(--focus-ring);}
+.hx-search input::placeholder{color:var(--text-faint);}
+.hx-search .sp-btn{min-height:44px; border-radius:11px;}
+.hx-suggest{display:flex; flex-wrap:wrap; justify-content:center; gap:6px; margin:16px auto 0;}
+.hx-suggest a{padding:6px 14px; border-radius:999px; font-size:.875rem; font-weight:500; color:var(--text); text-decoration:none; background:color-mix(in srgb, var(--text) 6%, transparent);}
+.hx-suggest a:hover{background:color-mix(in srgb, var(--text) 10%, transparent);}
+.hx-resume{max-width:620px; margin:22px auto 0; text-align:left;}
+.hx-resume .sp-resume{margin:0;}
+
+.hx-h2{font-size:clamp(1.6rem, 1.3rem + 1vw, 2rem); font-weight:700; letter-spacing:-.028em; margin:0 0 18px;}
+.hx-levels{padding:56px 0 8px;}
+.hx-tiles{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap:12px;}
+.hx-tile{display:flex; flex-direction:column; background:var(--bg-card); border-radius:20px; overflow:hidden;}
+.hx-tile-main{position:relative; display:flex; flex-direction:column; gap:4px; padding:22px 22px 18px; text-decoration:none; color:var(--text); flex:1;}
+.hx-tile-aud{font-size:.8125rem; color:var(--text-faint);}
+.hx-tile-name{font-family:var(--font-head); font-size:1.45rem; font-weight:700; letter-spacing:-.025em; line-height:1.15;}
+.hx-tile-fig{font-size:.875rem; color:var(--text-dim); line-height:1.45; margin-top:4px;}
+.hx-tile-main::after{content:"›"; position:absolute; top:18px; right:20px; font-size:1.6rem; color:var(--text-faint); transition:transform .15s ease;}
+.hx-tile-main:hover::after{transform:translateX(3px); color:var(--accent);}
+.hx-tile-main:hover .hx-tile-name{color:var(--accent);}
+.hx-tile-mine{display:none; align-self:flex-start; margin-top:8px; padding:2px 9px; border-radius:999px; font-size:.75rem; font-weight:600; background:var(--accent-dim); color:var(--accent-ink);}
+.hx-tile-main.is-mine .hx-tile-mine{display:inline-block;}
+.hx-tile-links{list-style:none; margin:0; padding:0 0 8px; border-top:1px solid var(--border);}
+.hx-tile-links a{display:block; padding:9px 22px; font-size:.9rem; color:var(--accent); text-decoration:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+.hx-tile-links a:hover{text-decoration:underline;}
+.hx-tile-links li:first-child a{padding-top:12px;}
+.hx-tools{display:grid; grid-template-columns:repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap:12px; margin-top:12px;}
+.hx-tools a{display:flex; flex-direction:column; gap:2px; padding:16px 22px; border-radius:16px; background:var(--bg-card); text-decoration:none; color:var(--text);}
+.hx-tools a strong{font-weight:600;}
+.hx-tools a span{font-size:.84rem; color:var(--text-faint);}
+.hx-tools a:hover strong{color:var(--accent);}
+
+.hx-news{padding:48px 0 0;}
+.hx-news-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap:24px 28px; align-items:start;}
+.hx-subhead{display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin:0 4px 10px;}
+.hx-subhead h3{margin:0; font-size:1.0625rem; font-weight:600; letter-spacing:-.01em;}
+.hx-subhead a{font-size:.9rem; color:var(--accent); text-decoration:none;}
+.hx-subhead a:hover{text-decoration:underline;}
+.hx-about{margin-top:56px;}
+.hx-about h2{font-size:1rem; font-weight:600; margin:0 0 8px;}
+.hx-about p{margin:0; max-width:86ch; color:var(--text-faint); font-size:.9rem; line-height:1.65;}
+.hx-about strong{color:var(--text-dim); font-weight:500;}
+@media (max-width:640px){
+  .hx-hero{padding:44px 0 36px;}
+  .hx-search{padding-left:42px;}
+  .hx-search .sp-btn{display:none;}
+  .hx-levels{padding-top:36px;}
+  .hx-tile-name{font-size:1.3rem;}
+}
+
+/* Anciennes grilles de liens (hubs, recherche, droit) : listes sans bordure. */
+.home-link{border-color:transparent !important; border-radius:14px;}
+.home-subhead h3{font-size:1.0625rem;}
+
+/* ---------- Contrôle segmenté (semestres des cours) ---------- */
+.sp-seg{display:inline-flex; gap:2px; padding:3px; border-radius:12px; background:color-mix(in srgb, var(--text) 7%, transparent); max-width:100%; overflow-x:auto; scrollbar-width:none;}
+.sp-seg::-webkit-scrollbar{display:none;}
+.sp-seg-btn{flex:0 0 auto; min-width:52px; min-height:34px; padding:0 14px; border:none; border-radius:9px; background:transparent; font:inherit; font-size:.9375rem; font-weight:500; color:var(--text-dim); cursor:pointer;}
+.sp-seg-btn:hover{color:var(--text);}
+.sp-seg-btn.active{background:var(--seg-on); color:var(--text); box-shadow:0 1px 3px rgba(0,0,0,.12);}
+@media (max-width:520px){ .sp-seg{display:flex;} .sp-seg-btn{flex:1 0 auto; min-width:0; padding:0 10px;} }
+
+/* Lignes de module : une ligne de description sous le nom. */
+.sp-row-module{grid-template-columns:minmax(0,1fr) auto;}
+.sp-row-desc{display:-webkit-box; -webkit-line-clamp:1; -webkit-box-orient:vertical; overflow:hidden; font-size:.875rem; color:var(--text-dim);}
+div.sp-row-module{opacity:.6;}
+
+/* ---------- Pages module (cours FSJES, Droit, Prépa, matière du Bac) ----------
+   Une seule colonne : le titre, deux actions, la liste des chapitres. La
+   colonne « Sommaire / Ce module » passe sous le contenu, réduite aux
+   informations du module (le sommaire n'a plus lieu d'être sur une colonne). */
+.bac-mat-hero ~ .bac-mat-layout{grid-template-columns:minmax(0,1fr); max-width:820px;}
+.bac-mat-hero ~ .bac-mat-layout > .bac-side{position:static; order:2;}
+.bac-mat-hero ~ .bac-mat-layout > .bac-side > .bac-side-card:has(> a.bac-side-link[href^="#"]){display:none;}
+.bac-mat-hero{max-width:820px;}
+.bac-mat-hero .sp-btn-wa{display:none;}
+.bac-mat-hero ~ .bac-mat-layout .bac-chap-res{display:none;}
+.bac-semestre-title{display:flex; align-items:center; gap:10px; flex-wrap:wrap;}
+.sp-progress{display:inline-flex; align-items:center; gap:8px; margin-left:auto; font-family:var(--font); font-size:.8125rem; font-weight:500; color:var(--text-faint);}
+.sp-progress-bar{width:72px; height:4px; border-radius:99px; background:color-mix(in srgb, var(--text) 10%, transparent); overflow:hidden;}
+.sp-progress-bar > span{display:block; height:100%; background:var(--accent); border-radius:inherit;}
+.sp-seg-row{display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:4px;}
+
+/* ---------- Encadrés typographiques des contenus (titres à emoji) ----------
+   mathMarkdown.js#emojiHeadings : l'emoji disparaît, le genre devient une
+   petite étiquette au-dessus du titre ; pièges et corrections sont encadrés. */
+.md-h{position:relative;}
+.md-h-exo::before, .md-h-warn::before, .md-h-ok::before, .md-h-plan::before, .md-h-memo::before{
+  display:block; margin-bottom:4px; font-family:var(--font); font-size:.75rem; font-weight:600; letter-spacing:.04em; text-transform:uppercase; color:var(--text-faint);
+}
+.md-h-exo::before{content:"À toi de jouer"; color:var(--accent);}
+.md-h-warn::before{content:"Attention"; color:var(--amber);}
+.md-h-ok::before{content:"Corrigé"; color:var(--green);}
+.md-h-plan::before{content:"Repères";}
+.md-h-memo::before{content:"À retenir";}
+.md-box{margin:24px 0; padding:4px 20px 6px; border-radius:var(--radius-lg); background:var(--bg-card);}
+.md-box > .md-h:first-child{margin-top:16px;}
+.md-box-warn{background:color-mix(in srgb, var(--amber) 8%, var(--bg-card));}
+.md-box-ok{box-shadow:inset 3px 0 0 var(--green);}
+@media (max-width:600px){ .md-box{padding:2px 14px 4px; margin-left:calc(-1 * var(--gutter) / 2); margin-right:calc(-1 * var(--gutter) / 2);} }
+:root{--seg-on:#3a3e4d;}
+@media (prefers-color-scheme: light){ :root:not([data-theme="dark"]){--seg-on:#fff;} }
+:root[data-theme="light"]{--seg-on:#fff;}
+.sp-list-tools .sp-search{flex-basis:160px;}
+
+
+/* =====================================================================
+   Couleurs et icônes (2026-12-03) — listes, accueil, pages de cours.
+   Les pastilles d'icône (.ico-badge, globals.css) prennent la couleur de
+   leur matière (app/_shared/categoryStyle.js) ou de leur niveau.
+   ===================================================================== */
+/* Lignes avec pastille : la pastille à gauche, le séparateur commence après. */
+.sp-row-ic{grid-template-columns:auto minmax(0,1fr) auto auto auto;}
+.sp-row-module.sp-row-ic{grid-template-columns:auto minmax(0,1fr) auto;}
+.sp-row-ic > .ico-badge{width:38px; height:38px; border-radius:11px; align-self:center;}
+.sp-rows > .sp-row-ic{box-shadow:inset 68px 1px 0 var(--bg-card), inset 0 1px 0 var(--border);}
+.sp-rows > .sp-row-ic:first-child, .sp-rows > [hidden] + .sp-row-ic{box-shadow:none;}
+.sp-row-ic:hover{background:color-mix(in srgb, var(--accent-fill) 5%, var(--bg-card));}
+.sp-row-ic:hover .sp-row-title{color:var(--accent);}
+.sp-row-ic:hover > .ico-badge{background:var(--esp-fill); color:#fff;}
+.sp-row-ic > .ico-badge{transition:background-color .15s ease, color .15s ease;}
+@media (max-width:560px){
+  .sp-row-ic > .ico-badge{width:34px; height:34px; border-radius:10px;}
+  .sp-rows > .sp-row-ic{box-shadow:inset 58px 1px 0 var(--bg-card), inset 0 1px 0 var(--border);}
+}
+
+/* Pastilles de catégorie : icône et point dans la couleur de la matière ;
+   la pastille choisie se remplit de sa couleur. */
+.sp-cat-chip{display:inline-flex; align-items:center; gap:6px;}
+.sp-cat-chip .ic{color:var(--esp, currentColor);}
+.sp-cat-chip[class*="esp-c-"].active{background:var(--esp-fill) !important; border-color:var(--esp-fill) !important; color:#fff !important;}
+.sp-cat-chip[class*="esp-c-"].active .ic{color:#fff;}
+
+/* Sélecteur de semestre : le semestre choisi dans la couleur de la page. */
+.sp-seg-btn.active{background:var(--accent-fill); color:#fff; box-shadow:0 1px 3px rgba(0,0,0,.15);}
+
+/* Boutons et titres de groupe dans la couleur de la page. */
+.sp-year{color:var(--accent);}
+
+/* ---------- Accueil ---------- */
+.hx-hero{
+  background:
+    radial-gradient(40rem 22rem at 12% 0%, color-mix(in srgb, var(--c-orange-fill) 16%, transparent), transparent 70%),
+    radial-gradient(36rem 22rem at 88% 8%, color-mix(in srgb, var(--c-sky-fill) 16%, transparent), transparent 70%),
+    radial-gradient(40rem 20rem at 50% 110%, color-mix(in srgb, var(--c-teal-fill) 14%, transparent), transparent 70%),
+    var(--bg-band);
+}
+.hx-hero h1 .hx-accent{color:var(--accent);}
+.hx-tile{border:1px solid color-mix(in srgb, var(--esp-fill, var(--accent-fill)) 22%, var(--border)); background:linear-gradient(180deg, var(--esp-tint, var(--bg-card)) 0, var(--bg-card) 150px);}
+.hx-tile-main{padding-top:20px;}
+.hx-tile-ic{display:inline-flex; align-items:center; justify-content:center; width:50px; height:50px; border-radius:14px; margin-bottom:10px; background:var(--esp-fill, var(--accent-fill)); color:#fff; box-shadow:0 6px 16px -6px color-mix(in srgb, var(--esp-fill, var(--accent-fill)) 70%, transparent);}
+.hx-tile-aud{color:var(--esp, var(--text-faint)); font-weight:600;}
+.hx-tile-main:hover .hx-tile-name, .hx-tile-main:hover::after{color:var(--esp, var(--accent));}
+.hx-tile-links a{color:var(--esp, var(--accent));}
+.hx-tile-mine{background:var(--esp-fill, var(--accent-fill)); color:#fff;}
+.hx-tools a{flex-direction:row; align-items:center; gap:14px; padding:14px 18px;}
+.hx-tools .ico-badge{width:42px; height:42px; border-radius:12px;}
+.hx-tool-text{display:flex; flex-direction:column; gap:2px; min-width:0;}
+.hx-tools a .hx-tool-text > span{font-size:.84rem; color:var(--text-faint);}
+.hx-tools a:hover strong{color:var(--esp, var(--accent));}
+.hx-tools a:hover .ico-badge{background:var(--esp-fill); color:#fff;}
+
+/* ---------- Pages module et chapitre : bandeau teinté ---------- */
+.bac-mat-hero, .bac-chap-hero{background:var(--page-tint); border-radius:24px; padding:26px 28px 22px; border:1px solid color-mix(in srgb, var(--accent-fill) 18%, transparent);}
+.bac-eyebrow{color:var(--accent); font-weight:600;}
+.bac-hero-stats{margin-left:0; clip-path:none; display:flex; flex-wrap:wrap; gap:8px;}
+.bac-hero-stats > .bac-stat{display:inline-flex; align-items:baseline; gap:5px; padding:4px 12px; border-radius:999px; background:var(--bg-card);}
+.bac-hero-stats > .bac-stat::before{display:none;}
+.bac-stat strong{color:var(--accent); font-weight:700;}
+.bac-chap-num{background:var(--accent-dim); color:var(--accent); font-weight:700;}
+.bac-chap-row:hover .bac-chap-num{background:var(--accent-fill); color:#fff;}
+.bac-chap-row.is-read .bac-chap-num{background:var(--green-dim); color:var(--green);}
+.sp-progress-bar > span{background:var(--green);}
+@media (max-width:600px){ .bac-mat-hero, .bac-chap-hero{padding:20px 18px 16px; border-radius:20px;} }
+
+/* ---------- Encadrés des chapitres : étiquette en pastille avec icône ---------- */
+.md-h-exo::before, .md-h-warn::before, .md-h-ok::before, .md-h-plan::before, .md-h-memo::before{
+  display:flex; align-items:center; width:max-content; margin-bottom:8px; padding:3px 10px 3px 26px; border-radius:999px;
+  letter-spacing:.03em; background-repeat:no-repeat; background-position:8px center; background-size:13px 13px;
+}
+.md-h-exo::before{background-color:var(--accent-dim); color:var(--accent);}
+.md-h-warn::before{background-color:var(--amber-dim); color:var(--amber);}
+.md-h-ok::before{background-color:var(--green-dim); color:var(--green);}
+.md-h-plan::before{background-color:var(--c-sky-tint); color:var(--c-sky);}
+.md-h-memo::before{background-color:var(--c-gold-tint); color:var(--c-gold);}
+/* Icône de chaque étiquette : SVG en fond, d'un ton moyen lisible sur la
+   pastille dans les deux thèmes. */
+.md-h-exo::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%236366f1%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M16.5%203.5a2.1%202.1%200%200%201%203%203L8%2018l-4%201%201-4z%22%2F%3E%3Cpath%20d%3D%22m14.5%205.5%203%203%22%2F%3E%3C%2Fsvg%3E");}
+.md-h-warn::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23d97706%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M10.3%203.9%201.8%2018a2%202%200%200%200%201.7%203h17a2%202%200%200%200%201.7-3L13.7%203.9a2%202%200%200%200-3.4%200z%22%2F%3E%3Cpath%20d%3D%22M12%209v4M12%2017h.01%22%2F%3E%3C%2Fsvg%3E");}
+.md-h-ok::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%2316a34a%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%229.5%22%2F%3E%3Cpath%20d%3D%22m8%2012.2%202.8%202.8L16.5%209.3%22%2F%3E%3C%2Fsvg%3E");}
+.md-h-plan::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%230284c7%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%229.5%22%2F%3E%3Cpath%20d%3D%22m15.8%208.2-2.1%205.5-5.5%202.1%202.1-5.5z%22%2F%3E%3C%2Fsvg%3E");}
+.md-h-memo::before{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23ca8a04%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M9%2018h6M10%2021.5h4%22%2F%3E%3Cpath%20d%3D%22M12%202.5a6.5%206.5%200%200%200-4%2011.6c.7.6%201%201.3%201%202.1V17h6v-.8c0-.8.3-1.5%201-2.1a6.5%206.5%200%200%200-4-11.6z%22%2F%3E%3C%2Fsvg%3E");}
+.md-box{border:1px solid var(--border);}
+.md-box-warn{border-color:color-mix(in srgb, var(--amber) 35%, transparent);}
+.md-box-ok{background:color-mix(in srgb, var(--green) 6%, var(--bg-card)); border-color:color-mix(in srgb, var(--green) 30%, transparent); box-shadow:none;}
+.md-box-memo{background:color-mix(in srgb, var(--c-gold-fill) 7%, var(--bg-card)); border-color:color-mix(in srgb, var(--c-gold-fill) 30%, transparent);}
+/* Quatre niveaux : 4 colonnes, sinon 2 × 2 (jamais 3 + 1), 1 sur téléphone. */
+.hx-tiles{grid-template-columns:repeat(2, minmax(0,1fr));}
+@media (min-width:1100px){ .hx-tiles{grid-template-columns:repeat(4, minmax(0,1fr));} }
+@media (max-width:560px){ .hx-tiles{grid-template-columns:minmax(0,1fr);} }
+
+/* ---------- Accueil : chiffres clés et sections par niveau (retour 2026-12-03) ---------- */
+.hx-hero .home-figures{margin:44px 0 -56px; text-align:left; border-top:1px solid color-mix(in srgb, var(--text) 10%, transparent);}
+.hx-hero .home-figures dd{font-family:var(--font-head);}
+.hx-levels{padding-top:64px; padding-bottom:56px;}
+@media (max-width:640px){ .hx-hero .home-figures{margin-bottom:-36px;} .hx-levels{padding-top:44px; padding-bottom:40px;} }
+
+.home-band-group > .home-espace{border-top:1px solid color-mix(in srgb, var(--esp-fill, var(--accent-fill)) 20%, var(--border));}
+.home-espace-ic{display:inline-flex; align-items:center; justify-content:center; width:48px; height:48px; border-radius:14px; margin-bottom:14px; background:var(--esp-fill, var(--accent-fill)); color:#fff; box-shadow:0 6px 16px -6px color-mix(in srgb, var(--esp-fill, var(--accent-fill)) 70%, transparent);}
+.home-espace h2{font-weight:700;}
+.home-espace-body > .home-subhead:not(:first-child){margin-top:26px;}
+.home-espace-body > .sp-rows{border:1px solid color-mix(in srgb, var(--esp-fill, var(--accent)) 18%, var(--border));}
+
+/* Cartes de raccourci : pastille (icône ou code du semestre) + texte. */
+.home-link{flex-direction:row; align-items:center; gap:12px; padding:14px; border-radius:14px; border:1px solid color-mix(in srgb, var(--esp-fill, var(--accent)) 16%, var(--border));}
+.home-link-ic{display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; width:40px; height:40px; border-radius:11px; background:var(--esp-tint, var(--accent-dim)); color:var(--esp, var(--accent)); font-family:var(--font-head); font-size:.95rem !important; font-weight:700; transition:background-color .15s ease, color .15s ease;}
+.home-link:hover .home-link-ic{background:var(--esp-fill, var(--accent-fill)); color:#fff;}
+.home-link-text{display:flex; flex-direction:column; gap:2px; min-width:0; color:var(--text) !important; font-size:inherit !important;}
+.home-link-text > span{font-size:.8rem; color:var(--text-faint);}
+.home-links-semestres{grid-template-columns:repeat(auto-fill, minmax(min(190px, 100%), 1fr));}
+
+.hx-guides{margin-top:32px; max-width:880px;}
+.hx-news{padding:56px 0 0;}
+
+/* ---------- Liste des cours (Licence éco-gestion et Droit) en cartes ----------
+   Demande de Saad (2026-12-03) : une grille de cartes, trois par ligne,
+   regroupées par semestre sous un titre à barre de couleur. Chaque carte :
+   pastille de la matière, nom, deux lignes de description, puis chapitres,
+   parcours et cahier. */
+.sp-listing-wide{max-width:none;}
+.sp-listing-wide .sp-list-tools, .sp-listing-wide .sp-seg-row{max-width:none;}
+.sp-listing-wide .sp-year{
+  display:flex; align-items:center; gap:10px; margin:30px 0 14px; padding:0;
+  font-family:var(--font-head); font-size:1.3rem; font-weight:700; letter-spacing:-.02em; color:var(--text);
+}
+.sp-listing-wide .sp-year::before{content:""; width:4px; height:1.1em; border-radius:4px; background:var(--accent-fill);}
+.sp-mod-cards{display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:14px;}
+@media (max-width:1000px){ .sp-mod-cards{grid-template-columns:repeat(2, minmax(0, 1fr));} }
+@media (max-width:620px){ .sp-mod-cards{grid-template-columns:minmax(0, 1fr); gap:10px;} }
+.sp-mod-cards > .sp-row-module{
+  display:flex; flex-direction:column; align-items:stretch; gap:10px; position:relative;
+  min-height:0; padding:18px 20px 16px; border-radius:18px; box-shadow:none;
+  background:var(--bg-card); border:1px solid var(--border);
+  transition:border-color .15s ease, box-shadow .15s ease, transform .15s ease;
+}
+.sp-mod-cards > .sp-row-module[hidden]{display:none;}
+.sp-mod-cards > a.sp-row-module:hover{
+  border-color:color-mix(in srgb, var(--accent-fill) 45%, var(--border)); background:var(--bg-card);
+  box-shadow:0 10px 28px -16px color-mix(in srgb, var(--accent-fill) 55%, transparent); transform:translateY(-2px);
+}
+.sp-mod-cards > .sp-row-module > .ico-badge{width:42px; height:42px; border-radius:12px; align-self:flex-start;}
+.sp-mod-cards .sp-row-main{gap:6px; flex:1;}
+.sp-mod-cards .sp-row-title{font-family:var(--font-head); font-size:1.06rem; font-weight:700; letter-spacing:-.015em; -webkit-line-clamp:2; line-clamp:2;}
+.sp-mod-cards .sp-row-desc{display:-webkit-box; -webkit-line-clamp:2; line-clamp:2; white-space:normal; font-size:.9rem; color:var(--text-dim); line-height:1.5;}
+.sp-mod-cards .sp-row-meta{margin-top:auto; padding-top:8px; font-size:.82rem;}
+.sp-mod-cards .sp-row-chev{position:absolute; top:18px; right:18px; font-size:1.3rem;}
+.sp-mod-cards > .sp-row-module[dir="rtl"] .sp-row-chev{right:auto; left:18px;}
+@media (max-width:620px){ .sp-mod-cards > .sp-row-module{padding:16px;} }
+@media (max-width:560px){
+  .home-links-semestres{grid-template-columns:repeat(2, minmax(0, 1fr)); gap:8px;}
+  .home-links-semestres .home-link{padding:10px; gap:9px;}
+  .home-links-semestres .home-link-ic{width:34px; height:34px; border-radius:10px; font-size:.85rem !important;}
+  .home-links-semestres .home-link strong{font-size:.9rem;}
+}
+.home-link .home-link-ic{color:var(--esp, var(--accent));}
+.home-link:hover .home-link-ic{color:#fff;}
+
+/* ---------- Pages module : moins de vide sur grand écran (2026-12-03) ----------
+   Au-delà de 1100 px, le bandeau prend toute la largeur et une colonne de
+   droite collante revient à côté des chapitres : sommaire de la page, infos
+   du module, cahier. En dessous, une seule colonne comme avant. */
+@media (min-width:1100px){
+  .bac-mat-hero{max-width:none;}
+  .bac-mat-hero ~ .bac-mat-layout{grid-template-columns:minmax(0,1fr) 300px; max-width:none; gap:28px;}
+  .bac-mat-hero ~ .bac-mat-layout > .bac-side{position:sticky; top:calc(var(--header-h) + 20px); order:2; align-self:start;}
+  .bac-mat-hero ~ .bac-mat-layout > .bac-side > .bac-side-card:has(> a.bac-side-link[href^="#"]){display:block;}
+  .bac-mat-hero ~ .bac-mat-layout > .bac-main{order:1; min-width:0;}
+}
+.bac-side-card{border-radius:18px; padding:16px;}
+.bac-side-title{font-family:var(--font-head); font-weight:700; color:var(--text); text-transform:none; letter-spacing:-.01em; font-size:.95rem;}
+.bac-side-link{border-radius:10px;}
+.bac-side-link:hover{background:var(--accent-dim); color:var(--accent);}
+.bac-side-link span{color:var(--accent); font-weight:700;}
+.sp-side-info strong{color:var(--accent);}
+
+/* ---------- Listes de sujets : filtres en colonne sur grand écran (2026-12-03) ----------
+   Au-delà de 1100 px, la liste prend la largeur et le panneau des filtres
+   devient une colonne collante à droite (les choix s'appliquent tout de
+   suite : ConcoursExplorer écoute « change »). Le bouton « Filtres », la
+   croix et « Voir les N sujets » ne servent alors plus. */
+@media (min-width:1100px){
+  .sp-listing-layout{display:grid; grid-template-columns:minmax(0,1fr) 300px; gap:28px; align-items:start;}
+  .sp-listing-layout > .sp-listing{max-width:none; min-width:0;}
+  .sp-listing-layout > .sp-filter-sheet{
+    position:sticky; top:calc(var(--header-h) + 16px); left:auto; right:auto; bottom:auto; z-index:1;
+    width:auto; max-width:none; max-height:calc(100vh - var(--header-h) - 32px); margin:0;
+    transform:none; visibility:visible; opacity:1; transition:none;
+    background:var(--bg-card); border:1px solid var(--border); border-radius:18px; box-shadow:none; padding:4px 16px 16px;
+  }
+  .sp-listing-layout > .sp-filter-sheet::before{display:none;}
+  .sp-listing-layout > .sp-filter-sheet .sheet-head{background:var(--bg-card); margin:0 -16px 4px; padding:12px 16px 6px;}
+  .sp-listing-layout > .sp-filter-sheet .sheet-close,
+  .sp-listing-layout > .sp-filter-sheet #filterApply,
+  .sp-listing-layout .sp-filter-btn{display:none !important;}
+  .sp-listing-layout > .sp-filter-sheet .sp-fields{display:flex; flex-direction:column; gap:12px; padding:0; background:none; border-radius:0;}
+  .sp-listing-layout > .sp-filter-sheet .sp-field{display:flex; flex-direction:column; align-items:stretch; gap:5px; padding:0; border:none; min-height:0;}
+  .sp-listing-layout > .sp-filter-sheet .sp-field > span{font-size:.8125rem; font-weight:600; color:var(--text-dim);}
+  .sp-listing-layout > .sp-filter-sheet .sp-field select{width:100%; max-width:none; min-height:40px; padding:0 10px; border-radius:10px; background:var(--bg-inset); text-align:left;}
+  .sp-listing-layout > .sp-filter-sheet .sp-sheet-actions{margin-top:12px;}
+  .sp-listing-layout > .sp-filter-sheet #resetBtn{width:100%;}
+}
+/* Chaîne WhatsApp de l'accueil : le vrai logo, sur le vert WhatsApp. */
+.hx-tools a.hx-tool-wa .ico-badge, .hx-tools a.hx-tool-wa:hover .ico-badge{background:#25d366; color:#fff;}
+.hx-tools a.hx-tool-wa .ico-badge svg{width:24px; height:24px;}
+.hx-tools a .hx-tool-text{font-size:1rem; color:var(--text);}
+
+/* Champs de recherche actifs (refonte 2026-12) : un seul dessin partout
+   (accueil, header, menu, listes, /recherche). Le halo seul de --focus-ring
+   faisait un bord flou et doublé sur le fond gris ; ici un trait net de la
+   couleur de la page, un halo léger autour, le fond passe en blanc (carte)
+   et la loupe prend la couleur. */
+:root{
+  --search-ring: 0 0 0 1.5px var(--accent), 0 0 0 5px color-mix(in srgb, var(--accent) 16%, transparent);
+}
+.hx-search, .search-box input, .menu-search input, .sp-search input, .sr-form input{
+  transition:box-shadow .15s ease, background-color .15s ease;
+}
+.hx-search:focus-within,
+.search-box input:focus, .menu-search input:focus, .sp-search input:focus, .sr-form input:focus{
+  outline:none; border-color:transparent !important; background:var(--bg-card); box-shadow:var(--search-ring);
+}
+.hx-search:focus-within > .ic-wrap,
+.search-box:focus-within .search-box-ic, .menu-search:focus-within .menu-search-ic,
+.sp-search:focus-within svg, .sr-form:focus-within > .ic-wrap{color:var(--accent);}
+.search-box:focus-within .search-box-kbd{opacity:0;}
+/* Le champ de l'accueil est dans sa pastille : c'est elle qui s'allume. Sans
+   ceci, la règle générale input:focus-visible (globals.css) dessinait un
+   second cadre carré à l'intérieur. */
+.hx-search input:is(:focus, :focus-visible){outline:none; border-color:transparent !important; box-shadow:none; background:none;}
+@media (hover:hover){
+  .hx-search:not(:focus-within):hover,
+  :is(.search-box, .menu-search, .sp-search, .sr-form) input:not(:focus):hover{box-shadow:0 0 0 1px var(--border-strong);}
+}
+
+/* « Télécharger le cours (PDF) » des pages de module (refonte 2026-12) : la
+   couleur du PDF, un rouge corail qu'aucun autre bouton n'utilise, pour qu'on
+   le trouve d'un coup d'œil à côté de « Commencer ». L'icône est blanche dans
+   une pastille pleine ; le bouton reste clair (fond teinté), pas un second
+   bouton principal. */
+.sp-btn.sp-btn-pdf{
+  --pdf:#e5484d; --pdf-ink:#b42318;
+  gap:10px; padding-left:6px; border:1px solid color-mix(in srgb, var(--pdf) 38%, transparent);
+  background:color-mix(in srgb, var(--pdf) 9%, var(--bg-card)); color:var(--pdf-ink); font-weight:650;
+}
+.sp-btn-pdf-ic{display:inline-grid; place-items:center; width:32px; height:32px; border-radius:9px; background:var(--pdf); color:#fff; flex:none; box-shadow:0 4px 10px -5px var(--pdf);}
+.sp-btn-pdf-ic .ic{width:18px; height:18px;}
+.sp-btn.sp-btn-pdf:hover{border-color:var(--pdf); background:color-mix(in srgb, var(--pdf) 15%, var(--bg-card)); color:var(--pdf-ink);}
+.sp-btn.sp-btn-pdf:disabled{opacity:.7; cursor:progress;}
+:root:not([data-theme="light"]) .sp-btn.sp-btn-pdf{--pdf-ink:#ffaba8;}
+@media (prefers-color-scheme: light){ :root:not([data-theme="dark"]) .sp-btn.sp-btn-pdf{--pdf-ink:#b42318;} }

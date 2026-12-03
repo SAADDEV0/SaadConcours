@@ -19,9 +19,9 @@ export default function CoursExplorer() {
     chromeScript();
 
     const $ = (sel) => document.querySelector(sel);
-    const cards = Array.from(document.querySelectorAll(".bac-mat-card[data-search]"));
-    const groupes = Array.from(document.querySelectorAll(".bac-group[data-groupe]"));
-    const semBtns = Array.from(document.querySelectorAll("#coursFilters [data-semestre]"));
+    const cards = Array.from(document.querySelectorAll(".sp-row-module[data-search]"));
+    const groupes = Array.from(document.querySelectorAll(".cours-group[data-groupe]"));
+    const semBtns = Array.from(document.querySelectorAll("#coursFilters button[data-semestre]"));
     let semestre = "";
 
     function updateFiliereOptions() {
@@ -42,7 +42,10 @@ export default function CoursExplorer() {
       const categorie = $("#filterCategorie")?.value || "";
       const q = ($("#coursSearchInput")?.value || "").trim().toLowerCase();
 
-      semBtns.forEach((b) => b.classList.toggle("active", b.dataset.semestre === semestre));
+      semBtns.forEach((b) => {
+        b.classList.toggle("active", b.dataset.semestre === semestre);
+        b.setAttribute("aria-pressed", String(b.dataset.semestre === semestre));
+      });
 
       let n = 0;
       cards.forEach((card) => {
@@ -57,7 +60,7 @@ export default function CoursExplorer() {
         if (ok) n++;
       });
       groupes.forEach((g) => {
-        g.hidden = !g.querySelector(".bac-mat-card:not([hidden])");
+        g.hidden = !g.querySelector(".sp-row-module:not([hidden])");
       });
 
       const countEl = $("#coursResultsCount");
@@ -88,6 +91,10 @@ export default function CoursExplorer() {
     });
     ["#filterFiliere", "#filterCategorie"].forEach((id) => $(id)?.addEventListener("change", applyFilters));
     $("#coursSearchInput")?.addEventListener("input", applyFilters);
+    $("#coursFilters .sp-search")?.addEventListener("submit", (e) => {
+      e.preventDefault();
+      $("#coursSearchInput")?.blur();
+    });
     $("#coursResetBtn")?.addEventListener("click", () => {
       ["#filterParcours", "#filterFiliere", "#filterCategorie", "#coursSearchInput"].forEach((id) => {
         const el = $(id);

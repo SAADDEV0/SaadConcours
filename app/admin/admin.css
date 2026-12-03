@@ -1109,3 +1109,66 @@ a.ax-cell-title:hover { color: var(--ax-accent-ink); }
 .ax-insights li.up .ax-insight-ic { background: var(--green-dim); color: var(--green); }
 .ax-insights li.down .ax-insight-ic { background: var(--red-dim); color: var(--red); }
 .ax-insights li.warn .ax-insight-ic { background: var(--amber-dim); color: var(--amber); }
+
+
+/* ==========================================================================
+   Refonte 2026-12-03 — même design que le site : titres en Inter Tight,
+   coins plus ronds, pastilles d'icône colorées dans le menu, fond coloré
+   doux en haut de page, chiffres clés en couleur. Les couleurs viennent des
+   mêmes jetons (globals.css : --c-*, .esp-c-*), clair et sombre compris.
+   ========================================================================== */
+.ax {
+  --ax-radius: 10px;
+  --ax-radius-lg: 16px;
+  --ax-accent: var(--accent-fill);
+  background-image:
+    radial-gradient(56rem 24rem at 30% -3rem, color-mix(in srgb, var(--c-indigo-fill) var(--glow-1, 18%), transparent), transparent 70%),
+    radial-gradient(48rem 22rem at 100% 0, color-mix(in srgb, var(--c-sky-fill) var(--glow-2, 14%), transparent), transparent 70%),
+    radial-gradient(50rem 22rem at 60% 30rem, color-mix(in srgb, var(--c-teal-fill) var(--glow-3, 8%), transparent), transparent 70%);
+  background-repeat: no-repeat;
+}
+.ax h1, .ax h2, .ax h3, .ax-hero h1, .ax-brand-name, .ax-stat-value { font-family: var(--font-head); }
+
+/* Menu latéral : verre dépoli, une pastille de couleur par rubrique. */
+.ax-side { background: color-mix(in srgb, var(--bg-elev) 82%, transparent); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px); }
+.ax-brand svg { border-radius: 8px; }
+.ax-nav-label { text-transform: uppercase; letter-spacing: .06em; font-size: 10.5px; }
+.ax-nav-item { height: 36px; border-radius: 10px; padding: 0 8px; gap: 10px; }
+.ax-nav-ic {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 24px; height: 24px; border-radius: 7px;
+  background: var(--esp-tint); color: var(--esp);
+}
+.ax-nav-item .ax-nav-ic .ax-ic { width: 14px; height: 14px; color: inherit; }
+.ax-nav-item.active { background: var(--bg-card); color: var(--text); box-shadow: 0 1px 3px rgba(0, 0, 0, .1), 0 0 0 1px var(--border); }
+.ax-nav-item.active .ax-nav-ic { background: var(--esp-fill); color: #fff; }
+.ax-search-btn, .ax-top-search { border-radius: 10px; }
+
+/* Barre du haut : verre, comme le header du site. */
+.ax-top { background: var(--glass); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); }
+
+/* En-tête de page : plus grand, sans trait. */
+.ax-hero { border-bottom: none; padding-bottom: 8px; }
+.ax-hero h1 { font-size: 26px; font-weight: 700; letter-spacing: -0.025em; }
+
+/* Cartes et chiffres clés. */
+.ax-card, .ax-stat { border-radius: var(--ax-radius-lg); border-color: color-mix(in srgb, var(--border) 85%, transparent); }
+.ax-stat { padding: 16px 18px; }
+.ax-stat-value { font-size: 26px; font-weight: 700; }
+.ax-grid > .ax-stat:nth-child(4n+1) { --esp: var(--c-indigo); --esp-fill: var(--c-indigo-fill); --esp-tint: var(--c-indigo-tint); }
+.ax-grid > .ax-stat:nth-child(4n+2) { --esp: var(--c-teal); --esp-fill: var(--c-teal-fill); --esp-tint: var(--c-teal-tint); }
+.ax-grid > .ax-stat:nth-child(4n+3) { --esp: var(--c-orange); --esp-fill: var(--c-orange-fill); --esp-tint: var(--c-orange-tint); }
+.ax-grid > .ax-stat:nth-child(4n+4) { --esp: var(--c-sky); --esp-fill: var(--c-sky-fill); --esp-tint: var(--c-sky-tint); }
+.ax-grid > .ax-stat { background: linear-gradient(180deg, var(--esp-tint, var(--bg-card)) 0, var(--bg-card) 90px); }
+.ax-grid > .ax-stat .ax-stat-label .ax-ic {
+  width: 26px; height: 26px; padding: 6px; border-radius: 8px; background: var(--esp-fill, var(--ax-accent)); color: #fff;
+}
+.ax-grid > .ax-stat .ax-stat-label { gap: 9px; }
+
+/* Boutons, champs, sélecteurs : coins arrondis comme sur le site. */
+.ax-btn { border-radius: 10px; }
+.ax-btn.primary { box-shadow: 0 6px 16px -8px color-mix(in srgb, var(--ax-accent) 80%, transparent); }
+.ax-input, .ax-select, .ax-textarea { border-radius: 10px; }
+.ax-seg { border-radius: 10px; padding: 3px; }
+.ax-seg button { border-radius: 8px; }
+.ax-seg button.on { background: var(--ax-accent); color: #fff; }
+.ax-pill { border-radius: 999px; }

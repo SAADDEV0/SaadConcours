@@ -192,6 +192,7 @@ export default async function CoursChapitrePage(props) {
 
           <div className="bac-mat-layout">
             <aside className="bac-side">
+              <CahierSide cahier={cahier} />
               <div className="bac-side-card">
                 <a href={`/cours/${c.id}`} className="bac-side-back">
                   <Icon e={fsjesModuleIcon(c, cat?.emoji)} size={18} /> {c.module}
@@ -207,7 +208,6 @@ export default async function CoursChapitrePage(props) {
                   ))}
                 </ol>
               </div>
-              <CahierSide cahier={cahier} />
             </aside>
 
             <main className="bac-main">

@@ -213,6 +213,7 @@ export default async function DroitChapitrePage(props) {
 
           <div className="bac-mat-layout">
             <aside className="bac-side">
+              <CahierSide cahier={cahier} />
               <div className="bac-side-card">
                 <a href={moduleHref} className="bac-side-back">
                   <Icon e={droitModuleIcon(c, "⚖️")} size={18} /> {c.module}
@@ -233,7 +234,6 @@ export default async function DroitChapitrePage(props) {
                   </a>
                 )}
               </div>
-              <CahierSide cahier={cahier} />
             </aside>
 
             <main className="bac-main">

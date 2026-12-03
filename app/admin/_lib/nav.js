@@ -1,39 +1,40 @@
 // Navigation de la console : menu latéral, fil d'Ariane et palette de
-// commandes lisent tous cette liste.
+// commandes lisent tous cette liste. `couleur` : teinte de la pastille
+// d'icône du menu (classes .esp-c-* de globals.css, comme le site).
 
 export const NAV = [
   {
     label: null,
-    items: [{ href: "/admin", icon: "home", label: "Tableau de bord", exact: true }],
+    items: [{ couleur: "indigo", href: "/admin", icon: "home", label: "Tableau de bord", exact: true }],
   },
   {
     label: "Contenu",
     items: [
-      { href: "/admin/concours", icon: "book", label: "Concours Master", badge: "concours" },
-      { href: "/admin/cours", icon: "notebook", label: "Cours Licence" },
-      { href: "/admin/droit", icon: "notebook", label: "Cours Droit" },
-      { href: "/admin/bac", icon: "graduation", label: "Cours Bac" },
-      { href: "/admin/evaluations", icon: "quiz", label: "Évaluations" },
-      { href: "/admin/blog", icon: "news", label: "Blog" },
-      { href: "/admin/annonces", icon: "megaphone", label: "Concours ouverts", badge: "news" },
-      { href: "/admin/boutique", icon: "bag", label: "Boutique" },
+      { couleur: "indigo", href: "/admin/concours", icon: "book", label: "Concours Master", badge: "concours" },
+      { couleur: "teal", href: "/admin/cours", icon: "notebook", label: "Cours Licence" },
+      { couleur: "violet", href: "/admin/droit", icon: "notebook", label: "Cours Droit" },
+      { couleur: "orange", href: "/admin/bac", icon: "graduation", label: "Cours Bac" },
+      { couleur: "rose", href: "/admin/evaluations", icon: "quiz", label: "Évaluations" },
+      { couleur: "gold", href: "/admin/blog", icon: "news", label: "Blog" },
+      { couleur: "sky", href: "/admin/annonces", icon: "megaphone", label: "Concours ouverts", badge: "news" },
+      { couleur: "green", href: "/admin/boutique", icon: "bag", label: "Boutique" },
     ],
   },
   {
     label: "Diffusion",
     items: [
-      { href: "/admin/social", icon: "share", label: "Studio social" },
-      { href: "/admin/pdf", icon: "palette", label: "Studio PDF" },
-      { href: "/admin/abonnes", icon: "users", label: "Abonnés" },
+      { couleur: "rose", href: "/admin/social", icon: "share", label: "Studio social" },
+      { couleur: "violet", href: "/admin/pdf", icon: "palette", label: "Studio PDF" },
+      { couleur: "sky", href: "/admin/abonnes", icon: "users", label: "Abonnés" },
     ],
   },
   {
     label: "Pilotage",
     items: [
-      { href: "/admin/statistiques", icon: "chart", label: "Statistiques" },
-      { href: "/admin/monetisation", icon: "coins", label: "Monétisation" },
-      { href: "/admin/activite", icon: "activity", label: "Activité & corbeille" },
-      { href: "/admin/reglages", icon: "settings", label: "Réglages" },
+      { couleur: "indigo", href: "/admin/statistiques", icon: "chart", label: "Statistiques" },
+      { couleur: "gold", href: "/admin/monetisation", icon: "coins", label: "Monétisation" },
+      { couleur: "orange", href: "/admin/activite", icon: "activity", label: "Activité & corbeille" },
+      { couleur: "teal", href: "/admin/reglages", icon: "settings", label: "Réglages" },
     ],
   },
 ];

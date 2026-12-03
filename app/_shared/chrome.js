@@ -15,7 +15,7 @@ import boutiqueData from "../../public/data/boutique.json";
 import { isProduitVisible, WHATSAPP_NUMERO } from "../../lib/boutique";
 import { readChapters, lastChapter } from "./progress";
 import { iconHtml } from "./icons";
-import { ESPACES_ACTIFS, OUTILS_ACTIFS, espaceOfActive, espaceByKey, espaceOfPath, espaceClass, couleurOfActive } from "../../lib/espaces";
+import { ESPACES_ACTIFS, ESPACES_FUSIONNES, OUTILS_ACTIFS, espaceOfActive, espaceByKey, espaceOfPath, espaceClass, couleurOfActive } from "../../lib/espaces";
 
 const ICON_MOON = iconHtml("moon", { size: 18, strokeWidth: 2 });
 const ICON_SUN = iconHtml("sun", { size: 18, strokeWidth: 2 });
@@ -52,6 +52,14 @@ function initProgressMarks() {
     if (!read[path] || a.classList.contains("is-read")) return;
     a.classList.add("is-read");
     a.insertAdjacentHTML("beforeend", '<span class="sp-read-mark" title="Déjà lu"><span class="sr-only">(déjà lu)</span></span>');
+  });
+  // Page module : « 3 / 10 lus » à côté du titre de la liste des chapitres.
+  document.querySelectorAll("#chapitres").forEach((sec) => {
+    const tous = sec.querySelectorAll(".bac-chap-list a[href]").length;
+    const lus = sec.querySelectorAll(".bac-chap-list a.is-read").length;
+    const h2 = sec.querySelector("h2");
+    if (!h2 || !tous || !lus || h2.querySelector(".sp-progress")) return;
+    h2.insertAdjacentHTML("beforeend", `<span class="sp-progress"><span class="sp-progress-bar"><span style="width:${Math.round((100 * lus) / tous)}%"></span></span>${lus} / ${tous} lus</span>`);
   });
   document.querySelectorAll("[data-resume-link]").forEach((a) => {
     const last = lastChapter(a.dataset.resumeLink);
@@ -93,32 +101,45 @@ export const BOUTIQUE_OUVERTE = Array.isArray(boutiqueData) && boutiqueData.some
  * ------------------------------------------------------------------------ */
 const OUTILS_VISIBLES = [
   ...OUTILS_ACTIFS,
-  ...(BOUTIQUE_OUVERTE ? [{ key: "boutique", label: "Boutique", long: "Boutique", desc: "Cahiers de préparation", href: "/boutique" }] : []),
+  ...(BOUTIQUE_OUVERTE ? [{ key: "boutique", label: "Cahiers", couleur: "green", icone: "library", long: "Cahiers de préparation", desc: "PDF de révision par module et par concours", href: "/boutique" }] : []),
 ];
 
 function isActiveEspace(espace, active) {
   return espace.tabs.some((t) => t.keys.includes(active));
 }
 
-function navLink({ href, label, on, cls = "nav-link" }) {
-  return `<a class="${cls}${on ? " active" : ""}" href="${href}"${on ? ' aria-current="page"' : ""}>${label}</a>`;
+function navLink({ href, label, on, cls = "nav-link", icone }) {
+  const ic = icone ? iconHtml(icone, { size: 16, strokeWidth: 2 }) : "";
+  return `<a class="${cls}${on ? " active" : ""}" href="${href}"${on ? ' aria-current="page"' : ""}>${ic}${label}</a>`;
 }
 
+// Pastille d'icône colorée d'un niveau ou d'un outil (menu, pied de page).
+function icoBadge(o, size = 18) {
+  return o.icone ? `<span class="ico-badge" aria-hidden="true">${iconHtml(o.icone, { size, strokeWidth: 2 })}</span>` : "";
+}
+
+// Header (ordinateur) : les quatre niveaux dans un sélecteur segmenté. Les
+// outils passent dans le menu, sauf le plan comptable, gardé en lien texte
+// (Saad le voulait « bien visible », 2026-11-22).
 function headerNavHtml(active) {
-  const espaces = ESPACES_ACTIFS.map((e) => navLink({ href: e.hub, label: e.label, on: isActiveEspace(e, active), cls: `nav-link ${espaceClass(e)}` })).join("");
-  const outils = OUTILS_VISIBLES.map((o) => navLink({ href: o.href, label: o.label, on: active === o.key, cls: `nav-link${o.couleur ? ` ${espaceClass(o)}` : ""}` })).join("");
-  return `<nav class="site-nav" aria-label="Navigation principale">${espaces}<span class="site-nav-sep" aria-hidden="true"></span>${outils}</nav>`;
+  const espaces = ESPACES_ACTIFS.map((e) => navLink({ href: e.hub, label: e.label, on: isActiveEspace(e, active), cls: `nav-link ${espaceClass(e)}`, icone: e.icone })).join("");
+  return `<nav class="site-nav" aria-label="Niveaux">${espaces}</nav>`;
 }
 
-// Barre d'espace : absente du HTML hors d'un espace.
+function headerToolHtml(active) {
+  const pcge = OUTILS_VISIBLES.find((o) => o.key === "pcge");
+  return pcge ? navLink({ href: pcge.href, label: pcge.label, on: active === "pcge", cls: `header-tool ${espaceClass(pcge)}`, icone: pcge.icone }) : "";
+}
+
+// Barre du niveau : absente du HTML hors d'un niveau.
 function espaceBarHtml(active) {
   const espace = espaceOfActive(active);
   if (!espace) return "";
   return `<nav class="espace-bar ${espaceClass(espace)}" aria-label="${escapeAttr(espace.long)}">
   <div class="espace-bar-inner">
-    <a class="espace-bar-name" href="${espace.hub}"><span class="esp-dot" aria-hidden="true"></span>${escapeAttr(espace.long)}</a>
+    <a class="espace-bar-name" href="${espace.hub}">${icoBadge(espace, 17)}${escapeAttr(espace.long)}</a>
     <div class="espace-bar-tabs">
-      ${espace.tabs.map((t) => navLink({ href: t.href, label: escapeAttr(t.label), on: t.keys.includes(active), cls: "espace-bar-tab" })).join("")}
+      ${espace.tabs.map((t) => navLink({ href: t.href, label: escapeAttr(t.label), on: t.keys.includes(active), cls: "espace-bar-tab", icone: t.icone })).join("")}
     </div>
   </div>
 </nav>`;
@@ -128,25 +149,25 @@ function menuSheetHtml(active) {
   const espaces = ESPACES_ACTIFS.map(
     (e) => `<div class="menu-group ${espaceClass(e)}">
     <a class="menu-espace${isActiveEspace(e, active) ? " active" : ""}" href="${e.hub}">
-      <span class="menu-espace-name"><span class="esp-dot" aria-hidden="true"></span>${escapeAttr(e.long)}</span>
-      <span class="menu-espace-desc">${escapeAttr(e.desc)}</span>
+      ${icoBadge(e, 19)}<span class="menu-espace-text"><span class="menu-espace-name">${escapeAttr(e.long)}</span>
+      <span class="menu-espace-desc">${escapeAttr(e.audience)}</span></span>
     </a>
-    ${e.tabs.length > 1 ? `<div class="menu-sublinks">${e.tabs.map((t) => navLink({ href: t.href, label: escapeAttr(t.label), on: t.keys.includes(active), cls: "menu-sublink" })).join("")}</div>` : ""}
+    ${e.tabs.length > 1 ? `<div class="menu-sublinks">${e.tabs.map((t) => navLink({ href: t.href, label: escapeAttr(t.label), on: t.keys.includes(active), cls: "menu-sublink", icone: t.icone })).join("")}</div>` : ""}
   </div>`
   ).join("");
   const outils = OUTILS_VISIBLES.map(
-    (o) => `<a class="menu-espace${o.couleur ? ` ${espaceClass(o)}` : ""}${active === o.key ? " active" : ""}" href="${o.href}"><span class="menu-espace-name">${escapeAttr(o.long)}</span><span class="menu-espace-desc">${escapeAttr(o.desc)}</span></a>`
+    (o) => `<a class="menu-espace ${espaceClass(o)}${active === o.key ? " active" : ""}" href="${o.href}">${icoBadge(o, 19)}<span class="menu-espace-text"><span class="menu-espace-name">${escapeAttr(o.long)}</span><span class="menu-espace-desc">${escapeAttr(o.desc)}</span></span></a>`
   ).join("");
   return `<div class="sheet menu-sheet" id="menuSheet" role="dialog" aria-modal="true" aria-label="Menu">
-  <div class="sheet-head"><a class="menu-brand" href="/">${brandLogoSvg()}<span>Accueil</span></a><button type="button" class="sheet-close" data-sheet-close aria-label="Fermer le menu">${iconHtml("x", { size: 22 })}</button></div>
+  <div class="sheet-head"><a class="menu-brand" href="/">${brandLogoSvg()}<span>Accueil</span></a><button type="button" class="sheet-close" data-sheet-close aria-label="Fermer le menu">${iconHtml("x", { size: 18 })}</button></div>
   <form class="menu-search" action="/recherche" method="get" role="search">
     ${iconHtml("search", { size: 18, className: "menu-search-ic" })}
     <input type="search" name="q" placeholder="Un concours, une faculté, un cours…" aria-label="Rechercher dans tout le site" autocomplete="off" enterkeyhint="search">
   </form>
-  <div class="menu-label">Je prépare…</div>
-  ${espaces}
-  <div class="menu-label">S'entraîner et lire</div>
-  <div class="menu-group menu-group-outils">${outils}</div>
+  <div class="menu-label">Niveaux</div>
+  <div class="menu-list">${espaces}</div>
+  <div class="menu-label">Outils</div>
+  <div class="menu-list">${outils}</div>
   <div class="menu-foot">
     <button type="button" class="menu-theme" data-theme-toggle>${ICON_SUN}<span class="menu-theme-label">Thème clair</span></button>
     <nav class="menu-foot-links" aria-label="Le site"><a href="/a-propos">À propos</a><a href="/faq">FAQ</a><a href="/contact">Contact</a></nav>
@@ -159,7 +180,6 @@ function brandHtml() {
       ${brandLogoSvg()}
       <span class="brand-text">
         <span class="brand-name"><span class="brand-saad">Saad</span><span class="brand-concours">Concours</span></span>
-        <span class="brand-tagline">Du Bac au Master</span>
       </span>
     </a>`;
 }
@@ -168,8 +188,7 @@ function brandHtml() {
 // the individual-item detail pages (concours, article de blog) only.
 // `data-pa-section` is the rubrique a partner banner can target (see
 // PARTNER_SECTIONS) — read by renderPartnerAds() below and by the space
-// reservation CSS in app/layout.js. `data-couleur` : couleur du contenu de la
-// page (couleurOfActive, lib/espaces.js), lue par globals.css.
+// reservation CSS in app/layout.js.
 export function chromeHtml({ active, rails = false }) {
   return `
 <div id="topProgressBar" data-pa-rails="${rails ? "1" : "0"}" data-pa-section="${sectionOfNav(active)}" data-couleur="${couleurOfActive(active)}"></div>
@@ -179,15 +198,16 @@ export function chromeHtml({ active, rails = false }) {
     ${brandHtml()}
     ${headerNavHtml(active)}
     <div class="header-actions">
+      ${headerToolHtml(active)}
       <form class="search-box" action="/recherche" method="get" role="search">
-        ${iconHtml("search", { size: 16, className: "search-box-ic" })}
-        <input type="search" name="q" id="headerSearchInput" placeholder="Rechercher un concours, un cours…" aria-label="Rechercher dans tout le site" autocomplete="off">
+        ${iconHtml("search", { size: 15, className: "search-box-ic" })}
+        <input type="search" name="q" id="headerSearchInput" placeholder="Rechercher" aria-label="Rechercher dans tout le site" autocomplete="off">
         <kbd class="search-box-kbd" aria-hidden="true">/</kbd>
       </form>
-      <a class="search-btn" href="/recherche" aria-label="Rechercher">${iconHtml("search", { size: 20 })}</a>
+      <a class="search-btn" href="/recherche" aria-label="Rechercher">${iconHtml("search", { size: 19 })}</a>
       <button class="theme-toggle" id="themeToggle" data-theme-toggle title="Changer de thème" aria-label="Changer de thème">${ICON_SUN}</button>
       <button class="nav-toggle-btn" id="navToggleBtn" data-sheet-open="menuSheet" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menuSheet">
-        ${iconHtml("menu", { size: 20 })}<span>Menu</span>
+        ${iconHtml("menu", { size: 19 })}<span>Menu</span>
       </button>
     </div>
   </div>
@@ -956,6 +976,9 @@ function initEspaceMemory() {
     }
     // L'espace Droit a rejoint la Licence (2026-10-18).
     if (localStorage.getItem(ESPACE_KEY) === "droit") localStorage.setItem(ESPACE_KEY, "licence");
+    // La Licence d'excellence a rejoint la Licence (refonte 2026-12).
+    const fusion = ESPACES_FUSIONNES[localStorage.getItem(ESPACE_KEY)];
+    if (fusion) localStorage.setItem(ESPACE_KEY, fusion);
     const path = window.location.pathname.replace(/\/+$/, "") || "/";
     const ici = espaceOfPath(path);
     if (ici && (path === ici.hub || !localStorage.getItem(ESPACE_KEY))) localStorage.setItem(ESPACE_KEY, ici.key);

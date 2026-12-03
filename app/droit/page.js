@@ -6,7 +6,6 @@ import { breadcrumbJsonLd, collectionJsonLd } from "../_shared/listingSchema";
 import JsonLd from "../_shared/JsonLd";
 import CoursExplorer from "../cours/CoursExplorer";
 import { Icon } from "../_shared/icons";
-import LicenceSwitch from "../_shared/LicenceSwitch";
 import { DROIT_LANGUES, DROIT_SEMESTRES, droitFilieresFor, droitRangLabel, droitSortComparator } from "../../lib/droitTaxonomy";
 import { droitModule, droitModuleHref, droitOuvert, droitRenvois, isDroitPublie } from "../../lib/droit";
 import { fsjesModule } from "../../lib/fsjesChapitres";
@@ -64,7 +63,7 @@ function groupes(modules) {
   ].filter((g) => g.list.length);
 }
 
-// Mêmes attributs data-* que les cartes de /cours : CoursExplorer filtre les
+// Mêmes attributs data-* que les lignes de /cours : CoursExplorer filtre les
 // deux pages. Ici « parcours » porte la langue et « filiere » la filière
 // (un module du tronc commun, sans filière, reste visible avec chacune).
 // Une carte de renvoi mène au cours d'économie et gestion et le dit. Une
@@ -88,10 +87,19 @@ function ModuleCard({ c }) {
   const { chapitres } = c.cible ? fsjesModule(c.cible) : droitModule(c);
   const ar = c.langue === "ar";
   const search = [c.module, c.title, c.description, droitRangLabel(c), c.cible?.module, ...chapitres.map((x) => x.titre)].join(" ").toLowerCase();
+  // Pastille : économie (cours partagé), droit public (institutions), droit
+  // privé (balance), tronc commun (livre).
+  const st = c.cible
+    ? { icone: "trend", couleur: "sky" }
+    : String(c.filiere || "").startsWith("public")
+      ? { icone: "building", couleur: "violet" }
+      : String(c.filiere || "").startsWith("prive")
+        ? { icone: "scale", couleur: "indigo" }
+        : { icone: "book-open", couleur: "teal" };
   return (
     <a
       href={moduleHref(c)}
-      className="bac-mat-card"
+      className="sp-row sp-row-module sp-row-ic"
       data-semestre={c.semestre || ""}
       data-category=""
       data-parcours={c.langue || "fr"}
@@ -100,15 +108,21 @@ function ModuleCard({ c }) {
       dir={ar ? "rtl" : undefined}
       lang={ar ? "ar" : undefined}
     >
-      <span className="bac-mat-body">
-        <span className="bac-mat-name">{c.module}</span>
-        <span className="bac-mat-desc sp-desc-clamp">{c.description}</span>
-        {/* Pas de badge de semestre : les cartes sont déjà rangées sous « Semestre N ». */}
-        <span className="bac-mat-meta">
-          <span>{chapitres.length} {ar ? "فصول" : "chapitres"}</span>
-          <span className="bac-dot">·</span>
+      <span className={`ico-badge esp-c-${st.couleur}`} aria-hidden="true">
+        <Icon name={st.icone} size={18} strokeWidth={2} />
+      </span>
+      <span className="sp-row-main">
+        <span className="sp-row-title">{c.module}</span>
+        <span className="sp-row-desc">{c.description}</span>
+        <span className="sp-row-meta">
+          <span>
+            {chapitres.length} {ar ? "فصول" : "chapitres"}
+          </span>
           <span>{c.cible ? "Même cours qu'en économie et gestion" : droitRangLabel(c)}</span>
         </span>
+      </span>
+      <span className="sp-row-chev" aria-hidden="true">
+        {ar ? "‹" : "›"}
       </span>
     </a>
   );
@@ -166,7 +180,6 @@ export default async function DroitPage() {
       <div className="bac-space">
         <div className="bac-wrap">
           <section className="bac-hero">
-            <LicenceSwitch actif="droit" />
             <h1>Cours de Droit FSJES{modules.length > 0 && ` : licence de Droit ${plage(modules)}`}</h1>
             <p>
               Les cours de la licence de Droit de la FSJES rangés par semestre : le tronc commun, puis la filière droit privé ou
@@ -192,80 +205,101 @@ export default async function DroitPage() {
           </section>
 
           {modules.length > 0 && (
-            <div className="sp-filters" id="coursFilters">
-              <div className="bac-year-tabs" role="group" aria-label="Semestre">
-                <button type="button" className="bac-year-tab active" data-semestre="">
-                  Tous
-                </button>
-                {semestres.map((s) => (
-                  <button key={s.code} type="button" className="bac-year-tab" data-semestre={s.code}>
-                    {s.code}
-                  </button>
-                ))}
-              </div>
-              {(langues.length > 1 || filieres.length > 0) && (
-                <>
-                  <button type="button" className="sp-sheet-btn" data-sheet-open="coursSheet" aria-controls="coursSheet" aria-expanded="false">
-                    <Icon name="sliders" size={17} />
+            <div className="sp-listing sp-listing-wide" id="coursFilters">
+              <div className="sp-list-tools">
+                <form className="sp-search" role="search">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7.5" />
+                    <path d="m21 21-4.5-4.5" />
+                  </svg>
+                  <input type="search" id="coursSearchInput" placeholder="Module, chapitre, notion…" aria-label="Rechercher un module ou un chapitre" autoComplete="off" enterKeyHint="search" />
+                </form>
+                {(langues.length > 1 || filieres.length > 0) && (
+                  <button type="button" className="sp-filter-btn" data-sheet-open="coursSheet" aria-controls="coursSheet" aria-expanded="false">
+                    <Icon name="sliders" size={16} />
                     Filtres
                     <span className="sp-filter-badge" id="coursFilterBadge" hidden />
                   </button>
-                  <div className="sp-filters-more sheet-m" id="coursSheet" role="dialog" aria-label="Filtrer les modules">
-                    <div className="sheet-head">
-                      <span className="sheet-title">Filtrer les modules</span>
-                      <button type="button" className="sheet-close" data-sheet-close aria-label="Fermer les filtres">
-                        <Icon name="x" size={20} />
-                      </button>
-                    </div>
-                    {langues.length > 1 && (
-                      <select id="filterParcours" aria-label="Langue">
-                        <option value="">Toutes les langues</option>
-                        {langues.map((l) => (
-                          <option key={l.code} value={l.code}>
-                            {l.label}
-                          </option>
-                        ))}
-                      </select>
-                    )}
-                    {filieres.length > 0 && (
-                      <select id="filterFiliere" aria-label="Filière">
-                        <option value="">Toutes les filières</option>
-                        {filieres.map((f) => (
-                          <option key={f.code} value={f.code} data-parcours={f.langue}>
-                            {f.label}
-                          </option>
-                        ))}
-                      </select>
-                    )}
-                    <button type="button" className="sp-reset" id="coursResetBtn">
-                      Réinitialiser
+                )}
+              </div>
+              <div className="sp-seg-row">
+                <div className="sp-seg" role="group" aria-label="Semestre">
+                  <button type="button" className="sp-seg-btn active" data-semestre="" aria-pressed="true">
+                    Tous
+                  </button>
+                  {semestres.map((s) => (
+                    <button key={s.code} type="button" className="sp-seg-btn" data-semestre={s.code} aria-pressed="false">
+                      {s.code}
                     </button>
-                    <button type="button" className="dl-btn sheet-apply" id="coursApply" data-sheet-close>
-                      Voir les modules
-                    </button>
+                  ))}
+                </div>
+                <span className="sp-count" id="coursResultsCount" aria-live="polite">
+                  {cartes} module{cartes > 1 ? "s" : ""}
+                </span>
+              </div>
+
+              {liste.map((g) => (
+                <section key={g.cle || "autres"} className="sp-year-group cours-group" data-groupe={g.cle}>
+                  <h2 className="sp-year">{g.titre}</h2>
+                  <div className="sp-mod-cards">
+                    {g.list.map((c) => (
+                      <ModuleCard key={c.id} c={c} />
+                    ))}
                   </div>
-                </>
-              )}
-              <input type="search" id="coursSearchInput" placeholder="Module, chapitre, notion…" aria-label="Rechercher un module ou un chapitre" />
-              <span className="sp-count" id="coursResultsCount" aria-live="polite">
-                {cartes} module{cartes > 1 ? "s" : ""}
-              </span>
+                </section>
+              ))}
+              <div className="sp-empty" id="coursEmpty" hidden>
+                Aucun module ne correspond à ces filtres.
+              </div>
             </div>
           )}
 
-          {liste.map((g) => (
-            <section key={g.cle || "autres"} className="bac-group" data-groupe={g.cle}>
-              <h2 className="bac-section-title">{g.titre}</h2>
-              <div className="bac-mat-grid">
-                {g.list.map((c) => (
-                  <ModuleCard key={c.id} c={c} />
-                ))}
+          {(langues.length > 1 || filieres.length > 0) && (
+            <div className="sheet sp-filter-sheet" id="coursSheet" role="dialog" aria-modal="true" aria-label="Filtrer les modules">
+              <div className="sheet-head">
+                <span className="sheet-title">Filtres</span>
+                <button type="button" className="sheet-close" data-sheet-close aria-label="Fermer les filtres">
+                  <Icon name="x" size={18} />
+                </button>
               </div>
-            </section>
-          ))}
-          <div className="sp-empty" id="coursEmpty" hidden>
-            Aucun module ne correspond à ces filtres.
-          </div>
+              <div className="sp-fields">
+                {langues.length > 1 && (
+                  <label className="sp-field">
+                    <span>Langue</span>
+                    <select id="filterParcours">
+                      <option value="">Toutes les langues</option>
+                      {langues.map((l) => (
+                        <option key={l.code} value={l.code}>
+                          {l.label}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                )}
+                {filieres.length > 0 && (
+                  <label className="sp-field">
+                    <span>Filière</span>
+                    <select id="filterFiliere">
+                      <option value="">Toutes les filières</option>
+                      {filieres.map((f) => (
+                        <option key={f.code} value={f.code} data-parcours={f.langue}>
+                          {f.label}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                )}
+              </div>
+              <div className="sp-sheet-actions">
+                <button type="button" className="sp-btn" id="coursResetBtn">
+                  Réinitialiser
+                </button>
+                <button type="button" className="sp-btn primary" id="coursApply" data-sheet-close>
+                  Voir les modules
+                </button>
+              </div>
+            </div>
+          )}
 
           {sujets.recents.length > 0 && (
             <section className="bac-group" id="concours-master-droit">
