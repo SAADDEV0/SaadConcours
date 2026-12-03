@@ -1407,6 +1407,17 @@ son titre et sa description en arabe. Relire en `npm run dev` avant de committer
   2-14-782 modifié par le 2-25-432 (BO 7480 du 5 février 2026). `MOTIFS_DROIT` : responsabilité civile ou délictuelle,
   accidents de la circulation, indemnisation ; droit / protection de l'environnement, développement durable (au
   2026-12-03, aucun sujet de Master Droit n'a ces épreuves : liens prêts pour les prochains).
+- **Deuxième « ajoute 2 cours left »** (2026-12-03) : `droit-transactions-electroniques-s2` (S2, `prive`) et
+  `criminologie-s4` (S4, `prive`). Une fiche FR dont l'id suit le motif de `droitIdArabe` (`criminologie-s4` ↔
+  `criminologie-ar-s4`) devient l'équivalent de la fiche arabe : retirer alors sa ligne de `MOTIFS_DROIT_AR` et mettre
+  le motif dans `MOTIFS_DROIT` (le sujet arabe passe par `droitIdArabe`). Textes vérifiés : lois 53-05 (DOC 2-1, 65-1 à
+  65-7, 417 à 417-3, 425, 426, 440, 443), 43-20 (BO 6970 du 18 mars 2021 ; décret 2-22-687 ; DGSSI), 31-08 (art. 25-44),
+  09-08, 05-20, Code pénal 607-3 à 607-11 (loi 07-03), 132-141 et 154-159 (récidive ; art. 158 = délits assimilés).
+  **Piège** : la version française consolidée de la loi 53-05 n'intègre pas la loi 43-20 (dit encore signature
+  « sécurisée » ; art. 76-77 de la 43-20 : « qualifiée », signature qualifiée + horodatage qualifié = date certaine) :
+  enseigner la version modifiée et le dire dans le cours. Ne pas citer de barème de l'article 155 ni l'article 611 sans
+  les avoir relus. Outil de contrôle des fiches : `assemble.mjs` (mots ≥ 1 100 avant l'exercice, 10 QCM, 2 exercices,
+  description 100-160, résumé 8-10 puces, liens existants, tableaux convertis).
 - Droit marocain : textes en vigueur (Constitution 2011, DOC, Code de commerce et réformes, Code
   pénal, procédure civile et pénale, lois organiques) ; vérifier chaque article cité.
 - **Fait au lancement** (2026-10-17) : `RESUME` + `SECTIONS` de l'accueil (un lien par semestre,

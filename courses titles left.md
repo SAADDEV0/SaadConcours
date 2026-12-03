@@ -98,10 +98,10 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 
 ### S1 – S4
 - [ ] Histoire des faits et des institutions sociales (S1, Droit public)
-- [ ] Droit des transactions électroniques (S2, Droit privé)
+- [x] Droit des transactions électroniques (S2, Droit privé) — `droit-transactions-electroniques-s2`, rédigé le 2026-12-03
 - [x] Responsabilité civile (S3, Droit privé) — `responsabilite-civile-s3`, rédigé le 2026-12-03
 - [x] Droit de l'environnement (S3, Droit public) — `droit-environnement-s3`, rédigé le 2026-12-03
-- [ ] Criminologie (S4, Droit privé) — la version arabe existe : `criminologie-ar-s4`
+- [x] Criminologie (S4, Droit privé) — `criminologie-s4`, rédigé le 2026-12-03 (version arabe : `criminologie-ar-s4`)
 
 ### Droit privé — Droit des affaires (S5 – S6)
 - [ ] Procédure civile
