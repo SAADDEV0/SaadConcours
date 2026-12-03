@@ -260,7 +260,8 @@ function DaysTable({ days }) {
 
 /* ------------------------------ En direct ------------------------------ */
 
-// Actualisé chaque minute tant que l'onglet du navigateur est visible.
+// Actualisé toutes les 2 minutes tant que l'onglet du navigateur est visible
+// (chaque actualisation relit ~2 000 lignes D1 ; 5 millions par jour en gratuit).
 function LiveStrip({ initial, content, onOpenPage }) {
   const [live, setLive] = useState(initial);
   const [error, setError] = useState(false);
@@ -272,7 +273,7 @@ function LiveStrip({ initial, content, onOpenPage }) {
         .then((d) => alive && (setLive(d.live), setError(false)))
         .catch(() => alive && setError(true));
     };
-    const t = setInterval(tick, 60_000);
+    const t = setInterval(tick, 120_000);
     const onVis = () => !document.hidden && tick();
     document.addEventListener("visibilitychange", onVis);
     return () => {
@@ -290,7 +291,7 @@ function LiveStrip({ initial, content, onOpenPage }) {
         <span className={`ax-live-dot${error ? " off" : ""}`} aria-hidden="true" />
         <strong>En direct</strong>
         <span className="ax-muted ax-small">
-          {error ? "actualisation impossible, nouvel essai dans 1 min" : `à jour ${new Date(live.at).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })} · actualisé chaque minute`}
+          {error ? "actualisation impossible, nouvel essai dans 2 min" : `à jour ${new Date(live.at).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" })} · actualisé toutes les 2 min`}
         </span>
       </div>
       <div className="ax-live-grid">

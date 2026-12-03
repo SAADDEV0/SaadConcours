@@ -35,6 +35,19 @@ const CACHE = { "Cache-Control": "private, max-age=30" };
 // « En direct » est rafraîchi chaque minute : pas de cache navigateur.
 const NO_CACHE = { "Cache-Control": "private, no-store" };
 
+// Résultats du tableau de bord gardés 2 minutes dans la mémoire de l'isolat
+// (jamais dans le cache HTTP partagé : ce sont des données de la console).
+const MEMO_MS = 2 * 60 * 1000;
+function memoGet(key) {
+  const hit = globalThis.__scMetricsMemo?.get(key);
+  return hit && Date.now() - hit.at < MEMO_MS ? hit.value : null;
+}
+function memoSet(key, value) {
+  const memo = (globalThis.__scMetricsMemo ||= new Map());
+  for (const [k, v] of memo) if (Date.now() - v.at >= MEMO_MS) memo.delete(k);
+  memo.set(key, { at: Date.now(), value });
+}
+
 // Statistiques de la console. Uniquement des lectures KV (compteurs,
 // classements, journaux) : aucun fichier de contenu n'est chargé ici, les
 // libellés sont résolus par le navigateur.
@@ -113,6 +126,12 @@ export async function GET(req) {
   }
 
   const full = scope !== "summary";
+  // Un tableau complet relit des dizaines de milliers de lignes D1 (5 millions
+  // par jour en gratuit) : rouvrir la console, changer d'onglet ou revenir à
+  // la même période dans les 2 minutes reprend le résultat déjà calculé.
+  const memoKey = `${full ? "full" : "summary"}|${range.from}|${range.to}|${range.prevFrom}`;
+  const hit = memoGet(memoKey);
+  if (hit) return NextResponse.json(hit, { headers: CACHE });
   try {
     const [metrics, totals, subscribers, topPaths, sources, searchMisses, time] = await Promise.all([
       safe(getRangeMetrics(range), null),
@@ -145,6 +164,9 @@ export async function GET(req) {
       Object.assign(payload, { breakdown, live, cities, pdfCities, pdfItems, concoursViews, searchLog, recentVisits, recentPdf, votes });
     }
 
+    // Seulement une réponse entière : une partie tombée en erreur (null, [])
+    // ne doit pas rester affichée 2 minutes.
+    if (!lastErr) memoSet(memoKey, payload);
     return NextResponse.json(payload, { headers: CACHE });
   } catch (err) {
     console.error("metrics", err);
