@@ -1430,6 +1430,14 @@ son titre et sa description en arabe. Relire en `npm run dev` avant de committer
   05-20). Premier jet arabe souvent sous 1 000 mots : ajouter une section (méthode, pratique) plutôt que délayer. `index.js` de
   `lib/droitContenu` est lu en CRLF : l'assemblage doit normaliser les fins de ligne avant de chercher l'ancre d'import.
   `MOTIFS_DROIT` : histoire des institutions, faits / institutions sociales, histoire du Maroc (aucun sujet lié au 2026-12-03).
+- **Quatrième « ajoute 1 cours left check SEO »** (2026-12-03) : les modules Économie restants sans ↔ avaient tous été écartés pour
+  recoupement par les passes du 29 novembre (la liste ne le disait pas : ↔ ajoutés). Choix : l'équivalent arabe d'un cours français
+  publié, sans nouveau semestre à ouvrir → `droit-environnement-ar-s3` « قانون البيئة » (S3, `public-ar`, `parcours: ""`, 7 فصول : مفهوم
+  وتطور من ظهير 1914 إلى 49.17، المصادر، المبادئ، الفاعلون، المنشآت المصنفة والتقييم البيئي، الأوساط، المسؤولية والزجر). Faits repris
+  des textes déjà vérifiés pour la version française (lois 11-03, 99-12, 49-17, 36-15, 81-12, 28-00, 77-15, décret 2-14-782), cas
+  pratiques propres (dates recalculées : jours ouvrables, 30 jours, validité 5 ans). Ne pas citer de numéro de Bulletin officiel en arabe
+  quand seul celui de l'édition française est connu (il diffère). Lien FR ↔ AR automatique, motifs déjà dans `MOTIFS_DROIT`. Les
+  pages S5-S6 de Droit n'existent pas encore : un module S5-S6 demandera d'abord de saisir le programme du semestre.
 - Droit marocain : textes en vigueur (Constitution 2011, DOC, Code de commerce et réformes, Code
   pénal, procédure civile et pénale, lois organiques) ; vérifier chaque article cité.
 - **Fait au lancement** (2026-10-17) : `RESUME` + `SECTIONS` de l'accueil (un lien par semestre,

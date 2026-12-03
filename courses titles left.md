@@ -8,7 +8,7 @@ Non comptés : modules transversaux (Français, Anglais, Langues étrangères, M
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste : ~23 en Économie-Gestion (dont plusieurs ↔), ~33 en Droit français, ~51 en Droit arabe (≈ 107 au total).**
+**Reste : ~23 en Économie-Gestion (dont plusieurs ↔), ~33 en Droit français, ~50 en Droit arabe (≈ 106 au total).**
 
 ---
 
@@ -48,18 +48,18 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] Analyse et traitement des données (S4 Gestion) — `analysedonnees_cours`
 
 ### Commerce international et logistique
-- [ ] Transport international de marchandises (S5)
+- [ ] Transport international de marchandises (S5) ↔ modes, documents et assurance déjà dans `logistiqueint_cours` (ch. 3-5) : écarté le 2026-11-29
 - [x] Achats et approvisionnements internationaux (S5) — `achatsint_cours` (filière EIL)
-- [ ] Fondamentaux de la logistique (S5)
-- [ ] Cadre juridique du commerce international (S5)
-- [ ] Paiements internationaux et gestion des risques (S5)
+- [ ] Fondamentaux de la logistique (S5) ↔ `logistiqueint_cours`, `rologistique_cours` : écarté le 2026-11-29
+- [ ] Cadre juridique du commerce international (S5) ↔ Incoterms et crédit documentaire déjà dans `logistiqueint_cours` : écarté le 2026-11-29
+- [ ] Paiements internationaux et gestion des risques (S5) ↔ `logistiqueint_cours` (ch. 6), change dans `tresorerie_cours` : écarté le 2026-11-29
 - [ ] Technologies algorithmiques et logistiques (S6)
 
 ### Économétrie
-- [ ] Tests d'hypothèses (S5)
+- [ ] Tests d'hypothèses (S5) ↔ `echantillonnage_cours` (ch. 6) : écarté le 2026-11-29
 - [ ] Analyse des données avec le logiciel R (S5)
 - [x] Macroéconomie approfondie (S6) — `macroapprof_cours`
-- [ ] Théorie des sondages et enquêtes (S6)
+- [ ] Théorie des sondages et enquêtes (S6) ↔ `echantillonnage_cours` (ch. 2) : écarté le 2026-11-29
 - [x] Politiques économiques structurelles (S6, aussi S5 Politiques économiques et territoires) — `politiquesstruct_cours`
 - [ ] Méthodes de prévision et séries chronologiques (S6) ↔ déjà en partie dans `stats_cours` (ch. 6), `econometrie_cours` (ch. 8) et `rologistique_cours` (ch. 4) : n'écrire que les modèles ARIMA, lissages avancés et évaluation des prévisions
 
@@ -74,13 +74,13 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 
 ### Comptabilité – Finance – Fiscalité
 - [x] Gestion de trésorerie (S6) — `tresorerie_cours`
-- [ ] Intelligence artificielle et e-finance (S6)
+- [ ] Intelligence artificielle et e-finance (S6) ↔ `fintech_cours` (ch. 5-6), `iaro_cours` (ch. 8) : écarté le 2026-11-29
 - [x] Fintech and financial innovations (S6) — `fintech_cours`
 
 ### Commerce et marketing
 - [ ] Management du commerce électronique (S6)
-- [ ] Techniques du commerce international (S6, aussi S5 Banque et assurance)
-- [ ] Marketing stratégique (S6)
+- [ ] Techniques du commerce international (S6, aussi S5 Banque et assurance) ↔ `logistiqueint_cours` : écarté le 2026-11-29
+- [ ] Marketing stratégique (S6) ↔ `marketing_cours` (ch. 3 et 8), `managementstrat_cours` (ch. 5-7) : écarté le 2026-11-29
 
 ### Banque et assurance
 - [x] Droit bancaire (S5) — `droitbancaire_cours` ↔ aussi « Droit bancaire » S6 en Droit privé
@@ -88,8 +88,8 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [ ] Informatique appliquée à la finance (S5)
 - [x] Gestion du risque en banque et assurance (S5) — `risquebancaire_cours`
 - [x] Crédits bancaires et gestion des risques crédits (S6) — `creditbancaire_cours`
-- [ ] Intelligence artificielle et e-banque (S6)
-- [ ] Finance et risques (S6)
+- [ ] Intelligence artificielle et e-banque (S6) ↔ `fintech_cours`, scoring de `creditbancaire_cours` : écarté le 2026-11-29
+- [ ] Finance et risques (S6) ↔ `risquebancaire_cours` : écarté le 2026-11-29
 - [ ] Analyse appliquée des données en finance et assurance (S6)
 
 ---
@@ -143,7 +143,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 
 ### S2 – S3
 - [x] قانون المعاملات الإلكترونية (S2) — `droit-transactions-electroniques-ar-s2`, rédigé le 2026-12-03 (version française : `droit-transactions-electroniques-s2`)
-- [ ] قانون البيئة (S3)
+- [x] قانون البيئة (S3) — `droit-environnement-ar-s3`, rédigé le 2026-12-03 (version française : `droit-environnement-s3`)
 
 ### القانون الخاص — قانون الأعمال (S5 – S6)
 - [ ] المسطرة الجنائية
