@@ -1429,3 +1429,9 @@ a.uni-logo:hover{border-color:var(--accent); transform:translateY(-2px);}
   .uni-set{flex-wrap:wrap; justify-content:center;}
   .uni-set[aria-hidden="true"], .uni-set > [aria-hidden="true"]{display:none;}
 }
+
+/* Cartes de lien sans pastille (recherche, 404…) : titre au-dessus de la
+   ligne d'infos, jamais côte à côte. Pastille chiffrée (pages ville, master). */
+.home-link:not(:has(> .home-link-ic)){flex-direction:column; align-items:flex-start; justify-content:center; gap:4px; padding:14px 16px;}
+.home-link-nb{font-variant-numeric:tabular-nums; font-size:.88rem !important; letter-spacing:-.01em;}
+div.home-link{cursor:default;}

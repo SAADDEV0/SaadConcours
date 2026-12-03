@@ -11,6 +11,9 @@ import { clampDescription, fitTitle } from "../../../_shared/seoText";
 import { formatDateFr } from "../../../_shared/format";
 import CommunauteCta from "../../../_shared/CommunauteCta";
 import ChromeInit from "../../../_shared/ChromeInit";
+import { Icon } from "../../../_shared/icons";
+
+const COULEURS = ["sky", "violet", "teal", "orange", "indigo", "gold"];
 import { aCorrige, articleFusionne, coursAReviser, lignesHtml, liste, periode, pluriel, sujetsPublics } from "../../_hub/hub";
 
 // Hub d'un type de master (une sous-filière de lib/taxonomy.js) : tous ses
@@ -141,13 +144,18 @@ export default async function MasterHubPage(props) {
                 Calculé sur les {k.total} sujets : les modules de cours qui couvrent le plus d&apos;épreuves du concours {hub.nom}, du
                 plus fréquent au moins fréquent.
               </p>
-              <div className="home-links">
+              <div className="home-links home-links-wide">
                 {cours.map((m) => (
-                  <a key={m.href} className="home-link" href={m.href}>
-                    <strong>{m.module}</strong>
-                    <span>
-                      {pluriel(m.n, "sujet")} sur {k.total} ({Math.round((m.n / k.total) * 100)} %) · {m.espace}
-                      {m.semestre ? ` · ${m.semestre}` : ""}
+                  <a key={m.href} className="home-link esp-c-teal" href={m.href}>
+                    <span className="home-link-ic home-link-nb" aria-hidden="true">
+                      {Math.round((m.n / k.total) * 100)}%
+                    </span>
+                    <span className="home-link-text">
+                      <strong>{m.module}</strong>
+                      <span>
+                        {pluriel(m.n, "sujet")} sur {k.total} · {m.espace}
+                        {m.semestre ? ` · ${m.semestre}` : ""}
+                      </span>
                     </span>
                   </a>
                 ))}
@@ -157,23 +165,29 @@ export default async function MasterHubPage(props) {
 
           <section className="bac-group">
             <h2 className="bac-section-title">Où se passe le concours</h2>
-            <div className="home-links">
-              {etabs.map((e) => {
+            <div className="home-links home-links-wide">
+              {etabs.map((e, i) => {
                 const corps = (
                   <>
-                    <strong>{e.etab}</strong>
-                    <span>
-                      {pluriel(e.n, "sujet")} {periode(e.kf)}
-                      {e.ville && !e.etab.includes(e.ville) ? ` · ${e.ville}` : ""}
+                    <span className="home-link-ic" aria-hidden="true">
+                      <Icon name="building" size={18} strokeWidth={2} />
+                    </span>
+                    <span className="home-link-text">
+                      <strong>{e.etab}</strong>
+                      <span>
+                        {pluriel(e.n, "sujet")} {periode(e.kf)}
+                        {e.ville && !e.etab.includes(e.ville) ? ` · ${e.ville}` : ""}
+                      </span>
                     </span>
                   </>
                 );
+                const cls = `home-link esp-c-${COULEURS[i % COULEURS.length]}`;
                 return e.href ? (
-                  <a key={e.etab} className="home-link" href={e.href}>
+                  <a key={e.etab} className={cls} href={e.href}>
                     {corps}
                   </a>
                 ) : (
-                  <div key={e.etab} className="home-link">
+                  <div key={e.etab} className={cls}>
                     {corps}
                   </div>
                 );

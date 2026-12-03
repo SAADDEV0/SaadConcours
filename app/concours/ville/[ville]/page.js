@@ -9,6 +9,9 @@ import { clampDescription, fitTitle } from "../../../_shared/seoText";
 import { formatDateFr } from "../../../_shared/format";
 import CommunauteCta from "../../../_shared/CommunauteCta";
 import ChromeInit from "../../../_shared/ChromeInit";
+import { Icon } from "../../../_shared/icons";
+
+const COULEURS = ["sky", "violet", "teal", "orange", "indigo", "gold"];
 import { aCorrige, articleFusionne, coursAReviser, deVille, lignesHtml, liste, periode, pluriel, sujetsPublics } from "../../_hub/hub";
 
 // Hub d'une ville : tous ses sujets de concours (master, master de droit,
@@ -136,22 +139,28 @@ export default async function VilleHubPage(props) {
 
           <section className="bac-group">
             <h2 className="bac-section-title">Les masters {deVille(hub.ville)}, filière par filière</h2>
-            <div className="home-links">
-              {filieres.map((f) => {
+            <div className="home-links home-links-wide">
+              {filieres.map((f, i) => {
                 const corps = (
                   <>
-                    <strong>{f.filiere}</strong>
-                    <span>
-                      {pluriel(f.n, "sujet")} {periode(f.kf)} · {liste(f.kf.etablissements.map(([e]) => e), 2)}
+                    <span className="home-link-ic home-link-nb" aria-hidden="true">
+                      {f.n}
+                    </span>
+                    <span className="home-link-text">
+                      <strong>{f.filiere}</strong>
+                      <span>
+                        {pluriel(f.n, "sujet")} {periode(f.kf)} · {liste(f.kf.etablissements.map(([e]) => e), 2)}
+                      </span>
                     </span>
                   </>
                 );
+                const cls = `home-link esp-c-${COULEURS[i % COULEURS.length]}`;
                 return f.href ? (
-                  <a key={f.filiere} className="home-link" href={f.href}>
+                  <a key={f.filiere} className={cls} href={f.href}>
                     {corps}
                   </a>
                 ) : (
-                  <div key={f.filiere} className="home-link">
+                  <div key={f.filiere} className={cls}>
                     {corps}
                   </div>
                 );
@@ -166,13 +175,18 @@ export default async function VilleHubPage(props) {
                 Les modules de cours qui couvrent le plus d&apos;épreuves dans les sujets {deVille(hub.ville)}, du plus demandé au
                 moins demandé.
               </p>
-              <div className="home-links">
+              <div className="home-links home-links-wide">
                 {cours.map((m) => (
-                  <a key={m.href} className="home-link" href={m.href}>
-                    <strong>{m.module}</strong>
-                    <span>
-                      {pluriel(m.n, "sujet")} sur {k.total} · {m.espace}
-                      {m.semestre ? ` · ${m.semestre}` : ""}
+                  <a key={m.href} className="home-link esp-c-teal" href={m.href}>
+                    <span className="home-link-ic" aria-hidden="true">
+                      <Icon name="book-open" size={18} strokeWidth={2} />
+                    </span>
+                    <span className="home-link-text">
+                      <strong>{m.module}</strong>
+                      <span>
+                        {pluriel(m.n, "sujet")} sur {k.total} · {m.espace}
+                        {m.semestre ? ` · ${m.semestre}` : ""}
+                      </span>
                     </span>
                   </a>
                 ))}
