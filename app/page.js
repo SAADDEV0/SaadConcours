@@ -14,7 +14,7 @@ import HomeClient from "./HomeClient";
 import AdSlot from "./_shared/AdSlot";
 import { Icon } from "./_shared/icons";
 import { ICONE_WHATSAPP, lienChaine } from "./_shared/ChaineWhatsapp";
-import { PCGE, PCGE_HUB, pcgeNbComptes } from "../lib/planComptable";
+import { PCGE, PCGE_HUB, pcgeClasseHref, pcgeNbComptes } from "../lib/planComptable";
 
 // Served as prerendered HTML instead of rendered per request. lib/github.js
 // reads the data JSON with `cache: "no-store"` (concours.json is 2.59MB, past
@@ -350,6 +350,19 @@ export default async function HomePage() {
                 </a>
               )}
             </div>
+            {/* Les 8 classes du plan comptable, liées depuis l'accueil comme avant la
+               refonte : ce sont des pages de référence très cherchées. */}
+            <nav className="hx-pcge esp-c-violet" aria-label="Classes du plan comptable marocain">
+              <span className="hx-pcge-label">Plan comptable, classe par classe</span>
+              <div className="hx-pcge-list">
+                {PCGE.map((c) => (
+                  <a key={c.num} href={pcgeClasseHref(c)}>
+                    <b>{c.num}</b>
+                    {c.titre}
+                  </a>
+                ))}
+              </div>
+            </nav>
             {recentPosts.length > 0 && (
               <div className="hx-guides">
                 <div className="hx-subhead">

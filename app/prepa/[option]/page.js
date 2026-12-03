@@ -9,6 +9,8 @@ import { Icon } from "../../_shared/icons";
 import { PREPA_OPTIONS, prepaOption, prepaModule, prepaModuleHref, prepaOptionHref, prepaOptionOuverte, isPrepaPublie, prepaModuleIcon } from "../../../lib/prepa";
 
 const SITE_URL = "https://www.saadconcours.space";
+// Couleur de pastille de chaque carte, dans l'ordre des cours.
+const COULEURS = ["sky", "violet", "teal", "orange", "indigo", "gold"];
 
 // Page d'une option (ECT ou ECS) : la liste de ses cours. Séparée des cours de la
 // Licence (/cours) : une option n'a de page qu'avec au moins un cours publié.
@@ -109,19 +111,25 @@ export default async function PrepaOptionPage(props) {
                 <span className="bac-semestre-code">{o.court}</span>
                 Les cours
               </h2>
-              <div className="sp-related">
-                {cartes.map(({ c, chapitres, nbExercices, nbQcm }) => (
-                  <a key={c.id} className="bac-mat-card" href={prepaModuleHref(c)}>
-                    <span className="bac-mat-body">
-                      <span className="bac-mat-name">
-                        <Icon e={prepaModuleIcon(c, "📘")} size={18} /> {c.module}
-                      </span>
-                      <span className="bac-mat-meta">
+              {/* Même grille de cartes que les cours de Licence (/cours) : une
+                 pastille colorée par cours, le titre, la description, les chiffres. */}
+              <div className="sp-mod-cards">
+                {cartes.map(({ c, chapitres, nbExercices, nbQcm }, i) => (
+                  <a key={c.id} className="sp-row sp-row-module sp-row-ic" href={prepaModuleHref(c)}>
+                    <span className={`ico-badge esp-c-${COULEURS[i % COULEURS.length]}`} aria-hidden="true">
+                      <Icon e={prepaModuleIcon(c, "📘")} size={18} strokeWidth={2} />
+                    </span>
+                    <span className="sp-row-main">
+                      <span className="sp-row-title">{c.module}</span>
+                      <span className="sp-row-desc">{c.description}</span>
+                      <span className="sp-row-meta">
                         <span>{chapitres.length} chapitres</span>
                         {nbExercices > 0 && <span>{nbExercices} exercices corrigés</span>}
                         {nbQcm > 0 && <span>{nbQcm} questions de QCM</span>}
                       </span>
-                      <span className="bac-mat-meta">{c.description}</span>
+                    </span>
+                    <span className="sp-row-chev" aria-hidden="true">
+                      ›
                     </span>
                   </a>
                 ))}

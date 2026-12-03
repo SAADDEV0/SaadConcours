@@ -897,7 +897,7 @@ footer.site-footer{
 .wa-fab-rond{width:52px; padding:0; justify-content:center;}
 body:not(:has(.site-footer)) .wa-fab:not(.wa-fab-apercu){display:none;}
 body:has(.shop-grid, .shop-detail, .sp-cahier, .sp-cahier-side, .sp-cahier-lien) .wa-fab:not(.wa-fab-apercu){display:none;}
-body:has(.wa-fab:not(.wa-fab-apercu)) footer.site-footer{padding-bottom:calc(22px + 72px);}
+body:has(.wa-fab:not(.wa-fab-apercu)) footer.site-footer{padding-bottom:calc(22px + 84px);}
 @media (max-width:1619px){
   .wa-fab:not(.wa-fab-apercu){width:52px; padding:0; justify-content:center;}
   .wa-fab:not(.wa-fab-apercu) .wa-fab-label{display:none;}
@@ -932,13 +932,13 @@ body:has(.wa-fab:not(.wa-fab-apercu)) footer.site-footer{padding-bottom:calc(22p
    ou survol), le texte s'écrit en encre sur la pastille. Ombre douce teintée
    de vert, aucune animation en boucle. */
 .wa-fab.wa-fab-marque{
-  height:58px; min-width:58px; padding:4px 18px 4px 4px; gap:10px;
+  height:64px; min-width:64px; padding:4px 20px 4px 4px; gap:12px;
   background:var(--bg-card); color:var(--text) !important; font-size:.9rem; font-weight:650;
   border:1px solid var(--border);
   box-shadow:0 12px 28px -12px rgba(18,140,74,.55), 0 2px 6px rgba(15,23,42,.10);
 }
 .wa-fab.wa-fab-marque svg{
-  width:48px; height:48px; padding:11px; box-sizing:border-box; border-radius:50%;
+  width:54px; height:54px; padding:11px; box-sizing:border-box; border-radius:50%;
   background:linear-gradient(160deg, #3ee07f, #1fb855); color:#fff;
   box-shadow:inset 0 -2px 0 rgba(0,0,0,.08);
 }
@@ -946,10 +946,10 @@ body:has(.wa-fab:not(.wa-fab-apercu)) footer.site-footer{padding-bottom:calc(22p
 .wa-fab.wa-fab-marque:hover{filter:none; transform:translateY(-2px); box-shadow:0 16px 32px -12px rgba(18,140,74,.6), 0 2px 6px rgba(15,23,42,.12);}
 .wa-fab.wa-fab-marque:focus-visible{box-shadow:0 0 0 3px var(--bg), 0 0 0 6px #25d366;}
 @media (max-width:1619px){
-  .wa-fab.wa-fab-marque:not(.wa-fab-apercu){width:58px; padding:4px;}
+  .wa-fab.wa-fab-marque:not(.wa-fab-apercu){width:64px; padding:4px;}
 }
 @media (min-width:641px) and (max-width:1619px) and (hover:hover){
-  .wa-fab.wa-fab-marque:not(.wa-fab-apercu):is(:hover, :focus-visible){width:auto; padding:4px 18px 4px 4px;}
+  .wa-fab.wa-fab-marque:not(.wa-fab-apercu):is(:hover, :focus-visible){width:auto; padding:4px 20px 4px 4px;}
 }
 @media (max-width:640px){
   /* Premier écran : le rond masquait l'action principale (PDF d'une fiche,
@@ -1004,7 +1004,11 @@ body:has(.wa-fab) .bac-edit-fab{bottom:calc(80px + var(--tabbar-h) + env(safe-ar
 :lang(ar), [dir="rtl"]{font-family:var(--font-ar); letter-spacing:0; line-height:1.85;}
 /* Bouts d'arabe dans une page en français (titres de cartes, onglet
    « Droit · القانون ») : un peu plus grands pour rester à la hauteur du latin. */
-:lang(fr) :lang(ar):not(:has(*)){font-size:1.08em;}
+:lang(fr) :is(span, a, strong, b, em, small, label, button):lang(ar):not(:has(*)){font-size:1.08em;}
+/* Titre et chapeau en arabe dans un en-tête en français (Bac philosophie,
+   modules de droit en arabe) : alignés sur le surtitre et les boutons, à
+   gauche, plutôt que poussés au bout d'une colonne de largeur fixe. */
+:lang(fr) :is(.bac-mat-hero, .bac-chap-hero, .sp-hero) :is(h1, p, .bac-chap-unite)[dir="rtl"]{text-align:left; unicode-bidi:plaintext;}
 :lang(ar) :is(em, i, cite){font-style:normal; font-weight:600;}
 :is(.enonce-content, .cours-content, .bac-md, .eval-q-text, .bac-qcm-q legend, .bac-qcm-choix):is(:lang(ar), [dir="rtl"]),
 :is(:lang(ar), [dir="rtl"]) :is(.enonce-content, .cours-content, .bac-md, .eval-q-text, .bac-qcm-choix){

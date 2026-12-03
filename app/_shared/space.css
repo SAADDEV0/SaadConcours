@@ -1363,3 +1363,38 @@ div.sp-row-module{opacity:.6;}
 .sp-btn.sp-btn-pdf:disabled{opacity:.7; cursor:progress;}
 :root:not([data-theme="light"]) .sp-btn.sp-btn-pdf{--pdf-ink:#ffaba8;}
 @media (prefers-color-scheme: light){ :root:not([data-theme="dark"]) .sp-btn.sp-btn-pdf{--pdf-ink:#b42318;} }
+
+/* Accueil : les 8 classes du PCGE sous les outils (liens de référence). */
+.hx-pcge{margin:14px 0 0; padding:14px 16px; border-radius:16px; background:color-mix(in srgb, var(--esp) 6%, var(--bg-card)); border:1px solid color-mix(in srgb, var(--esp) 18%, var(--border));}
+.hx-pcge-label{display:block; margin:0 0 10px; font-size:.82rem; font-weight:650; color:var(--esp);}
+.hx-pcge-list{display:flex; flex-wrap:wrap; gap:8px;}
+.hx-pcge-list a{display:inline-flex; align-items:center; gap:8px; min-height:36px; padding:4px 12px 4px 4px; border-radius:999px; background:var(--bg-card); border:1px solid var(--border); color:var(--text); font-size:.86rem; text-decoration:none; transition:border-color .15s ease;}
+.hx-pcge-list a b{display:inline-grid; place-items:center; width:28px; height:28px; border-radius:50%; background:var(--esp-tint); color:var(--esp); font-size:.82rem;}
+.hx-pcge-list a:hover{border-color:var(--esp);}
+
+/* Téléphone : les tuiles « Je prépare… » en lignes compactes (icône à gauche,
+   texte à droite) : les quatre niveaux tiennent sur un écran au lieu de deux. */
+@media (max-width:560px){
+  .hx-tiles{gap:10px;}
+  .hx-tile{border-radius:16px; background:linear-gradient(90deg, var(--esp-tint, var(--bg-card)) 0, var(--bg-card) 70%);}
+  .hx-tile-main{display:grid; grid-template-columns:46px minmax(0,1fr); column-gap:14px; row-gap:2px; align-items:start; padding:14px 38px 14px 14px;}
+  .hx-tile-main > :not(.hx-tile-ic){grid-column:2;}
+  .hx-tile-ic{grid-column:1; grid-row:1 / span 4; width:46px; height:46px; border-radius:13px; margin:0;}
+  .hx-tile-ic .ic{width:22px; height:22px;}
+  .hx-tile-aud{font-size:.75rem;}
+  .hx-tile-name{font-size:1.12rem;}
+  .hx-tile-fig{margin-top:0; font-size:.82rem;}
+  .hx-tile-mine{margin-top:4px; font-size:.7rem;}
+  .hx-tile-main::after{top:50%; right:14px; transform:translateY(-50%); font-size:1.4rem;}
+  .hx-tile-main:hover::after{transform:translate(3px, -50%);}
+}
+
+/* Téléphone : recherche sur toute la largeur, puis « Filtres » et le tri côte
+   à côte, à parts égales (le tri restait seul sur sa ligne). */
+@media (max-width:560px){
+  .sp-list-tools{flex-wrap:wrap; gap:8px;}
+  .sp-list-tools .sp-search{flex:1 1 100%;}
+  .sp-list-tools .sp-filter-btn, .sp-list-tools .sp-sort{flex:1 1 0; min-width:0;}
+  .sp-list-tools .sp-filter-btn{justify-content:center;}
+  .sp-list-tools .sp-sort select{width:100%;}
+}
