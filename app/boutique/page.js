@@ -58,8 +58,12 @@ const ETAPES = [
 
 export default async function BoutiquePage() {
   const [{ produits, groupes }, settings] = await Promise.all([donnees(), getSettings().catch(() => null)]);
-  const niveaux = BOUTIQUE_NIVEAUX.map((n) => ({ ...n, count: produits.filter((p) => p.niveau === n.code).length })).filter((n) => n.count);
+  // Une seule rangée de filtres : les semestres (S1…S6) et « Master » ; un
+  // niveau n'y a sa propre puce que pour les cahiers rangés hors semestre
+  // (Bac, Licence d'excellence…). Deux rangées commençant chacune par
+  // « Tous » prêtaient à confusion (audit UX du 2026-12-02).
   const semestres = groupes.filter((g) => g.code);
+  const niveauxHorsSemestre = BOUTIQUE_NIVEAUX.map((n) => ({ ...n, count: produits.filter((p) => p.niveau === n.code && !p.semestre).length })).filter((n) => n.count);
   // Le filtre n'a besoin que du texte cherché : pas la description entière de
   // chaque cahier dans le HTML de la page.
   const filtre = produits.map(({ id, niveau, semestre, titre, sousTitre, matiere, sommaire, pointsForts }) => ({ id, niveau, semestre, titre, sousTitre, matiere, sommaire, pointsForts }));
@@ -121,27 +125,19 @@ export default async function BoutiquePage() {
           {produits.length > 0 ? (
             <>
               <div className="sp-filters">
-                {niveaux.length > 1 && (
-                  <div className="bac-year-tabs" id="shopNiveaux" role="group" aria-label="Niveaux">
-                    <button type="button" className="bac-year-tab active" data-niveau="">
-                      Tous <em>{produits.length}</em>
-                    </button>
-                    {niveaux.map((n) => (
-                      <button key={n.code} type="button" className="bac-year-tab" data-niveau={n.code}>
-                        <Icon e={n.icon} size={16} />
-                        {n.label} <em>{n.count}</em>
-                      </button>
-                    ))}
-                  </div>
-                )}
-                {semestres.length > 1 && (
-                  <div className="bac-year-tabs" id="shopSemestres" role="group" aria-label="Semestre">
+                {semestres.length + niveauxHorsSemestre.length > 1 && (
+                  <div className="bac-year-tabs" id="shopFiltres" role="group" aria-label="Filtrer les cahiers">
                     <button type="button" className="bac-year-tab active" data-semestre="">
                       Tous <em>{produits.length}</em>
                     </button>
                     {semestres.map((g) => (
                       <button key={g.code} type="button" className="bac-year-tab" data-semestre={g.code}>
                         {g.code} <em>{g.list.length}</em>
+                      </button>
+                    ))}
+                    {niveauxHorsSemestre.map((n) => (
+                      <button key={n.code} type="button" className="bac-year-tab" data-niveau={n.code}>
+                        {n.label} <em>{n.count}</em>
                       </button>
                     ))}
                   </div>

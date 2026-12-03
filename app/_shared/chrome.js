@@ -776,6 +776,13 @@ export const chromeScript = function initChrome() {
       // Sur une page courte, rien à masquer : il reste visible.
       const court = root.scrollHeight < window.innerHeight * 1.6;
       root.classList.toggle("fab-ready", court || y > window.innerHeight * 0.5);
+      // Écran où le bouton déborde sur la page (globals.css, < 1300px) : il
+      // s'efface pendant la lecture (défilement vers le bas) et revient
+      // quand on remonte ou en bas de page.
+      const enBas = y + window.innerHeight >= root.scrollHeight - 40;
+      if (court || enBas || y < 120) root.classList.remove("fab-scroll-hidden");
+      else if (y > lastY + 6) root.classList.add("fab-scroll-hidden");
+      else if (y < lastY - 6) root.classList.remove("fab-scroll-hidden");
       const menuOpen = root.classList.contains("sheet-open");
       if (!mq.matches || menuOpen || y < 120) root.classList.remove("header-hidden");
       else if (y > lastY + 6) root.classList.add("header-hidden");
@@ -973,6 +980,14 @@ export function markScrollables(root) {
   if (!root || typeof window === "undefined") return;
   const els = root.querySelectorAll(".katex-display, .enonce-content table, .cours-content table, .bac-md table, .table-scroll");
   els.forEach((el) => {
+    // Formule un peu trop large (téléphone) : réduite pour tenir dans
+    // l'écran, jusqu'à 66 % de sa taille (≈ 12,5 px, encore lisible) ; au-delà
+    // elle défile. Recalculée depuis la taille normale à chaque appel (rotation).
+    if (el.classList.contains("katex-display")) {
+      el.style.fontSize = "";
+      const ratio = el.clientWidth / el.scrollWidth;
+      if (ratio < 1) el.style.fontSize = `${Math.max(0.66, Math.floor(ratio * 98) / 100)}em`;
+    }
     const update = () => el.classList.toggle("is-scrollable", el.scrollWidth > el.clientWidth + 2 && el.scrollLeft + el.clientWidth < el.scrollWidth - 2);
     update();
     if (el.dataset.scrollWired === "1") return;

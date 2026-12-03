@@ -15,6 +15,7 @@ export const alt = "Article SaadConcours";
 // image n'était prérendue, et le Worker les aurait dessinées à la demande.
 export const dynamic = "force-static";
 export const revalidate = false;
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   try {

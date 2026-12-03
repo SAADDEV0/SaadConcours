@@ -11,8 +11,11 @@ export const alt = "Concours SaadConcours";
 // PNG bien au-delà des 10 ms de CPU du plan gratuit, d'où les 5XX relevés par
 // Search Console sur /concours/<id>/opengraph-image (septembre 2026). Servie
 // depuis le cache des assets, l'image ne coûte plus qu'une lecture.
+// dynamicParams = false : un id absent du build (article retiré, sujet
+// supprimé) répond 404 au lieu d'être dessiné par le Worker (500).
 export const dynamic = "force-static";
 export const revalidate = false;
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   try {

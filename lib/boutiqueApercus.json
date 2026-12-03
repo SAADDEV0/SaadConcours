@@ -71,40 +71,40 @@
   ],
   "cahier-microeconomie-s1": [
     {
-      "image": "images/boutique/cahier-microeconomie-s1/apercu-v1-1.webp",
-      "mini": "images/boutique/cahier-microeconomie-s1/apercu-v1-1-mini.webp",
+      "image": "images/boutique/cahier-microeconomie-s1/apercu-v2-1.webp",
+      "mini": "images/boutique/cahier-microeconomie-s1/apercu-v2-1-mini.webp",
       "legende": "Le sommaire",
-      "page": 3
+      "page": 4
     },
     {
-      "image": "images/boutique/cahier-microeconomie-s1/apercu-v1-2.webp",
-      "mini": "images/boutique/cahier-microeconomie-s1/apercu-v1-2-mini.webp",
+      "image": "images/boutique/cahier-microeconomie-s1/apercu-v2-2.webp",
+      "mini": "images/boutique/cahier-microeconomie-s1/apercu-v2-2-mini.webp",
       "legende": "Le lexique français-arabe",
       "page": 5
     },
     {
-      "image": "images/boutique/cahier-microeconomie-s1/apercu-v1-3.webp",
-      "mini": "images/boutique/cahier-microeconomie-s1/apercu-v1-3-mini.webp",
+      "image": "images/boutique/cahier-microeconomie-s1/apercu-v2-3.webp",
+      "mini": "images/boutique/cahier-microeconomie-s1/apercu-v2-3-mini.webp",
       "legende": "L'essentiel du chapitre 1",
+      "page": 7
+    },
+    {
+      "image": "images/boutique/cahier-microeconomie-s1/apercu-v2-4.webp",
+      "mini": "images/boutique/cahier-microeconomie-s1/apercu-v2-4-mini.webp",
+      "legende": "Le schéma à retenir",
+      "page": 8
+    },
+    {
+      "image": "images/boutique/cahier-microeconomie-s1/apercu-v2-5.webp",
+      "mini": "images/boutique/cahier-microeconomie-s1/apercu-v2-5-mini.webp",
+      "legende": "Les QCM du chapitre",
       "page": 9
     },
     {
-      "image": "images/boutique/cahier-microeconomie-s1/apercu-v1-4.webp",
-      "mini": "images/boutique/cahier-microeconomie-s1/apercu-v1-4-mini.webp",
-      "legende": "Le schéma à retenir",
-      "page": 12
-    },
-    {
-      "image": "images/boutique/cahier-microeconomie-s1/apercu-v1-5.webp",
-      "mini": "images/boutique/cahier-microeconomie-s1/apercu-v1-5-mini.webp",
-      "legende": "Les QCM du chapitre",
-      "page": 13
-    },
-    {
-      "image": "images/boutique/cahier-microeconomie-s1/apercu-v1-6.webp",
-      "mini": "images/boutique/cahier-microeconomie-s1/apercu-v1-6-mini.webp",
+      "image": "images/boutique/cahier-microeconomie-s1/apercu-v2-6.webp",
+      "mini": "images/boutique/cahier-microeconomie-s1/apercu-v2-6-mini.webp",
       "legende": "Un exercice corrigé pas à pas",
-      "page": 15
+      "page": 10
     }
   ],
   "cahier-comptabilite-analytique-s3": [
@@ -755,40 +755,34 @@
   ],
   "cahier-comptabilite-approfondie-s5": [
     {
-      "image": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v1-1.webp",
-      "mini": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v1-1-mini.webp",
+      "image": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v2-1.webp",
+      "mini": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v2-1-mini.webp",
       "legende": "Le sommaire",
       "page": 4
     },
     {
-      "image": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v1-2.webp",
-      "mini": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v1-2-mini.webp",
+      "image": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v2-2.webp",
+      "mini": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v2-2-mini.webp",
       "legende": "Le lexique français-arabe",
       "page": 5
     },
     {
-      "image": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v1-3.webp",
-      "mini": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v1-3-mini.webp",
+      "image": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v2-3.webp",
+      "mini": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v2-3-mini.webp",
       "legende": "L'essentiel du chapitre 1",
-      "page": 9
+      "page": 8
     },
     {
-      "image": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v1-4.webp",
-      "mini": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v1-4-mini.webp",
+      "image": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v2-4.webp",
+      "mini": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v2-4-mini.webp",
       "legende": "Le schéma à retenir",
-      "page": 12
+      "page": 11
     },
     {
-      "image": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v1-5.webp",
-      "mini": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v1-5-mini.webp",
-      "legende": "Les QCM du chapitre",
-      "page": 13
-    },
-    {
-      "image": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v1-6.webp",
-      "mini": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v1-6-mini.webp",
+      "image": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v2-5.webp",
+      "mini": "images/boutique/cahier-comptabilite-approfondie-s5/apercu-v2-5-mini.webp",
       "legende": "Un exercice corrigé pas à pas",
-      "page": 15
+      "page": 12
     }
   ],
   "cahier-droit-des-affaires-s5": [
@@ -1315,6 +1309,70 @@
       "mini": "images/boutique/cahier-preparation-concours-master-cca/apercu-v1-6-mini.webp",
       "legende": "Un concours corrigé pas à pas",
       "page": 102
+    }
+  ],
+  "cahier-preparation-concours-master-finance": [
+    {
+      "image": "images/boutique/cahier-preparation-concours-master-finance/apercu-v1-1.webp",
+      "mini": "images/boutique/cahier-preparation-concours-master-finance/apercu-v1-1-mini.webp",
+      "legende": "Le sommaire",
+      "page": 4
+    },
+    {
+      "image": "images/boutique/cahier-preparation-concours-master-finance/apercu-v1-2.webp",
+      "mini": "images/boutique/cahier-preparation-concours-master-finance/apercu-v1-2-mini.webp",
+      "legende": "Le concours en chiffres",
+      "page": 6
+    },
+    {
+      "image": "images/boutique/cahier-preparation-concours-master-finance/apercu-v1-3.webp",
+      "mini": "images/boutique/cahier-preparation-concours-master-finance/apercu-v1-3-mini.webp",
+      "legende": "L'essentiel du module 1",
+      "page": 9
+    },
+    {
+      "image": "images/boutique/cahier-preparation-concours-master-finance/apercu-v1-4.webp",
+      "mini": "images/boutique/cahier-preparation-concours-master-finance/apercu-v1-4-mini.webp",
+      "legende": "Les formules à retenir",
+      "page": 10
+    },
+    {
+      "image": "images/boutique/cahier-preparation-concours-master-finance/apercu-v1-5.webp",
+      "mini": "images/boutique/cahier-preparation-concours-master-finance/apercu-v1-5-mini.webp",
+      "legende": "Les QCM du module",
+      "page": 13
+    },
+    {
+      "image": "images/boutique/cahier-preparation-concours-master-finance/apercu-v1-6.webp",
+      "mini": "images/boutique/cahier-preparation-concours-master-finance/apercu-v1-6-mini.webp",
+      "legende": "Un concours corrigé pas à pas",
+      "page": 140
+    }
+  ],
+  "cahier-comptabilite-generale-2-s2": [
+    {
+      "image": "images/boutique/cahier-comptabilite-generale-2-s2/apercu-v1-1.webp",
+      "mini": "images/boutique/cahier-comptabilite-generale-2-s2/apercu-v1-1-mini.webp",
+      "legende": "Le sommaire",
+      "page": 4
+    },
+    {
+      "image": "images/boutique/cahier-comptabilite-generale-2-s2/apercu-v1-2.webp",
+      "mini": "images/boutique/cahier-comptabilite-generale-2-s2/apercu-v1-2-mini.webp",
+      "legende": "Le lexique français-arabe",
+      "page": 5
+    },
+    {
+      "image": "images/boutique/cahier-comptabilite-generale-2-s2/apercu-v1-3.webp",
+      "mini": "images/boutique/cahier-comptabilite-generale-2-s2/apercu-v1-3-mini.webp",
+      "legende": "L'essentiel du chapitre 1",
+      "page": 7
+    },
+    {
+      "image": "images/boutique/cahier-comptabilite-generale-2-s2/apercu-v1-4.webp",
+      "mini": "images/boutique/cahier-comptabilite-generale-2-s2/apercu-v1-4-mini.webp",
+      "legende": "Un exercice corrigé pas à pas",
+      "page": 8
     }
   ]
 }

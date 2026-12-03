@@ -50,10 +50,54 @@ function getRelatedCours(list, current, limit = 4) {
     .slice(0, limit);
 }
 
+// Titre et description écrits à la main quand la règle générale ci-dessous
+// donne un mauvais résultat pour un module, d'après ses requêtes Search Console.
+// Le titre est « absolu » : sans « | SaadConcours », il tient en 70 caractères.
+//
+// comptagen1 (02/12/2026, 28 jours) : 906 impressions, CTR 7,5 %, le plus
+// faible des modules S1. Le nom est trop long pour la règle générale, qui
+// retombait sur « … : cours et exercices corrigés », sans « FSJES » ni « PDF »,
+// alors que les étudiants tapent « comptabilité générale s1 fsjes », « … pdf »,
+// « … exercices corrigés pdf », « les chapitres de comptabilité générale s1 ».
+// La description générale ne gardait que le chapitre « Introduction ».
+const SEO_MODULE = {
+  comptagen1_cours: {
+    title: "Comptabilité Générale S1 FSJES : cours PDF et exercices corrigés",
+    description:
+      "Comptabilité générale S1 FSJES en 10 chapitres : bilan, CPC, partie double, PCGE, TVA, factures et effets de commerce. Cours PDF, exercices corrigés, QCM.",
+  },
+  // droitbancaire et droitassurances (03/12/2026, à la publication) : titres de chapitre
+  // trop longs, la description générale n'en gardait qu'un ; pour les assurances, le nom
+  // du module faisait aussi perdre « FSJES » et « exercices corrigés » au titre. Les
+  // étudiants cherchent « code des assurances », pas le nom complet du module.
+  droitbancaire_cours: {
+    title: "Droit Bancaire S5 FSJES : cours PDF et exercices corrigés",
+    description:
+      "Droit bancaire S5 FSJES en 6 chapitres : loi 103-12, agrément, compte, secret bancaire, protection du client, garantie des dépôts. Cours PDF, QCM.",
+  },
+  droitassurances_cours: {
+    title: "Code des Assurances S5 FSJES : cours PDF et exercices corrigés",
+    description:
+      "Code des assurances (loi 17-99) S5 FSJES en 6 chapitres : contrat, prime, fausse déclaration, dommages, assurance-vie, automobile, ACAPS. Cours PDF, QCM.",
+  },
+};
+
 export async function generateMetadata(props) {
   const params = await props.params;
   const { c } = await findCours(params.id);
   if (!c || !c.available) return {};
+  const url = `${SITE_URL}/cours/${c.id}`;
+
+  const sur = SEO_MODULE[c.id];
+  if (sur) {
+    return {
+      title: { absolute: sur.title },
+      description: sur.description,
+      alternates: { canonical: url },
+      openGraph: { type: "article", title: sur.title, description: sur.description, url },
+      twitter: { card: "summary_large_image", title: sur.title, description: sur.description },
+    };
+  }
 
   // Titre dans les mots des étudiants (Search Console, 22/11/2026 : « microéconomie
   // s1 », « … s1 pdf », « cours … s1 fsjes », « … exercices corrigés pdf ») :
@@ -94,7 +138,6 @@ export async function generateMetadata(props) {
     if (t && avecFin([...plan, t]).length <= DESCRIPTION_MAX) plan.push(t);
   }
   const description = clampDescription(avecFin(plan));
-  const url = `${SITE_URL}/cours/${c.id}`;
 
   return {
     title,

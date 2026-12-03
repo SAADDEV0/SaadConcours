@@ -724,7 +724,13 @@
 .shop-faq summary{cursor:pointer; font-weight:700; font-size:.9rem;}
 .shop-faq details p{margin-top:8px !important;}
 @media (max-width:860px){
-  .shop-steps{grid-template-columns:1fr;}
+  /* Les trois étapes en une ligne compacte (icône + titre) : empilées, elles
+     repoussaient le premier cahier à plus d'un écran et demi (audit UX du
+     2026-12-02). Le détail reste dans la FAQ en bas de page. */
+  .shop-steps{grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; margin-bottom:18px;}
+  .shop-step{align-items:center; text-align:center; padding:10px 8px; gap:4px;}
+  .shop-step-num, .shop-step > span:last-child{display:none;}
+  .shop-step strong{font-size:.8rem; line-height:1.3;}
   .shop-detail{grid-template-columns:1fr; gap:18px;}
   .shop-detail-cover{max-width:190px;}
   .shop-buybox{max-width:none;}

@@ -8,6 +8,7 @@ export const alt = "Fiche de cours SaadConcours";
 // Prérendue au build — voir app/concours/[id]/opengraph-image.js.
 export const dynamic = "force-static";
 export const revalidate = false;
+export const dynamicParams = false;
 
 export async function generateStaticParams() {
   try {

@@ -15,14 +15,21 @@ function norm(s) {
 export default function BoutiqueExplorer({ initialData }) {
   useEffect(() => {
     const ALL = initialData || [];
+    // Lien /boutique?niveau=… (fiche d'un cahier) : les cahiers de Master ont
+    // leur puce « Master » dans la rangée des semestres.
     let niveau = new URLSearchParams(location.search).get("niveau") || "";
     let semestre = "";
+    if (niveau === "master") {
+      niveau = "";
+      semestre = "Master";
+    }
     const groupes = [...document.querySelectorAll(".bac-group[data-groupe]")];
     const search = document.getElementById("shopSearch");
     const count = document.getElementById("shopCount");
     const empty = document.getElementById("shopEmpty");
-    const chipsNiveau = [...document.querySelectorAll("#shopNiveaux [data-niveau]")];
-    const chipsSemestre = [...document.querySelectorAll("#shopSemestres [data-semestre]")];
+    // Une seule rangée : puces semestre (« Tous » = data-semestre vide) et
+    // puces niveau pour les cahiers hors semestre ; une puce remplace l'autre.
+    const chips = [...document.querySelectorAll("#shopFiltres [data-semestre], #shopFiltres [data-niveau]")];
     if (!groupes.length) return undefined;
 
     function apply() {
@@ -44,25 +51,23 @@ export default function BoutiqueExplorer({ initialData }) {
       });
       if (empty) empty.hidden = list.length > 0;
       if (count) count.textContent = `${list.length} cahier${list.length > 1 ? "s" : ""}`;
-      chipsNiveau.forEach((c) => c.classList.toggle("active", c.dataset.niveau === niveau));
-      chipsSemestre.forEach((c) => c.classList.toggle("active", c.dataset.semestre === semestre));
+      chips.forEach((c) => {
+        const actif = c.dataset.niveau != null ? c.dataset.niveau === niveau && !semestre : c.dataset.semestre === semestre && !niveau;
+        c.classList.toggle("active", actif);
+        c.setAttribute("aria-pressed", actif ? "true" : "false");
+      });
     }
 
-    const onNiveau = (e) => {
-      niveau = e.currentTarget.dataset.niveau;
+    const onChip = (e) => {
+      niveau = e.currentTarget.dataset.niveau || "";
+      semestre = e.currentTarget.dataset.semestre || "";
       apply();
     };
-    const onSemestre = (e) => {
-      semestre = e.currentTarget.dataset.semestre;
-      apply();
-    };
-    chipsNiveau.forEach((c) => c.addEventListener("click", onNiveau));
-    chipsSemestre.forEach((c) => c.addEventListener("click", onSemestre));
+    chips.forEach((c) => c.addEventListener("click", onChip));
     search?.addEventListener("input", apply);
-    if (niveau) apply();
+    apply();
     return () => {
-      chipsNiveau.forEach((c) => c.removeEventListener("click", onNiveau));
-      chipsSemestre.forEach((c) => c.removeEventListener("click", onSemestre));
+      chips.forEach((c) => c.removeEventListener("click", onChip));
       search?.removeEventListener("input", apply);
     };
   }, [initialData]);

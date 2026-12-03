@@ -916,19 +916,39 @@ footer.site-footer{
 
 /* ---------- Bouton flottant (app/_shared/boutonFlottant.js, posé par layout.js) ---------- */
 /* Couleur du réseau choisi (vert WhatsApp par défaut, reconnu d'un coup d'oeil)
- * en bas à droite ; libellé sur ordinateur, rond seul sur téléphone. Seulement
- * sur les pages qui ont le pied de page (jamais dans la console). Caché quand
- * une barre collante occupe déjà le bas (QCM) et remonté au-dessus du bouton
- * d'édition admin. */
+ * en bas à droite. Seulement sur les pages qui ont le pied de page (jamais dans
+ * la console). Caché quand une barre collante occupe déjà le bas (QCM) et
+ * remonté au-dessus du bouton d'édition admin.
+ * Il ne doit jamais couvrir le contenu (audit UX du 2026-12-02) :
+ * - libellé seulement quand la marge à droite de la page (--w-page 1180px)
+ *   peut le contenir (≥ 1620px) ; en dessous, rond seul, libellé au survol ;
+ * - là où le rond déborde encore sur la page (< 1300px), il se cache quand
+ *   on défile vers le bas (lecture) et revient quand on remonte (chrome.js) ;
+ * - absent de la boutique et des pages qui proposent déjà le cahier du module
+ *   (CahierCours.js) : pas deux fois la même offre ;
+ * - le pied de page garde la place du bouton sous ses liens. */
 .wa-fab{
   position:fixed; right:16px; bottom:calc(16px + var(--tabbar-h) + env(safe-area-inset-bottom, 0px)); z-index:50;
   display:inline-flex; align-items:center; gap:8px; height:52px; min-width:52px; padding:0 14px; border-radius:999px;
   background:var(--fab-bg, #25d366); color:var(--fab-fg, #0b1f14) !important; font-weight:700; font-size:.92rem; text-decoration:none !important;
-  box-shadow:0 6px 18px -6px rgba(0,0,0,.45); transition:transform .15s, filter .15s;
+  box-shadow:0 6px 18px -6px rgba(0,0,0,.45); transition:transform .2s ease, filter .15s, opacity .2s ease, visibility .2s;
 }
 .wa-fab svg{width:26px; height:26px; flex-shrink:0;}
 .wa-fab-rond{width:52px; padding:0; justify-content:center;}
 body:not(:has(.site-footer)) .wa-fab:not(.wa-fab-apercu){display:none;}
+body:has(.shop-grid, .shop-detail, .sp-cahier, .sp-cahier-side, .sp-cahier-lien) .wa-fab:not(.wa-fab-apercu){display:none;}
+body:has(.wa-fab:not(.wa-fab-apercu)) footer.site-footer{padding-bottom:calc(22px + 72px);}
+@media (max-width:1619px){
+  .wa-fab:not(.wa-fab-apercu){width:52px; padding:0; justify-content:center;}
+  .wa-fab:not(.wa-fab-apercu) .wa-fab-label{display:none;}
+}
+@media (min-width:641px) and (max-width:1619px) and (hover:hover){
+  .wa-fab:not(.wa-fab-apercu):is(:hover, :focus-visible){width:auto; padding:0 14px;}
+  .wa-fab:not(.wa-fab-apercu):is(:hover, :focus-visible) .wa-fab-label{display:inline;}
+}
+@media (max-width:1299px){
+  html.fab-scroll-hidden .wa-fab:not(.wa-fab-apercu):not(:focus-visible){opacity:0; visibility:hidden; transform:translateY(12px) scale(.9);}
+}
 .wa-fab.wa-fab-apercu{position:static; opacity:1 !important; visibility:visible !important; transform:none;}
 /* Ligne « Suivre la chaîne WhatsApp » en bas des chapitres et articles (ChaineWhatsapp.js). */
 .chaine-wa{display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; margin:28px 0 0; padding-top:14px; border-top:1px solid var(--border); color:var(--text-dim); font-size:var(--fs-sm); line-height:1.5;}
@@ -948,8 +968,6 @@ body:not(:has(.site-footer)) .wa-fab:not(.wa-fab-apercu){display:none;}
 .wa-fab:hover{filter:brightness(.92); transform:translateY(-2px);}
 .wa-fab:focus-visible{outline:none; box-shadow:0 0 0 3px #fff, 0 0 0 6px var(--fab-ring, #25d366);}
 @media (max-width:640px){
-  .wa-fab:not(.wa-fab-apercu){width:52px; padding:0; justify-content:center;}
-  .wa-fab:not(.wa-fab-apercu) .wa-fab-label{display:none;}
   /* Premier écran : le rond masquait l'action principale (PDF d'une fiche,
      flèches de « Je prépare… »). chrome.js pose .fab-ready après un
      demi-écran de défilement. */
