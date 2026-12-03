@@ -2,7 +2,7 @@
 
 Source : maquette Licence de la FSJES Mohammedia — https://fsjesm.ma/12367-2/
 (15 filières, S1 → S6). Comparaison faite le 2026-11-25 avec `public/data/cours.json` et `public/data/droit.json`.
-Mise à jour le 2026-11-30.
+Mise à jour le 2026-12-03.
 
 Non comptés : modules transversaux (Français, Anglais, Langues étrangères, MTU, Compétences numériques et IA,
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
@@ -18,7 +18,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] Étude de marché (S5, Commerce et marketing) — `etudemarche_cours`, publié le 2026-11-25
 - [x] CRM — Gestion de la relation client (S5, Commerce et marketing) — `crm_cours`, publié le 2026-11-25
 - [x] علم الإجرام (S4, القانون الخاص) — `criminologie-ar-s4`, publié le 2026-11-25
-- [ ] Le marché des capitaux (S5, Banque et assurance) — `marchecapitaux_cours` : rédigé, **pas encore commité**
+- [x] Le marché des capitaux (S5, Banque et assurance) — `marchecapitaux_cours`, publié le 2026-12-03
 - [x] Économie monétaire et financière (S4 Économie) — `ecomonetaire_cours`, publié le 2026-11-28
 - [x] Gestion de trésorerie (S6, Comptabilité – Finance – Fiscalité) — `tresorerie_cours`, publié le 2026-11-28
 - [x] Analyse et traitement des données (S4 Gestion) — `analysedonnees_cours`, publié le 2026-11-28
@@ -97,7 +97,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 ## 2. Droit en français — ~33
 
 ### S1 – S4
-- [ ] Histoire des faits et des institutions sociales (S1, Droit public)
+- [x] Histoire des faits et des institutions sociales (S1, Droit public) — `histoire-faits-institutions-sociales-s1`, rédigé le 2026-12-03
 - [x] Droit des transactions électroniques (S2, Droit privé) — `droit-transactions-electroniques-s2`, rédigé le 2026-12-03
 - [x] Responsabilité civile (S3, Droit privé) — `responsabilite-civile-s3`, rédigé le 2026-12-03
 - [x] Droit de l'environnement (S3, Droit public) — `droit-environnement-s3`, rédigé le 2026-12-03
@@ -142,7 +142,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 ## 3. Droit en arabe — ~51
 
 ### S2 – S3
-- [ ] قانون المعاملات الإلكترونية (S2)
+- [x] قانون المعاملات الإلكترونية (S2) — `droit-transactions-electroniques-ar-s2`, rédigé le 2026-12-03 (version française : `droit-transactions-electroniques-s2`)
 - [ ] قانون البيئة (S3)
 
 ### القانون الخاص — قانون الأعمال (S5 – S6)

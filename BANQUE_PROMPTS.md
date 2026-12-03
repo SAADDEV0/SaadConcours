@@ -1418,6 +1418,18 @@ son titre et sa description en arabe. Relire en `npm run dev` avant de committer
   enseigner la version modifiée et le dire dans le cours. Ne pas citer de barème de l'article 155 ni l'article 611 sans
   les avoir relus. Outil de contrôle des fiches : `assemble.mjs` (mots ≥ 1 100 avant l'exercice, 10 QCM, 2 exercices,
   description 100-160, résumé 8-10 puces, liens existants, tableaux convertis).
+- **Troisième « ajoute cours left »** (2026-12-03) : `histoire-faits-institutions-sociales-s1` (S1, `public`, dernier module S1-S4
+  français de la liste) et `droit-transactions-electroniques-ar-s2` (S2, `prive-ar`, équivalent arabe automatique par `droitIdArabe` :
+  rien à ajouter dans `MOTIFS_DROIT_AR`). Histoire : angle **institutions**, pas idées (renvoi à `histoire-idees-politiques-s4`), arrêt
+  en 1956 (renvoi à `vie-politique-contemporaine-s1`), centré sur le Maroc : Antiquité (Maurétanie, Tingitane, Volubilis), État musulman
+  classique (bay'a, cadi, mazalim → Médiateur, hisba → loi 02-82, fiscalité), dynasties et Makhzen (comparaison avec la féodalité),
+  institutions sociales (jmaâ, azref, agadir, terres collectives → lois 62-17 à 64-17, habous → code de 2010, al-kadd wa al-si'aya →
+  article 49 du Code de la famille), XIXᵉ siècle (1844, 1856, 1860, 1863, 1880, tertib 1901, Algésiras 1906, bay'a conditionnelle de 1908),
+  Protectorat (traité de Fès, dahirs du 12 août 1913, dahir du 16 mai 1930, étapes jusqu'au 2 mars 1956). Cours arabe rédigé directement
+  en arabe avec ses propres nazilas, sur les textes déjà vérifiés pour la version française (lois 53-05, 43-20, 31-08, 09-08, 07-03,
+  05-20). Premier jet arabe souvent sous 1 000 mots : ajouter une section (méthode, pratique) plutôt que délayer. `index.js` de
+  `lib/droitContenu` est lu en CRLF : l'assemblage doit normaliser les fins de ligne avant de chercher l'ancre d'import.
+  `MOTIFS_DROIT` : histoire des institutions, faits / institutions sociales, histoire du Maroc (aucun sujet lié au 2026-12-03).
 - Droit marocain : textes en vigueur (Constitution 2011, DOC, Code de commerce et réformes, Code
   pénal, procédure civile et pénale, lois organiques) ; vérifier chaque article cité.
 - **Fait au lancement** (2026-10-17) : `RESUME` + `SECTIONS` de l'accueil (un lien par semestre,
