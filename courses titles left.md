@@ -1,0 +1,215 @@
+# Cours qui restent à ajouter
+
+Source : maquette Licence de la FSJES Mohammedia — https://fsjesm.ma/12367-2/
+(15 filières, S1 → S6). Comparaison faite le 2026-11-25 avec `public/data/cours.json` et `public/data/droit.json`.
+Mise à jour le 2026-11-30.
+
+Non comptés : modules transversaux (Français, Anglais, Langues étrangères, MTU, Compétences numériques et IA,
+Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
+espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
+
+**Reste : ~23 en Économie-Gestion (dont plusieurs ↔), ~33 en Droit français, ~51 en Droit arabe (≈ 107 au total).**
+
+---
+
+## ✅ Déjà ajoutés depuis la comparaison
+
+- [x] Introduction au commerce électronique (S5, Commerce et marketing) — `ecommerce_cours`, publié le 2026-11-25
+- [x] Étude de marché (S5, Commerce et marketing) — `etudemarche_cours`, publié le 2026-11-25
+- [x] CRM — Gestion de la relation client (S5, Commerce et marketing) — `crm_cours`, publié le 2026-11-25
+- [x] علم الإجرام (S4, القانون الخاص) — `criminologie-ar-s4`, publié le 2026-11-25
+- [ ] Le marché des capitaux (S5, Banque et assurance) — `marchecapitaux_cours` : rédigé, **pas encore commité**
+- [x] Économie monétaire et financière (S4 Économie) — `ecomonetaire_cours`, publié le 2026-11-28
+- [x] Gestion de trésorerie (S6, Comptabilité – Finance – Fiscalité) — `tresorerie_cours`, publié le 2026-11-28
+- [x] Analyse et traitement des données (S4 Gestion) — `analysedonnees_cours`, publié le 2026-11-28
+- [x] Crédits bancaires et gestion des risques crédits (S6, Banque et assurance) — `creditbancaire_cours`, publié le 2026-11-28
+- [x] Macroéconomie approfondie (S6, Économétrie) — `macroapprof_cours`, publié le 2026-11-28
+- [x] Gestion du risque en banque et assurance (S5, Banque et assurance) — `risquebancaire_cours`, publié le 2026-11-28
+- [x] Achats et approvisionnements internationaux (S5, Commerce international et logistique → filière EIL) — `achatsint_cours`, rédigé le 2026-11-29
+- [x] Fintech and financial innovations (S6, Comptabilité – Finance – Fiscalité → filière GFF) — `fintech_cours`, rédigé le 2026-11-29
+- [x] Politiques économiques structurelles (S6 Économétrie, aussi S5 Politiques économiques et territoires) — `politiquesstruct_cours` (filière Économétrie appliquée), rédigé le 2026-11-29
+- [x] Économie et environnement (S6, Politiques économiques et territoires → filière Économétrie appliquée) — `ecoenvironnement_cours` « Économie de l'Environnement », rédigé le 2026-11-29
+- [x] Planification et développement régional (S5, Politiques économiques et territoires → filière Économétrie appliquée) — `devregional_cours`, rédigé le 2026-11-30
+- [x] Statistiques territoriales (S5, Politiques économiques et territoires → filière Économétrie appliquée) — `statterritoriales_cours`, rédigé le 2026-11-30
+- [x] Finances locales (S5, Politiques économiques et territoires → filière Économétrie appliquée) — `finlocales_cours`, rédigé le 2026-11-30
+- [x] Management public et gouvernance territoriale (S6, Politiques économiques et territoires → filière Économétrie appliquée) — `mgtpublic_cours`, rédigé le 2026-11-30
+- [x] Droit bancaire (S5, Banque et assurance → filière TBA) — `droitbancaire_cours`, rédigé le 2026-12-03 ; sert aussi de renvoi pour « Droit bancaire » (Droit privé) et « القانون البنكي »
+- [x] Réglementation et code des assurances (S5, Banque et assurance → filière TBA) — `droitassurances_cours`, rédigé le 2026-12-03 ; sert aussi de renvoi pour « Droit des assurances » (Droit privé) et « قانون التأمين »
+
+---
+
+## 1. Économie et Gestion (en français) — ~36
+
+### S3 – S4 (tronc commun)
+- [ ] Informatique de gestion (S3 Économie / S4 Gestion) ↔ le cours existe déjà dans l'espace Prépa ECT (`/prepa/ect/informatique-gestion` : SI, Merise, SQL, tableur) : ne pas le réécrire (règle 1.6), traiter par renvoi
+- [x] Économie monétaire et financière (S4 Économie) — `ecomonetaire_cours`
+- [ ] Sociologie (S4 Économie) ↔ fondateurs et méthodes déjà traités dans `sociologieorg_cours` (S3 Gestion) et « Sociologie du droit » : n'écrire que l'angle propre (socialisation, stratification, mobilité…) avec renvois
+- [ ] Problèmes économiques et sociaux (S4 Économie) ↔ croissance, chômage, inflation, protection sociale déjà présents dans `ecomaroc_cours` (ch. 3, 7, 10), `macro_cours` (ch. 6) et `introeco_cours` (ch. 8) : angle à définir avant d'écrire
+- [x] Analyse et traitement des données (S4 Gestion) — `analysedonnees_cours`
+
+### Commerce international et logistique
+- [ ] Transport international de marchandises (S5)
+- [x] Achats et approvisionnements internationaux (S5) — `achatsint_cours` (filière EIL)
+- [ ] Fondamentaux de la logistique (S5)
+- [ ] Cadre juridique du commerce international (S5)
+- [ ] Paiements internationaux et gestion des risques (S5)
+- [ ] Technologies algorithmiques et logistiques (S6)
+
+### Économétrie
+- [ ] Tests d'hypothèses (S5)
+- [ ] Analyse des données avec le logiciel R (S5)
+- [x] Macroéconomie approfondie (S6) — `macroapprof_cours`
+- [ ] Théorie des sondages et enquêtes (S6)
+- [x] Politiques économiques structurelles (S6, aussi S5 Politiques économiques et territoires) — `politiquesstruct_cours`
+- [ ] Méthodes de prévision et séries chronologiques (S6) ↔ déjà en partie dans `stats_cours` (ch. 6), `econometrie_cours` (ch. 8) et `rologistique_cours` (ch. 4) : n'écrire que les modèles ARIMA, lissages avancés et évaluation des prévisions
+
+### Politiques économiques et territoires
+- [x] Finances locales (S5) — `finlocales_cours` ; sert de renvoi pour « Finance locale » / « المالية المحلية » en Droit public
+- [x] Planification et développement régional (S5) — `devregional_cours`
+- [x] Statistiques territoriales (S5) — `statterritoriales_cours`
+- [x] Management public et gouvernance territoriale (S6) — `mgtpublic_cours` ; sert de renvoi pour « Gouvernance territoriale » en Droit public
+- [ ] Politiques monétaires et financières (S6) ↔ politique monétaire déjà traitée dans `ecomonetaire_cours` (ch. 6) et `ecomaroc_cours` (ch. 8) : angle à définir avant d'écrire
+- [ ] Politiques budgétaires et fiscales (S6) ↔ solde, dette et soutenabilité dans `ecomaroc_cours` (ch. 7), multiplicateur et IS-LM dans `macro_cours`, loi de finances dans `finances-publiques-s3` : angle à définir avant d'écrire
+- [x] Économie et environnement (S6) — `ecoenvironnement_cours`
+
+### Comptabilité – Finance – Fiscalité
+- [x] Gestion de trésorerie (S6) — `tresorerie_cours`
+- [ ] Intelligence artificielle et e-finance (S6)
+- [x] Fintech and financial innovations (S6) — `fintech_cours`
+
+### Commerce et marketing
+- [ ] Management du commerce électronique (S6)
+- [ ] Techniques du commerce international (S6, aussi S5 Banque et assurance)
+- [ ] Marketing stratégique (S6)
+
+### Banque et assurance
+- [x] Droit bancaire (S5) — `droitbancaire_cours` ↔ aussi « Droit bancaire » S6 en Droit privé
+- [x] Réglementation et code des assurances (S5) — `droitassurances_cours` ↔ proche de « Droit des assurances » en Droit privé
+- [ ] Informatique appliquée à la finance (S5)
+- [x] Gestion du risque en banque et assurance (S5) — `risquebancaire_cours`
+- [x] Crédits bancaires et gestion des risques crédits (S6) — `creditbancaire_cours`
+- [ ] Intelligence artificielle et e-banque (S6)
+- [ ] Finance et risques (S6)
+- [ ] Analyse appliquée des données en finance et assurance (S6)
+
+---
+
+## 2. Droit en français — ~33
+
+### S1 – S4
+- [ ] Histoire des faits et des institutions sociales (S1, Droit public)
+- [ ] Droit des transactions électroniques (S2, Droit privé)
+- [x] Responsabilité civile (S3, Droit privé) — `responsabilite-civile-s3`, rédigé le 2026-12-03
+- [x] Droit de l'environnement (S3, Droit public) — `droit-environnement-s3`, rédigé le 2026-12-03
+- [ ] Criminologie (S4, Droit privé) — la version arabe existe : `criminologie-ar-s4`
+
+### Droit privé — Droit des affaires (S5 – S6)
+- [ ] Procédure civile
+- [ ] Droit des entreprises en difficulté
+- [ ] Instruments de paiement et de crédit
+- [ ] Droit de la concurrence et de la consommation
+- [ ] Droit des assurances ↔ couvert par `droitassurances_cours` (renvoi possible)
+- [ ] Droit, civisme et citoyenneté
+- [ ] Droit bancaire ↔ couvert par `droitbancaire_cours` (renvoi possible)
+- [ ] Droit de la propriété intellectuelle
+- [ ] Droit numérique et intelligence artificielle
+- [ ] Contrats spéciaux
+
+### Droit privé — Métiers du droit et de la justice (S5 – S6)
+- [ ] Droit international privé
+- [ ] Droits réels
+- [ ] Droit de la preuve et authentification
+- [ ] Procédure pénale
+- [ ] Successions et droits patrimoniaux
+- [ ] Modes alternatifs de règlement des conflits
+- [ ] Déontologie des professions juridiques et judiciaires
+
+### Droit public — Études juridiques, administratives et financières (S5 – S6)
+- [ ] Marchés publics
+- [ ] Droit fiscal
+- [ ] Gouvernance des services publics
+- [ ] Gouvernance territoriale ↔ voir `mgtpublic_cours` (Économie) : traiter par renvoi
+- [ ] Finance locale ↔ voir `finlocales_cours` (Économie) : traiter par renvoi
+- [ ] Gestion des entreprises publiques
+- [ ] Comptabilité publique
+- [ ] Droit de l'urbanisme et de l'environnement
+- [ ] Gestion des biens publics
+- [ ] Audit et contrôle des finances publiques
+- [ ] Intelligence artificielle et administration numérique
+
+---
+
+## 3. Droit en arabe — ~51
+
+### S2 – S3
+- [ ] قانون المعاملات الإلكترونية (S2)
+- [ ] قانون البيئة (S3)
+
+### القانون الخاص — قانون الأعمال (S5 – S6)
+- [ ] المسطرة الجنائية
+- [ ] قانون صعوبات المقاولة
+- [ ] وسائل الأداء والائتمان
+- [ ] قانون الاستهلاك والمنافسة
+- [ ] قانون التأمين
+- [ ] قانون الجنسية والمواطنة
+- [ ] المسطرة المدنية
+- [ ] القانون البنكي
+- [ ] قانون الملكية الفكرية
+- [ ] قانون الرقمنة والذكاء الاصطناعي
+- [ ] العقود الخاصة
+
+### القانون الخاص — المهن القانونية والقضائية (S5 – S6)
+- [ ] القانون الدولي الخاص
+- [ ] الحقوق العينية
+- [ ] التوثيق القانوني
+- [ ] فن المرافعة
+- [ ] المواريث والحقوق المالية
+- [ ] الوسائل البديلة لتسوية المنازعات
+- [ ] أخلاقيات المهن القانونية والقضائية
+
+### القانون الخاص — المستشار القانوني للمقاولة (S5 – S6)
+- [ ] مدخل المحاسبة الخاصة بالمقاولة
+- [ ] قانون الصفقات العمومية
+- [ ] منازعات الشغل
+- [ ] تقنيات التعاقد
+- [ ] القانون الجنائي للأعمال
+
+### القانون الخاص — العلاقات المهنية ومناخ الأعمال (S5 – S6)
+- [ ] أنظمة الحماية الاجتماعية
+- [ ] تدبير الموارد البشرية ↔ le cours FSJES `grh_cours` existe (en français)
+- [ ] قانون الاستثمار
+- [ ] المسؤولية الاجتماعية للمقاولة
+- [ ] المؤسسات التمثيلية للأجراء والحوار الاجتماعي
+- [ ] القانون الجمركي
+- [ ] حوادث الشغل والأمراض المهنية
+
+### القانون العام — الدراسات القانونية والإدارية والمالية (S5 – S6)
+- [ ] القانون الضريبي
+- [ ] حكامة المرافق العمومية
+- [ ] الحكامة الترابية
+- [ ] المالية المحلية
+- [ ] قانون المحاسبة العمومية
+- [ ] قانون التعمير والبيئة
+- [ ] تدبير الممتلكات العامة
+- [ ] تدقيق ومراقبة المالية العامة
+- [ ] الإدارة الرقمية والذكاء الاصطناعي
+
+### القانون العام — الدراسات القانونية والسياسية (S5 – S6)
+- [ ] علم الاجتماع السياسي
+- [ ] قانون المنظمات الدولية
+- [ ] القانون البرلماني
+- [ ] نظريات العلاقات الدولية
+- [ ] التحليل السياسي
+- [ ] القضاء الدستوري
+- [ ] السياسة الخارجية
+- [ ] القانون الدبلوماسي والقنصلي
+- [ ] القانون الدولي الاقتصادي
+- [ ] السياسات العمومية والذكاء الاصطناعي
+
+---
+
+## Notes
+- Sur la maquette, le S4 de « Études juridiques administratives et financières » (droit public, français) reprend
+  par erreur la liste du S3 : ignoré.
+- Avant d'écrire un module de ces listes, vérifier qu'il n'a pas été ajouté entre-temps (`cours.json`, `droit.json`)
+  et cocher la case ici une fois publié.
