@@ -876,16 +876,15 @@ footer.site-footer{
 
 /* ---------- Bouton flottant (app/_shared/boutonFlottant.js, posé par layout.js) ---------- */
 /* Couleur du réseau choisi (vert WhatsApp par défaut, reconnu d'un coup d'oeil)
- * en bas à droite. Seulement sur les pages qui ont le pied de page (jamais dans
- * la console). Caché quand une barre collante occupe déjà le bas (QCM) et
- * remonté au-dessus du bouton d'édition admin.
- * Il ne doit jamais couvrir le contenu (audit UX du 2026-12-02) :
- * - libellé seulement quand la marge à droite de la page (--w-page 1180px)
- *   peut le contenir (≥ 1620px) ; en dessous, rond seul, libellé au survol ;
- * - là où le rond déborde encore sur la page (< 1300px), il se cache quand
- *   on défile vers le bas (lecture) et revient quand on remonte (chrome.js) ;
- * - absent de la boutique et des pages qui proposent déjà le cahier du module
- *   (CahierCours.js) : pas deux fois la même offre ;
+ * en bas à droite, TOUJOURS visible sur tout le site public (demande de Saad du
+ * 2026-12-03 : « l'icône WhatsApp doit être toujours visible ») : plus de
+ * masquage au défilement, sur le premier écran, dans la boutique ou à côté de
+ * l'annonce d'un cahier. Seules exceptions : la console d'administration, une
+ * feuille ouverte (elle couvre l'écran) et l'impression. Il remonte au-dessus
+ * des barres fixées en bas (PDF/Partager d'une fiche concours, envoi d'un QCM)
+ * et du bouton d'édition admin.
+ * - libellé seulement quand la marge à droite de la page peut le contenir
+ *   (≥ 1620px) ; en dessous, rond seul, libellé au survol ;
  * - le pied de page garde la place du bouton sous ses liens. */
 .wa-fab{
   position:fixed; right:16px; bottom:calc(16px + var(--tabbar-h) + env(safe-area-inset-bottom, 0px)); z-index:50;
@@ -895,8 +894,7 @@ footer.site-footer{
 }
 .wa-fab svg{width:26px; height:26px; flex-shrink:0;}
 .wa-fab-rond{width:52px; padding:0; justify-content:center;}
-body:not(:has(.site-footer)) .wa-fab:not(.wa-fab-apercu){display:none;}
-body:has(.shop-grid, .shop-detail, .sp-cahier, .sp-cahier-side, .sp-cahier-lien) .wa-fab:not(.wa-fab-apercu){display:none;}
+body:has(.ax) .wa-fab:not(.wa-fab-apercu){display:none;}
 body:has(.wa-fab:not(.wa-fab-apercu)) footer.site-footer{padding-bottom:calc(22px + 84px);}
 @media (max-width:1619px){
   .wa-fab:not(.wa-fab-apercu){width:52px; padding:0; justify-content:center;}
@@ -905,9 +903,6 @@ body:has(.wa-fab:not(.wa-fab-apercu)) footer.site-footer{padding-bottom:calc(22p
 @media (min-width:641px) and (max-width:1619px) and (hover:hover){
   .wa-fab:not(.wa-fab-apercu):is(:hover, :focus-visible){width:auto; padding:0 14px;}
   .wa-fab:not(.wa-fab-apercu):is(:hover, :focus-visible) .wa-fab-label{display:inline;}
-}
-@media (max-width:1299px){
-  html.fab-scroll-hidden .wa-fab:not(.wa-fab-apercu):not(:focus-visible){opacity:0; visibility:hidden; transform:translateY(12px) scale(.9);}
 }
 .wa-fab.wa-fab-apercu{position:static; opacity:1 !important; visibility:visible !important; transform:none;}
 /* Ligne « Suivre la chaîne WhatsApp » en bas des chapitres et articles (ChaineWhatsapp.js). */
@@ -951,15 +946,10 @@ body:has(.wa-fab:not(.wa-fab-apercu)) footer.site-footer{padding-bottom:calc(22p
 @media (min-width:641px) and (max-width:1619px) and (hover:hover){
   .wa-fab.wa-fab-marque:not(.wa-fab-apercu):is(:hover, :focus-visible){width:auto; padding:4px 20px 4px 4px;}
 }
-@media (max-width:640px){
-  /* Premier écran : le rond masquait l'action principale (PDF d'une fiche,
-     flèches de « Je prépare… »). chrome.js pose .fab-ready après un
-     demi-écran de défilement. */
-  .wa-fab{transition:transform .2s ease, opacity .2s ease, visibility .2s;}
-  html:not(.fab-ready) .wa-fab:not(.wa-fab-apercu){opacity:0; visibility:hidden; transform:translateY(12px) scale(.9);}
-}
-@media (max-width:640px) and (prefers-reduced-motion:reduce){ .wa-fab{transition:none;} }
-body:has(.eval-submit-bar) .wa-fab, body:has(.sheet-m.is-open) .wa-fab{display:none;}
+body:has(.sheet-m.is-open) .wa-fab{display:none;}
+/* Au-dessus des barres fixées en bas : envoi d'un QCM, PDF/Partager (téléphone). */
+body:has(.eval-submit-bar) .wa-fab{bottom:calc(92px + var(--tabbar-h) + env(safe-area-inset-bottom, 0px));}
+@media (max-width:640px){ body:has(.cd-actionbar) .wa-fab{bottom:calc(84px + env(safe-area-inset-bottom, 0px));} }
 body:has(.wa-fab) .bac-edit-fab{bottom:calc(80px + var(--tabbar-h) + env(safe-area-inset-bottom, 0px));}
 @media print{ .wa-fab{display:none;} }
 
@@ -1083,3 +1073,22 @@ body{
 /* En sombre, un cran plus fort : sur le bleu nuit, 20 % se voit à peine. */
 :root:not([data-theme="light"]) body{--glow-1:28%; --glow-2:22%; --glow-3:12%;}
 @media (prefers-color-scheme: light){ :root:not([data-theme="dark"]) body{--glow-1:20%; --glow-2:16%; --glow-3:9%;} }
+
+/* Barre d'espace sur téléphone (refonte 2026-12) : le nom de l'espace sur une
+   ligne, les onglets sur la suivante, sur toute la largeur. Avant, nom et
+   onglets partageaient une seule ligne : un seul onglet tenait, le suivant
+   (« Droit ») était coupé au bord. Un fondu à droite montre qu'il y en a
+   d'autres ; le défilement s'arrête sur chaque onglet. */
+@media (max-width:640px){
+  .espace-bar-inner{flex-wrap:wrap; overflow:visible; gap:8px 0; padding:10px 0 8px;}
+  .espace-bar-name{flex:1 1 100%; margin-right:0;}
+  .espace-bar-tabs{
+    flex:1 1 100%; min-width:0; overflow-x:auto; scrollbar-width:none; scroll-snap-type:x proximity;
+    margin:0 calc(-1 * var(--gutter)); padding:0 40px 2px var(--gutter); scroll-padding-left:var(--gutter);
+    -webkit-mask-image:linear-gradient(90deg, #000 calc(100% - 44px), transparent);
+            mask-image:linear-gradient(90deg, #000 calc(100% - 44px), transparent);
+  }
+  .espace-bar-tabs::-webkit-scrollbar{display:none;}
+  .espace-bar-tab{flex:none; scroll-snap-align:start; height:34px; padding:0 12px;}
+  .espace-bar-tab .ic{width:16px; height:16px;}
+}

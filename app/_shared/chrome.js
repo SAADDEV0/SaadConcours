@@ -345,6 +345,16 @@ const RAIL_MARGIN = 16;
 export const chromeScript = function initChrome() {
   ensureKatexCss();
 
+  // Barre d'espace sur téléphone : les onglets défilent de côté sur leur
+  // propre ligne (globals.css) ; l'onglet de la page est amené en vue, même
+  // quand c'est le dernier (Cahiers, Guides).
+  (function showActiveEspaceTab() {
+    const tabs = document.querySelector(".espace-bar-tabs");
+    const on = tabs?.querySelector(".espace-bar-tab.active");
+    if (!tabs || !on || tabs.scrollWidth <= tabs.clientWidth) return;
+    tabs.scrollLeft = Math.max(0, on.offsetLeft - tabs.offsetLeft - 16);
+  })();
+
   (function initTopProgressBar() {
     const bar = document.getElementById("topProgressBar");
     if (!bar || document.__scTopProgressWired) return;
@@ -790,19 +800,6 @@ export const chromeScript = function initChrome() {
     function update() {
       ticking = false;
       const y = window.scrollY;
-      // Bouton WhatsApp (téléphone) : caché sur le premier écran, où il
-      // couvrait l'action principale de la page (bouton PDF d'une fiche
-      // concours, flèches de « Je prépare… ») ; il apparaît dès qu'on lit.
-      // Sur une page courte, rien à masquer : il reste visible.
-      const court = root.scrollHeight < window.innerHeight * 1.6;
-      root.classList.toggle("fab-ready", court || y > window.innerHeight * 0.5);
-      // Écran où le bouton déborde sur la page (globals.css, < 1300px) : il
-      // s'efface pendant la lecture (défilement vers le bas) et revient
-      // quand on remonte ou en bas de page.
-      const enBas = y + window.innerHeight >= root.scrollHeight - 40;
-      if (court || enBas || y < 120) root.classList.remove("fab-scroll-hidden");
-      else if (y > lastY + 6) root.classList.add("fab-scroll-hidden");
-      else if (y < lastY - 6) root.classList.remove("fab-scroll-hidden");
       const menuOpen = root.classList.contains("sheet-open");
       if (!mq.matches || menuOpen || y < 120) root.classList.remove("header-hidden");
       else if (y > lastY + 6) root.classList.add("header-hidden");
