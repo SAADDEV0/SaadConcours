@@ -17,11 +17,19 @@ export default function ConcoursLies({ id, titre, intro, sujets, lienTous }) {
         {sujets.map((s) => (
           <li key={s.id}>
             <a href={`/concours/${encodeURIComponent(s.id)}`}>
-              <span className="sp-concours-annee">{/^\d{4}$/.test(String(s.annee)) ? s.annee : "—"}</span>
-              <span className="sp-concours-titre">{s.titre}</span>
+              <span className="sp-concours-annee">
+                <Icon name="calendar" size={13} strokeWidth={2.2} />
+                {/^\d{4}$/.test(String(s.annee)) ? s.annee : "—"}
+              </span>
+              <span className="sp-concours-titre" dir="auto">
+                {s.titre}
+              </span>
               <span className="sp-concours-lieu">
-                {s.etablissement}
-                {s.ville ? ` · ${s.ville}` : ""}
+                <Icon name="pin" size={13} strokeWidth={2} />
+                <span>
+                  {s.etablissement}
+                  {s.ville ? ` · ${s.ville}` : ""}
+                </span>
               </span>
             </a>
           </li>
