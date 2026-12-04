@@ -11,7 +11,7 @@ redemander ce qui est déjà défini ici.** Ne pose une question que si la recet
 
 | Ce que je tape (exemples) | Recette |
 |---|---|
-| `ajoute 10 concours` · `ajoute 5 concours Marrakech` · `ajoute des concours MRH 2024` | [C1](#c1--ajouter-n-concours-depuis-internet) |
+| `ajoute 10 concours` · `ajoute 5 concours Marrakech` · `ajoute des concours MRH 2024` (pioche dans `concours left.md`) · `cherche d'autres concours` (complète ce fichier) | [C1](#c1--ajouter-n-concours-depuis-internet) |
 | `ajoute ce concours` + photo / PDF / lien | [C2](#c2--ajouter-un-concours-fourni-photo-pdf-lien) |
 | `ajoute 10 concours licence d'excellence` · `ajoute des LE CCA` | [C9](#c9--concours-de-licence-dexcellence) |
 | `ajoute 10 concours de droit` · `ajoute des concours master droit` · `ajoute ce sujet de droit` | [C11](#c11--concours-de-master-en-droit) |
@@ -407,6 +407,15 @@ Règles des champs :
   « Soldes Débiteurs », lignes 1 du T.A.F).
 
 ### C1 — Ajouter N concours depuis internet
+0. **Réserve d'abord : `concours left.md`** (racine du dépôt). « ajoute N concours » (avec ou sans
+   filtre ville / master / année) = prendre les N premières lignes non cochées de ce fichier qui
+   correspondent au filtre, **du haut vers le bas** (section 1 = 2018 → 2024 d'abord), sans relancer de
+   recherche web. La ligne donne la source : passer directement à l'étape 3 (contrôle anti-doublon,
+   surtout le recoupement du texte d), puis 5 → 8. Après l'ajout : cocher et déplacer chaque ligne
+   dans « Déjà ajoutés » avec son `id`, ou dans « Écartés » avec la raison, et mettre à jour le
+   compteur « Reste ». Ne faire les étapes 1-2 (recherche web) que si la réserve n'a plus assez de
+   sujets pour le filtre, ou sur « cherche d'autres concours » : les trouvailles vont alors **dans
+   `concours left.md`** (section de la bonne période), puis on présente la liste.
 1. **Inventaire** : charger `concours.json`, lister les `source` (URLs) et les couples
    (établissement, master, année) déjà présents.
 2. **Collecte** : sources par ordre de préférence : `fsjesmaster.com`, puis `economie-gestion.com`,
