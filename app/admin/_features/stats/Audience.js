@@ -393,6 +393,13 @@ function useInsights(data, content) {
       const terms = new Set(misses.map((e) => e.query));
       add("search", "search", `${num(misses.length)} recherche${misses.length > 1 ? "s" : ""} sans résultat sur la période (${num(terms.size)} terme${terms.size > 1 ? "s" : ""} différent${terms.size > 1 ? "s" : ""}) : du contenu à ajouter.`, { tab: "recherches", tone: "warn" });
     }
+    // Robots de centres de données écartés depuis BOT_FILTER_SINCE (lib/analytics.js).
+    if (m.bots && m.bots.prevUnfiltered && data.range.to >= m.bots.since) {
+      const n = m.bots.total;
+      add("bots", "info", `Robots écartés depuis le ${dateFr(m.bots.since)} : ${num(n)} visite${n > 1 ? "s" : ""} de centres de données (Meta, Google, Amazon…) non comptée${n > 1 ? "s" : ""} sur la période. Avant cette date, ils gonflaient les visites (« Accès direct », États-Unis) : la comparaison avec la période précédente en est faussée.`, { tone: "warn" });
+    } else if (m.bots && m.bots.total > 0) {
+      add("bots", "info", `${num(m.bots.total)} visite${m.bots.total > 1 ? "s" : ""} de robots (centres de données) écartée${m.bots.total > 1 ? "s" : ""} sur la période.`);
+    }
     if (!m.coverage.started) add("v2", "info", `Les visites, sources et horaires détaillés seront mesurés à partir du ${dateFr(m.coverage.since)}.`);
     return out;
   }, [data, content]);

@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { trackPathView, checkRateLimitLocal, getClientIp, getClientGeo } from "@/lib/analytics";
+import { trackPathView, checkRateLimitLocal, getClientIp, getClientGeo, isBotRequest } from "@/lib/analytics";
 
 // Only a bare pathname (no origin, no query/hash, no exotic characters) is
 // accepted — matches the slug shapes lib/store.js actually generates
@@ -20,6 +20,8 @@ function sanitizePath(raw) {
 // of these per minute just browsing normally.
 export async function POST(req) {
   try {
+    // Robots de centres de données : jamais comptés (voir isBotRequest).
+    if (isBotRequest(req)) return NextResponse.json({ ok: true });
     const ip = getClientIp(req);
     const allowed = checkRateLimitLocal(`pagepath:${ip}`, 1, 60, 60) > 0;
     if (!allowed) return NextResponse.json({ ok: true });

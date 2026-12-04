@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { trackPdfDownload, checkRateLimitLocal, getClientIp, getClientGeo } from "@/lib/analytics";
+import { trackPdfDownload, checkRateLimitLocal, getClientIp, getClientGeo, isBotRequest } from "@/lib/analytics";
 
 const ALLOWED_KINDS = ["concours", "cours", "evaluation"];
 
@@ -11,6 +11,8 @@ const ALLOWED_KINDS = ["concours", "cours", "evaluation"];
 // batch-downloading a whole module's worth of concours.
 export async function POST(req) {
   try {
+    // Robots de centres de données : jamais comptés (voir isBotRequest).
+    if (isBotRequest(req)) return NextResponse.json({ ok: true });
     const ip = getClientIp(req);
     const allowed = checkRateLimitLocal(`pdf:${ip}`, 1, 30, 60) > 0;
     if (!allowed) return NextResponse.json({ ok: true }); // silently drop, don't reveal the limiter to a caller probing it

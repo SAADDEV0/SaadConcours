@@ -100,6 +100,14 @@ function trailingSlashRedirect(url) {
 
 async function handleApi(request, url) {
   const req = new NextRequest(request);
+  // NextRequest ne recopie pas request.cf (ASN, pays…) : isBotRequest
+  // (lib/analytics.js) en a besoin pour reconnaître les centres de données.
+  // Jamais bloquant : sans cf, seul le user-agent est testé.
+  try {
+    Object.defineProperty(req, "cf", { value: request.cf ?? null });
+  } catch {
+    /* propriété déjà posée par une version future de Next */
+  }
 
   if (needsAuth(url.pathname) && !(await authorize(req))) {
     return NextResponse.json({ error: "Session expirée : reconnecte-toi." }, { status: 401 });

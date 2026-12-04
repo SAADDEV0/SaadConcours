@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { trackPageview, checkRateLimitLocal, getClientIp } from "@/lib/analytics";
+import { trackPageview, checkRateLimitLocal, getClientIp, isBotRequest } from "@/lib/analytics";
 
 // Only a short, pre-normalized label is accepted (e.g. "google", "direct") —
 // never the raw referrer URL, which could carry a query string or PII and
@@ -18,6 +18,8 @@ function sanitizeSource(raw) {
 // so a generous per-IP limit is just a backstop against a raw script hammering it.
 export async function POST(req) {
   try {
+    // Robots de centres de données : jamais comptés (voir isBotRequest).
+    if (isBotRequest(req)) return NextResponse.json({ ok: true });
     const allowed = checkRateLimitLocal(`pageview:${getClientIp(req)}`, 1, 20, 60) > 0;
     if (!allowed) return NextResponse.json({ ok: true });
     const body = await req.json().catch(() => null);

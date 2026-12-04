@@ -13,6 +13,8 @@ import {
   checkRateLimitLocal,
   getClientIp,
   getClientGeo,
+  isBotRequest,
+  trackBotVisit,
 } from "@/lib/analytics";
 
 // One endpoint for every /api/track/* counter, so a visitor's whole session
@@ -163,6 +165,15 @@ export async function POST(req) {
     if (!events.length) return NextResponse.json({ ok: true });
 
     const ip = getClientIp(req);
+
+    // Robot (réseau de centre de données ou user-agent de robot, voir
+    // isBotRequest) : rien n'est compté, sauf une ligne « visite de robot
+    // écartée » par début de session, pour la note de la console.
+    if (isBotRequest(req)) {
+      const first = events.some((e) => e?.t === "page-path" && e.first !== false);
+      if (first && checkRateLimitLocal(`bots:${ip}`, 1, 20, 60) > 0) await trackBotVisit();
+      return NextResponse.json({ ok: true });
+    }
     const ctx = { ip, ...getClientGeo(req) };
 
     // Grouped by kind so the window can be charged once per kind instead of
