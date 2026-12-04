@@ -2,13 +2,13 @@
 
 Source : maquette Licence de la FSJES Mohammedia — https://fsjesm.ma/12367-2/
 (15 filières, S1 → S6). Comparaison faite le 2026-11-25 avec `public/data/cours.json` et `public/data/droit.json`.
-Mise à jour le 2026-12-03.
+Mise à jour le 2026-12-04.
 
 Non comptés : modules transversaux (Français, Anglais, Langues étrangères, MTU, Compétences numériques et IA,
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste : ~23 en Économie-Gestion (dont plusieurs ↔), ~33 en Droit français, ~50 en Droit arabe (≈ 106 au total).**
+**Reste : ~23 en Économie-Gestion (dont plusieurs ↔), ~31 en Droit français, ~50 en Droit arabe (≈ 104 au total).**
 
 ---
 
@@ -102,6 +102,8 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] Responsabilité civile (S3, Droit privé) — `responsabilite-civile-s3`, rédigé le 2026-12-03
 - [x] Droit de l'environnement (S3, Droit public) — `droit-environnement-s3`, rédigé le 2026-12-03
 - [x] Criminologie (S4, Droit privé) — `criminologie-s4`, rédigé le 2026-12-03 (version arabe : `criminologie-ar-s4`)
+- [x] Droit international privé (S5, Droit privé — Métiers du droit et de la justice) — `droit-international-prive-s5`, rédigé le 2026-12-04
+- [x] Contrats spéciaux (S6, Droit privé — Droit des affaires) — `contrats-speciaux-s6`, rédigé le 2026-12-04
 
 ### Droit privé — Droit des affaires (S5 – S6)
 - [ ] Procédure civile
@@ -113,10 +115,10 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [ ] Droit bancaire ↔ couvert par `droitbancaire_cours` (renvoi possible)
 - [ ] Droit de la propriété intellectuelle
 - [ ] Droit numérique et intelligence artificielle
-- [ ] Contrats spéciaux
+- [x] Contrats spéciaux — `contrats-speciaux-s6` (S6), rédigé le 2026-12-04
 
 ### Droit privé — Métiers du droit et de la justice (S5 – S6)
-- [ ] Droit international privé
+- [x] Droit international privé — `droit-international-prive-s5` (S5), rédigé le 2026-12-04
 - [ ] Droits réels
 - [ ] Droit de la preuve et authentification
 - [ ] Procédure pénale

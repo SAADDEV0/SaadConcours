@@ -1438,6 +1438,20 @@ son titre et sa description en arabe. Relire en `npm run dev` avant de committer
   pratiques propres (dates recalculées : jours ouvrables, 30 jours, validité 5 ans). Ne pas citer de numéro de Bulletin officiel en arabe
   quand seul celui de l'édition française est connu (il diffère). Lien FR ↔ AR automatique, motifs déjà dans `MOTIFS_DROIT`. Les
   pages S5-S6 de Droit n'existent pas encore : un module S5-S6 demandera d'abord de saisir le programme du semestre.
+- **Cinquième « ajoute 2 cours left check SEO »** (2026-12-04) : premiers modules S5-S6 de Droit, ajoutés sans saisir tout le
+  programme du semestre (la taxonomie couvre déjà S1-S6 ; les autres modules S5-S6 restent dans « courses titles left.md »).
+  `contrats-speciaux-s6` (S6, `prive`, parcours `droit-financier-affaires`) : vente, VEFA (618-1 à 618-20), réserve de propriété,
+  réméré, échange, bail (DOC + lois 67-12, 07-03, renvoi à `droitaffaires_cours` pour le bail commercial), entreprise, dépôt, prêt,
+  mandat, cautionnement, transaction. `droit-international-prive-s5` (S5, `prive`, parcours `metiers-droit-justice`) : nationalité
+  (Code de 1958, lois 62-06 et 08-23), étrangers, théorie des conflits, statut personnel (Code de la famille art. 2, 14, 15, 39, 128,
+  149, 179, 277, 280, 332 ; DCC du 12 août 1913 art. 1-20), biens / contrats / délits, compétence et exequatur. **Le nouveau Code de
+  procédure civile est la loi 58-25** (projet 02-23 ; BO n° 7485 du 23 février 2026 ; en vigueur le 24 août 2026) : compétence
+  internationale art. 72-75, exequatur art. 451-456 ; texte officiel non relu article par article (lu via le commentaire publié sur
+  conflictoflaws.net, 2026) : le dire dans le cours. L'article 128 du Code de la famille renvoie encore aux anciens art. 430-432.
+  Pièges : action en reconnaissance de mariage (art. 16) close ; art. 769 du DOC (10 ans en arabe) ; loi 67-12 en arabe non
+  extractible (police) : pas de numéro d'article cité. Textes relus sur PDF : DOC, DCC, Code de la nationalité, Code de la famille,
+  loi 95-17 (art. 71-82), loi 39-08 (art. 4), Code du travail (516-518). `MOTIFS_DROIT` ajoutés (DIP, conflits de lois, exequatur ;
+  contrats spéciaux, bail, cautionnement) : aucun sujet de Master Droit lié au 2026-12-04. `llms.txt` : Droit « du S1 au S6 ».
 - Droit marocain : textes en vigueur (Constitution 2011, DOC, Code de commerce et réformes, Code
   pénal, procédure civile et pénale, lois organiques) ; vérifier chaque article cité.
 - **Fait au lancement** (2026-10-17) : `RESUME` + `SECTIONS` de l'accueil (un lien par semestre,
