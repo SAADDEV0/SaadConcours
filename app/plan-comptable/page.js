@@ -26,7 +26,7 @@ export const metadata = {
   // + « | SaadConcours » (app/layout.js).
   title: "Plan comptable marocain (PCGE) : liste des comptes",
   description:
-    "Le plan comptable marocain (PCGE) complet : les 8 classes, plus de 400 comptes avec recherche par numéro ou par nom, et les principaux comptes expliqués avec une écriture type.",
+    "Plan comptable marocain (PCGE) complet : 8 classes, plus de 400 comptes à chercher par numéro ou par nom, les principaux expliqués avec écriture type.",
   alternates: { canonical: PCGE_HUB },
   openGraph: { title: "Plan comptable marocain (PCGE)", url: PCGE_HUB, images: ["/opengraph-image"] },
 };
