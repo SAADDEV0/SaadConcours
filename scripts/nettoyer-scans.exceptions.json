@@ -887,5 +887,137 @@
       ]
     ],
     "seuil": 200
+  },
+  "2024_Rabat_FSJESSouissi_MBA_p1.webp": {
+    "seuil": 190,
+    "effacer": [
+      [
+        0.29,
+        0.925,
+        0.585,
+        0.965
+      ]
+    ]
+  },
+  "2024_Rabat_FSJESSouissi_MBA_p2.webp": {
+    "seuil": 200,
+    "effacer": [
+      [
+        0.345,
+        0.89,
+        0.615,
+        0.94
+      ]
+    ]
+  },
+  "2024_Rabat_FSJESSouissi_MBA_p3.webp": {
+    "seuil": 200,
+    "effacer": [
+      [
+        0.42,
+        0.912,
+        0.71,
+        0.96
+      ]
+    ]
+  },
+  "2024_Rabat_FSJESSouissi_MBA_p4.webp": {
+    "seuil": 200,
+    "effacer": [
+      [
+        0.355,
+        0.905,
+        0.645,
+        0.958
+      ]
+    ]
+  },
+  "2024_Rabat_FSJESSouissi_MBA_p5.webp": {
+    "seuil": 200,
+    "effacer": [
+      [
+        0.41,
+        0.915,
+        0.71,
+        0.97
+      ]
+    ]
+  },
+  "2024_Rabat_FSJESSouissi_MBA_p6.webp": {
+    "seuil": 200,
+    "effacer": [
+      [
+        0.29,
+        0.876,
+        0.585,
+        0.935
+      ]
+    ]
+  },
+  "2024_Rabat_FSJESSouissi_MBA_p7.webp": {
+    "seuil": 200,
+    "effacer": [
+      [
+        0.29,
+        0.9,
+        0.585,
+        0.942
+      ]
+    ]
+  },
+  "2024_Rabat_FSJESSouissi_MBA_p8.webp": {
+    "seuil": 200,
+    "effacer": [
+      [
+        0.295,
+        0.937,
+        0.595,
+        0.985
+      ]
+    ]
+  },
+  "2024_Rabat_FSJESSouissi_MBA_p9.webp": {
+    "seuil": 232,
+    "effacer": [
+      [
+        0.305,
+        0.93,
+        0.59,
+        0.98
+      ]
+    ]
+  },
+  "2024_Rabat_FSJESSouissi_MBA_p10.webp": {
+    "seuil": 200,
+    "effacer": [
+      [
+        0.29,
+        0.922,
+        0.565,
+        0.968
+      ]
+    ]
+  },
+  "2024_Rabat_FSJESSouissi_MBA_p11.webp": {
+    "seuil": 200,
+    "effacer": [
+      [
+        0.21,
+        0.902,
+        0.5,
+        0.957
+      ]
+    ]
+  },
+  "2024_Rabat_FSJESSouissi_MBA_p12.webp": {
+    "seuil": 190,
+    "effacer": [
+      [
+        0.22,
+        0.86,
+        0.78,
+        0.922
+      ]
+    ]
   }
 }
