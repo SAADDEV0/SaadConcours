@@ -426,5 +426,247 @@
         0.945
       ]
     ]
+  },
+  "2024_Marrakech_FSJES_MSO_p1.webp": {
+    "effacer": [
+      [
+        0.37,
+        0.935,
+        0.91,
+        0.988
+      ]
+    ]
+  },
+  "2024_Marrakech_FSJES_MSO_p2.webp": {
+    "effacer": [
+      [
+        0.33,
+        0.942,
+        0.93,
+        0.992
+      ]
+    ]
+  },
+  "2024_Marrakech_FSJES_MSO_p3.webp": {
+    "effacer": [
+      [
+        0.43,
+        0.962,
+        0.99,
+        0.998
+      ]
+    ]
+  },
+  "2024_Marrakech_FSJES_MSO_p4.webp": {
+    "effacer": [
+      [
+        0.39,
+        0.8,
+        0.945,
+        0.845
+      ]
+    ]
+  },
+  "2023_Marrakech_FSJES_MSO_p2.webp": {
+    "effacer": [
+      [
+        0.775,
+        0.23,
+        0.88,
+        0.34
+      ],
+      [
+        0.66,
+        0.33,
+        0.79,
+        0.445
+      ]
+    ]
+  },
+  "2024_Rabat_FSJES_Souissi_MEGP_p1.webp": {
+    "effacer": [
+      [
+        0.17,
+        0.95,
+        0.82,
+        1
+      ]
+    ]
+  },
+  "2024_Rabat_FSJES_Souissi_MEGP_p2.webp": {
+    "effacer": [
+      [
+        0.27,
+        0.848,
+        0.9,
+        0.893
+      ]
+    ]
+  },
+  "2024_Rabat_FSJESSouissi_AEM_p1.webp": {
+    "effacer": [
+      [
+        0.13,
+        0.942,
+        0.86,
+        0.998
+      ]
+    ],
+    "seuil": 225,
+    "noir": 150,
+    "bande": false
+  },
+  "2024_Sale_FSJES_Sale_IEFP_p1.webp": {
+    "effacer": [
+      [
+        0.22,
+        0.8,
+        0.85,
+        0.858
+      ]
+    ],
+    "seuil": 222
+  },
+  "2024_Settat_FEGSettat_IFF_p1.webp": {
+    "effacer": [
+      [
+        0.42,
+        0.893,
+        0.93,
+        0.935
+      ]
+    ]
+  },
+  "2024_Settat_FEGSettat_IFF_p2.webp": {
+    "effacer": [
+      [
+        0.37,
+        0.937,
+        0.91,
+        0.97
+      ]
+    ]
+  },
+  "2024_Settat_FEGSettat_IFF_p3.webp": {
+    "effacer": [
+      [
+        0.38,
+        0.748,
+        0.885,
+        0.778
+      ]
+    ]
+  },
+  "2024_Settat_FEGSettat_IFF_p4.webp": {
+    "effacer": [
+      [
+        0.36,
+        0.792,
+        0.885,
+        0.825
+      ]
+    ]
+  },
+  "2023_BeniMellal_FEG_CCA_p1.webp": {
+    "effacer": [
+      [
+        0.295,
+        0.895,
+        0.632,
+        0.928
+      ]
+    ],
+    "seuil": 226
+  },
+  "2023_BeniMellal_FEG_CCA_p2.webp": {
+    "effacer": [
+      [
+        0.405,
+        0.938,
+        0.95,
+        0.988
+      ]
+    ],
+    "seuil": 226
+  },
+  "2023_BeniMellal_FEG_CCA_p3.webp": {
+    "effacer": [
+      [
+        0.31,
+        0.95,
+        0.85,
+        0.995
+      ]
+    ],
+    "seuil": 230,
+    "noir": 140
+  },
+  "2023_BeniMellal_FEG_CCA_p4.webp": {
+    "effacer": [
+      [
+        0.29,
+        0.936,
+        0.975,
+        0.988
+      ]
+    ]
+  },
+  "2023_Kenitra_ENCGKenitra_MOFB_p1.webp": {
+    "effacer": [
+      [
+        0.22,
+        0.948,
+        0.76,
+        0.99
+      ]
+    ]
+  },
+  "2023_Guelmim_FEGGuelmim_CCA_p1.webp": {
+    "effacer": [
+      [
+        0.31,
+        0.935,
+        0.6,
+        1
+      ],
+      [
+        0.6,
+        0.917,
+        0.72,
+        0.975
+      ],
+      [
+        0.72,
+        0.898,
+        0.91,
+        0.975
+      ]
+    ]
+  },
+  "2023_Guelmim_FEGGuelmim_CCA_p2.webp": {
+    "effacer": [
+      [
+        0.22,
+        0.895,
+        0.8,
+        0.93
+      ]
+    ]
+  },
+  "2023_Guelmim_FEGGuelmim_CCA_p3.webp": {
+    "effacer": [
+      [
+        0.26,
+        0.915,
+        0.62,
+        0.98
+      ],
+      [
+        0.62,
+        0.905,
+        0.8,
+        0.965
+      ]
+    ]
   }
 }
