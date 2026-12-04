@@ -374,6 +374,15 @@ Règles des champs :
   mot ailleurs sur la page, recalés sur la ligne de base). Un trait de tableau coupé se redessine à
   partir de sa partie intacte ; blanchir les cellules vides où le lecteur a écrit (précédent : AIFF
   Kénitra 2025).
+- Pièges vus le 2026-12-04 (lots de 26 concours) :
+  - avec `--source=…`, toujours passer le chemin complet `public/images/<ville>/<id>/<id>_pN.webp`.
+    Un nom nu écrit l'image nettoyée à la racine du dépôt et laisse le scan brut dans `public/` ;
+  - photo teintée (bleue, violette) annoncée « déjà fait » : refaire la source en niveaux de gris à
+    partir du canal rouge (`extractChannel("red").normalise({lower:1,upper:55})`), puis relancer ;
+  - la bande automatique du bas peut avaler une ligne de texte : `"bande": false` et une zone
+    `effacer` serrée autour de la marque, mesurée sur une grille posée sur la photo d'origine ;
+  - scans wadifa-info.com : recadrer d'abord le bandeau vert du bas (« wadifa-info.com ») ; ensuite
+    le script efface bien le fond (tissu, main qui tient la feuille).
 
 - Filigranes que `nettoyer-scans.mjs` ne voit pas (précédent : 23 concours de Fès, 2026-10-05) :
   « masterfsjes.blogspot.com » **rose** avec un liseré sombre, « www.fsjesmaster.com » en lettres
