@@ -35,7 +35,7 @@ export async function buildEvaluationPdf({ quiz, questions, chapter = ALL_CHAPTE
   const { jsPDF } = window.jspdf;
   const doc = new jsPDF({ unit: "mm", format: "a4" });
   const bodyFont = branding.fontFamily || "helvetica";
-  doc.setFont(bodyFont, "normal"); // ambient default — every doc.setFont(undefined, style) call below keeps this family
+  doc.setFont(bodyFont, "normal"); // every setFont below names this family: the Cahier design helpers (pdfDesign.js) leave helvetica behind
   const baseFontSize = branding.fontSize || 10.5;
   const fontScale = baseFontSize / 10.5;
   const lineSpacing = branding.lineSpacing || 1;
@@ -78,7 +78,7 @@ export async function buildEvaluationPdf({ quiz, questions, chapter = ALL_CHAPTE
   // than rendered (each line is drawn as a single run, the same
   // simplification concoursPdf.js's plain body text uses).
   function wrapText(text, size, bold, indent, color, font) {
-    doc.setFont(font || undefined, bold ? "bold" : "normal");
+    doc.setFont(font || bodyFont, bold ? "bold" : "normal");
     doc.setFontSize(size);
     doc.setTextColor(...color);
     const clean = convertMathSpansToPlainText(String(text ?? "")).replace(/\*\*/g, "");

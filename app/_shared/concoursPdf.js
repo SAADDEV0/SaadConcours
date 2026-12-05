@@ -27,8 +27,11 @@ import { CORRIGE, addCahierFurniture, cahierBranding, concoursCouleur, drawCahie
 // to render, which convertMathSpansToPlainText / plainMath turn into the
 // readable text of latexToPlainText() rather than raw LaTeX.
 // `arabic` keeps the Arabic letters (sujet de droit en arabe, see below).
+// Single-star italics ("*اكتب في الموضوع التالي :*") lose their stars too; a
+// star between two characters ("2*3*4") is left alone.
+const ITALIC_RE = /(^|[\s(«"'])\*(?![\s*])([^*]+?)\*(?=$|[\s.,;:!?)»"'،])/g;
 function stripInlineMd(s, arabic = false) {
-  return sanitizePdfText(convertMathSpansToPlainText(String(s ?? "")).replace(/\*\*/g, ""), { arabic }).trim();
+  return sanitizePdfText(convertMathSpansToPlainText(String(s ?? "")).replace(/\*\*/g, "").replace(ITALIC_RE, "$1$2"), { arabic }).trim();
 }
 
 // Splits a line around its stashed formulas (see stashMath).
@@ -131,7 +134,7 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
   // de gauche à droite, et ces lignes sont rarissimes (2 sujets sur 415).
   const hasTypesetMath = (s) => !isRtlLine(s) && mathParts(s, mathStore).some((p) => p.entry?.svg);
   const bodyFont = rtl ? ARABIC_FONT : branding.fontFamily || "helvetica";
-  doc.setFont(bodyFont, "normal"); // ambient default — every doc.setFont(undefined, style) call below keeps this family
+  doc.setFont(bodyFont, "normal"); // every setFont below names this family: the Cahier design helpers (pdfDesign.js) leave helvetica behind
   const baseFontSize = branding.fontSize || 10.5;
   const fontScale = baseFontSize / 10.5;
   const lineSpacing = branding.lineSpacing || 1;
@@ -163,8 +166,8 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
     }
   }
 
-  // svg2pdf.js leaves its own font behind, and every doc.setFont(undefined, …)
-  // of this file counts on the ambient family.
+  // svg2pdf.js leaves its own font behind; reset it so the next width
+  // measurement (getTextWidth) uses the body font.
   async function drawMathSvg(svg, x, top) {
     await doc.svg(svg.svg.cloneNode(true), { x, y: top, width: svg.wMM, height: svg.hMM });
     doc.setFont(bodyFont, "normal");
@@ -190,7 +193,7 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
     const availW = marginX + maxWidth - x0;
     const lineStep = size * 0.42 * lineSpacing;
     const setStyle = (bold) => {
-      doc.setFont((!rtl && font) || undefined, bold ? "bold" : "normal");
+      doc.setFont((!rtl && font) || bodyFont, bold ? "bold" : "normal");
       doc.setFontSize(size);
     };
 
@@ -291,7 +294,7 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
     }
     const droite = isRtlLine(texte);
     // Police d'un titre réglée dans la console : latine, donc pas pour un sujet en arabe.
-    doc.setFont((!rtl && font) || undefined, bold ? "bold" : "normal");
+    doc.setFont((!rtl && font) || bodyFont, bold ? "bold" : "normal");
     doc.setFontSize(size);
     const lineStep = size * 0.42 * lineSpacing;
     const wrapped = doc.splitTextToSize(texte, maxWidth - indent);
@@ -328,7 +331,7 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
     const prefixClean = clean(prefix);
     const restClean = clean(rest);
 
-    doc.setFont(undefined, "bold");
+    doc.setFont(bodyFont, "bold");
     // A QCM stem is often written entirely inside "**...**" with no trailing
     // plain text, so the "prefix" alone can be longer than one line — wrap
     // it too instead of drawing it as a single unbroken doc.text() call.
@@ -336,10 +339,10 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
 
     ensureSpace(lineStep);
     if (bullet) {
-      doc.setFont(undefined, "normal");
+      doc.setFont(bodyFont, "normal");
       doc.text("•", marginX + indent, y);
     }
-    doc.setFont(undefined, "bold");
+    doc.setFont(bodyFont, "bold");
 
     if (prefixLines.length > 1) {
       for (let i = 0; i < prefixLines.length; i++) {
@@ -348,7 +351,7 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
         y += lineStep;
       }
       if (restClean) {
-        doc.setFont(undefined, "normal");
+        doc.setFont(bodyFont, "normal");
         const wrapped = doc.splitTextToSize(restClean, availW);
         for (const wl of wrapped) {
           ensureSpace(lineStep);
@@ -360,7 +363,7 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
       const prefixW = prefixClean ? doc.getTextWidth(prefixClean + " ") : 0;
       const wrapped = restClean ? doc.splitTextToSize(restClean, availW - prefixW) : [];
       if (prefixClean) doc.text(prefixClean, bx, y);
-      doc.setFont(undefined, "normal");
+      doc.setFont(bodyFont, "normal");
       if (wrapped[0]) doc.text(wrapped[0], bx + prefixW, y);
       y += lineStep;
       for (let i = 1; i < wrapped.length; i++) {
@@ -573,7 +576,7 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
   } else if (corrigeMd) {
     doc.addPage();
     y = topY;
-    doc.setFont(undefined, "bold");
+    doc.setFont(bodyFont, "bold");
     doc.setFontSize(14 * fontScale);
     doc.setTextColor(...branding.textColor);
     doc.text("Corrigé", marginX, y);
@@ -599,7 +602,7 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
       const dataUrl = await loadImageAsDataURL(pub(imgPath));
       const { width, height } = await getImageDimensions(dataUrl);
       doc.addPage();
-      doc.setFont(undefined, "bold");
+      doc.setFont(bodyFont, "bold");
       doc.setFontSize(10);
       doc.setTextColor(90, 90, 100);
       doc.text(scans.length > 1 ? `Extrait scanné (${idx + 1}/${scans.length})` : "Extrait scanné", marginX, topY);
