@@ -1470,6 +1470,22 @@ son titre et sa description en arabe. Relire en `npm run dev` avant de committer
   extractible (police) : pas de numéro d'article cité. Textes relus sur PDF : DOC, DCC, Code de la nationalité, Code de la famille,
   loi 95-17 (art. 71-82), loi 39-08 (art. 4), Code du travail (516-518). `MOTIFS_DROIT` ajoutés (DIP, conflits de lois, exequatur ;
   contrats spéciaux, bail, cautionnement) : aucun sujet de Master Droit lié au 2026-12-04. `llms.txt` : Droit « du S1 au S6 ».
+- **Sixième « ajoute 2 cours left »** (2026-12-05) : deux modules de Droit privé — Droit des affaires (`prive`, parcours
+  `droit-financier-affaires`). **Procédure civile écartée** : le nouveau Code (loi 58-25) n'a pas pu être relu article par article ;
+  « Entreprises en difficulté » et « Instruments de paiement » marqués ↔ `droitaffaires_cours` (ch. 9-10 et 6-7).
+  `droit-concurrence-consommation-s5` (S5, 7 ch.) : fondements, pratiques anticoncurrentielles et restrictives, concentrations, Conseil
+  de la concurrence, consommateur et clauses abusives, pratiques commerciales, garanties / crédit / action (lois 104-12 et 40-21,
+  20-13, 31-08 avec le décret 2-12-503 ; délais francs de l'article 203 de la loi 31-08 : dernier jour utile J+N+1).
+  `droit-propriete-intellectuelle-s6` (S6, 7 ch.) : notion et institutions, brevet (conditions, puis procédure et exploitation),
+  dessins et modèles + indications géographiques + concurrence déloyale, marques, droit d'auteur et droits voisins, contrefaçon
+  et peines. Sources : loi 17-97 consolidée publiée par l'OMPIC (le site de l'OMPI et celui de l'OMPIC refusent curl : passer par
+  le navigateur intégré pour obtenir le lien signé du PDF ; `pdftotext -enc UTF-8` **sans** `-layout`, qui mélange les deux colonnes),
+  loi 2-00 consolidée après la loi 66-19 (numéros d'article collés aux renvois de bas de page : « Article 6135 » = art. 61, note 35).
+  Pièges : la liste de saisine de l'article 5 de la loi 20-13 n'a pas pu être vérifiée (formulation générale) ; pas de marque réelle
+  dans les cas pratiques (noms inventés) ; un titre de chapitre de plus de 65 caractères sans « : » raccourci (PI, ch. 4) ; réponses
+  des QCM réparties par rotation à l'assemblage (le premier jet mettait presque toujours la bonne réponse au même rang).
+  `MOTIFS_DROIT` ajoutés : concurrence / consommation (7 sujets de Master liés), propriété intellectuelle (aucun sujet lié au
+  2026-12-05). `llms.txt` : les deux modules ajoutés à la liste Droit.
 - Droit marocain : textes en vigueur (Constitution 2011, DOC, Code de commerce et réformes, Code
   pénal, procédure civile et pénale, lois organiques) ; vérifier chaque article cité.
 - **Fait au lancement** (2026-10-17) : `RESUME` + `SECTIONS` de l'accueil (un lien par semestre,

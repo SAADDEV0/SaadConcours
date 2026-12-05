@@ -2,13 +2,13 @@
 
 Source : maquette Licence de la FSJES Mohammedia — https://fsjesm.ma/12367-2/
 (15 filières, S1 → S6). Comparaison faite le 2026-11-25 avec `public/data/cours.json` et `public/data/droit.json`.
-Mise à jour le 2026-12-04.
+Mise à jour le 2026-12-05.
 
 Non comptés : modules transversaux (Français, Anglais, Langues étrangères, MTU, Compétences numériques et IA,
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste : ~23 en Économie-Gestion (dont plusieurs ↔), ~31 en Droit français, ~50 en Droit arabe (≈ 104 au total).**
+**Reste : ~23 en Économie-Gestion (dont plusieurs ↔), ~29 en Droit français, ~50 en Droit arabe (≈ 102 au total).**
 
 ---
 
@@ -104,16 +104,18 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] Criminologie (S4, Droit privé) — `criminologie-s4`, rédigé le 2026-12-03 (version arabe : `criminologie-ar-s4`)
 - [x] Droit international privé (S5, Droit privé — Métiers du droit et de la justice) — `droit-international-prive-s5`, rédigé le 2026-12-04
 - [x] Contrats spéciaux (S6, Droit privé — Droit des affaires) — `contrats-speciaux-s6`, rédigé le 2026-12-04
+- [x] Droit de la concurrence et de la consommation (S5, Droit privé — Droit des affaires) — `droit-concurrence-consommation-s5`, rédigé le 2026-12-05
+- [x] Droit de la propriété intellectuelle (S6, Droit privé — Droit des affaires) — `droit-propriete-intellectuelle-s6`, rédigé le 2026-12-05
 
 ### Droit privé — Droit des affaires (S5 – S6)
-- [ ] Procédure civile
-- [ ] Droit des entreprises en difficulté
-- [ ] Instruments de paiement et de crédit
-- [ ] Droit de la concurrence et de la consommation
+- [ ] Procédure civile — écarté le 2026-12-05 : le nouveau Code (loi 58-25, en vigueur le 24 août 2026) n'a pas pu être relu article par article ; à écrire quand le texte officiel sera accessible
+- [ ] Droit des entreprises en difficulté ↔ prévention, sauvegarde, redressement et liquidation déjà dans `droitaffaires_cours` (ch. 9-10) : renvoi possible
+- [ ] Instruments de paiement et de crédit ↔ lettre de change, billet à ordre et chèque déjà dans `droitaffaires_cours` (ch. 6-7) : renvoi possible
+- [x] Droit de la concurrence et de la consommation — `droit-concurrence-consommation-s5` (S5), rédigé le 2026-12-05
 - [ ] Droit des assurances ↔ couvert par `droitassurances_cours` (renvoi possible)
 - [ ] Droit, civisme et citoyenneté
 - [ ] Droit bancaire ↔ couvert par `droitbancaire_cours` (renvoi possible)
-- [ ] Droit de la propriété intellectuelle
+- [x] Droit de la propriété intellectuelle — `droit-propriete-intellectuelle-s6` (S6), rédigé le 2026-12-05
 - [ ] Droit numérique et intelligence artificielle
 - [x] Contrats spéciaux — `contrats-speciaux-s6` (S6), rédigé le 2026-12-04
 
