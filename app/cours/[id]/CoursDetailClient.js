@@ -30,7 +30,9 @@ export default function CoursDetailClient({ cours, source = "/data/cours.json", 
       try {
         const list = await fetch(source).then((r) => r.json());
         const complet = list.find((x) => x.id === cours.id);
-        if (complet) await downloadCoursPdf({ ...cours, content: complet.content });
+        // Fiche complète (catégorie, semestre, filière : couleur et page de
+        // garde du PDF), complétée par ce que la page a reçu.
+        if (complet) await downloadCoursPdf({ ...complet, ...cours, content: complet.content });
       } catch {
         // Réseau coupé : le bouton redevient cliquable, rien d'autre à faire.
       } finally {

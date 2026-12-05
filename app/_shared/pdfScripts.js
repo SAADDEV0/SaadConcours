@@ -102,9 +102,9 @@ export function ensureMathPdfScripts() {
   return Promise.all([ensureSvg2Pdf(), ensureMathJax()]);
 }
 
-// app/_shared/evaluationPdf.js: same as concours — math is converted to
-// plain text (see latexPlainText.js) rather than typeset, so no
-// MathJax/svg2pdf/marked needed.
+// app/_shared/evaluationPdf.js: same as concours — jsPDF first; in the
+// « Cahier » design the formulas are typeset, and the builder adds
+// ensureMathPdfScripts() itself when the quiz has any.
 export function ensureEvaluationPdfScripts() {
   return ensureJsPDF();
 }

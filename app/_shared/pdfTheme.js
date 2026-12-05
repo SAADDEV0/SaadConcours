@@ -43,6 +43,14 @@ export const PAGE_H_MM = 297;
 
 // ---- option vocabulary (single source of truth for UI + rendering) ----
 
+// Habillage d'ensemble : « Cahier » (décembre 2026, pdfDesign.js : couleur de
+// la catégorie, logo du site, bandeau, page de garde avec sommaire) ou
+// « Classique » (l'habillage réglable de ce fichier, page par page).
+export const PDF_DESIGN_OPTIONS = [
+  { value: "cahier", label: "Cahier" },
+  { value: "classique", label: "Classique" },
+];
+
 export const PDF_FONT_OPTIONS = [
   { value: "helvetica", label: "Helvetica" },
   { value: "times", label: "Times" },
@@ -445,6 +453,7 @@ export async function resolvePdfBranding(settings = {}) {
   const fontFamily = pickOption(PDF_FONT_OPTIONS, settings.pdfFontFamily, "helvetica");
 
   const branding = {
+    cahier: settings.pdfDesign !== "classique",
     logo: null, // { dataUrl, format, width, height } or null = default vector mark
     logoPosition: pickOption(PDF_LOGO_POSITION_OPTIONS, settings.pdfLogoPosition, "left"),
     accentColor,

@@ -29,6 +29,57 @@ import { latexToPlainText } from "./latexPlainText";
 import { MATH_RE, PT_TO_MM, fitMathSvg, mathLineMetrics, prerenderMathSvgs, stashMath } from "./pdfMath";
 import { ensureCoursPdfScripts } from "./pdfScripts";
 import { ARABIC_FONT, hasArabic, loadArabicPdfFont } from "./pdfArabic";
+import { INK, addCahierFurniture, cahierBranding, coursCouleur, drawCahierCover, drawCahierToc, drawHeadingBar } from "./pdfDesign";
+import { coursCategoryLabel, licenceFiliereLabel, licenceParcoursLabel } from "@/lib/coursTaxonomy";
+
+const MOIS_AR = ["يناير", "فبراير", "مارس", "أبريل", "ماي", "يونيو", "يوليوز", "غشت", "شتنبر", "أكتوبر", "نونبر", "دجنبر"];
+
+// Mois de mise à jour affiché sur la page de garde (« décembre 2026 »).
+function moisCourant(rtl) {
+  const d = new Date();
+  return rtl ? `${MOIS_AR[d.getMonth()]} ${d.getFullYear()}` : d.toLocaleDateString("fr-FR", { month: "long", year: "numeric" });
+}
+
+// « CHAPITRE 2 — LE BILAN » → { label: "CHAPITRE 2", num: "2", title: "LE BILAN" }.
+function chapterParts(text) {
+  const m = text.match(/^(chapitre|partie|module|th[èe]me|s[ée]quence|le[çc]on)\s+(\d{1,2}|[IVXL]{1,5})\s*[—–:.-]+\s*(.+)$/i);
+  return m ? { label: `${m[1].toUpperCase()} ${m[2]}`, num: m[2], title: m[3].trim() } : null;
+}
+
+// Page de garde du design Cahier : puce de niveau, fiche, sommaire.
+function coverContent(cours, rtl, chapters) {
+  const sem = cours.semestre || "";
+  const semNum = sem.replace(/\D/g, "");
+  const filiere = licenceFiliereLabel(cours.filiere) || licenceParcoursLabel(cours.parcours);
+  if (rtl) {
+    return {
+      rtl,
+      chip: ["درس", semNum && `الأسدس ${semNum}`].filter(Boolean).join(" · "),
+      title: cours.module || cours.title,
+      subtitle: cours.description,
+      meta: [
+        ["الشعبة", filiere],
+        ["الأسدس", semNum],
+        ["المحاور", chapters ? String(chapters) : ""],
+        ["آخر تحديث", moisCourant(true)],
+      ],
+      footRight: "درس مجاني",
+    };
+  }
+  return {
+    rtl,
+    chip: ["Cours", sem && `Licence ${sem}`, coursCategoryLabel(cours.category)].filter(Boolean).join(" · "),
+    title: cours.module || cours.title,
+    subtitle: cours.description,
+    meta: [
+      ["Filière", filiere],
+      ["Semestre", sem],
+      ["Chapitres", chapters ? String(chapters) : ""],
+      ["Mis à jour", moisCourant(false)],
+    ],
+    footRight: "Cours gratuit",
+  };
+}
 
 // Decorative emoji (📐💡🗺️✏️✅) in the markdown source are astral-plane
 // characters (surrogate pairs in UTF-16) — marked's regex-based inline
@@ -133,6 +184,13 @@ export async function buildCoursPdf(cours, brandingOverride) {
   // citation côté droit, colonnes des tableaux inversées (see pdfArabic.js).
   // The header logo, footer and page numbers keep the branding font.
   const rtl = cours.langue === "ar" || hasArabic(cours.module) || hasArabic(cours.title);
+  // Design Cahier : couleur de la catégorie, et toujours une page de garde
+  // (avec le sommaire) dont l'en-tête et le pied de page restent absents.
+  const cahier = !!branding.cahier;
+  if (cahier) {
+    branding = await cahierBranding(branding, coursCouleur(cours));
+    branding = { ...branding, coverPageEnabled: true, cover: { ...branding.cover, cleanPage: true } };
+  }
   if (rtl) {
     await loadArabicPdfFont(doc);
     branding = { ...branding, arabicFont: ARABIC_FONT };
@@ -148,9 +206,24 @@ export async function buildCoursPdf(cours, brandingOverride) {
   const { top: topY, bottom: bottomLimit } = contentBounds(branding, pageH);
   let y = topY;
 
+  // Markdown lu avant la page de garde : le design Cahier y compte les
+  // chapitres (titres de niveau 1, hors le titre du cours en tête).
+  const { text: stashed, store } = stashMath(stripEmojiFromSource(cours.content || ""));
+  store.arabic = rtl;
+  const tokens = window.marked.lexer(stashed);
+  const firstIsTitle = tokens.find((t) => t.type !== "space")?.type === "heading" && tokens.find((t) => t.type !== "space").depth === 1;
+  const chapterCount = tokens.filter((t) => t.type === "heading" && t.depth === 1).length - (firstIsTitle ? 1 : 0);
+  let tocArea = null;
+  const tocEntries = [];
+  const pageOffset = cahier ? 1 : 0;
+
   // Title/module cover page, drawn on the document's first page before any
   // content (see pdfCover.js) — the main fiche then starts fresh on page 2.
-  if (
+  if (cahier) {
+    tocArea = drawCahierCover(doc, branding, coverContent(cours, rtl, chapterCount));
+    doc.addPage();
+    y = topY;
+  } else if (
     maybeDrawCoverPage(doc, branding, {
       eyebrow: cours.module,
       title: cours.title,
@@ -220,6 +293,9 @@ export async function buildCoursPdf(cours, brandingOverride) {
 
     let line = [];
     let lineWidth = 0;
+    // Lignes de base de la première et de la dernière ligne dessinées (barre
+    // des titres du design Cahier).
+    const drawn = { first: null, last: null };
 
     async function flushLine() {
       if (!line.length) return;
@@ -249,6 +325,8 @@ export async function buildCoursPdf(cours, brandingOverride) {
       } else {
         await drawLineLtr();
       }
+      if (drawn.first === null) drawn.first = y;
+      drawn.last = y;
       y += effLineHeight;
       line = [];
       lineWidth = 0;
@@ -345,6 +423,7 @@ export async function buildCoursPdf(cours, brandingOverride) {
     }
     await flushLine();
     y += gapAfter * lineSpacing;
+    return drawn;
   }
 
   function addTable(table, indent = 0) {
@@ -365,12 +444,91 @@ export async function buildCoursPdf(cours, brandingOverride) {
       margin: { left: marginX + indent, right: marginX, top: topY, bottom: pageH - bottomLimit },
       head,
       body,
-      styles: { font: bodyFont, fontSize: 8.5 * fontScale, cellPadding: 2, overflow: "linebreak", textColor: branding.textColor, halign: rtl ? "right" : "left" },
-      headStyles: { fillColor: branding.accentColor, textColor: 255 },
+      styles: {
+        font: bodyFont,
+        fontSize: 8.5 * fontScale,
+        cellPadding: 2,
+        overflow: "linebreak",
+        textColor: branding.textColor,
+        halign: rtl ? "right" : "left",
+        ...(cahier ? { lineColor: [225, 228, 235], lineWidth: 0.2 } : {}),
+      },
+      headStyles: { fillColor: branding.accentColor, textColor: 255, ...(cahier ? { fontStyle: "bold" } : {}) },
+      ...(cahier
+        ? {
+            alternateRowStyles: { fillColor: [247, 248, 250] },
+            // Ligne « Total » teintée, en gras, dans la couleur du cours.
+            didParseCell: (d) => {
+              if (d.section !== "body") return;
+              const raw = d.row.raw || [];
+              const lead = String((rtl ? raw[raw.length - 1] : raw[0]) ?? "");
+              if (/^\s*(total|totaux|ensemble|المجموع)/i.test(lead)) {
+                d.cell.styles.fillColor = branding.accentTint;
+                d.cell.styles.textColor = branding.accentDark;
+                d.cell.styles.fontStyle = "bold";
+              }
+            },
+          }
+        : {}),
       columnStyles,
       theme: "grid",
     });
     y = doc.lastAutoTable.finalY + 4;
+  }
+
+  // Titre de chapitre du design Cahier : numéro dans une case de couleur
+  // (« CHAPITRE 2 — LE BILAN »), sinon une barre de couleur ; chaque
+  // chapitre entre au sommaire de la page de garde.
+  async function cahierChapter(runs, indent) {
+    const text = runsToPlainText(runs).replace(/\s+/g, " ").trim();
+    if (!text) return;
+    if (y > topY + 1 && y + 55 > bottomLimit) {
+      doc.addPage();
+      y = topY;
+    } else if (y > topY + 1) {
+      y += 5;
+    }
+    const parts = chapterParts(text);
+    tocEntries.push({ title: parts ? parts.title : text, page: doc.getCurrentPageInfo().pageNumber - pageOffset });
+    const size = 14 * fontScale;
+    // Cours en arabe titré « CHAPITRE 1 — … » : seul le titre arabe reste,
+    // avec la barre de couleur à droite.
+    if (parts && rtl) runs = [{ text: sanitizePdfText(parts.title, { arabic: true }), bold: true }];
+    if (parts && !rtl) {
+      const bs = 10;
+      const x = marginX + indent;
+      const top = y - 6.5;
+      doc.setFillColor(...branding.accentColor);
+      doc.roundedRect(x, top, bs, bs, 2.4, 2.4, "F");
+      const numSize = parts.num.length > 2 ? 9 : 13;
+      doc.setFont("helvetica", "bold");
+      doc.setFontSize(numSize);
+      doc.setTextColor(255, 255, 255);
+      doc.text(parts.num, x + bs / 2, top + bs / 2 + numSize * PT_TO_MM * 0.36, { align: "center" });
+      doc.setFontSize(7);
+      doc.setTextColor(...branding.accentDark);
+      doc.text(parts.label, x + bs + 3.5, y - 3.4);
+      doc.setFontSize(size);
+      doc.setTextColor(...INK);
+      let ty = y + 2;
+      for (const l of doc.splitTextToSize(parts.title, maxWidth - indent - bs - 3.5)) {
+        ensureSpace(6);
+        doc.text(l, x + bs + 3.5, ty);
+        ty += size * PT_TO_MM * 1.2;
+      }
+      y = Math.max(ty, top + bs + 3) + 4.5;
+      return;
+    }
+    const drawnH1 = await writeRuns(runs, { size, indent: indent + 4.2, color: INK, gapAfter: 4 });
+    if (drawnH1?.first !== null && drawnH1?.first !== undefined) {
+      drawHeadingBar(doc, {
+        x: rtl ? marginX + maxWidth - indent - 1.6 : marginX + indent,
+        top: drawnH1.first - size * PT_TO_MM * 0.82,
+        bottom: drawnH1.last + size * PT_TO_MM * 0.24,
+        color: branding.accentColor,
+        width: 1.6,
+      });
+    }
   }
 
   async function renderBlock(token, ctx = {}) {
@@ -379,6 +537,26 @@ export async function buildCoursPdf(cours, brandingOverride) {
     switch (token.type) {
       case "heading": {
         const runs = flattenInline(getInlineTokens(token), {}, ctx.store, []).map((r) => ({ ...r, bold: true }));
+        if (cahier && token.depth === 1) {
+          await cahierChapter(runs, indent);
+          break;
+        }
+        if (cahier && token.depth === 2) {
+          // Sous-titre dans la couleur du cours, barre verticale en regard.
+          const size = 12.5 * fontScale;
+          y += 2.5;
+          ensureSpace(13);
+          const drawnH2 = await writeRuns(runs, { size, indent: indent + 3.6, color: branding.accentDark, gapAfter: 2.4 });
+          if (drawnH2?.first !== null && drawnH2?.first !== undefined) {
+            drawHeadingBar(doc, {
+              x: rtl ? marginX + maxWidth - indent - 1.1 : marginX + indent,
+              top: drawnH2.first - size * PT_TO_MM * 0.8,
+              bottom: drawnH2.last + size * PT_TO_MM * 0.22,
+              color: branding.accentColor,
+            });
+          }
+          break;
+        }
         const headingStyle = branding.headings[`h${token.depth}`];
         const baseSizes = { 1: 15, 2: 13, 3: 11.5 };
         const baseSize = baseSizes[token.depth] || 11;
@@ -457,7 +635,7 @@ export async function buildCoursPdf(cours, brandingOverride) {
         // the outer one's bar: one bar reads cleaner than a staircase.
         const quote = ctx.quote || (rtl ? { right: marginX + maxWidth - indent - 1 } : { x: marginX + indent + 1 });
         for (const child of token.tokens || []) {
-          await renderBlock(child, { ...ctx, indent: indent + 6, color: [95, 100, 112], quote });
+          await renderBlock(child, { ...ctx, indent: indent + 6, color: cahier ? [55, 60, 72] : [95, 100, 112], quote });
         }
         y += 1;
         break;
@@ -498,15 +676,25 @@ export async function buildCoursPdf(cours, brandingOverride) {
     }
   }
 
-  const { text: stashed, store } = stashMath(stripEmojiFromSource(cours.content || ""));
-  store.arabic = rtl;
   await prerenderMathSvgs(store);
-  const tokens = window.marked.lexer(stashed);
+  // Le titre du cours en tête du Markdown est déjà sur la page de garde.
+  let skipTitle = cahier && firstIsTitle;
   for (const t of tokens) {
+    if (skipTitle && t.type !== "space") {
+      skipTitle = false;
+      continue;
+    }
     await renderBlock(t, { store });
   }
 
-  addPageFurniture(doc, branding, { title: cours.title || cours.module });
+  if (cahier) {
+    drawCahierToc(doc, branding, tocArea, tocEntries, rtl ? "الفهرس" : "Sommaire");
+    const sem = cours.semestre || "";
+    const crumb = rtl ? (sem ? `الأسدس ${sem.replace(/\D/g, "")}` : "درس") : sem ? `Licence ${sem}` : "Cours";
+    addCahierFurniture(doc, branding, { crumb, title: cours.module || cours.title, rtl });
+  } else {
+    addPageFurniture(doc, branding, { title: cours.title || cours.module });
+  }
   return doc;
 }
 

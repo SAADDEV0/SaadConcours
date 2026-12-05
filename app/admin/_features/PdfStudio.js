@@ -37,6 +37,7 @@ import {
   PDF_HEADING_SIZE_OPTIONS,
   PDF_LINE_SPACING_OPTIONS,
   PDF_LOGO_POSITION_OPTIONS,
+  PDF_DESIGN_OPTIONS,
   PDF_MARGIN_MM_RANGE,
   PDF_MARGIN_PRESETS,
   PDF_PAGE_NUMBER_STYLE_OPTIONS,
@@ -81,7 +82,7 @@ const COVER_KEYS = PDF_TEMPLATE_KEYS.filter((k) => k.startsWith("pdfCover") && k
 
 const TABS = [
   { key: "modeles", label: "Modèles", icon: "sparkles", title: "Modèles", keys: ["pdfTemplates"] },
-  { key: "identite", label: "Identité", icon: "palette", title: "Identité", keys: ["pdfLogoDataUrl", "pdfLogoPosition", "pdfAccentColor", "pdfTextColor"] },
+  { key: "identite", label: "Identité", icon: "palette", title: "Identité", keys: ["pdfLogoDataUrl", "pdfLogoPosition", "pdfDesign", "pdfAccentColor", "pdfTextColor"] },
   { key: "texte", label: "Texte", icon: "type", title: "Texte", keys: ["pdfFontFamily", "pdfFontSize", "pdfLineSpacing", "pdfHeadings", "pdfHeadingRule", "pdfQuoteStyle"] },
   { key: "page", label: "Page", icon: "page", title: "Page", keys: ["pdfMarginMm", "pdfBorderEnabled", "pdfBorderColor", "pdfBorderWidth", "pdfBorderInset"] },
   {
@@ -629,6 +630,9 @@ export default function PdfStudio() {
                   options={PDF_LOGO_POSITION_OPTIONS}
                   ariaLabel="Place du logo"
                 />
+              </Row>
+              <Row label="Design" hint="Cahier : couleur de la catégorie, logo du site, page de garde avec sommaire. Classique : en-tête, page de garde et couleur réglés ici.">
+                <Seg value={f.pdfDesign || "cahier"} onChange={(v) => set("pdfDesign", v)} options={PDF_DESIGN_OPTIONS} ariaLabel="Design des PDF" />
               </Row>
             </Group>
             <Group title="Couleurs">

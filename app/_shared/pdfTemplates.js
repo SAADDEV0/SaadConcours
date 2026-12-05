@@ -30,6 +30,7 @@ import { PDF_VERSE_THEMES } from "./quranVerses";
 // resetting the styling should silently throw it away.
 export const DEFAULT_PDF_SETTINGS = {
   // Marque
+  pdfDesign: "cahier",
   pdfLogoPosition: "left",
   pdfAccentColor: "#4f46e5",
   pdfTextColor: "#1a1d27",

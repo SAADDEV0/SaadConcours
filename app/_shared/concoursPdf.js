@@ -14,6 +14,7 @@ import { convertMathSpansToPlainText, latexToPlainText } from "./latexPlainText"
 import { MATH_RE, fitMathSvg, mathLineMetrics, prerenderMathSvgs, stashMath } from "./pdfMath";
 import { ensureConcoursPdfScripts, ensureMathPdfScripts } from "./pdfScripts";
 import { ARABIC_FONT, hasArabic, loadArabicPdfFont } from "./pdfArabic";
+import { CORRIGE, addCahierFurniture, cahierBranding, concoursCouleur, drawCahierBand, drawCahierCard, drawPill, drawQuestionNumber } from "./pdfDesign";
 
 // Every line drawn by this file goes through here, so sanitizePdfText is
 // applied at the same time as the markdown stripping: the énoncés and
@@ -48,6 +49,13 @@ function plainMath(text, store) {
   return mathParts(text, store)
     .map((p) => (p.entry ? ` ${latexToPlainText(p.entry.raw)} ` : p.text))
     .join("");
+}
+
+// Libellés du cartouche et du fil d'Ariane selon le concours (niveau).
+function niveauLabels(c) {
+  if (c.niveau === "cnaem") return { eyebrow: "Concours national · CNAEM", crumb: "Concours CNAEM" };
+  if (c.niveau === "licence_excellence") return { eyebrow: "Concours d'accès · Licence d'excellence", crumb: "Licence d'excellence" };
+  return { eyebrow: "Concours d'accès · Master", crumb: "Concours Master" };
 }
 
 async function loadImageAsDataURL(src) {
@@ -106,6 +114,11 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
   // Aussi pour un sujet en français qui cite de l'arabe (épreuve bilingue) :
   // la police latine effaçait ces passages (Amiri a aussi les lettres latines).
   const rtl = c.langue === "ar" || hasArabic(`${c.enonce_md || ""}${corrigeMd || ""}`);
+  // Design Cahier : couleur de la catégorie du sujet, cartouche d'en-tête,
+  // bandeaux d'exercice, partie corrigé en vert.
+  const cahier = !!branding.cahier;
+  if (cahier) branding = await cahierBranding(branding, concoursCouleur(c));
+  let pal = { fill: branding.accentColor, dark: branding.accentDark, tint: branding.accentTint };
   if (rtl) {
     await loadArabicPdfFont(doc);
     branding = { ...branding, arabicFont: ARABIC_FONT };
@@ -371,22 +384,45 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
       margin: { left: marginX, right: marginX, top: topY, bottom: pageH - bottomLimit },
       head: [cleanRows[0]],
       body: cleanRows.slice(1),
-      styles: { font: bodyFont, fontSize: 8.5 * fontScale, cellPadding: 2, overflow: "linebreak", textColor: branding.textColor, halign: droite ? "right" : "left" },
-      headStyles: { fillColor: branding.accentColor, textColor: 255 },
+      styles: {
+        font: bodyFont,
+        fontSize: 8.5 * fontScale,
+        cellPadding: 2,
+        overflow: "linebreak",
+        textColor: branding.textColor,
+        halign: droite ? "right" : "left",
+        ...(cahier ? { lineColor: [225, 228, 235], lineWidth: 0.2 } : {}),
+      },
+      headStyles: { fillColor: cahier ? pal.fill : branding.accentColor, textColor: 255, ...(cahier ? { fontStyle: "bold" } : {}) },
+      ...(cahier ? { alternateRowStyles: { fillColor: [247, 248, 250] } } : {}),
       theme: "grid",
     });
     y = doc.lastAutoTable.finalY + 4;
   }
 
-  await addWrappedLine(`${c.etablissement} — ${c.annee}`, { bold: true, size: 15 * fontScale, gapAfter: 2 });
-  await addWrappedLine([c.master_reel || c.filiere, c.ville, c.difficulte && `Difficulté : ${c.difficulte}`].filter(Boolean).join(" · "), {
-    size: baseFontSize,
-    color: [90, 90, 100],
-    gapAfter: 3,
-  });
-  doc.setDrawColor(200, 200, 210);
-  doc.line(marginX, y, pageW - marginX, y);
-  y += 7;
+  if (cahier) {
+    const ar = c.langue === "ar";
+    ensureSpace(40);
+    y = drawCahierCard(doc, branding, {
+      y: y - 4,
+      rtl: ar,
+      eyebrow: ar ? "مباراة ولوج الماستر" : niveauLabels(c).eyebrow,
+      title: c.master_reel || c.filiere || `${c.etablissement} — ${c.annee}`,
+      cells: ar
+        ? [["المؤسسة", c.etablissement], ["المدينة", c.ville], ["الدورة", c.annee], ["الصعوبة", c.difficulte]]
+        : [["Établissement", c.etablissement], ["Ville", c.ville], ["Session", c.annee], ["Difficulté", c.difficulte]],
+    });
+  } else {
+    await addWrappedLine(`${c.etablissement} — ${c.annee}`, { bold: true, size: 15 * fontScale, gapAfter: 2 });
+    await addWrappedLine([c.master_reel || c.filiere, c.ville, c.difficulte && `Difficulté : ${c.difficulte}`].filter(Boolean).join(" · "), {
+      size: baseFontSize,
+      color: [90, 90, 100],
+      gapAfter: 3,
+    });
+    doc.setDrawColor(200, 200, 210);
+    doc.line(marginX, y, pageW - marginX, y);
+    y += 7;
+  }
 
   async function renderMarkdown(md) {
     const { text, store } = stashMath(md);
@@ -435,6 +471,15 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
       }
 
       const headingM = line.match(/^(#{2,4})\s+(.*)$/);
+      if (headingM && cahier) {
+        // Bandeau teinté, titre en couleur, points en pastille.
+        const texte = clean(headingM[2]);
+        y += 2;
+        ensureSpace(14);
+        y = drawCahierBand(doc, branding, { y, text: texte, pal, rtl: isRtlLine(texte) });
+        i++;
+        continue;
+      }
       if (headingM) {
         y += 2;
         // This markdown dialect only ever uses "##" through "####" (no H1),
@@ -474,6 +519,18 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
         continue;
       }
 
+      const numM = cahier && line.match(/^\s*(\d{1,2})[.)]\s+(\S.*)$/);
+      if (numM) {
+        // Question numérotée : le numéro dans un cercle de couleur.
+        const droite = isRtlLine(clean(numM[2]));
+        ensureSpace(baseFontSize * 0.42 * lineSpacing + 2);
+        y += 0.6;
+        drawQuestionNumber(doc, { x: droite ? marginX + maxWidth - 2.6 : marginX + 2.6, y, n: numM[1], pal });
+        await addWrappedLine(numM[2], { indent: 7.5, gapAfter: 2 });
+        i++;
+        continue;
+      }
+
       await addWrappedLine(line);
       i++;
     }
@@ -489,7 +546,31 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
   // dans concours.json pour la console, elle n'est plus publiée (voir
   // app/concours/[id]/page.js).
 
-  if (corrigeMd) {
+  if (corrigeMd && cahier) {
+    doc.addPage();
+    y = topY + 1;
+    pal = CORRIGE;
+    const ar = c.langue === "ar";
+    drawPill(doc, {
+      x: ar ? pageW - marginX : marginX,
+      yBase: y,
+      text: ar ? "التصحيح" : "CORRIGÉ",
+      size: 8,
+      fill: CORRIGE.fill,
+      color: [255, 255, 255],
+      font: ar ? ARABIC_FONT : "helvetica",
+      alignRight: ar,
+      padX: 3.4,
+      h: 6,
+    });
+    y += 8;
+    await addWrappedLine(`Corrigé proposé par SaadConcours, pas une correction officielle de la faculté — vérifie les calculs avant de t'y fier.`, {
+      size: 8.5 * fontScale,
+      color: [120, 124, 135],
+      gapAfter: 4,
+    });
+    await renderMarkdown(formatQCM(corrigeMd));
+  } else if (corrigeMd) {
     doc.addPage();
     y = topY;
     doc.setFont(undefined, "bold");
@@ -535,7 +616,12 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
     }
   }
 
-  addPageFurniture(doc, branding, { title: `${c.etablissement} — ${c.annee}` });
+  if (cahier) {
+    const ar = c.langue === "ar";
+    addCahierFurniture(doc, branding, { crumb: ar ? "مباراة الماستر" : niveauLabels(c).crumb, title: `${c.etablissement} — ${c.annee}`, rtl: ar });
+  } else {
+    addPageFurniture(doc, branding, { title: `${c.etablissement} — ${c.annee}` });
+  }
   return doc;
 }
 
