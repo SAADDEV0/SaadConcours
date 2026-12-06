@@ -121,15 +121,15 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 
 ### Droit privé — Métiers du droit et de la justice (S5 – S6)
 - [x] Droit international privé — `droit-international-prive-s5` (S5), rédigé le 2026-12-04
-- [ ] Droits réels
+- [ ] Droits réels ↔ droits réels principaux et accessoires déjà dans `droit-foncier-s4` (ch. 4-7) : renvoi possible
 - [ ] Droit de la preuve et authentification
 - [ ] Procédure pénale
 - [ ] Successions et droits patrimoniaux
-- [ ] Modes alternatifs de règlement des conflits
+- [x] Modes alternatifs de règlement des conflits — `modes-alternatifs-reglement-conflits-s6` (S6), rédigé le 2026-12-06
 - [ ] Déontologie des professions juridiques et judiciaires
 
 ### Droit public — Études juridiques, administratives et financières (S5 – S6)
-- [ ] Marchés publics
+- [x] Marchés publics — `marches-publics-s5` (S5, Droit public), rédigé le 2026-12-06
 - [ ] Droit fiscal
 - [ ] Gouvernance des services publics
 - [ ] Gouvernance territoriale ↔ voir `mgtpublic_cours` (Économie) : traiter par renvoi
