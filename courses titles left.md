@@ -35,6 +35,8 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] Management public et gouvernance territoriale (S6, Politiques économiques et territoires → filière Économétrie appliquée) — `mgtpublic_cours`, rédigé le 2026-11-30
 - [x] Droit bancaire (S5, Banque et assurance → filière TBA) — `droitbancaire_cours`, rédigé le 2026-12-03 ; sert aussi de renvoi pour « Droit bancaire » (Droit privé) et « القانون البنكي »
 - [x] Réglementation et code des assurances (S5, Banque et assurance → filière TBA) — `droitassurances_cours`, rédigé le 2026-12-03 ; sert aussi de renvoi pour « Droit des assurances » (Droit privé) et « قانون التأمين »
+- [x] Analyse des données avec le logiciel R (S5, Économétrie) — `logicielr_cours` (filière Économétrie appliquée), rédigé le 2026-12-06
+- [x] Informatique appliquée à la finance (S5, Banque et assurance → filière TBA) — `infofinance_cours`, rédigé le 2026-12-06 ; bases du tableur renvoyées à `/prepa/ect/informatique-gestion`
 
 ---
 
@@ -57,7 +59,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 
 ### Économétrie
 - [ ] Tests d'hypothèses (S5) ↔ `echantillonnage_cours` (ch. 6) : écarté le 2026-11-29
-- [ ] Analyse des données avec le logiciel R (S5)
+- [x] Analyse des données avec le logiciel R (S5) — `logicielr_cours`
 - [x] Macroéconomie approfondie (S6) — `macroapprof_cours`
 - [ ] Théorie des sondages et enquêtes (S6) ↔ `echantillonnage_cours` (ch. 2) : écarté le 2026-11-29
 - [x] Politiques économiques structurelles (S6, aussi S5 Politiques économiques et territoires) — `politiquesstruct_cours`
@@ -85,7 +87,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 ### Banque et assurance
 - [x] Droit bancaire (S5) — `droitbancaire_cours` ↔ aussi « Droit bancaire » S6 en Droit privé
 - [x] Réglementation et code des assurances (S5) — `droitassurances_cours` ↔ proche de « Droit des assurances » en Droit privé
-- [ ] Informatique appliquée à la finance (S5)
+- [x] Informatique appliquée à la finance (S5) — `infofinance_cours`
 - [x] Gestion du risque en banque et assurance (S5) — `risquebancaire_cours`
 - [x] Crédits bancaires et gestion des risques crédits (S6) — `creditbancaire_cours`
 - [ ] Intelligence artificielle et e-banque (S6) ↔ `fintech_cours`, scoring de `creditbancaire_cours` : écarté le 2026-11-29

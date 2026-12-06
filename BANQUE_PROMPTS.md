@@ -1226,6 +1226,20 @@ Chaque chapitre = cours → au moins un exercice → correction détaillée.
    participative, 1 à l'assurance (la « culture actuarielle » n'est pas du droit des assurances). Liens ajoutés dans le guide blog du
    master Banque, assurance et marchés financiers. Checkout partiel (`core.sparseCheckout`) : les PDF `/bac/nationaux` et `/cahiers`
    sont absents en local, l'audit les compte en liens cassés (574) ; filtrer ces chemins pour lire les vrais liens cassés.
+   Précédent : `ajoute 2 cours left` (2026-12-06) → deux modules « logiciels » du S5 : `logicielr_cours` « Analyse des Données avec
+   le Logiciel R » (`filiere: "eco_appliquee"`, `category: "quant"`, 6 ch. : RStudio, import et dplyr, descriptives et graphiques,
+   tests, régression `lm`, ACP et CAH) et `infofinance_cours` « Informatique Appliquée à la Finance » (`filiere: "tba"`,
+   `category: "finance"`, 6 ch. : modèle sur tableur, emprunts VPM/INTPER/TAUX, VAN/TRI/PRIX.TITRE/DUREE, rentabilité-risque-bêta et
+   TCD, valeur cible/tables/Solveur/Monte-Carlo/VaR, VBA et lois 09-08, 103-12, 05-20). Angle propre : la théorie est **liée**
+   (`stats_cours`, `echantillonnage_cours`, `econometrie_cours`, `analysedonnees_cours`, `mathfin_cours`, `choixinvest_cours`,
+   `marchecapitaux_cours`, `risquebancaire_cours`, bases du tableur dans `/prepa/ect/informatique-gestion`), le cours montre la
+   commande ou la formule et la lecture du résultat. Toutes les sorties et tous les chiffres recalculés par Node (quantile type 7,
+   `lm`, khi-deux, VPM, VAN, TRI, bêta, VaR). **Le signe `$` dans du code casse KaTeX** (`protectMath` le prend même dans un bloc
+   de code) : en R écrire `tab[["col"]]` et jamais l'opérateur dollar dans un bloc ; une référence Excel absolue (dollar B dollar 1)
+   seulement en code en ligne, converti en `<code>` avec `&#36;` ; jamais de référence absolue hors code. Noms de fonctions d'Excel
+   en français, point-virgule, virgule décimale. `MOTIFS` : 0 sujet pour R (aucune épreuve sur logiciel dans les sujets actuels,
+   motif gardé pour les prochains), 2 pour l'informatique financière (épreuves « tableur » et « Excel »). Liens ajoutés dans les
+   guides blog des masters Économétrie et Banque, assurance et marchés financiers.
 2. Plan calqué sur le programme national du module (chapitres réellement enseignés en FSJES).
 3. Rédiger `content` selon la convention ci-dessus (cours complet, pas un résumé).
 4. Si demandé ou si c'est un module prioritaire : faire aussi [K2](#k2--compléter-un-cours-par-chapitres).
