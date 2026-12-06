@@ -21,7 +21,10 @@ video/
 mobile/
 docs/
 scripts/collecte/
-.claude/
+.claude/*
+# Project skills (living map of the site) are versioned; the rest of .claude/ stays local.
+!.claude/skills/
+.claude/skills/carte-du-site/carte.json
 
 # Ledger written by scripts/upload-images-to-r2.sh so re-runs skip
 # objects already in R2. Local bookkeeping, not part of the site.

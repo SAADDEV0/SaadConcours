@@ -49,6 +49,10 @@ redemander ce qui est déjà défini ici.** Ne pose une question que si la recet
 | `état des lieux` · `audit du contenu` · `qu'est-ce qui manque ?` | [M1](#m1--état-des-lieux-du-contenu) |
 | `check GEO` · `audit GEO` · `visibilité IA` | [M2](#m2--audit-geo-moteurs-de-réponse-ia) |
 | `vérifie` · `publie` · `push` · `déploie` | [P1](#p1--vérifier-committer-publier) |
+| `contrôle le cours X` · `vérifie le SEO du cours X` · `vérifie que X suit le système marocain` | [§1.9](#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06) (`node scripts/controle-cours.mjs X`) |
+| `carte du site` · `comment marche le site ?` · `où est X ?` · `quel lien entre A et B ?` · `je suis perdu` | skill `carte-du-site` (`CARTE_DU_SITE.md` / `.html`) |
+| `qu'est-ce que ça touche si je change X ?` · `X est utilisé où ?` | skill `impact` |
+| `fais le point` · `on en est où ?` · `qu'est-ce que je fais ensuite ?` | skill `point` |
 
 Un nombre dans la commande (« 10 concours », « 3 articles ») = quantité à livrer. Un filtre
 (ville, faculté, filière, année, semestre) restreint la sélection. Sans filtre : appliquer les
@@ -124,6 +128,10 @@ Un nombre dans la commande (« 10 concours », « 3 articles ») = quantité à 
    `lib/*Contenu/` touchés) : `npm run dates:contenu` (~2 min, rejoue l'historique Git), puis ajouter
    `lib/datesContenu.json` aux chemins du commit. C'est le `lastmod` du sitemap des chapitres
    (`lib/datesContenu.js`) : un chapitre modifié sans ce passage perd sa date jusqu'au suivant.
+   **Recette qui ajoute une route, un fichier de données, un fichier `lib/` ou `scripts/`, ou une
+   recette de ce fichier** : `node .claude/skills/carte-du-site/scan.mjs --check` ; s'il signale une
+   dérive, compléter `.claude/skills/carte-du-site/sections.json`, relancer sans `--check` et ajouter
+   `CARTE_DU_SITE.md` et `CARTE_DU_SITE.html` aux chemins du commit (skill `carte-du-site`).
 2. **Commit** sur `main`, **uniquement les chemins de la recette** : `git commit -F msg.txt -- <chemins>`
    (et non `git add` + `git commit`), car l'index peut déjà contenir des fichiers indexés par une
    autre tâche en cours — ils partiraient dans le commit. Vérifier ensuite
@@ -231,6 +239,56 @@ Le site a été refusé par AdSense pour « low value content ». Les causes, co
   Applebot-Extended).
 - Le JSON-LD `WebSite` (`app/layout.js`) porte `alternateName` (« Saad Concours », 2e requête de
   marque) et renvoie à l'organisation par `publisher.@id` : ne pas les retirer.
+
+### 1.9 Contrôle d'un cours avant publication : SEO + système marocain (2026-12-06)
+**Obligatoire** pour toute recette qui ajoute ou modifie un cours (K1, K2, K3, K5, B1, cours de
+prépa de C13), avant le commit. Deux temps :
+
+**a) Le script** (serveur local lancé : `npm run dev`, ou `--base http://localhost:<port>`) :
+```
+node scripts/controle-cours.mjs <id du module>            # cours.json, droit.json, prepa.json
+node scripts/controle-cours.mjs /bac/2bac/<matière>       # Bac : chemin de la matière
+```
+Il lit les **pages rendues** (module + tous ses chapitres, compléments `lib/*Contenu` compris) :
+- **SEO** : `<title>` ≤ 70 et unique, meta description 70-155 et unique, une seule H1, canonical
+  juste, pas de `noindex`, image de partage, JSON-LD (`BreadcrumbList`, `Course`), ≥ 120 mots par
+  chapitre (sinon refus AdSense) et au moins 2 H2, aucun « bientôt / en préparation », titre du
+  module avec le semestre ou « FSJES », module présent dans `MOTIFS`, équivalent FR ↔ AR en droit.
+- **Système marocain** : chaque chapitre a au moins un repère marocain (DH, CGNC/PCGE, loi n°,
+  dahir, BAM, DGI, CNSS, HCP, AMMC, ville ou entreprise marocaine) ; aucun marqueur d'un autre
+  système non justifié (PCG, « compte de résultat », SIG, comptes 401/411/512/607/707, montants en
+  euros, SMIC, URSSAF, INSEE, Banque de France, AMF, CAC 40, Code civil, Conseil d'État, Constitution
+  de 1958, TVA à 5,5/19,6 %, IRPP, CFE…) ; toute « loi de finances 20xx », « CGI 20xx », « barème 20xx »
+  antérieure à l'année dernière est signalée.
+
+❌ = corriger puis relancer (le commit attend un passage sans ❌). ⚠️ = corriger, ou garder en le
+justifiant en une ligne dans le compte rendu (ex. « euros : chapitre sur le change, voulu »). Une
+comparaison assumée (« en France… alors qu'au Maroc… ») ne compte pas comme erreur.
+
+**b) La checklist à la main** (ce que le script ne peut pas juger) :
+1. **Programme** : les chapitres suivent le descriptif national du module au Maroc (maquette FSJES,
+   source citée dans `courses titles left.md` ; programme officiel du ministère pour le Bac ; programme
+   CPGE pour la prépa), dans l'ordre où il est enseigné, avec le vocabulaire des examens marocains.
+2. **Chiffres et taux en vigueur cette année**, vérifiés sur une source officielle datée : CGI et
+   loi de finances de l'année (DGI), taux directeur (Bank Al-Maghrib), SMIG/SMAG et cotisations CNSS/AMO,
+   données HCP. Un chiffre non vérifié n'est pas écrit (comme dans K1) ; un chiffre ancien est présenté
+   comme historique (« en 2023, … »).
+3. **Textes juridiques marocains** : loi avec numéro et dahir de promulgation (ex. loi 15-95, Code de
+   commerce ; DOC ; Code du travail, loi 65-99 ; Moudawana ; Constitution de 2011), articles cités
+   exacts. Pas d'article du droit français présenté comme règle marocaine.
+4. **Comptabilité** : CGNC / PCGE seulement (comptes à 4 chiffres et plus : 3421, 4411, 5141, 6111,
+   7111, 3455, 4455…), états de synthèse marocains (bilan, CPC, ESG, TF, ETIC).
+5. **Exemples** : entreprises, villes et montants en DH du Maroc (une SARL de Fès, l'OCP, une
+   coopérative du Souss…),
+   pas d'exemples français recopiés.
+6. **Cours en arabe** : terminologie des facultés marocaines (ex. « مدونة الأسرة », « ظهير الالتزامات
+   والعقود », « القانون رقم … »), pas celle d'un autre pays arabe.
+7. **SEO éditorial** : le nom du module tel que les étudiants le tapent (titre + premier paragraphe),
+   titres de chapitre parlants (« Tête : détails » au-delà de 65 caractères, §1.7), liens vers les
+   concours du module (`MOTIFS`), le cahier s'il existe, et le module cité dans `public/llms.txt`.
+
+Le compte rendu de la recette donne le résultat du script (erreurs / points vérifiés) et une ligne
+« Système marocain : programme <source>, chiffres <année / source> ».
 
 ---
 
@@ -798,7 +856,9 @@ avec le tableau des épreuves et coefficients de la notice CNAEM 2024), onglet o
    prépa ne va jamais dans `cours.json` et n'ajoute aucun chapitre « prépa » ou « CNAEM » à un cours FSJES :
    il va dans `public/data/prepa.json` (`{ id: "<cours>-<option>", option: "ect" | "ecs", module, title,
    description, available, content }`, même convention de Markdown), ses compléments dans
-   `lib/prepaContenu/<id>.js` déclarés dans `lib/prepaContenu/index.js`, le code dans `lib/prepa.js`. Pages
+   `lib/prepaContenu/<id>.js` déclarés dans `lib/prepaContenu/index.js`, le code dans `lib/prepa.js`. Avant
+   le commit : contrôle [§1.9](#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06)
+   (`node scripts/controle-cours.mjs <id>`, programme officiel des CPGE marocaines). Pages
    `/prepa/<option>` (liste), `/prepa/<option>/<cours>` (l'id sans le suffixe d'option) et
    `/prepa/<option>/<cours>/<chapitre>` ; onglets « Cours ECT » et « Cours ECS » de l'espace Prépa, ouverts au
    premier cours publié de l'option (`prepa-cours-<option>`, `lib/contenusPublies.mjs`). Liens : une fiche
@@ -1176,7 +1236,9 @@ Chaque chapitre = cours → au moins un exercice → correction détaillée.
    sur le module et ses chapitres, et « Réviser les matières de ce sujet » sur les fiches concours
    concernées. Ces liens dans les deux sens sont ce qui amène Google à explorer les pages concours
    et les pages de cours. Sans cette étape, le nouveau module n'a aucun lien depuis les concours.
-8. Fin de recette. Si un article de blog « valider le Sx » existe, y ajouter le lien.
+8. **Contrôle SEO + système marocain** ([§1.9](#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06)) :
+   `node scripts/controle-cours.mjs <id>` jusqu'à zéro ❌, puis la checklist à la main.
+9. Fin de recette. Si un article de blog « valider le Sx » existe, y ajouter le lien.
 
 ### K2 — Compléter un cours par chapitres
 Fichier `lib/fsjesContenu/<module>.js`, indexé par **numéro** de `# CHAPITRE N` :
@@ -1198,6 +1260,8 @@ export default {
 - Attention : dans `String.raw`, échapper les backticks et `${`.
 - **Déclarer** le fichier dans `SUPPLEMENTS` de `lib/fsjesContenu/index.js`
   (`<id du cours>: <import>`), sinon il n'est pas affiché.
+- Avant le commit : contrôle SEO + système marocain [§1.9](#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06)
+  (`node scripts/controle-cours.mjs <id>` : il lit aussi les résumés, exercices et QCM ajoutés).
 
 ### Norme « cours détaillé » (réécriture des cours FSJES, septembre 2026)
 Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivre.
@@ -1230,7 +1294,10 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   chèque revu par la loi 71-24 (2026). Ne reprendre que ce sur quoi les sources concordent.
 
 ### K3 — Modifier ou supprimer un cours
-- Modifier : éditer `content` (respecter la convention), ou le fichier de compléments.
+- Modifier : éditer `content` (respecter la convention), ou le fichier de compléments, puis
+  contrôle [§1.9](#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06)
+  (`node scripts/controle-cours.mjs <id>`) : une réécriture est l'occasion de remettre les chiffres
+  à l'année en cours.
 - Supprimer : retirer l'entrée de `cours.json`, supprimer son fichier `lib/fsjesContenu/…` et sa
   ligne dans `index.js`, chercher les liens `/cours/<id>` dans `blog.json` et les corriger.
 - Séparer un module en deux (`le cours X doit être séparé en Y (Sx) et Z (Sy)`, précédent :
@@ -1286,7 +1353,11 @@ Espace Droit (`lib/espaces.js`, clé `droit`, couleur violet), créé le 2026-10
 module publié est en ligne au déploiement suivant (pages, sitemap, recherche, accueil). Le titre et
 le H1 de `/droit` se calculent sur les semestres publiés (« Cours de Droit FSJES S1 à S4 (FR et
 arabe) ») : rien à retoucher quand un semestre s'ajoute. Une page de module ou de chapitre en arabe a
-son titre et sa description en arabe. Relire en `npm run dev` avant de committer.
+son titre et sa description en arabe. Relire en `npm run dev` avant de committer, puis contrôle
+[§1.9](#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06) sur le module
+**et** sur son équivalent dans l'autre langue (`node scripts/controle-cours.mjs <id-fr> <id-ar>`) :
+textes marocains (DOC, Moudawana, Code de commerce, Constitution de 2011…), jamais le droit français
+présenté comme règle marocaine.
 - **Noms des facultés** (2026-10-18, Saad n'a pas aimé la séparation FEG / FSJP) : partout
   **« FSJES »** — « Licence FSJES » (`/cours`), « Licence de Droit (FSJES) » (`/droit`). Pas de
   « FEG », « FSJP », « ex-FSJES » ni « Éco-Gestion » dans les textes du site. Les concours et news
@@ -1495,6 +1566,16 @@ son titre et sa description en arabe. Relire en `npm run dev` avant de committer
   des QCM réparties par rotation à l'assemblage (le premier jet mettait presque toujours la bonne réponse au même rang).
   `MOTIFS_DROIT` ajoutés : concurrence / consommation (7 sujets de Master liés), propriété intellectuelle (aucun sujet lié au
   2026-12-05). `llms.txt` : les deux modules ajoutés à la liste Droit.
+- **Septième « ajoute 2 cours left check seo et qui il suit le system marocaine »** (2026-12-06) :
+  `marches-publics-s5` (S5, `public`, parcours `""` : le parcours « Études juridiques, administratives et
+  financières » de la maquette n'est pas dans `droitTaxonomy.js`) : décret 2-22-431 (version consolidée
+  Adala au 2 mars 2026, arabe ; seuils de 40 jours révisés par l'arrêté 441-26 : non cités), CCAG-T
+  (décret 2-14-394, arabe), décret 2-16-344. `modes-alternatifs-reglement-conflits-s6` (S6, `prive`,
+  `metiers-droit-justice`) : loi 95-17 relue en entier (traduction BO 7480 du 5 février 2026), transaction
+  (DOC 1098-1112), Code de la famille 81-82 et 94-97, Code du travail 41 et 549 s., conciliation pénale
+  (loi 03-23 : seuil de peine de l'article 41-1 contradictoire selon les sources, non cité). « Droits
+  réels » marqué ↔ `droit-foncier-s4`. Délais de la loi 95-17 francs (article 102 → 512 CPC) : dernier
+  jour utile J+N+1, reporté si férié. Inline LaTeX `$E$` admis (accents dans `\text{}`).
 - Droit marocain : textes en vigueur (Constitution 2011, DOC, Code de commerce et réformes, Code
   pénal, procédure civile et pénale, lois organiques) ; vérifier chaque article cité.
 - **Fait au lancement** (2026-10-17) : `RESUME` + `SECTIONS` de l'accueil (un lien par semestre,
@@ -1532,6 +1613,9 @@ son titre et sa description en arabe. Relire en `npm run dev` avant de committer
 6. `rédige toute la 1ère Bac` : procéder matière par matière, un commit par matière. La 1ère Bac est
    masquée (`available: false` dans `BAC_NIVEAUX`) : la repasser à `true` seulement quand chaque
    matière a ses chapitres rédigés (règle 1.6), puis vérifier `npm run check`.
+7. Contrôle SEO + système marocain [§1.9](#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06) :
+   `node scripts/controle-cours.mjs /bac/2bac/<slug-matière>` (programme officiel du ministère, barèmes
+   et taux de l'année en cours).
 
 ### B2 — Examens nationaux 2ème Bac
 Affichage : **pas de page par examen**. Les PDF sont listés en liens directs dans la section

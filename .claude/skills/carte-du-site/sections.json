@@ -1,0 +1,961 @@
+{
+  "_comment": "Hand-written layer of the living map. scan.mjs adds the automatic facts (routes, imports, counts, last change) and reports drift: any route, data file, lib/ or scripts/ file not claimed by a section here. Patterns: '*' = one path segment, '**' = anything. Recipe codes must exist in BANQUE_PROMPTS.md.",
+  "shared": [
+    "navigation",
+    "monetisation"
+  ],
+  "_shared": "Sections every page uses (shell, ads). Code links to them are summarised on one line and not drawn in the graph.",
+  "sections": [
+    {
+      "id": "concours",
+      "name": "Concours (sujets réels)",
+      "espace": "master",
+      "role": "Real entrance-exam subjects (Master, Licence d'excellence, Master droit, CNAEM) with transcribed statement, proposed correction and scans. The core of the site.",
+      "routes": [
+        "/concours",
+        "/concours/**"
+      ],
+      "data": [
+        "public/data/concours.json",
+        "public/data/extraits/**",
+        "public/data/corriges/**",
+        "public/images/**"
+      ],
+      "files": [
+        "app/concours/**",
+        "lib/taxonomy.js",
+        "lib/concoursNiveaux.js",
+        "lib/concoursHubs.js",
+        "lib/concoursParModule.js",
+        "lib/universites.js",
+        "app/_shared/concours*.js",
+        "app/_shared/ConcoursLies.js",
+        "app/_shared/BandeUniversites.js",
+        "scripts/nettoyer-*",
+        "scripts/recomposer-scan*",
+        "scripts/recomposer-scan/**",
+        "scripts/filigrane-scans.mjs",
+        "scripts/nettoyer-photo.mjs",
+        "scripts/scrape_fsjesmaster.py",
+        "scripts/upload-images-to-r2.sh",
+        "scripts/verify-r2-images.sh"
+      ],
+      "admin": [
+        "/admin/concours",
+        "/admin/concours/editer",
+        "/admin/concours/import",
+        "/admin/concours/couverture"
+      ],
+      "api": [
+        "/api/concours",
+        "/api/concours/**"
+      ],
+      "recipes": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11",
+        "C13"
+      ],
+      "backlog": "concours left.md",
+      "links": [
+        {
+          "to": "cours-fsjes",
+          "why": "each subject is matched to its Licence module (lib/concoursParModule.js) → 'Concours liés' block on course pages"
+        },
+        {
+          "to": "boutique",
+          "why": "a subject page shows the matching cahier (cahierDuConcours in lib/boutique.js)"
+        },
+        {
+          "to": "prepa",
+          "why": "subjects with niveau 'cnaem' open the Prépa space (lib/contenusPublies.mjs)"
+        },
+        {
+          "to": "social",
+          "why": "subjects are turned into Instagram/Facebook carousels (R1)"
+        },
+        {
+          "to": "pdf",
+          "why": "every subject can be downloaded as PDF (app/_shared/concoursPdf.js)"
+        }
+      ],
+      "rules": [
+        "Never mention AI on public pages; corrections are 'proposé par SaadConcours'.",
+        "statut 'brouillon' = invisible everywhere (getPublicConcours)."
+      ]
+    },
+    {
+      "id": "cours-fsjes",
+      "name": "Cours Licence FSJES (économie-gestion)",
+      "espace": "licence",
+      "role": "Licence courses S1→S6 by module and chapter, with exercises and corrections.",
+      "routes": [
+        "/cours",
+        "/cours/**"
+      ],
+      "data": [
+        "public/data/cours.json"
+      ],
+      "files": [
+        "app/cours/**",
+        "lib/fsjesContenu/**",
+        "lib/coursTaxonomy.js",
+        "lib/fsjesChapitres.js",
+        "app/_shared/LicenceSwitch.js",
+        "app/_shared/CahierCours.js",
+        "scripts/controle-cours.mjs"
+      ],
+      "admin": [
+        "/admin/cours",
+        "/admin/cours/editer"
+      ],
+      "api": [
+        "/api/cours",
+        "/api/cours/**"
+      ],
+      "recipes": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "backlog": "courses titles left.md",
+      "links": [
+        {
+          "to": "concours",
+          "why": "shows the real exam subjects of the module"
+        },
+        {
+          "to": "boutique",
+          "why": "shows the module's cahier (cahierDuCours)"
+        },
+        {
+          "to": "droit",
+          "why": "Droit modules can be 'renvois' to an FSJES course instead of a 2nd copy"
+        },
+        {
+          "to": "infra",
+          "why": "chapter dates for the sitemap come from lib/datesContenu.json (npm run dates:contenu)"
+        }
+      ],
+      "rules": [
+        "Markdown convention '# CHAPITRE n — …' is mandatory: lib/fsjesChapitres.js splits on it.",
+        "ECT/ECS prépa courses are never mixed in here.",
+        "Every new or edited course (K1, K2, K3, K5, B1, prépa) passes scripts/controle-cours.mjs (SEO + Moroccan system) and the §1.9 checklist before commit."
+      ]
+    },
+    {
+      "id": "droit",
+      "name": "Cours de Droit (FR / AR)",
+      "espace": "licence",
+      "role": "Law Licence courses S1→S6, common core then specialisations, in French and Arabic.",
+      "routes": [
+        "/droit",
+        "/droit/**"
+      ],
+      "data": [
+        "public/data/droit.json"
+      ],
+      "files": [
+        "app/droit/**",
+        "lib/droitContenu/**",
+        "lib/droitTaxonomy.js",
+        "lib/droit.js"
+      ],
+      "admin": [
+        "/admin/droit",
+        "/admin/droit/editer"
+      ],
+      "api": [],
+      "recipes": [
+        "K5"
+      ],
+      "backlog": "courses titles left.md",
+      "links": [
+        {
+          "to": "cours-fsjes",
+          "why": "renvoi entries point to an existing FSJES course"
+        },
+        {
+          "to": "concours",
+          "why": "Master droit subjects (niveau master_droit) live in concours.json"
+        },
+        {
+          "to": "boutique",
+          "why": "law cahiers (FR and AR)"
+        }
+      ],
+      "rules": [
+        "Launch flag DROIT_LANCE in lib/contenusPublies.mjs."
+      ]
+    },
+    {
+      "id": "bac",
+      "name": "Bac Éco & Gestion",
+      "espace": "bac",
+      "role": "2ème Bac SEG courses by subject and chapter + national exams (PDF).",
+      "routes": [
+        "/bac",
+        "/bac/**"
+      ],
+      "data": [
+        "public/data/bac.json",
+        "lib/bacNationaux.json",
+        "public/bac/**"
+      ],
+      "files": [
+        "app/bac/**",
+        "lib/bacContenu/**",
+        "lib/bacProgramme.js",
+        "lib/bacNationaux.js",
+        "lib/bacContenuEffectif.js",
+        "app/_shared/bacSeo.js"
+      ],
+      "admin": [
+        "/admin/bac",
+        "/admin/bac/editer"
+      ],
+      "api": [
+        "/api/admin/bac-content",
+        "/api/admin/bac-stats"
+      ],
+      "recipes": [
+        "B1",
+        "B2"
+      ],
+      "links": [
+        {
+          "to": "plan-comptable",
+          "why": "accounting chapters link to the chart of accounts"
+        }
+      ],
+      "rules": [
+        "Course text lives in lib/bacContenu/*.js; public/data/bac.json only holds admin overrides."
+      ]
+    },
+    {
+      "id": "prepa",
+      "name": "Prépa ECT / ECS + CNAEM",
+      "espace": "prepa",
+      "role": "Classes prépa: ECT and ECS courses (kept separate) and real CNAEM subjects.",
+      "routes": [
+        "/prepa",
+        "/prepa/**"
+      ],
+      "data": [
+        "public/data/prepa.json"
+      ],
+      "files": [
+        "app/prepa/**",
+        "lib/prepa.js",
+        "lib/prepaContenu/**",
+        "brouillons-cnaem/**"
+      ],
+      "admin": [],
+      "api": [],
+      "recipes": [
+        "C13"
+      ],
+      "links": [
+        {
+          "to": "concours",
+          "why": "CNAEM subjects are concours entries (niveau 'cnaem'), listed at /concours/cnaem"
+        }
+      ],
+      "rules": [
+        "ECT and ECS courses never mixed with each other or with FSJES."
+      ]
+    },
+    {
+      "id": "evaluation",
+      "name": "QCM / Évaluations (hidden)",
+      "espace": "licence",
+      "role": "Self-assessment MCQs per module. Hidden since 2026-10-28 (QCM_LANCE = false); /evaluation redirects 302 to /concours.",
+      "routes": [
+        "/evaluation",
+        "/evaluation/**"
+      ],
+      "data": [
+        "public/data/quiz.json"
+      ],
+      "files": [
+        "app/evaluation/**",
+        "app/_shared/evalCard.js",
+        "app/_shared/evaluationPdf.js",
+        "app/_shared/progress.js",
+        "scripts/audit-qcm.mjs"
+      ],
+      "admin": [
+        "/admin/evaluations",
+        "/admin/evaluations/editer"
+      ],
+      "api": [
+        "/api/quiz",
+        "/api/quiz/**"
+      ],
+      "recipes": [
+        "E1",
+        "E2"
+      ],
+      "links": [],
+      "rules": [
+        "Relaunch = QCM_LANCE true + remove the _redirects rules (recipe E1)."
+      ]
+    },
+    {
+      "id": "blog",
+      "name": "Blog (guides)",
+      "espace": "master",
+      "role": "Method and orientation articles; also the landing articles for cahiers (A3).",
+      "routes": [
+        "/blog",
+        "/blog/**"
+      ],
+      "data": [
+        "public/data/blog.json"
+      ],
+      "files": [
+        "app/blog/**",
+        "lib/blogTaxonomy.js",
+        "lib/blogDuplicates.js",
+        "app/_shared/blogCard.js"
+      ],
+      "admin": [
+        "/admin/blog",
+        "/admin/blog/editer"
+      ],
+      "api": [
+        "/api/blog",
+        "/api/blog/**"
+      ],
+      "recipes": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "links": [
+        {
+          "to": "concours",
+          "why": "articles link to subjects"
+        },
+        {
+          "to": "boutique",
+          "why": "cahier articles push to the shop"
+        }
+      ],
+      "rules": [
+        "Near-duplicates are de-indexed (lib/blogDuplicates.js)."
+      ]
+    },
+    {
+      "id": "boutique",
+      "name": "Boutique (cahiers PDF via WhatsApp)",
+      "espace": "licence",
+      "role": "Shop window for paid preparation cahiers. Order on WhatsApp; the PDF is sent by the EnvoiPdf app from the saadconcours.space Drive — never hosted on the site.",
+      "routes": [
+        "/boutique",
+        "/boutique/**"
+      ],
+      "data": [
+        "public/data/boutique.json",
+        "lib/boutiqueApercus.json",
+        "public/images/boutique/**"
+      ],
+      "files": [
+        "app/boutique/**",
+        "lib/boutique.js",
+        "app/_shared/boutiqueCard.js",
+        "scripts/apercu-cahiers.py",
+        "scripts/cahier-pdf/**"
+      ],
+      "admin": [
+        "/admin/boutique",
+        "/admin/boutique/editer"
+      ],
+      "api": [],
+      "recipes": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "A3"
+      ],
+      "external": [
+        "Desktop\\EnvoiPDF (Apps Script + PWA + APK) sends PDFs",
+        "Drive saadconcours.space@gmail.com = only PDF storage (tools/cahier-drive.js)",
+        "docs/cahier-*/ = cahier sources (not in git)"
+      ],
+      "links": [
+        {
+          "to": "cours-fsjes",
+          "why": "cahier card on each matching course page"
+        },
+        {
+          "to": "concours",
+          "why": "cahier card on matching subject pages (Master cahiers)"
+        },
+        {
+          "to": "monetisation",
+          "why": "WhatsApp floating button / channel"
+        }
+      ],
+      "rules": [
+        "Cahier update = notes-maj.js entry + cahier-drive.js + preview + APK rebuild."
+      ]
+    },
+    {
+      "id": "plan-comptable",
+      "name": "Plan comptable marocain",
+      "espace": "outil",
+      "role": "Reference tool: classes, rubriques, postes and accounts of the Moroccan chart of accounts.",
+      "routes": [
+        "/plan-comptable",
+        "/plan-comptable/**"
+      ],
+      "data": [],
+      "files": [
+        "app/plan-comptable/**",
+        "lib/planComptable.js"
+      ],
+      "admin": [],
+      "api": [],
+      "recipes": [
+        "X5"
+      ],
+      "links": [
+        {
+          "to": "cours-fsjes",
+          "why": "accounting courses link to accounts"
+        },
+        {
+          "to": "bac",
+          "why": "Bac accounting chapters"
+        }
+      ],
+      "rules": []
+    },
+    {
+      "id": "news",
+      "name": "News / concours ouverts (off the public site)",
+      "espace": "aucun",
+      "role": "Open-registration announcements. Removed from the public site on 2026-09-24 (AdSense); file and scraper kept.",
+      "routes": [],
+      "data": [
+        "public/data/news.json"
+      ],
+      "files": [
+        "scripts/fetch_almaster.py",
+        "scripts/requirements.txt",
+        ".github/workflows/update-news.yml"
+      ],
+      "admin": [
+        "/admin/annonces",
+        "/admin/annonces/editer"
+      ],
+      "api": [
+        "/api/news",
+        "/api/news/**",
+        "/api/alerts/**"
+      ],
+      "recipes": [
+        "N1"
+      ],
+      "links": [],
+      "rules": [
+        "Not deployed: prerender-to-assets.mjs drops news.json."
+      ]
+    },
+    {
+      "id": "navigation",
+      "name": "Navigation, design & home",
+      "espace": "tous",
+      "role": "The shell every page uses: spaces registry, header/menu/footer, home page, search, colours and tokens, static pages.",
+      "routes": [
+        "/",
+        "/recherche",
+        "/a-propos",
+        "/contact",
+        "/faq",
+        "/confidentialite",
+        "/mentions-legales"
+      ],
+      "data": [],
+      "files": [
+        "lib/espaces.js",
+        "lib/contenusPublies.mjs",
+        "app/layout.js",
+        "app/page.js",
+        "app/HomeClient.js",
+        "app/globals.css",
+        "app/error.js",
+        "app/not-found.js",
+        "app/opengraph-image.js",
+        "app/recherche/**",
+        "app/a-propos/**",
+        "app/contact/**",
+        "app/faq/**",
+        "app/confidentialite/**",
+        "app/mentions-legales/**",
+        "app/_shared/chrome.js",
+        "app/_shared/ChromeInit.js",
+        "app/_shared/icons.js",
+        "app/_shared/BrandLogo.js",
+        "app/_shared/ThemeToggle.js",
+        "app/_shared/space.css",
+        "app/_shared/categoryStyle.js",
+        "app/_shared/format.js",
+        "app/_shared/seoText.js",
+        "app/_shared/listingSchema.js",
+        "app/_shared/JsonLd.js",
+        "app/_shared/ogImage.js",
+        "app/_shared/appIcon.js",
+        "app/_shared/mathMarkdown.js",
+        "app/_shared/MathScripts.js",
+        "app/_shared/latexPlainText.js",
+        "app/_shared/DuaToast.js",
+        "app/_shared/AvisUtile.js",
+        "app/_shared/CommunauteCta.js",
+        "app/_shared/EmailGateModal.js",
+        "lib/store.js",
+        "lib/dateRange.js",
+        "lib/github.js",
+        "public/fonts/**",
+        "scripts/og-logos.mjs",
+        "assets/**",
+        "apercu-partage/**"
+      ],
+      "admin": [],
+      "api": [
+        "/api/settings"
+      ],
+      "recipes": [
+        "X1"
+      ],
+      "links": [
+        {
+          "to": "infra",
+          "why": "contenusPublies.mjs runs at build and decides which tabs exist"
+        },
+        {
+          "to": "concours",
+          "why": "lib/store.js is the read layer for all public/data/*.json"
+        }
+      ],
+      "rules": [
+        "Add a section = one entry in lib/espaces.js (recipe X1). No 'bientôt' tabs (AdSense)."
+      ]
+    },
+    {
+      "id": "monetisation",
+      "name": "Monétisation (AdSense, partners, WhatsApp)",
+      "espace": "tous",
+      "role": "AdSense slots, direct-sold partner banners, WhatsApp floating button and channel. Config in settings.json, baked into pages at build.",
+      "routes": [],
+      "data": [
+        "public/data/settings.json",
+        "public/ads.txt"
+      ],
+      "files": [
+        "app/_shared/adPlacements.js",
+        "app/_shared/AdSlot.js",
+        "app/_shared/partnerAds.js",
+        "app/_shared/ChaineWhatsapp.js",
+        "app/_shared/boutonFlottant.js",
+        "ads/**"
+      ],
+      "admin": [
+        "/admin/monetisation",
+        "/admin/reglages"
+      ],
+      "api": [
+        "/api/track/ad"
+      ],
+      "recipes": [
+        "X3",
+        "X4"
+      ],
+      "links": [
+        {
+          "to": "stats",
+          "why": "banner views/clicks counted in D1"
+        },
+        {
+          "to": "boutique",
+          "why": "WhatsApp button is the order channel"
+        }
+      ],
+      "rules": [
+        "AdSense 'low value content' guard: scripts/audit-contenu.mjs (§1.6)."
+      ]
+    },
+    {
+      "id": "stats",
+      "name": "Stats, subscribers & KV (D1)",
+      "espace": "admin",
+      "role": "Visitor tracking batched to /api/track/batch → D1 database 'saad-concours-kv' (Redis-like layer). Also subscribers, trash, audit log, sessions.",
+      "routes": [],
+      "data": [],
+      "files": [
+        "lib/analytics.js",
+        "lib/kvD1.js",
+        "lib/kvBridge.js",
+        "lib/redis.js",
+        "lib/subscribers.js",
+        "lib/trash.js",
+        "lib/auditLog.js",
+        "scripts/copy-kv.mjs",
+        "scripts/kv-to-d1.mjs",
+        "scripts/kvAuth.mjs",
+        ".github/workflows/kv-migrate.yml"
+      ],
+      "admin": [
+        "/admin/statistiques",
+        "/admin/activite",
+        "/admin/abonnes"
+      ],
+      "api": [
+        "/api/track/**",
+        "/api/kv",
+        "/api/kv/**",
+        "/api/admin/metrics",
+        "/api/admin/activity",
+        "/api/admin/subscribers",
+        "/api/admin/trash",
+        "/api/alerts/**"
+      ],
+      "recipes": [],
+      "links": [
+        {
+          "to": "admin",
+          "why": "dashboards read D1 through the Worker"
+        }
+      ],
+      "rules": [
+        "Only /api/track/batch is called by visitors. D1 free plan: 100k rows written/day."
+      ]
+    },
+    {
+      "id": "commentaires",
+      "name": "Commentaires (questions des élèves)",
+      "espace": "tous",
+      "role": "Questions/comments block under every chapter (cours, droit, bac, prépa), concours subject, blog article, cahier and QCM. Pages stay static: the block calls GET/POST /api/comments (entry Worker → D1) only when the reader nears the bottom. Moderated: nothing is public before approval in /admin/commentaires.",
+      "routes": [],
+      "data": [],
+      "files": [
+        "lib/comments.js",
+        "app/_shared/Commentaires.js",
+        "app/admin/_features/Comments.js"
+      ],
+      "admin": [
+        "/admin/commentaires"
+      ],
+      "api": [
+        "/api/comments",
+        "/api/admin/comments"
+      ],
+      "recipes": [],
+      "links": [
+        {
+          "to": "stats",
+          "why": "comments live in the D1 KV store (keys comments:*), rate limits share lib/analytics.js"
+        },
+        {
+          "to": "admin",
+          "why": "moderation screen + pending badge in the console menu"
+        }
+      ],
+      "rules": [
+        "Anti-spam (lib/comments.js header): bot filter, honeypot, signed form token (>= 4 s), 3/10 min + 10/day per IP, no links / phone numbers, duplicate check, pending queue capped at 300, moderation before publication.",
+        "New page type with comments: add <Commentaires /> AND extend PATH_RE in lib/comments.js."
+      ]
+    },
+    {
+      "id": "admin",
+      "name": "Console /admin",
+      "espace": "admin",
+      "role": "Password-protected console. The browser edits JSON from GitHub's CDN and /api/admin/repo/commit writes ONE commit → triggers a deploy.",
+      "routes": [],
+      "data": [],
+      "files": [
+        "app/admin/**",
+        "lib/adminAuth.js",
+        "lib/session.js",
+        "lib/security.js",
+        "lib/loginRateLimit.js",
+        "lib/githubGit.js",
+        "lib/githubOidc.js",
+        "middleware.js"
+      ],
+      "admin": [
+        "/admin",
+        "/admin/login"
+      ],
+      "api": [
+        "/api/admin/**"
+      ],
+      "recipes": [],
+      "links": [
+        {
+          "to": "infra",
+          "why": "each save = a commit on main = a Cloudflare deploy (3-5 min)"
+        }
+      ],
+      "rules": [
+        "Admin pages are prerendered client shells; never read cookies()/headers() server-side."
+      ]
+    },
+    {
+      "id": "social",
+      "name": "Réseaux sociaux (robot + carrousels)",
+      "espace": "externe",
+      "role": "Social studio in the console, a queue in KV, and a GitHub Action that publishes posts.",
+      "routes": [],
+      "data": [],
+      "files": [
+        "lib/socialPlan.js",
+        "lib/socialStyles.js",
+        "lib/socialReserve.mjs",
+        "scripts/social/**",
+        ".github/workflows/social-publish.yml",
+        "promo-video/**"
+      ],
+      "admin": [
+        "/admin/social"
+      ],
+      "api": [
+        "/api/admin/social",
+        "/api/admin/social/**"
+      ],
+      "recipes": [
+        "R1"
+      ],
+      "external": [
+        "Instagram / Facebook / TikTok @saadconcours.space",
+        "promo-video/ (Reels, own BANQUE_PROMPTS_VIDEO.md)"
+      ],
+      "links": [
+        {
+          "to": "concours",
+          "why": "posts are built from subjects"
+        },
+        {
+          "to": "stats",
+          "why": "the queue lives in D1 via /api/kv"
+        }
+      ],
+      "rules": [
+        "Videos follow promo-video/BANQUE_PROMPTS_VIDEO.md (script first, then stop)."
+      ]
+    },
+    {
+      "id": "pdf",
+      "name": "PDF des pages (studio PDF)",
+      "espace": "tous",
+      "role": "Client-side PDF export of courses, subjects and QCMs, 'Cahier' design, Quran verse cover. Settings in settings.json (pdf*).",
+      "routes": [],
+      "data": [],
+      "files": [
+        "app/_shared/pdf*.js",
+        "app/_shared/coursPdf.js",
+        "app/_shared/concoursPdf.js",
+        "app/_shared/quranVerses.js"
+      ],
+      "admin": [
+        "/admin/pdf"
+      ],
+      "api": [
+        "/api/track/pdf-download"
+      ],
+      "recipes": [],
+      "links": [
+        {
+          "to": "concours",
+          "why": "subject PDFs"
+        },
+        {
+          "to": "cours-fsjes",
+          "why": "course PDFs"
+        }
+      ],
+      "rules": [
+        "jsPDF cannot draw Arabic: Arabic is rendered as images (pdfArabic.js, pdfVerse.js)."
+      ]
+    },
+    {
+      "id": "infra",
+      "name": "Build, déploiement & SEO",
+      "espace": "tous",
+      "role": "next build → prerender-to-assets (pages served as static assets, never via the Worker) → wrangler deploy of 2 Workers → checks → IndexNow. Sitemap, redirects, headers, llms.txt.",
+      "routes": [
+        "/sitemap.xml"
+      ],
+      "data": [
+        "lib/datesContenu.json",
+        "public/_headers",
+        "public/_redirects",
+        "public/robots.txt",
+        "public/llms.txt",
+        "public/manifest.webmanifest",
+        "public/*.png",
+        "public/*.ico",
+        "public/*.txt"
+      ],
+      "files": [
+        "next.config.mjs",
+        "open-next.config.ts",
+        "wrangler.jsonc",
+        "wrangler.next.jsonc",
+        "worker/**",
+        "app/sitemap.js",
+        "lib/datesContenu.js",
+        "scripts/prerender-to-assets.mjs",
+        "scripts/build-app-data.mjs",
+        "scripts/build-worker-routes.mjs",
+        "scripts/audit-contenu.mjs",
+        "scripts/indexnow.mjs",
+        "scripts/dates-contenu.mjs",
+        ".github/workflows/ci.yml",
+        ".github/workflows/deploy-cloudflare.yml",
+        "package.json",
+        "eslint.config.mjs",
+        "jsconfig.json"
+      ],
+      "admin": [],
+      "api": [
+        "/api/admin/health"
+      ],
+      "recipes": [
+        "P1",
+        "M1",
+        "M2",
+        "S1"
+      ],
+      "links": [],
+      "rules": [
+        "A public page must never invoke the Worker (Error 1102): no cookies()/headers()/dynamic.",
+        "Push on main = production deploy."
+      ]
+    },
+    {
+      "id": "pilotage",
+      "name": "Pilotage (docs, recipes, backlogs)",
+      "espace": "externe",
+      "role": "How the project is run: BANQUE_PROMPTS.md (commands → recipes), README (architecture rules), backlogs, strategy, and this map. Not deployed.",
+      "routes": [],
+      "data": [],
+      "files": [
+        "*.md",
+        "CARTE_DU_SITE.html",
+        ".gitignore",
+        ".gitattributes",
+        ".graphifyignore",
+        ".claude/skills/**"
+      ],
+      "admin": [],
+      "api": [],
+      "recipes": [],
+      "links": [
+        {
+          "to": "infra",
+          "why": "README holds the hosting rules every change must respect"
+        }
+      ],
+      "rules": [
+        "Content requests go through BANQUE_PROMPTS.md first (CLAUDE.md)."
+      ]
+    }
+  ],
+  "flows": [
+    {
+      "id": "publish",
+      "name": "Publishing content",
+      "steps": [
+        "Claude (BANQUE recipe) or /admin edits public/data/*.json",
+        "commit on main",
+        "GitHub Actions deploy-cloudflare.yml",
+        "next build (contenusPublies.mjs opens tabs)",
+        "prerender-to-assets.mjs → Cloudflare assets",
+        "production checks + IndexNow"
+      ],
+      "sections": [
+        "concours",
+        "cours-fsjes",
+        "droit",
+        "blog",
+        "boutique",
+        "infra",
+        "navigation"
+      ]
+    },
+    {
+      "id": "admin-write",
+      "name": "How /admin saves",
+      "steps": [
+        "browser reads raw JSON from GitHub CDN (by commit hash)",
+        "applies the change itself",
+        "POST /api/admin/repo/commit",
+        "one commit (JSON + Markdown mirrors + images), 409 if file changed",
+        "deploy (3-5 min)"
+      ],
+      "sections": [
+        "admin",
+        "infra"
+      ]
+    },
+    {
+      "id": "vente-cahier",
+      "name": "Selling a cahier",
+      "steps": [
+        "course / subject / blog page shows the cahier card",
+        "/boutique/<id>",
+        "WhatsApp order",
+        "payment by hand",
+        "EnvoiPdf app emails the PDF from the Drive"
+      ],
+      "sections": [
+        "cours-fsjes",
+        "concours",
+        "blog",
+        "boutique",
+        "monetisation"
+      ]
+    },
+    {
+      "id": "stats",
+      "name": "Visitor statistics",
+      "steps": [
+        "static page (no Worker)",
+        "client batches events",
+        "POST /api/track/batch → entry Worker",
+        "D1 saad-concours-kv",
+        "/admin/statistiques"
+      ],
+      "sections": [
+        "stats",
+        "admin"
+      ]
+    },
+    {
+      "id": "social",
+      "name": "Social posts",
+      "steps": [
+        "subjects in concours.json",
+        "R1 carousels / admin social studio",
+        "queue in D1 (/api/kv)",
+        "social-publish.yml → scripts/social/publier.mjs"
+      ],
+      "sections": [
+        "concours",
+        "social",
+        "stats"
+      ]
+    }
+  ]
+}

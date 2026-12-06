@@ -3,6 +3,11 @@
 Site Next.js (Cloudflare Workers) de sujets de concours Master, cours FSJES/Bac, QCM et blog.
 Présentation et règles d'hébergement : `README.md`.
 
+**Carte vivante du site** : `CARTE_DU_SITE.md` (+ `CARTE_DU_SITE.html`) dit quelle section possède
+quelles pages, données, code, écrans admin et recettes, et comment les sections se parlent.
+Skills : `carte-du-site` (carte, « où est X », mise à jour), `impact` (avant de toucher du code
+partagé : ce que ça casse), `point` (où on en est, quoi faire ensuite).
+
 ## Banque de prompts — à lire avant toute tâche de contenu
 
 Les demandes courtes sur le contenu (« ajoute 10 concours », « corrige l'énoncé de X »,
