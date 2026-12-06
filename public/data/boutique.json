@@ -289,7 +289,7 @@
     "niveau": "licence",
     "matiere": "Microéconomie",
     "cours": "micro_cours",
-    "description": "Ce cahier prépare l'examen de **Microéconomie** du semestre 1 en Licence FSJES (économie et gestion). La micro est un module de **calcul** : le cahier est donc fait pour t'entraîner à calculer, pas à cocher des cases. Il est écrit en **français simple**, avec des graphiques clairs et des exemples marocains.\n\nChaque chapitre suit le même plan : l'essentiel du cours, les définitions à réciter, les formules, un schéma, les pièges de l'examen, 6 QCM **de cours seulement**, 2 questions de cours, puis **le TD du chapitre : 4 exercices**, du plus simple au plus difficile. Chaque corrigé explique le pourquoi de chaque étape et renvoie à la partie du cours du site à revoir.\n\nÀ la fin : la méthodologie de l'épreuve, **4 examens blancs gradués** au format des FSJES (facile, moyen, difficile, très difficile), avec barème et corrigé expliqué, et un **mémo de la veille** avec toutes les formules.\n\nLe cours complet reste gratuit sur le site : [Microéconomie 1](/cours/micro_cours) et [Microéconomie 2](/cours/micro2_cours). Le cahier y ajoute l'entraînement et la méthode, dans un seul PDF à lire sur ton téléphone ou à imprimer.",
+    "description": "Ce cahier prépare l'examen de **Microéconomie** du semestre 1 en Licence FSJES (économie et gestion). La micro est un module de **calcul** : le cahier est donc fait pour t'entraîner à calculer, pas à cocher des cases. Il est écrit en **français simple**, avec des graphiques clairs et des exemples marocains.\n\nChaque chapitre suit le même plan : l'essentiel du cours, les définitions à réciter, les formules, un schéma, les pièges de l'examen, 6 QCM **de cours seulement**, 2 questions de cours, puis **le TD du chapitre : 4 exercices**, du plus simple au plus difficile. Chaque corrigé explique le pourquoi de chaque étape et renvoie à la partie du cours du site à revoir.\n\nUne partie entière est consacrée à la **méthode de Lagrange** : maximiser l'utilité ou la production, minimiser la dépense ou le coût, avec la méthode en 6 étapes, le sens des multiplicateurs, le second ordre et 4 exercices corrigés.\n\nÀ la fin : la méthodologie de l'épreuve, **4 examens blancs gradués** au format des FSJES (facile, moyen, difficile, très difficile), avec barème et corrigé expliqué, et un **mémo de la veille** avec toutes les formules.\n\nLe cours complet reste gratuit sur le site : [Microéconomie 1](/cours/micro_cours) et [Microéconomie 2](/cours/micro2_cours). Le cahier y ajoute l'entraînement et la méthode, dans un seul PDF à lire sur ton téléphone ou à imprimer.",
     "sommaire": [
       "Bienvenue, plan de révision en 14 jours ou en 7 jours",
       "Partie 0 · Les 52 mots de la microéconomie (français-arabe)",
@@ -303,21 +303,23 @@
       "Chapitre 8 · L'entreprise en concurrence pure et parfaite",
       "Chapitre 9 · Le monopole",
       "Chapitre 10 · L'oligopole et la théorie des jeux",
-      "Partie 11 · La méthodologie des épreuves",
-      "Partie 12 · Quatre examens blancs corrigés, du plus facile au plus difficile",
-      "Partie 13 · Le mémo de la veille"
+      "Partie 11 · Maximiser et minimiser sous contrainte : la méthode de Lagrange",
+      "Partie 12 · La méthodologie des épreuves",
+      "Partie 13 · Quatre examens blancs corrigés, du plus facile au plus difficile",
+      "Partie 14 · Le mémo de la veille"
     ],
     "pointsForts": [
       "40 exercices de TD corrigés pas à pas, 4 par chapitre, avec renvoi au cours",
       "4 examens blancs gradués : facile, moyen, difficile, très difficile",
       "QCM réservés au cours : les calculs se font en exercices rédigés, comme à l'examen",
+      "Une partie sur la méthode de Lagrange : maximisation et minimisation sous contrainte, 4 exercices corrigés",
       "Consommateur, producteur, coûts, concurrence, monopole et oligopole",
       "Lexique de 52 mots en français-arabe et mémo de la veille"
     ],
     "prix": 50,
     "prixBarre": null,
     "devise": "MAD",
-    "pages": 94,
+    "pages": 99,
     "format": "PDF",
     "couverture": "images/boutique/cahier-microeconomie-s1/couverture-v2.webp",
     "apercu": "",
