@@ -26,6 +26,7 @@ export const NAV = [
       { couleur: "rose", href: "/admin/social", icon: "share", label: "Studio social" },
       { couleur: "violet", href: "/admin/pdf", icon: "palette", label: "Studio PDF" },
       { couleur: "sky", href: "/admin/abonnes", icon: "users", label: "Abonnés" },
+      { couleur: "teal", href: "/admin/commentaires", icon: "mail", label: "Commentaires", badge: "comments" },
     ],
   },
   {

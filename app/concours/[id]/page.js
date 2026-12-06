@@ -11,6 +11,7 @@ import { formatQCM, markQcmOptions, marquerBlocsArabes, marquerBlocsLatins } fro
 import { renderMarkdownWithMath } from "../../_shared/mathMarkdown";
 import { concoursSeo } from "../../_shared/concoursSeo";
 import ConcoursDetailClient, { ShareButton, DownloadPdfButton } from "./ConcoursDetailClient";
+import Commentaires from "../../_shared/Commentaires";
 import AdSlot from "../../_shared/AdSlot";
 import { ogImageSize, ogImageContentType } from "../../_shared/ogImage";
 import MathScripts from "../../_shared/MathScripts";
@@ -411,6 +412,8 @@ export default async function ConcoursDetailPage(props) {
         <AdSlot settings={settings} placement="concours_bottom" />
 
         <ConcoursDetailClient concours={{ id: c.id }} />
+
+        <Commentaires type="concours" />
 
         {/* Plus de bloc « Questions fréquentes » : c'étaient les mêmes
            questions génériques (« Ce sujet est-il gratuit ? ») sur chaque

@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { marked } from "marked";
 import { getAllBoutique, getAllCours, getAllDroit, getSettings } from "@/lib/store";
+import Commentaires from "../../_shared/Commentaires";
 import ChaineWhatsapp from "../../_shared/ChaineWhatsapp";
 import { chromeHtml, footerHtml } from "../../_shared/chrome";
 import { renderMarkdownWithMath } from "../../_shared/mathMarkdown";
@@ -653,6 +654,8 @@ export default async function ProduitPage(props) {
               </a>
             </section>
           )}
+
+          <Commentaires type="cahier" />
 
           {autres.length > 0 && (
             <section className="bac-group">

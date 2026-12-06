@@ -15,6 +15,7 @@ import { cahierDuCours } from "../../../../lib/boutique";
 import ConcoursLies from "../../../_shared/ConcoursLies";
 import CahierCours, { CahierLien, CahierSide } from "../../../_shared/CahierCours";
 import ChaineWhatsapp from "../../../_shared/ChaineWhatsapp";
+import Commentaires from "../../../_shared/Commentaires";
 import AvisUtile from "../../../_shared/AvisUtile";
 import AdSlot from "../../../_shared/AdSlot";
 import { fitTitle, clampDescription } from "../../../_shared/seoText";
@@ -322,6 +323,8 @@ export default async function CoursChapitrePage(props) {
                   </a>
                 )}
               </nav>
+
+              <Commentaires />
 
               <ChaineWhatsapp settings={settings} />
             </main>

@@ -13,6 +13,7 @@ import { BAC_MATIERES_PUBLIEES, bacNiveauInfo, findBacMatiere, findBacChapitre, 
 import { getBacChapitreEffectif, getBacMatiereEffectif } from "../../../../../lib/bacContenuEffectif";
 import { Icon } from "../../../../_shared/icons";
 import ChaineWhatsapp from "../../../../_shared/ChaineWhatsapp";
+import Commentaires from "../../../../_shared/Commentaires";
 import AvisUtile from "../../../../_shared/AvisUtile";
 import { getSettings } from "@/lib/store";
 
@@ -215,6 +216,8 @@ export default async function BacChapitrePage(props) {
                   <span />
                 )}
               </nav>
+
+              <Commentaires lang={m.lang === "ar" ? "ar" : "fr"} />
 
               <ChaineWhatsapp settings={settings} ar={m.lang === "ar"} />
             </main>

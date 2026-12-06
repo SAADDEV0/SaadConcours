@@ -9,6 +9,7 @@ import MathScripts from "../../../../_shared/MathScripts";
 import BacQcm from "../../../../bac/BacQcm";
 import BacChapitreClient from "../../../../bac/BacChapitreClient";
 import AdSlot from "../../../../_shared/AdSlot";
+import Commentaires from "../../../../_shared/Commentaires";
 import AvisUtile from "../../../../_shared/AvisUtile";
 import ConcoursLies from "../../../../_shared/ConcoursLies";
 import ChaineWhatsapp from "../../../../_shared/ChaineWhatsapp";
@@ -292,6 +293,8 @@ export default async function PrepaChapitrePage(props) {
                   </a>
                 )}
               </nav>
+
+              <Commentaires />
 
               <ChaineWhatsapp settings={settings} />
             </main>

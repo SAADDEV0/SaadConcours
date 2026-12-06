@@ -54,14 +54,29 @@ function useSideCollapsed() {
   return { collapsed, toggle };
 }
 
-// Pastilles du menu : brouillons de concours, annonces qui ferment bientôt.
+// Pastilles du menu : brouillons de concours, annonces qui ferment bientôt,
+// commentaires en attente (relus à chaque changement de page de la console).
 function useBadges() {
   const [badges, setBadges] = useState({});
+  const pathname = usePathname();
+  useEffect(() => {
+    let alive = true;
+    fetch("/api/admin/comments?count=1", { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (alive && d && typeof d.pending === "number") setBadges((b) => ({ ...b, comments: { n: d.pending, tone: "warn", title: "commentaires en attente" } }));
+      })
+      .catch(() => {});
+    return () => {
+      alive = false;
+    };
+  }, [pathname]);
   useEffect(() => {
     function compute() {
       const concours = getCached("data/concours.json")?.data;
       const news = getCached("data/news.json")?.data;
-      setBadges({
+      setBadges((prev) => ({
+        comments: prev.comments,
         concours: Array.isArray(concours) ? { n: concours.filter((c) => c.statut === "brouillon").length, tone: "", title: "brouillons" } : null,
         news: Array.isArray(news)
           ? {
@@ -73,7 +88,7 @@ function useBadges() {
               title: "ferment sous 3 jours",
             }
           : null,
-      });
+      }));
     }
     compute();
     loadJson("data/news.json").catch(() => {});

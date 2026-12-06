@@ -9,6 +9,7 @@ import MathScripts from "../../../_shared/MathScripts";
 import BacQcm from "../../../bac/BacQcm";
 import BacChapitreClient from "../../../bac/BacChapitreClient";
 import AdSlot from "../../../_shared/AdSlot";
+import Commentaires from "../../../_shared/Commentaires";
 import AvisUtile from "../../../_shared/AvisUtile";
 import { fitTitle, clampDescription } from "../../../_shared/seoText";
 import { droitLangueInfo, droitRangLabel } from "../../../../lib/droitTaxonomy";
@@ -331,6 +332,8 @@ export default async function DroitChapitrePage(props) {
                   </a>
                 )}
               </nav>
+
+              <Commentaires lang={ar ? "ar" : "fr"} />
 
               <ChaineWhatsapp settings={settings} ar={ar} />
             </main>

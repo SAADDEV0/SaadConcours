@@ -920,6 +920,41 @@ body:has(.wa-fab:not(.wa-fab-apercu)) footer.site-footer{padding-bottom:calc(22p
 .avis-utile-btn:focus-visible{outline:2px solid var(--accent); outline-offset:2px;}
 .avis-utile-up[aria-pressed="true"]{border-color:var(--green); background:var(--green-dim); color:var(--green);}
 .avis-utile-down[aria-pressed="true"]{border-color:var(--amber); background:var(--amber-dim); color:var(--amber);}
+/* Questions et commentaires en bas des chapitres, sujets, articles, cahiers (Commentaires.js). */
+.com{margin:32px 0 0; padding:20px; border:1px solid var(--border); border-radius:var(--radius); background:var(--bg-card); scroll-margin-top:calc(var(--header-h) + 16px);}
+.com-titre{display:flex; align-items:center; gap:10px; margin:0 0 4px; font-family:var(--font-head); font-size:var(--fs-lg); line-height:var(--lh-snug); color:var(--text);}
+.com-count{display:inline-flex; align-items:center; justify-content:center; min-width:26px; height:24px; padding:0 8px; border-radius:999px; background:var(--accent-dim); color:var(--accent-ink); font-size:var(--fs-sm); font-weight:700;}
+.com-invite{margin:0 0 16px; color:var(--text-dim); font-size:var(--fs-sm); line-height:1.5;}
+.com-vide{margin:0 0 16px; padding:14px; border:1px dashed var(--border-strong); border-radius:var(--radius-sm); color:var(--text-faint); font-size:var(--fs-sm); text-align:center;}
+.com-list{list-style:none; margin:0 0 18px; padding:0; display:flex; flex-direction:column; gap:14px;}
+.com-item{display:flex; gap:12px; align-items:flex-start;}
+.com-avatar{flex:none; display:inline-flex; align-items:center; justify-content:center; width:36px; height:36px; border-radius:50%; background:var(--accent-dim); color:var(--accent-ink); font-weight:700;}
+.com-main{flex:1; min-width:0;}
+.com-meta{display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; font-size:var(--fs-sm);}
+.com-name{color:var(--text);}
+.com-date{color:var(--text-faint); font-size:var(--fs-xs);}
+.com-badge{padding:1px 8px; border-radius:999px; background:var(--amber-dim); color:var(--amber); font-size:var(--fs-xs); font-weight:600;}
+.com-pending .com-body{color:var(--text-dim);}
+.com-body{margin:4px 0 0; color:var(--text); font-size:var(--fs-base); line-height:var(--lh-body); white-space:pre-wrap; overflow-wrap:anywhere;}
+.com-reply{margin-top:10px; padding:10px 14px; border-inline-start:3px solid var(--accent-fill); border-radius:var(--radius-sm); background:var(--bg-inset);}
+.com-team{color:var(--accent);}
+.com-form{display:flex; flex-direction:column; gap:10px;}
+.com-input{width:100%; box-sizing:border-box; padding:10px 12px; border:1px solid var(--border-strong); border-radius:var(--radius-sm); background:var(--bg); color:var(--text); font:inherit; font-size:var(--fs-base);}
+.com-input:focus{outline:none; border-color:var(--accent); box-shadow:var(--focus-ring);}
+.com-input[name="prenom"]{max-width:280px;}
+.com-textarea{resize:vertical; min-height:96px; line-height:1.5;}
+.com-hp{position:absolute; left:-10000px; width:1px; height:1px; overflow:hidden;}
+.com-actions{display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px;}
+.com-regle{flex:1; min-width:200px; color:var(--text-faint); font-size:var(--fs-xs); line-height:1.4;}
+.com-compteur{color:var(--text-faint); font-size:var(--fs-xs);}
+.com-btn{min-height:40px; padding:0 20px; border:0; border-radius:999px; background:var(--accent-fill); color:#fff; font:inherit; font-weight:700; cursor:pointer;}
+.com-btn:hover:not(:disabled){filter:brightness(1.08);}
+.com-btn:disabled{opacity:.55; cursor:default;}
+.com-btn:focus-visible{outline:2px solid var(--accent); outline-offset:2px;}
+.com-msg{margin:0; padding:10px 12px; border-radius:var(--radius-sm); font-size:var(--fs-sm);}
+.com-msg-ok{background:var(--green-dim); color:var(--green);}
+.com-msg-err{background:var(--red-dim); color:var(--red);}
+@media print{.com{display:none;}}
 .wa-fab:hover{filter:brightness(.92); transform:translateY(-2px);}
 .wa-fab:focus-visible{outline:none; box-shadow:0 0 0 3px #fff, 0 0 0 6px var(--fab-ring, #25d366);}
 /* WhatsApp aux couleurs de la marque (refonte 2026-12) : le logo blanc dans

@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { getPublicQuiz } from "@/lib/store";
 import { chromeHtml, footerHtml } from "../../_shared/chrome";
+import Commentaires from "../../_shared/Commentaires";
 import EvaluationDetailClient from "./EvaluationDetailClient";
 import { fitTitle, clampDescription } from "../../_shared/seoText";
 
@@ -156,6 +157,8 @@ export default async function EvaluationDetailPage(props) {
             ← Tous les QCM
           </a>
         </div>
+
+        <Commentaires type="qcm" />
 
         {related.length > 0 && (
           <section className="bac-group">
