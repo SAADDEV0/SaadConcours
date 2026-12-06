@@ -1,5 +1,5 @@
 import { ImageResponse } from "next/og";
-import { readFile } from "node:fs/promises";
+import { readFile, readdir } from "node:fs/promises";
 import { join } from "node:path";
 import { logoSvg } from "./appIcon";
 
@@ -28,16 +28,65 @@ const KINDS = {
   droit: { label: "Cours de droit", color: "#d8b4fe" },
 };
 
-// Le chapeau du logo, seul et en grand, en filigrane à droite de la carte.
-function capWatermark(px) {
+// Fond : les logos des universités d'origine des sujets, en filigrane blanc,
+// en rangées inclinées sur toute la carte (2026-12-06, à la place du chapeau
+// seul). Silhouettes PNG tirées des logos de l'accueil par
+// scripts/og-logos.mjs (next/og ne lit pas le WebP).
+const LOGO_DIR = join(process.cwd(), "assets", "og-logos");
+const LOGO_H = 84;
+let logosPromise;
+function loadLogos() {
+  logosPromise ??= readdir(LOGO_DIR)
+    .then((files) =>
+      Promise.all(
+        files
+          .filter((f) => f.endsWith(".png"))
+          .sort()
+          .map(async (f) => {
+            const buf = await readFile(join(LOGO_DIR, f));
+            // Largeur et hauteur dans l'en-tête IHDR du PNG.
+            const w = buf.readUInt32BE(16);
+            const h = buf.readUInt32BE(20);
+            return { src: `data:image/png;base64,${buf.toString("base64")}`, width: Math.round((w * LOGO_H) / h) };
+          })
+      )
+    )
+    .catch(() => []);
+  return logosPromise;
+}
+
+function logoWall(logos) {
+  if (!logos.length) return null;
+  const rows = [];
+  for (let r = 0; r < 6; r++) {
+    // Chaque rangée commence plus loin dans la liste : pas deux fois le même
+    // logo l'un au-dessus de l'autre.
+    const row = [];
+    for (let i = 0; i < 9; i++) row.push(logos[(r * 4 + i) % logos.length]);
+    rows.push(row);
+  }
   return (
-    <svg width={px} height={px} viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
-      <polygon points="32,13 49,21 32,29 15,21" fill="white" />
-      <line x1="49" y1="21" x2="51" y2="31" stroke="white" strokeWidth="2" strokeLinecap="round" />
-      <circle cx="51" cy="32.5" r="2" fill="white" />
-      <polygon points="32,42 13,37 13,48 32,54" fill="white" />
-      <polygon points="32,42 51,37 51,48 32,54" fill="white" />
-    </svg>
+    <div
+      style={{
+        display: "flex",
+        flexDirection: "column",
+        position: "absolute",
+        left: -300,
+        top: -230,
+        width: 2200,
+        gap: 54,
+        opacity: 0.26,
+        transform: "rotate(-9deg)",
+      }}
+    >
+      {rows.map((row, r) => (
+        <div key={r} style={{ display: "flex", alignItems: "center", gap: 84, marginLeft: r % 2 ? -160 : 0 }}>
+          {row.map((l, i) => (
+            <img key={i} src={l.src} width={l.width} height={LOGO_H} alt="" />
+          ))}
+        </div>
+      ))}
+    </div>
   );
 }
 
@@ -80,7 +129,7 @@ function titleSize(len) {
 }
 
 export async function buildOgImage({ kind, eyebrow, title, subtitle }) {
-  const fonts = await loadFonts();
+  const [fonts, logos] = await Promise.all([loadFonts(), loadLogos()]);
   const t = clip(title, 120);
   const sub = clip(subtitle, 110);
   const k = KINDS[kind];
@@ -98,18 +147,19 @@ export async function buildOgImage({ kind, eyebrow, title, subtitle }) {
           color: WHITE,
         }}
       >
+        {logoWall(logos)}
+        {/* Voile sous le texte : les logos restent visibles sans gêner la lecture du titre. */}
         <div
           style={{
             display: "flex",
             position: "absolute",
-            right: -70,
-            top: 70,
-            opacity: 0.09,
-            transform: "rotate(-14deg)",
+            left: 0,
+            top: 0,
+            width: "100%",
+            height: "100%",
+            backgroundImage: "linear-gradient(90deg, rgba(30,27,75,0.62) 0%, rgba(30,27,75,0.3) 60%, rgba(30,27,75,0) 100%)",
           }}
-        >
-          {capWatermark(560)}
-        </div>
+        />
 
         <div
           style={{

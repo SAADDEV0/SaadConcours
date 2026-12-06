@@ -201,6 +201,10 @@ Le site a été refusé par AdSense pour « low value content ». Les causes, co
 - Image de partage : un layout ou une page qui définit `openGraph` sans `images` remplace l'`openGraph`
   du parent et perd l'image du site (`app/opengraph-image.js`) — 5 pages de liste l'ont perdue au
   passage à Next 16. Toujours écrire `images: ["/opengraph-image"]` (ou l'image propre à la page).
+- Depuis le 2026-12-06, les images `opengraph-image` sont publiées en assets statiques
+  (`scripts/prerender-to-assets.mjs`) et typées `image/png` par `public/_headers` : servies par le Worker,
+  elles tombaient en 1102 à froid et WhatsApp/Facebook affichaient à la place les logos des universités
+  de l'accueil. Une nouvelle image de partage doit donc garder le chemin `…/opengraph-image`.
 - Pages de confiance : `/a-propos` (éditeur : Saad), `/contact`, `/confidentialite`,
   `/mentions-legales`, toutes liées depuis le pied de page. Les tenir exactes quand le site change.
 - Pas de meta description gabarit identique d'une page à l'autre (audit Search Console du 2026-11-06) :

@@ -137,6 +137,14 @@ jobs:
           urls=$(curl -s --max-time 60 "https://www.saadconcours.space/sitemap.xml" | grep -c "<loc>")
           echo "  sitemap urls -> $urls"
           [ "$urls" -gt 50 ] || { echo "FAILED: sitemap has only $urls urls"; exit 1; }
+          # Share image (WhatsApp/Facebook card): a static asset since
+          # 2026-12-06, typed image/png by public/_headers. Served with any
+          # other type, the crawlers drop it and show the university logos
+          # of the homepage instead.
+          ctype=$(curl -s -o /dev/null -w "%{content_type}" --max-time 60 \
+            "https://www.saadconcours.space/opengraph-image")
+          echo "  /opengraph-image -> $ctype"
+          [ "$ctype" = "image/png" ] || { echo "FAILED: /opengraph-image served as '$ctype' (check public/_headers)"; exit 1; }
 
       # LE GARDE-FOU QUI EMPÊCHE L'ERROR 1102 DE REVENIR
       #
@@ -166,7 +174,7 @@ jobs:
         run: |
           set -e
           fail=0
-          for path in "" "concours" "cours" "droit" "bac/2bac" "blog" "faq" "a-propos" "sitemap.xml" "icon.png" "manifest.webmanifest"; do
+          for path in "" "concours" "cours" "droit" "bac/2bac" "blog" "faq" "a-propos" "sitemap.xml" "icon.png" "manifest.webmanifest" "opengraph-image"; do
             ok=0
             for attempt in 1 2 3 4 5 6; do
               hdr=$(curl -s -o /dev/null -D - --max-time 60 \

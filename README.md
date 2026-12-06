@@ -85,8 +85,9 @@ au bord du réseau sans démarrer d'isolate — gratuit, illimité, et incapable
 construction de rendre une 1102. Le sitemap y est publié aussi (le script refuse
 un sitemap tronqué), et les redirections vivent dans `public/_redirects`, lu par
 Cloudflare avant le Worker — jamais un `redirect()` Next sur une URL publique.
-Le Worker ne garde que `/admin`, `/api/*`, les images de partage
-(`opengraph-image`) et les 404 — et ce n'est plus le bundle Next.js qui sert
+Le Worker ne garde que `/admin`, `/api/*`
+et les 404 (les images de partage `opengraph-image` sont des assets depuis le
+2026-12-06, Content-Type via `public/_headers`) — et ce n'est plus le bundle Next.js qui sert
 `/admin` et `/api` (voir « Deux Workers » ci-dessous). Les icônes et le manifeste sont des fichiers de
 `public/` (plus des routes Next) et les en-têtes de cache des assets vivent dans
 `public/_headers`. Le même script réduit la copie déployée de `public/data/` à ce

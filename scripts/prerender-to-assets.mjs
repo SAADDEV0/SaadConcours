@@ -59,10 +59,14 @@
 //   2026-09-21) fait échouer le déploiement au lieu de remplacer en silence
 //   des centaines d'URL par huit, avec un code 200.
 //
-//   Les images (opengraph-image, icon, apple-icon) restent écartées : leurs
-//   routes n'ont pas d'extension de fichier, donc servies en asset elles
-//   perdraient leur Content-Type image/png et les crawlers sociaux les
-//   rejetteraient.
+// LES IMAGES DE PARTAGE, EN ASSETS ELLES AUSSI (2026-12-06)
+//   Les images opengraph-image étaient laissées au Worker, faute d'extension
+//   (servies en asset, elles perdaient leur Content-Type image/png). Mais un
+//   Worker froid rend une 1102 : WhatsApp et Facebook, qui ne vont chercher
+//   l'image qu'une fois, n'obtenaient rien et prenaient à la place la
+//   première image de la page — sur l'accueil, la bande des logos des
+//   universités. Elles sont donc publiées depuis leur .body prérendu, au même
+//   chemin, et public/_headers leur rend « Content-Type: image/png ».
 
 import { readFile, writeFile, readdir, rm, mkdir, copyFile, access, cp } from "node:fs/promises";
 import { dirname, join, relative, sep } from "node:path";
@@ -120,6 +124,7 @@ const manifest = JSON.parse(await readFile(MANIFEST, "utf8"));
 const routes = Object.entries(manifest.routes ?? {});
 
 let copied = 0;
+let ogImages = 0;
 const skippedRevalidate = [];
 const missing = [];
 
@@ -158,6 +163,23 @@ for (const [route, meta] of routes) {
     continue;
   }
 
+  // Image de partage (voir « LES IMAGES DE PARTAGE » en tête de fichier).
+  if (/\/opengraph-image$/.test(route)) {
+    const base = join(APP_DIR, route.replace(/^\//, ""));
+    const imgMeta = JSON.parse(await readFile(`${base}.meta`, "utf8").catch(() => "{}"));
+    if (imgMeta.headers?.["content-type"] !== "image/png") {
+      throw new Error(
+        `Image de partage sans PNG prérendu : ${base}.body (content-type ${imgMeta.headers?.["content-type"]}). ` +
+          `public/_headers la servirait en image/png : vérifier la route ou la règle.`,
+      );
+    }
+    const dest = join(ASSETS_DIR, route.replace(/^\//, ""));
+    await mkdir(dirname(dest), { recursive: true });
+    await copyFile(`${base}.body`, dest);
+    ogImages += 1;
+    continue;
+  }
+
   const rel = htmlPathFor(route);
   const src = join(APP_DIR, rel);
   // Toutes les routes du manifeste ne sont pas du HTML (ex.
@@ -175,6 +197,7 @@ for (const [route, meta] of routes) {
 }
 
 console.log(`  ${copied} pages prérendues publiées en assets statiques`);
+console.log(`  ${ogImages} images de partage publiées en assets (Content-Type : public/_headers)`);
 
 // Chaque fichier publié sous /admin doit passer par le Worker d'entrée. On
 // parcourt ce qui est réellement dans les assets (pas seulement ce que ce
