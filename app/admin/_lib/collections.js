@@ -738,6 +738,7 @@ const boutique = {
         { key: "niveau", label: "Niveau", type: "select", required: true, options: BOUTIQUE_NIVEAUX.map((n) => ({ value: n.code, label: `${n.icon} ${n.long}` })) },
         { key: "matiere", label: "Matière / filière", type: "text", placeholder: "Comptabilité, Audit…", suggest: "matiere" },
         { key: "cours", label: "Id du cours lié (annonce sur les pages du cours : cours.json ou droit.json)", type: "text", placeholder: "comptagen1_cours" },
+        { key: "semestre", label: "Semestre(s) du cahier, si plus large que le cours lié (titre Google)", type: "text", placeholder: "S1 et S2" },
         { key: "filieres", label: "Cahier de Master : filières des concours qui l'annoncent (filière exacte de concours.json)", type: "tags", full: true, placeholder: "Comptabilité, Contrôle & Audit (CCA)" },
         { key: "langue", label: "Langue du cahier (fiche, annonce et message WhatsApp)", type: "select", options: [{ value: "fr", label: "Français" }, { value: "ar", label: "العربية (arabe)" }] },
         { key: "badge", label: "Badge", type: "select", options: BOUTIQUE_BADGES.map((b) => ({ value: b, label: b })) },

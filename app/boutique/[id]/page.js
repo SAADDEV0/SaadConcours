@@ -45,6 +45,7 @@ function hubMaster(p) {
   return hub ? masterHref(hub) : "/concours?niveau=master";
 }
 
+// `p.semestre` (facultatif) : semestre(s) du cahier quand il couvre plus que son cours lié (ex. « S1 et S2 »).
 function titreSeo(p, cours) {
   // Cahier de concours de Master : « Préparation concours Master CCA PDF : … ».
   if (p.niveau === "master" && p.matiere) {
@@ -53,10 +54,10 @@ function titreSeo(p, cours) {
   }
   if (!cours) return p.titre;
   if (p.langue === "ar") {
-    const nom = `دفتر التحضير ${p.matiere} ${cours.semestre}`;
+    const nom = `دفتر التحضير ${p.matiere} ${p.semestre || cours.semestre}`;
     return fitTitle([`${nom} PDF`, nom, p.titre]);
   }
-  const nom = `Cahier de préparation ${p.matiere} ${cours.semestre}`;
+  const nom = `Cahier de préparation ${p.matiere} ${p.semestre || cours.semestre}`;
   return fitTitle([`${nom} FSJES`, nom, p.titre]);
 }
 
@@ -69,8 +70,8 @@ function descriptionSeo(p, cours) {
     return clampDescription(`Préparation au concours du ${p.matiere} en PDF à ${formatPrix(p.prix, p.devise)} : ${liste}. Commande sur WhatsApp.`);
   }
   if (!cours || !accroche) return clampDescription(p.sousTitre || `Cahier de préparation ${boutiqueNiveau(p.niveau)?.long || ""} en PDF.`);
-  if (p.langue === "ar") return clampDescription(`دفتر التحضير لامتحان ${p.matiere} (${cours.semestre}) بصيغة PDF بثمن ${formatPrix(p.prix, p.devise)}: ${p.sousTitre} يطلب عبر واتساب.`);
-  return clampDescription(`${p.matiere} (Licence FSJES ${cours.semestre}) : cahier de préparation en PDF à ${formatPrix(p.prix, p.devise)}, ${accroche}. En français simple, commande sur WhatsApp.`);
+  if (p.langue === "ar") return clampDescription(`دفتر التحضير لامتحان ${p.matiere} (${p.semestre || cours.semestre}) بصيغة PDF بثمن ${formatPrix(p.prix, p.devise)}: ${p.sousTitre} يطلب عبر واتساب.`);
+  return clampDescription(`${p.matiere} (Licence FSJES ${p.semestre || cours.semestre}) : cahier de préparation en PDF à ${formatPrix(p.prix, p.devise)}, ${accroche}. En français simple, commande sur WhatsApp.`);
 }
 
 // Arabe : 3 à 10 (et 103 à 110…) au pluriel, sinon au singulier (110 صفحات، 98 صفحة).
