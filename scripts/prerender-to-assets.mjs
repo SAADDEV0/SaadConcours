@@ -125,6 +125,10 @@ const routes = Object.entries(manifest.routes ?? {});
 
 let copied = 0;
 let ogImages = 0;
+// sharp vient avec next (dépendance optionnelle) ; sans lui, les images
+// partent telles quelles, plus lourdes.
+const sharp = await import("sharp").then((m) => m.default, () => null);
+if (!sharp) console.warn("  ⚠ sharp introuvable : images de partage publiées sans compression");
 const skippedRevalidate = [];
 const missing = [];
 
@@ -175,7 +179,13 @@ for (const [route, meta] of routes) {
     }
     const dest = join(ASSETS_DIR, route.replace(/^\//, ""));
     await mkdir(dirname(dest), { recursive: true });
-    await copyFile(`${base}.body`, dest);
+    // ~500 Ko en sortie de next/og depuis les logos en fond ; WhatsApp ignore
+    // les images de plus de ~300 Ko. PNG en palette : ~150 Ko, même rendu.
+    if (sharp) {
+      await sharp(`${base}.body`).png({ palette: true, quality: 90, compressionLevel: 9 }).toFile(dest);
+    } else {
+      await copyFile(`${base}.body`, dest);
+    }
     ogImages += 1;
     continue;
   }
@@ -197,7 +207,7 @@ for (const [route, meta] of routes) {
 }
 
 console.log(`  ${copied} pages prérendues publiées en assets statiques`);
-console.log(`  ${ogImages} images de partage publiées en assets (Content-Type : public/_headers)`);
+console.log(`  ${ogImages} images de partage publiées en assets${sharp ? ", compressées" : ""} (Content-Type : public/_headers)`);
 
 // Chaque fichier publié sous /admin doit passer par le Worker d'entrée. On
 // parcourt ce qui est réellement dans les assets (pas seulement ce que ce
