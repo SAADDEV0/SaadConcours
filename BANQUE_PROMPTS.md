@@ -1590,6 +1590,15 @@ présenté comme règle marocaine.
   (loi 03-23 : seuil de peine de l'article 41-1 contradictoire selon les sources, non cité). « Droits
   réels » marqué ↔ `droit-foncier-s4`. Délais de la loi 95-17 francs (article 102 → 512 CPC) : dernier
   jour utile J+N+1, reporté si férié. Inline LaTeX `$E$` admis (accents dans `\text{}`).
+- **Huitième « ajoute 1 cours left »** (2026-12-07) : modules FR restants sans ↔ tous lourds à vérifier (procédure pénale
+  réformée par la loi 03-23, droit fiscal ; successions déjà en partie dans `droit-famille-s3` ch. 7) : choix de l'équivalent arabe
+  d'un cours S5-S6 publié → `contrats-speciaux-ar-s6` « العقود الخاصة » (`prive-ar`, parcours `droit-finances-affaires`, 7 فصول :
+  التكييف، البيع والتبعة، التسليم والضمان، البيع في طور الإنجاز والثنيا والمقايضة، الكراء و67.12/07.03، المقاولة والوديعة والعارية،
+  الوكالة والكفالة والصلح). Articles du DOC repris de la version française déjà vérifiée, نوازل et chiffres propres (recalculés).
+  Vocabulaire : مكرر / مكرر مرتين / مكرر ثلاث مرات = bis / ter / quater ; عقد التخصيص، العقد الابتدائي، التقييد الاحتياطي ; بيع الثنيا ;
+  الدفع بالتجريد ; mois marocains (ماي، يوليوز، غشت، شتنبر، نونبر، دجنبر). Lien FR ↔ AR et motifs automatiques (`droitIdArabe`) :
+  le ℹ️ « absent de MOTIFS_DROIT » du contrôle §1.9 est alors normal. Bonnes réponses des QCM réparties par rotation à
+  l'assemblage (rang = (3 × n° de question + n° de chapitre) mod 4).
 - Droit marocain : textes en vigueur (Constitution 2011, DOC, Code de commerce et réformes, Code
   pénal, procédure civile et pénale, lois organiques) ; vérifier chaque article cité.
 - **Fait au lancement** (2026-10-17) : `RESUME` + `SECTIONS` de l'accueil (un lien par semestre,
