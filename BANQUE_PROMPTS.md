@@ -242,7 +242,32 @@ Le site a été refusé par AdSense pour « low value content ». Les causes, co
 
 ### 1.9 Contrôle d'un cours avant publication : SEO + système marocain (2026-12-06)
 **Obligatoire** pour toute recette qui ajoute ou modifie un cours (K1, K2, K3, K5, B1, cours de
-prépa de C13), avant le commit. Deux temps :
+prépa de C13). Trois temps : **0) avant d'écrire**, puis a) et b) avant le commit.
+
+**0) Avant d'écrire la première ligne (règle de Saad, 2026-12-07)** — le compte rendu le reprend :
+1. **Check programme marocain** : trouver le descriptif officiel du module (maquette FSJES / tcn_*.pdf,
+   descriptif de faculté, programme du ministère pour le Bac, programme CPGE) et fixer le plan des
+   chapitres **dessus**, dans l'ordre enseigné. Pas de source officielle : le dire et prendre le plan
+   commun de deux facultés marocaines.
+2. **Check comptabilité marocaine** (tout module avec des chiffres : compta, analytique, fiscalité,
+   finance, gestion, Bac compta) : CGNC / PCGE uniquement (classes 1 à 8, comptes à 4 chiffres et plus),
+   états de synthèse marocains (bilan, CPC, ESG, TF, ETIC), TVA, IS, IR, CNSS et SMIG **de l'année en
+   cours** vérifiés sur DGI / CNSS / BAM avant d'écrire les exercices. Aucun compte ni état français.
+3. **Check SEO** : les mots que tapent les étudiants (« <module> S<n> cours PDF exercices corrigés »,
+   variantes FR / AR), vérifier qu'aucune page du site ne couvre déjà le sujet (pas de doublon ni de
+   cannibalisation), choisir titre du module, titres de chapitres parlants, descriptions, et les
+   concours (`MOTIFS`) et le cahier à lier.
+4. **Beaucoup d'exercices et de détails** — minimums par chapitre, qui remplacent les anciens
+   (3 exercices, 1 100 mots) dans K1, K2, K3, K5, B1 et C13 :
+   - onglet Cours **≥ 1 500 mots** (1 200 pour les modules très formalisés : maths, stats), chaque
+     notion expliquée en phrases **+ un exemple chiffré marocain juste après** (DH, entreprise, ville) ;
+   - **≥ 6 exercices corrigés** : l'exercice type examen du Markdown + 5 en compléments, en difficulté
+     croissante (2 d'application directe, 2 intermédiaires, 1 cas de synthèse / sujet d'examen) ;
+   - corrections **détaillées pas à pas** : formule, calcul posé, résultat avec unité, phrase
+     d'interprétation ; en compta, écritures au journal avec les numéros CGNC, puis le tableau
+     ou l'état de synthèse concerné ;
+   - **≥ 12 QCM** par chapitre avec explication, et un résumé de 8 à 12 puces avec les formules.
+   Un cours trop court pour ces minimums n'est pas publié : on complète d'abord.
 
 **a) Le script** (serveur local lancé : `npm run dev`, ou `--base http://localhost:<port>`) :
 ```
@@ -254,6 +279,11 @@ Il lit les **pages rendues** (module + tous ses chapitres, compléments `lib/*Co
   juste, pas de `noindex`, image de partage, JSON-LD (`BreadcrumbList`, `Course`), ≥ 120 mots par
   chapitre (sinon refus AdSense) et au moins 2 H2, aucun « bientôt / en préparation », titre du
   module avec le semestre ou « FSJES », module présent dans `MOTIFS`, équivalent FR ↔ AR en droit.
+- **Richesse** (minimums du 0, depuis le 2026-12-07) : par chapitre, mots de l'onglet Cours
+  (≥ 1 500, ≥ 1 200 en maths / stats / informatique), exercices (≥ 6, titres « Exercice N »),
+  un corrigé par exercice, QCM (≥ 12), puces du résumé (≥ 8). Un manque = ❌. Pour une retouche
+  ponctuelle d'un **ancien** cours (K3 : coquille, chiffre), `--souple` les passe en ⚠️, à
+  justifier dans le compte rendu ; un exercice sans corrigé reste ❌ même en `--souple`.
 - **Système marocain** : chaque chapitre a au moins un repère marocain (DH, CGNC/PCGE, loi n°,
   dahir, BAM, DGI, CNSS, HCP, AMMC, ville ou entreprise marocaine) ; aucun marqueur d'un autre
   système non justifié (PCG, « compte de résultat », SIG, comptes 401/411/512/607/707, montants en
@@ -944,6 +974,9 @@ avec le tableau des épreuves et coefficients de la notice CNAEM 2024), onglet o
 Chaque chapitre = cours → au moins un exercice → correction détaillée.
 
 ### K1 — Ajouter un cours (Licence FSJES)
+> **Avant d'écrire** : check programme marocain, check comptabilité marocaine, check SEO et minimums
+> d'exercices et de détails du [§1.9 0)](#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06) (règle du 2026-12-07).
+
 1. Vérifier que le module n'existe pas déjà (`module` / `id`), y compris sous un autre intitulé
    dans une autre filière : ne jamais le dupliquer. Mettre `filiere` à `""` (commun au parcours)
    et ajouter une ligne d'en-tête qui donne les deux intitulés. Précédent : « Introduction à
@@ -1269,8 +1302,9 @@ export default {
   },
 };
 ```
-- `bonne` = index (0-based) dans `choix`. 8 à 10 questions de QCM par chapitre, 2 exercices
-  supplémentaires corrigés (numérotés à partir de 2, l'exercice 1 est celui du Markdown).
+- `bonne` = index (0-based) dans `choix`. **12 questions de QCM et plus** par chapitre, **5 exercices
+  supplémentaires corrigés** et plus (numérotés à partir de 2, l'exercice 1 est celui du Markdown),
+  minimums du §1.9 0) depuis le 2026-12-07.
 - Attention : dans `String.raw`, échapper les backticks et `${`.
 - **Déclarer** le fichier dans `SUPPLEMENTS` de `lib/fsjesContenu/index.js`
   (`<id du cours>: <import>`), sinon il n'est pas affiché.
@@ -1284,19 +1318,20 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   `> **Définition — …**`, exemples chiffrés d'entreprises marocaines (DH, villes, CGNC, lois),
   une section `## N.x Méthode : …`, puis `## ⚠️ Les pièges à éviter`, puis l'exercice type
   examen (`## ✏️ EXERCICE` / `## ✅ CORRECTION`, plusieurs questions, correction détaillée).
-  Cible : 1 100 mots et plus pour l'onglet Cours (900 pour les modules très formalisés).
+  Cible : **1 500 mots et plus** pour l'onglet Cours (1 200 pour les modules très formalisés),
+  minimums du §1.9 0) depuis le 2026-12-07 (avant : 1 100 / 900).
   Rien après l'exercice : tout ce qui suit `## ✏️ EXERCICE` part dans l'onglet Exercices.
 - **Compléments** : `titre` (**jamais modifié** sur un chapitre publié : il fixe l'URL),
   `description` (meta description propre au chapitre, 100 à 160 caractères), `resume`
-  (8 à 10 puces avec les formules), `exercices` (2 exercices corrigés dans `<details>`),
-  `qcm` (10 questions, texte brut : pas de LaTeX ni de gras, pas d'option « ci-dessus » car
+  (8 à 12 puces avec les formules), `exercices` (**5 exercices corrigés et plus** dans `<details>`,
+  difficulté croissante, corrections pas à pas), `qcm` (**12 questions et plus**, texte brut : pas de LaTeX ni de gras, pas d'option « ci-dessus » car
   les choix sont mélangés).
 - Les chapitres peuvent être réordonnés ou complétés (le slug vient du titre, pas du numéro) :
   on n'en supprime jamais un qui est publié.
 - Procédure éprouvée : rédiger chaque chapitre dans le scratchpad (`k/<id>/cNN.md` +
   `k/<id>/sNN.js`, plus `head.md`, `annexe.md`, `meta.json`), assembler par script
   (content + fichier de compléments `const chapitres = {…}; export default chapitres;`),
-  puis contrôler : toutes les anciennes URL présentes, 3 exercices et 10 QCM par chapitre,
+  puis contrôler : toutes les anciennes URL présentes, 6 exercices et 12 QCM par chapitre,
   descriptions uniques, tableaux convertis par `marked`, `$` appariés. Recalculer chaque
   chiffre avec Node avant de l'écrire. Un commit par cours.
 - À l'assemblage, n'indenter que le code JS : le Markdown des gabarits md`…` reste en
@@ -1361,6 +1396,9 @@ Une demande « ajoute un cours ENCG », « ajoute un concours TAFEM » ou « ajo
 recréer l'espace**, le signaler et demander. Un sujet de Master d'une ENCG suit C1/C2.
 
 ### K5 — Cours de Droit (FSJES)
+> **Avant d'écrire** : check programme marocain, check comptabilité marocaine, check SEO et minimums
+> d'exercices et de détails du [§1.9 0)](#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06) (règle du 2026-12-07).
+
 Espace Droit (`lib/espaces.js`, clé `droit`, couleur violet), créé le 2026-10-15 : pages `/droit`,
 `/droit/<id>`, `/droit/<id>/<chapitre>`, console Contenu › Cours Droit. **Lancé le 2026-10-17**
 (`DROIT_LANCE = true`, `lib/contenusPublies.mjs`, avec le S1 rédigé en français et en arabe) : un
@@ -1611,6 +1649,9 @@ présenté comme règle marocaine.
 ## B. BAC (Sciences Économiques & Gestion)
 
 ### B1 — Rédiger des chapitres Bac
+> **Avant d'écrire** : check programme marocain, check comptabilité marocaine, check SEO et minimums
+> d'exercices et de détails du [§1.9 0)](#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06) (règle du 2026-12-07).
+
 1. La structure (niveaux, matières, unités, **slugs de chapitres**) est fixée par
    `lib/bacProgramme.js` : ne jamais inventer un slug, le reprendre de là. Un chapitre absent du
    programme se déduit des dossiers des sujets nationaux et de leurs corrigés (`pdftotext -enc UTF-8`

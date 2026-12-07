@@ -1,10 +1,15 @@
 #!/usr/bin/env node
 // Contrôle d'un cours avant publication : SEO + système marocain (BANQUE_PROMPTS §1.9).
 //
-//   node scripts/controle-cours.mjs <id | /chemin> [<id | /chemin> …] [--base http://localhost:3000]
+//   node scripts/controle-cours.mjs <id | /chemin> [<id | /chemin> …] [--base http://localhost:3000] [--souple]
 //
 //   <id>      id d'un module de public/data/cours.json, droit.json ou prepa.json
 //   /chemin   page d'un module, ex. /bac/2bac/comptabilite-mathematiques-financieres
+//   --souple  minimums de richesse (§1.9 0) en ⚠️ au lieu de ❌ : retouche ponctuelle
+//             d'un ancien cours, à justifier dans le compte rendu
+//
+// Trois contrôles : SEO, richesse (mots de l'onglet Cours, exercices corrigés,
+// QCM, résumé : minimums du 2026-12-07) et système marocain.
 //
 // Le script lit les VRAIES pages rendues par le serveur local (`npm run dev`) :
 // la page du module puis chacun de ses chapitres. Il juge donc ce que Google et
@@ -21,10 +26,11 @@ const SITE = "https://www.saadconcours.space";
 const args = process.argv.slice(2);
 const bi = args.indexOf("--base");
 const BASE = (bi >= 0 ? args.splice(bi, 2)[1] : "http://localhost:3000").replace(/\/$/, "");
+const SOUPLE = args.includes("--souple");
 // Git Bash change « /bac/… » en « C:/Program Files/Git/bac/… » : on rétablit le chemin.
 const cibles = args.filter((a) => !a.startsWith("--")).map((a) => a.replace(/\\/g, "/").replace(/^[A-Za-z]:\/.*?\/Git(\/.*)$/, "$1"));
 if (!cibles.length) {
-  console.log("Usage : node scripts/controle-cours.mjs <id | /chemin> […] [--base http://localhost:3000]");
+  console.log("Usage : node scripts/controle-cours.mjs <id | /chemin> […] [--base http://localhost:3000] [--souple]");
   process.exit(2);
 }
 const ANNEE = new Date().getFullYear();
@@ -71,6 +77,33 @@ const CHIFFRE_DATE = /(loi de finances|\bLF\b|\bCGI\b|SMIG|SMAG|barème(?: de l'
 // Matières sans contexte national attendu (pas d'alerte « aucun repère marocain »).
 const SANS_REPERE = /quant|methodo|mathematiques|philosophie|anglais|informatique/;
 
+// ------------------------------------------------------------ richesse (§1.9 0, 2026-12-07)
+// Minimums par chapitre. Matières très formalisées (maths, stats, informatique) :
+// 1 200 mots au lieu de 1 500 (la catégorie « quant », ou un slug Bac qui commence
+// par « mathematiques » — pas « comptabilite-mathematiques-financieres »).
+const MIN = { mots: 1500, motsFormel: 1200, exercices: 6, qcm: 12, resume: 8 };
+const FORMEL = /^quant|^mathematiques|statisti|informatique/;
+const compterMots = (html) => (decode(html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ").replace(/<[^>]+>/g, " ")).match(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu) || []).length;
+// Onglets des pages de chapitre (FSJES, Droit, Bac, Prépa) :
+// <section class="bac-tab-panel bac-tab-panel-cours|exercices|resume|qcm">.
+function onglets(html) {
+  const pos = ["cours", "exercices", "resume", "qcm"].map((c) => [c, html.indexOf(`bac-tab-panel bac-tab-panel-${c}"`)]).filter(([, i]) => i >= 0).sort((a, b) => a[1] - b[1]);
+  if (!pos.length) return null;
+  const fin = html.indexOf("</main>", pos[pos.length - 1][1]);
+  const part = Object.fromEntries(pos.map(([c, i], k) => [c, html.slice(i, k + 1 < pos.length ? pos[k + 1][1] : fin > 0 ? fin : undefined)]));
+  const vide = (s) => !s || /class="bac-empty"/.test(s);
+  const ex = part.exercices || "";
+  const titresEx = [...ex.matchAll(/<h([2-4])[^>]*>([\s\S]*?)<\/h\1>/gi)].map((m) => decode(m[2].replace(/<[^>]+>/g, "")).trim());
+  return {
+    // Sans le sommaire du chapitre (liste de liens, pas du contenu).
+    mots: vide(part.cours) ? 0 : compterMots((part.cours || "").replace(/<nav[\s\S]*?<\/nav>/gi, " ")),
+    exercices: vide(ex) ? 0 : titresEx.filter((t) => /exercice|تمرين/i.test(t) && !/correction|corrigé|تصحيح/i.test(t)).length,
+    corriges: vide(ex) ? 0 : (ex.match(/<details/gi) || []).length + titresEx.filter((t) => /correction|corrigé|تصحيح|الحل/i.test(t)).length,
+    qcm: (part.qcm?.match(/class="bac-qcm-q"/g) || []).length,
+    resume: vide(part.resume) ? 0 : (part.resume.match(/<li[\s>]/gi) || []).length,
+  };
+}
+
 // ------------------------------------------------------------ HTML
 const decode = (s) => s.replace(/&nbsp;|&#160;/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#x27;|&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(+d));
 const attr = (html, re) => { const m = html.match(re); return m ? decode(m[1]).trim() : null; };
@@ -89,6 +122,7 @@ function analyser(html) {
     types: [...new Set([...html.matchAll(/"@type":"([A-Za-z]+)"/g)].map((m) => m[1]))],
     imgSansAlt: (propre.match(/<img(?![^>]*\balt="[^"]+")[^>]*>/gi) || []).length,
     texte,
+    onglets: onglets(html),
     mots: (texte.match(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu) || []).length,
   };
 }
@@ -197,6 +231,33 @@ async function controler(cible) {
     if (autre !== R.id && !DONNEES.droit.some((e) => e.id === autre)) info(`pas d'équivalent ${/-ar-/.test(R.id) ? "français" : "arabe"} « ${autre} » (si l'id diffère, l'ajouter à EQUIVALENT_AR, §1.7)`);
   }
   if (L[L.length - 1] === "## SEO") L.push("  ✅ titre, description, H1, canonical, JSON-LD et volume de texte conformes");
+
+  // ---------- Richesse (§1.9 0) : mots, exercices corrigés, QCM, résumé par chapitre
+  L.push("", `## Richesse (§1.9 0)${SOUPLE ? " — mode souple : ⚠️ au lieu de ❌" : ""}`);
+  const manque = SOUPLE ? aw : ko;
+  const minMots = FORMEL.test(R.matiere) ? MIN.motsFormel : MIN.mots;
+  const chapitres = pages.filter((p) => !p.module && (!p.status || p.status === 200));
+  const sansOnglets = chapitres.filter((p) => !p.onglets);
+  if (sansOnglets.length) aw(`${sansOnglets.length} chapitre(s) sans onglets Cours / Exercices / Résumé / QCM : richesse non mesurée (${sansOnglets.slice(0, 3).map((p) => p.chemin.split("/").pop()).join(", ")}…)`);
+  const mesures = chapitres.filter((p) => p.onglets);
+  let chapitresOk = 0;
+  for (const p of mesures) {
+    const nom = p.chemin.split("/").pop();
+    const o = p.onglets;
+    const defauts = [];
+    if (o.mots < minMots) defauts.push(`${o.mots} mots dans l'onglet Cours (min ${minMots})`);
+    if (o.exercices < MIN.exercices) defauts.push(`${o.exercices} exercice(s) (min ${MIN.exercices})`);
+    if (o.qcm < MIN.qcm) defauts.push(`${o.qcm} QCM (min ${MIN.qcm})`);
+    if (o.resume < MIN.resume) defauts.push(`résumé de ${o.resume} puce(s) (min ${MIN.resume})`);
+    if (defauts.length) manque(`${nom} : ${defauts.join(" · ")}`);
+    else chapitresOk++;
+    if (o.exercices && o.corriges < o.exercices) ko(`${nom} : ${o.exercices} exercices mais ${o.corriges} corrigé(s) — chaque exercice a son corrigé détaillé`);
+  }
+  if (mesures.length) {
+    const min = (k) => Math.min(...mesures.map((p) => p.onglets[k]));
+    info(`${chapitresOk}/${mesures.length} chapitre(s) aux minimums · plus faible : ${min("mots")} mots, ${min("exercices")} exercices, ${min("qcm")} QCM, ${min("resume")} puces de résumé`);
+    if (chapitresOk === mesures.length) L.push(`  ✅ chaque chapitre : ≥ ${minMots} mots, ≥ ${MIN.exercices} exercices corrigés, ≥ ${MIN.qcm} QCM, résumé ≥ ${MIN.resume} puces`);
+  }
 
   // ---------- Système marocain
   const debutMa = L.length;
