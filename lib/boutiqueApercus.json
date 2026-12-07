@@ -1412,5 +1412,37 @@
       "legende": "Un concours corrigé pas à pas",
       "page": 161
     }
+  ],
+  "cahier-droit-social-arabe-s3": [
+    {
+      "image": "images/boutique/cahier-droit-social-arabe-s3/apercu-v1-1.webp",
+      "mini": "images/boutique/cahier-droit-social-arabe-s3/apercu-v1-1-mini.webp",
+      "legende": "الفهرس",
+      "page": 4
+    },
+    {
+      "image": "images/boutique/cahier-droit-social-arabe-s3/apercu-v1-2.webp",
+      "mini": "images/boutique/cahier-droit-social-arabe-s3/apercu-v1-2-mini.webp",
+      "legende": "المصطلحات بالعربية والفرنسية",
+      "page": 5
+    },
+    {
+      "image": "images/boutique/cahier-droit-social-arabe-s3/apercu-v1-3.webp",
+      "mini": "images/boutique/cahier-droit-social-arabe-s3/apercu-v1-3-mini.webp",
+      "legende": "خلاصة المحور الأول",
+      "page": 7
+    },
+    {
+      "image": "images/boutique/cahier-droit-social-arabe-s3/apercu-v1-4.webp",
+      "mini": "images/boutique/cahier-droit-social-arabe-s3/apercu-v1-4-mini.webp",
+      "legende": "الخطاطة التي يجب تذكرها",
+      "page": 10
+    },
+    {
+      "image": "images/boutique/cahier-droit-social-arabe-s3/apercu-v1-5.webp",
+      "mini": "images/boutique/cahier-droit-social-arabe-s3/apercu-v1-5-mini.webp",
+      "legende": "أسئلة متعددة الاختيارات",
+      "page": 11
+    }
   ]
 }
