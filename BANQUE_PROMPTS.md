@@ -245,6 +245,30 @@ Le site a été refusé par AdSense pour « low value content ». Les causes, co
 prépa de C13). Trois temps : **0) avant d'écrire**, puis a) et b) avant le commit.
 
 **0) Avant d'écrire la première ligne (règle de Saad, 2026-12-07)** — le compte rendu le reprend :
+0. **Chercher les vrais documents des professeurs (règle de Saad, 2026-12-08)** — pour tout cours
+   ajouté ou refait (« ajoute le cours X », « refais le cours X ») : avant de rédiger, chercher sur
+   Google (FR et AR) les **polycopiés de professeurs marocains, supports de cours, séries de TD,
+   examens corrigés** du module : requêtes du type `"<module>" S<n> FSJES polycopié pdf`,
+   `"<module>" cours pdf professeur fsjes`, `"<module>" TD corrigé fsjes`, `"<module>" examen
+   corrigé fsjes`, `site:scribd.com "<module>" fsjes`, `محاضرات <module> pdf`. Sources à fouiller :
+   **Scribd**, les sites de partage marocains (fsjes-cours, cours-fsjes, e-tahero, tifawt,
+   fsjesmaroc, coursuniversitaire, economie-gestion…), les sites et Moodle des facultés (FSJES Agdal,
+   Aïn Chock, Settat, Fès, Marrakech, Agadir, Tanger, Oujda, Mohammedia…), Academia, Doc-Developpement.
+   Lire au moins **2 ou 3 documents** (cours + TD ou examen) quand ils sont accessibles (`pdftotext`
+   pour un PDF ; page Scribd lue par `get_page_text`), puis **bâtir le cours sur ces documents** :
+   plan, ordre des notions, notations, vocabulaire, types d'exercices et de questions d'examen
+   qu'on y trouve. Rien n'est recopié : on reformule, on refait les calculs (Node) et on remplace les
+   chiffres par des exemples marocains en DH. Les documents lus (titre, faculté, professeur si connu,
+   lien) sont listés dans le compte rendu. Aucun document trouvé : le dire et passer au point 1.
+   Précédent : `refais le cours de microeconomie s1` (2026-12-08) → la meilleure source marocaine est
+   **fdc.ma** (FSJES Aïn Chock, Casablanca), dossier `fdc.ma/FDC/coursdistant/supportsprof/<professeur>/`
+   (chercher `fdc.ma supportsprof <module>`) : polycopiés et séries de TD corrigées téléchargeables en
+   PDF, lus par `curl` + `pdftotext -layout`. Scribd n'a rien donné d'exploitable pour ce module (pages
+   peu nombreuses, souvent sans faculté ni semestre). Les résultats algériens (Béjaïa) et français
+   remontent en premier : ne pas les prendre comme programme. Ces documents ont fixé le plan
+   (marché et élasticités, puis préférences, équilibre, demande, ensemble de consommation et cas
+   particuliers) et les types de questions (axiomes, courbes qui ne se coupent pas, TMS en un point,
+   tableau des Um/P, méthode directe et Lagrange, Slutsky et Hicks).
 1. **Check programme marocain** : trouver le descriptif officiel du module (maquette FSJES / tcn_*.pdf,
    descriptif de faculté, programme du ministère pour le Bac, programme CPGE) et fixer le plan des
    chapitres **dessus**, dans l'ordre enseigné. Pas de source officielle : le dire et prendre le plan
@@ -974,7 +998,8 @@ avec le tableau des épreuves et coefficients de la notice CNAEM 2024), onglet o
 Chaque chapitre = cours → au moins un exercice → correction détaillée.
 
 ### K1 — Ajouter un cours (Licence FSJES)
-> **Avant d'écrire** : check programme marocain, check comptabilité marocaine, check SEO et minimums
+> **Avant d'écrire** : recherche des polycopiés, TD et examens des professeurs (Google, Scribd, sites
+> marocains) et cours bâti dessus, check programme marocain, check comptabilité marocaine, check SEO et minimums
 > d'exercices et de détails du [§1.9 0)](#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06) (règle du 2026-12-07).
 
 1. Vérifier que le module n'existe pas déjà (`module` / `id`), y compris sous un autre intitulé
@@ -1343,6 +1368,10 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   chèque revu par la loi 71-24 (2026). Ne reprendre que ce sur quoi les sources concordent.
 
 ### K3 — Modifier ou supprimer un cours
+- Refaire un cours (`refais le cours X`) : même démarche que K1 — d'abord la recherche des
+  polycopiés, TD et examens des professeurs ([§1.9 0) point 0](#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06)),
+  puis réécriture complète bâtie sur ces documents, à la norme « cours détaillé ». Les titres des
+  chapitres publiés restent (URL) ; un chapitre nouveau peut s'ajouter, aucun n'est supprimé.
 - Modifier : éditer `content` (respecter la convention), ou le fichier de compléments, puis
   contrôle [§1.9](#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06)
   (`node scripts/controle-cours.mjs <id>`) : une réécriture est l'occasion de remettre les chiffres
