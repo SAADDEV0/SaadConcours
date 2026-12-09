@@ -167,13 +167,17 @@ html{scroll-behavior:smooth; font-size:100%;}
 /* Couleur de page : chromeHtml() pose data-couleur sur #topProgressBar ; le
    contenu de la page (tout sauf le header et le pied de page, qui gardent la
    marque) prend la couleur du niveau à la place de l'indigo. Navigateur sans
-   :has() : la page reste indigo. Rouge et vert inchangés. */
+   :has() : la page reste indigo. Toute couleur posée en data-couleur doit
+   avoir sa ligne ci-dessous, sinon --accent-fill devient vide. */
 body:has(#topProgressBar[data-couleur="orange"]){--pg:var(--c-orange); --pg-fill:var(--c-orange-fill); --pg-tint:var(--c-orange-tint);}
 body:has(#topProgressBar[data-couleur="teal"]){--pg:var(--c-teal); --pg-fill:var(--c-teal-fill); --pg-tint:var(--c-teal-tint);}
 body:has(#topProgressBar[data-couleur="gold"]){--pg:var(--c-gold); --pg-fill:var(--c-gold-fill); --pg-tint:var(--c-gold-tint);}
 body:has(#topProgressBar[data-couleur="rose"]){--pg:var(--c-rose); --pg-fill:var(--c-rose-fill); --pg-tint:var(--c-rose-tint);}
 body:has(#topProgressBar[data-couleur="sky"]){--pg:var(--c-sky); --pg-fill:var(--c-sky-fill); --pg-tint:var(--c-sky-tint);}
 body:has(#topProgressBar[data-couleur="violet"]){--pg:var(--c-violet); --pg-fill:var(--c-violet-fill); --pg-tint:var(--c-violet-tint);}
+/* Boutique (couleurOfActive → "green") : sans cette ligne --pg restait vide,
+   --accent-fill devenait invalide et « Commander sur WhatsApp » perdait son fond. */
+body:has(#topProgressBar[data-couleur="green"]){--pg:var(--c-green); --pg-fill:var(--c-green-fill); --pg-tint:var(--c-green-tint);}
 :is(.bac-space, .cd-view){--page-tint:var(--bg-band);}
 body:has(#topProgressBar[data-couleur]:not([data-couleur="indigo"])) :is(.bac-space, .cd-view, main, .espace-bar, .sheet:not(.menu-sheet)){
   --accent:var(--pg); --accent-ink:var(--pg); --accent-fill:var(--pg-fill); --accent-dim:var(--pg-tint);
