@@ -1695,6 +1695,19 @@ présenté comme règle marocaine.
   minimums §1.9 (3 exercices, 10 QCM par chapitre) : complétée le même jour avec les exercices 4 à 6 traduits de l'arabe
   (en retirant les questions qui doublaient ses exercices 2-3) + 2 QCM par chapitre. Oubli rattrapé : `npm run dates:contenu`
   n'avait pas été lancé avant le commit du cours arabe ; le lancer à chaque ajout ou complément de cours.
+- **Onzième « ajoute 1 cours »** (2026-12-09) : même logique → `droit-international-prive-ar-s5` « القانون الدولي الخاص »
+  (`prive-ar`, parcours `metiers-juridiques-judiciaires`, 7 فصول calqués sur la version française : المفهوم والمصادر والمناهج،
+  الجنسية الأصلية والمكتسبة، الفقدان والتجريد والإثبات ومركز الأجانب، النظرية العامة لتنازع القوانين، الأحوال الشخصية الدولية،
+  الأموال والعقود والمسؤولية، الاختصاص القضائي الدولي والتذييل). Textes lus : Code de la nationalité en arabe (Adala, version
+  à jour au 27 février 2023) et DCC de 1913 ; articles de la loi 58-25 (72-75, 451-456) repris du cours français avec la même
+  réserve « à vérifier au BO ». Aucun polycopié marocain de DIP en ligne (résultats algériens et irakiens écartés). Correction
+  faite au cours français : la loi 08-23 est le dahir n° 1-23-19 du 10 février 2023 (BO n° 7173 du 27 février 2023), et non
+  « BO du 16 mai 2024 ». La version française était sous les minimums §1.9 (3 exercices, 10 QCM ; chapitres 1, 3 et 4 sous
+  1 500 mots) : complétée (exercices 4 à 6 + 2 QCM par chapitre, sections 1.6, 3.6 et 4.7 traduites de l'arabe). Les deux ⚠️
+  « Code civil espagnol » du chapitre 6 sont voulus (loi étrangère citée dans un exercice). Serveur local d'une autre
+  conversation : `lib/store.js` garde `droit.json` en mémoire (`memoryFallback`) ; après une modification du JSON, faire
+  `touch lib/store.js` pour que `next dev` le relise, au lieu d'arrêter le serveur. Vocabulaire : ضابط الإسناد، الإحالة،
+  التكييف، التنازع المتحرك، الغش نحو القانون، قوانين البوليس، الأداء المميز، الحالة الظاهرة، التجريد، التذييل بالصيغة التنفيذية.
 - Droit marocain : textes en vigueur (Constitution 2011, DOC, Code de commerce et réformes, Code
   pénal, procédure civile et pénale, lois organiques) ; vérifier chaque article cité.
 - **Fait au lancement** (2026-10-17) : `RESUME` + `SECTIONS` de l'accueil (un lien par semestre,

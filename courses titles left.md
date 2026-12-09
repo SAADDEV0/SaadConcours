@@ -2,13 +2,13 @@
 
 Source : maquette Licence de la FSJES Mohammedia — https://fsjesm.ma/12367-2/
 (15 filières, S1 → S6). Comparaison faite le 2026-11-25 avec `public/data/cours.json` et `public/data/droit.json`.
-Mise à jour le 2026-12-08.
+Mise à jour le 2026-12-09.
 
 Non comptés : modules transversaux (Français, Anglais, Langues étrangères, MTU, Compétences numériques et IA,
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste : ~23 en Économie-Gestion (dont plusieurs ↔), ~29 en Droit français, ~48 en Droit arabe (≈ 100 au total).**
+**Reste (2026-12-09) : 20 en Économie-Gestion, 22 en Droit français, 45 en Droit arabe, soit 87 cases non cochées, dont 25 ↔ (≈ 62 vrais cours à écrire).**
 
 ---
 
@@ -40,6 +40,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] العقود الخاصة (S6, القانون الخاص — قانون المال والأعمال) — `contrats-speciaux-ar-s6`, rédigé le 2026-12-07 (équivalent arabe de `contrats-speciaux-s6`)
 - [x] قانون الاستهلاك والمنافسة (S5, القانون الخاص — قانون المال والأعمال) — `droit-concurrence-consommation-ar-s5`, rédigé le 2026-12-08 (équivalent arabe de `droit-concurrence-consommation-s5`)
 - [x] قانون الملكية الفكرية (S6, القانون الخاص — قانون المال والأعمال) — `droit-propriete-intellectuelle-ar-s6`, rédigé le 2026-12-09 (équivalent arabe de `droit-propriete-intellectuelle-s6`)
+- [x] القانون الدولي الخاص (S5, القانون الخاص — المهن القانونية والقضائية) — `droit-international-prive-ar-s5`, rédigé le 2026-12-09 (équivalent arabe de `droit-international-prive-s5`)
 
 ---
 
@@ -168,7 +169,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] العقود الخاصة — `contrats-speciaux-ar-s6` (S6, قانون المال والأعمال), rédigé le 2026-12-07 (version française : `contrats-speciaux-s6`)
 
 ### القانون الخاص — المهن القانونية والقضائية (S5 – S6)
-- [ ] القانون الدولي الخاص
+- [x] القانون الدولي الخاص — `droit-international-prive-ar-s5` (S5, المهن القانونية والقضائية), rédigé le 2026-12-09 (version française : `droit-international-prive-s5`)
 - [ ] الحقوق العينية
 - [ ] التوثيق القانوني
 - [ ] فن المرافعة
