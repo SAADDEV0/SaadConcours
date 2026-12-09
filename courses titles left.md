@@ -39,6 +39,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] Informatique appliquée à la finance (S5, Banque et assurance → filière TBA) — `infofinance_cours`, rédigé le 2026-12-06 ; bases du tableur renvoyées à `/prepa/ect/informatique-gestion`
 - [x] العقود الخاصة (S6, القانون الخاص — قانون المال والأعمال) — `contrats-speciaux-ar-s6`, rédigé le 2026-12-07 (équivalent arabe de `contrats-speciaux-s6`)
 - [x] قانون الاستهلاك والمنافسة (S5, القانون الخاص — قانون المال والأعمال) — `droit-concurrence-consommation-ar-s5`, rédigé le 2026-12-08 (équivalent arabe de `droit-concurrence-consommation-s5`)
+- [x] قانون الملكية الفكرية (S6, القانون الخاص — قانون المال والأعمال) — `droit-propriete-intellectuelle-ar-s6`, rédigé le 2026-12-09 (équivalent arabe de `droit-propriete-intellectuelle-s6`)
 
 ---
 
@@ -162,7 +163,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [ ] قانون الجنسية والمواطنة
 - [ ] المسطرة المدنية
 - [ ] القانون البنكي
-- [ ] قانون الملكية الفكرية
+- [x] قانون الملكية الفكرية — `droit-propriete-intellectuelle-ar-s6` (S6, قانون المال والأعمال), rédigé le 2026-12-09 (version française : `droit-propriete-intellectuelle-s6`)
 - [ ] قانون الرقمنة والذكاء الاصطناعي
 - [x] العقود الخاصة — `contrats-speciaux-ar-s6` (S6, قانون المال والأعمال), rédigé le 2026-12-07 (version française : `contrats-speciaux-s6`)
 

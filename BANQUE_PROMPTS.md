@@ -1680,6 +1680,19 @@ présenté comme règle marocaine.
   minimums §1.9 (3 exercices, 10 QCM) : complétée le 2026-12-09 avec les exercices 4 à 6 traduits des نوازل arabes déjà vérifiées
   + 2 QCM par chapitre, et l'article 202 (loi 78-20) ajouté au cours. Réflexe : un cours FR ancien sous les minimums se complète
   à partir de son équivalent arabe quand il existe.
+- **Dixième « ajoute 1 cours left »** (2026-12-09) : même logique → `droit-propriete-intellectuelle-ar-s6` « قانون الملكية
+  الفكرية » (`prive-ar`, `droit-finances-affaires`, 7 فصول calqués sur la version française). Textes arabes lus en entier
+  sur Adala : 17.97 (modifiée par 31.05 et 23.13) et 2.00 (modifiée par 34.05, 79.12 et 66.19). Les liens « new_ar_pdf »
+  d'Adala et les PDF de l'OMPI renvoient du HTML à curl : prendre l'URL `/api/uploads/...` (encodeURI), qui sert le vrai PDF.
+  Aucun polycopié marocain en ligne (résultats algériens écartés). À ne pas oublier : l'exception d'exposition (art. 186-187
+  de 17.97, protection provisoire de 6 mois, شهادة ضمان), le délai d'opposition de 2 mois en matière de marques, la retenue
+  douanière. Vocabulaire : رجل المهنة، الملاحظ الخبير، النشاط الابتكاري، القابلية للتطبيق الصناعي، الترخيص الإجباري، التعرض،
+  التزييف، المصنفات المشتقة، الحقوق المجاورة. Ne pas prendre un nom de produit générique marocain comme marque (« أملو » est
+  générique : il sert d'exemple de signe non distinctif). **Recalculer chaque date avec node** et repousser toute échéance
+  tombant un week-end ou un jour férié. Next 16 refuse un second `next dev` dans le même dossier (« Another next dev server
+  is already running ») : quand le port 3000 est tenu par une autre conversation, attendre quelques minutes que ce serveur
+  serve les nouvelles pages et lancer le contrôle dessus, sans l'arrêter. La version française (5 déc.) reste sous les
+  minimums §1.9 (3 exercices, 10 QCM par chapitre) : à compléter à partir de l'arabe, comme la neuvième fois.
 - Droit marocain : textes en vigueur (Constitution 2011, DOC, Code de commerce et réformes, Code
   pénal, procédure civile et pénale, lois organiques) ; vérifier chaque article cité.
 - **Fait au lancement** (2026-10-17) : `RESUME` + `SECTIONS` de l'accueil (un lien par semestre,
