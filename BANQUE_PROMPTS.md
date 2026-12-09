@@ -1691,8 +1691,10 @@ présenté comme règle marocaine.
   générique : il sert d'exemple de signe non distinctif). **Recalculer chaque date avec node** et repousser toute échéance
   tombant un week-end ou un jour férié. Next 16 refuse un second `next dev` dans le même dossier (« Another next dev server
   is already running ») : quand le port 3000 est tenu par une autre conversation, attendre quelques minutes que ce serveur
-  serve les nouvelles pages et lancer le contrôle dessus, sans l'arrêter. La version française (5 déc.) reste sous les
-  minimums §1.9 (3 exercices, 10 QCM par chapitre) : à compléter à partir de l'arabe, comme la neuvième fois.
+  serve les nouvelles pages et lancer le contrôle dessus, sans l'arrêter. La version française (5 déc.) était sous les
+  minimums §1.9 (3 exercices, 10 QCM par chapitre) : complétée le même jour avec les exercices 4 à 6 traduits de l'arabe
+  (en retirant les questions qui doublaient ses exercices 2-3) + 2 QCM par chapitre. Oubli rattrapé : `npm run dates:contenu`
+  n'avait pas été lancé avant le commit du cours arabe ; le lancer à chaque ajout ou complément de cours.
 - Droit marocain : textes en vigueur (Constitution 2011, DOC, Code de commerce et réformes, Code
   pénal, procédure civile et pénale, lois organiques) ; vérifier chaque article cité.
 - **Fait au lancement** (2026-10-17) : `RESUME` + `SECTIONS` de l'accueil (un lien par semestre,
