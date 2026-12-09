@@ -1676,6 +1676,10 @@ présenté comme règle marocaine.
   التعسفي لوضع مهيمن، حالة تبعية اقتصادية، التصدي، الإتاوة، الصلح، الإعفاء من العقوبات، المقرر العام، مندوب الحكومة،
   الاختلال الكبير، البيع خارج المحلات التجارية، البيع بالتخفيض، السعر الفعلي الإجمالي، دعوى التمثيل المشترك. Si `next dev`
   tourne déjà sur le port 3000, l'arrêter avant de relancer (sinon la nouvelle page reste en 404, `dynamicParams = false`).
+  Le contrôle de la version française (passée en argument pour vérifier l'unicité des titres) a montré qu'elle était sous les
+  minimums §1.9 (3 exercices, 10 QCM) : complétée le 2026-12-09 avec les exercices 4 à 6 traduits des نوازل arabes déjà vérifiées
+  + 2 QCM par chapitre, et l'article 202 (loi 78-20) ajouté au cours. Réflexe : un cours FR ancien sous les minimums se complète
+  à partir de son équivalent arabe quand il existe.
 - Droit marocain : textes en vigueur (Constitution 2011, DOC, Code de commerce et réformes, Code
   pénal, procédure civile et pénale, lois organiques) ; vérifier chaque article cité.
 - **Fait au lancement** (2026-10-17) : `RESUME` + `SECTIONS` de l'accueil (un lien par semestre,
