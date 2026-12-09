@@ -2,13 +2,13 @@
 
 Source : maquette Licence de la FSJES Mohammedia — https://fsjesm.ma/12367-2/
 (15 filières, S1 → S6). Comparaison faite le 2026-11-25 avec `public/data/cours.json` et `public/data/droit.json`.
-Mise à jour le 2026-12-07.
+Mise à jour le 2026-12-08.
 
 Non comptés : modules transversaux (Français, Anglais, Langues étrangères, MTU, Compétences numériques et IA,
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste : ~23 en Économie-Gestion (dont plusieurs ↔), ~29 en Droit français, ~49 en Droit arabe (≈ 101 au total).**
+**Reste : ~23 en Économie-Gestion (dont plusieurs ↔), ~29 en Droit français, ~48 en Droit arabe (≈ 100 au total).**
 
 ---
 
@@ -38,6 +38,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] Analyse des données avec le logiciel R (S5, Économétrie) — `logicielr_cours` (filière Économétrie appliquée), rédigé le 2026-12-06
 - [x] Informatique appliquée à la finance (S5, Banque et assurance → filière TBA) — `infofinance_cours`, rédigé le 2026-12-06 ; bases du tableur renvoyées à `/prepa/ect/informatique-gestion`
 - [x] العقود الخاصة (S6, القانون الخاص — قانون المال والأعمال) — `contrats-speciaux-ar-s6`, rédigé le 2026-12-07 (équivalent arabe de `contrats-speciaux-s6`)
+- [x] قانون الاستهلاك والمنافسة (S5, القانون الخاص — قانون المال والأعمال) — `droit-concurrence-consommation-ar-s5`, rédigé le 2026-12-08 (équivalent arabe de `droit-concurrence-consommation-s5`)
 
 ---
 
@@ -156,7 +157,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [ ] المسطرة الجنائية
 - [ ] قانون صعوبات المقاولة
 - [ ] وسائل الأداء والائتمان
-- [ ] قانون الاستهلاك والمنافسة
+- [x] قانون الاستهلاك والمنافسة — `droit-concurrence-consommation-ar-s5` (S5, قانون المال والأعمال), rédigé le 2026-12-08 (version française : `droit-concurrence-consommation-s5`)
 - [ ] قانون التأمين
 - [ ] قانون الجنسية والمواطنة
 - [ ] المسطرة المدنية

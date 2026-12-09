@@ -1666,6 +1666,16 @@ présenté comme règle marocaine.
   الدفع بالتجريد ; mois marocains (ماي، يوليوز، غشت، شتنبر، نونبر، دجنبر). Lien FR ↔ AR et motifs automatiques (`droitIdArabe`) :
   le ℹ️ « absent de MOTIFS_DROIT » du contrôle §1.9 est alors normal. Bonnes réponses des QCM réparties par rotation à
   l'assemblage (rang = (3 × n° de question + n° de chapitre) mod 4).
+- **Neuvième « ajoute 1 cours left »** (2026-12-08) : même logique → `droit-concurrence-consommation-ar-s5` « قانون الاستهلاك
+  والمنافسة » (`prive-ar`, `droit-finances-affaires`, 7 فصول calqués sur la version française). Textes arabes lus en entier :
+  104.12 consolidée par 40.21 (SGG, 29 nov. 2023) et 31.08 modifiée par 78.20 (Adala, 21 déc. 2020) ; aucun polycopié marocain
+  en ligne (résultats algériens écartés). Nouveauté par rapport à la version française : depuis 78.20, l'article 202 donne
+  compétence **exclusive au tribunal de première instance** (plus de tribunal de commerce face à un consommateur). Délais de
+  31.08 « آجال كاملة » (art. 203) → J+N+1 ; délais de 104.12 en simple date + N : **recalculer chaque date avec node**
+  (une erreur 24 mars + 7 → « 31 mars » au lieu du 1er avril a été rattrapée ainsi). Vocabulaire : الأعمال المدبرة، الاستغلال
+  التعسفي لوضع مهيمن، حالة تبعية اقتصادية، التصدي، الإتاوة، الصلح، الإعفاء من العقوبات، المقرر العام، مندوب الحكومة،
+  الاختلال الكبير، البيع خارج المحلات التجارية، البيع بالتخفيض، السعر الفعلي الإجمالي، دعوى التمثيل المشترك. Si `next dev`
+  tourne déjà sur le port 3000, l'arrêter avant de relancer (sinon la nouvelle page reste en 404, `dynamicParams = false`).
 - Droit marocain : textes en vigueur (Constitution 2011, DOC, Code de commerce et réformes, Code
   pénal, procédure civile et pénale, lois organiques) ; vérifier chaque article cité.
 - **Fait au lancement** (2026-10-17) : `RESUME` + `SECTIONS` de l'accueil (un lien par semestre,
