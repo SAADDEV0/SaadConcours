@@ -12,21 +12,23 @@ partagé : ce que ça casse), `point` (où on en est, quoi faire ensuite).
 
 Les demandes courtes sur le contenu (« ajoute 10 concours », « corrige l'énoncé de X »,
 « ajoute le cours Y », « ajoute une évaluation », « ajoute un article », « supprime X »,
-« état des lieux », « publie »…) sont des commandes définies dans **`BANQUE_PROMPTS.md`**.
+« état des lieux », « publie »…) sont des commandes définies dans **`BANQUE_PROMPTS.md`**
+(sommaire + règles communes §1 + P1) ; chaque recette vit dans **`recettes/<fichier>.md`**.
 
 Dès qu'une demande porte sur des concours, extraits, corrigés, cours (FSJES ou Bac),
 évaluations/QCM, articles de blog, news, suppression ou publication :
 1. lire `BANQUE_PROMPTS.md` ;
-2. trouver la recette correspondante dans le sommaire ;
+2. trouver la recette dans le sommaire, puis lire **seulement** son fichier `recettes/…`
+   (et ceux que son en-tête dit de lire aussi) — jamais tous les fichiers de `recettes/` ;
 3. l'exécuter de bout en bout, sans redemander ce que la recette définit déjà.
 
 Si une nouvelle façon de faire est validée en cours de route, mettre à jour la recette dans
-`BANQUE_PROMPTS.md` pour la prochaine fois.
+son fichier `recettes/…` (ou §1 de `BANQUE_PROMPTS.md` si c'est une règle commune).
 
 **PDF des cahiers de préparation : un seul stockage, le Drive saadconcours.space@gmail.com**
 (bibliothèque de l'app EnvoiPdf). Tout nouveau cahier ou nouvelle édition y va directement avec
 `node tools/cahier-drive.js "<pdf>" "<nom boutique>"` (dans `Desktop\EnvoiPDF`) ; aucune copie dans
-`G:\My Drive\pdf`, `Desktop\PDF` ou `EnvoiPDF\cahiers`. Détails : `BANQUE_PROMPTS.md`, V1.
+`G:\My Drive\pdf`, `Desktop\PDF` ou `EnvoiPDF\cahiers`. Détails : `recettes/boutique.md`, V1.
 
 ## Vidéos animées (Reels / TikTok / Facebook)
 

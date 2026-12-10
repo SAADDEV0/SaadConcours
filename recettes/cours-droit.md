@@ -1,0 +1,296 @@
+<!-- Partie de la banque de prompts. Sommaire et règles communes (§1) : ../BANQUE_PROMPTS.md (à lire d'abord). -->
+> K5. Cours de Droit (FR et arabe). Lire aussi `recettes/controle-cours.md` (§1.9) ; renvoie parfois à K1/K2 (`recettes/cours-fsjes.md`).
+> Sommaire, règles communes (§1) et publication (P1) : [`BANQUE_PROMPTS.md`](../BANQUE_PROMPTS.md).
+
+### K5 — Cours de Droit (FSJES)
+> **Avant d'écrire** : check programme marocain, check comptabilité marocaine, check SEO et minimums
+> d'exercices et de détails du [§1.9 0)](controle-cours.md#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06) (règle du 2026-12-07).
+
+Espace Droit (`lib/espaces.js`, clé `droit`, couleur violet), créé le 2026-10-15 : pages `/droit`,
+`/droit/<id>`, `/droit/<id>/<chapitre>`, console Contenu › Cours Droit. **Lancé le 2026-10-17**
+(`DROIT_LANCE = true`, `lib/contenusPublies.mjs`, avec le S1 rédigé en français et en arabe) : un
+module publié est en ligne au déploiement suivant (pages, sitemap, recherche, accueil). Le titre et
+le H1 de `/droit` se calculent sur les semestres publiés (« Cours de Droit FSJES S1 à S4 (FR et
+arabe) ») : rien à retoucher quand un semestre s'ajoute. Une page de module ou de chapitre en arabe a
+son titre et sa description en arabe. Relire en `npm run dev` avant de committer, puis contrôle
+[§1.9](controle-cours.md#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06) sur le module
+**et** sur son équivalent dans l'autre langue (`node scripts/controle-cours.mjs <id-fr> <id-ar>`) :
+textes marocains (DOC, Moudawana, Code de commerce, Constitution de 2011…), jamais le droit français
+présenté comme règle marocaine.
+- **Noms des facultés** (2026-10-18, Saad n'a pas aimé la séparation FEG / FSJP) : partout
+  **« FSJES »** — « Licence FSJES » (`/cours`), « Licence de Droit (FSJES) » (`/droit`). Pas de
+  « FEG », « FSJP », « ex-FSJES » ni « Éco-Gestion » dans les textes du site. Les concours et news
+  gardent le nom de l'établissement qui les a organisés (FEG Taza, FSJP Safi… : pas de renommage).
+- **Droit = onglet de la Licence** (2026-10-18, Saad n'a pas aimé la séparation Licence / Droit) :
+  plus d'espace `droit` dans `lib/espaces.js`. L'espace `licence` (« Licence FSJES », teal) a les
+  onglets « Économie et gestion » (`/cours`), « Droit » (`/droit`) et « QCM par module » ; sur
+  l'accueil, une seule carte et une seule section Licence (chiffres additionnés, sous-titres
+  « Économie et gestion » puis « Droit »). Ne jamais recréer d'entrée « Droit » dans le menu.
+- **Présentation de `/droit`** (2026-10-18) : comme `/cours`, **une section par semestre**
+  (« Semestre 1 »…) ; la filière ou le tronc commun s'affiche sur la carte, la langue et la filière
+  sont des filtres. Jamais de sections « Tronc commun · S1 », « Droit privé · S1 », par langue ou
+  par parcours. Sur l'accueil : un lien par semestre, pas par semestre et langue.
+- **Structure** (`lib/droitTaxonomy.js`) : d'abord le **tronc commun** (`filiere: ""`), puis la
+  filière et son parcours. Deux langues, chacune ses filières :
+  français — Droit privé (Droit financier et des affaires ; Métiers du droit et de la justice),
+  Droit public (Études politiques et internationales ; Science politique et droit
+  constitutionnel ; Géopolitique et veille stratégique) ; arabe — القانون الخاص (العلوم الجنائية
+  والأمنية ; المهن القانونية والقضائية ; قانون المال والأعمال), القانون العام (المنازعات العمومية
+  والتدقيق المالي والهندسة الضريبية ; الإدارة والتنمية). Intitulés de la FSJES Aïn Chock.
+- **Schéma** (`droit.json`) : `id` (`<module-en-tirets>-s<N>`, fixe l'URL), `module`, `title`,
+  `description` (120-160 caractères), `langue` (`fr`/`ar`), `semestre` (`S1`…`S6`), `filiere`
+  (`""`, `prive`, `public`, `prive-ar`, `public-ar`), `parcours` (`""` = commun à la filière, sinon
+  un code de la taxonomie), `content`, `available`.
+- **Markdown** : convention FSJES et norme « cours détaillé » (section K), `## ⚡ RÉSUMÉ` possible,
+  QCM et exercices en plus dans `lib/droitContenu/<id>.js` (format K2), déclaré dans `SUPPLEMENTS`.
+  Un cours en arabe garde les marqueurs français (`# CHAPITRE N — <titre arabe>`, `## ✏️ EXERCICE`,
+  `## ✅ CORRECTION`) : la page passe en RTL ; l'adresse d'un chapitre au titre arabe est
+  `chapitre-N`.
+- **Programme déjà saisi** (2026-10-16, noms seuls : `available: false`, `content` vide), S1 → S4
+  en français. Un module au même intitulé en droit privé et en droit public est au **tronc commun**
+  (`filiere: ""`, un seul cours) ; seuls les autres portent leur filière. Langues, soft skills,
+  digital skills et culture & art skills ne sont pas saisis (demande du 2026-10-16).
+  - Tronc commun — S1 : Introduction à l'étude du droit (renvoi), Introduction à l'étude du droit
+    musulman, Théorie générale du droit constitutionnel, Introduction à la science politique.
+    S2 : Théorie générale des obligations (en droit public : « Théorie des obligations et des
+    contrats », le cours couvre les deux), Droit pénal général, Introduction aux relations
+    internationales, L'organisation administrative. S3 : Droit de la famille, Droit social,
+    Finances publiques, L'action administrative. S4 : Organisation judiciaire, Droit foncier,
+    Contentieux administratif (en droit public : « … et financier », le cours traite aussi le
+    contentieux financier), Droits de l'homme et libertés publiques.
+  - Droit privé : Sociologie du droit (S1), Droit commercial fondamental (S2, renvoi), Droit pénal
+    spécial (S3), Droit des sociétés (S4, renvoi).
+  - Droit public : Introduction à l'économie et à la gestion (S1, renvoi), Les grands systèmes
+    constitutionnels (S2), Droit international public (S3), Histoire des idées politiques (S4).
+  - En arabe (`langue: "ar"`, id `<module-en-français>-ar-s<N>`), saisi le 2026-10-16 sans
+    langues ni مهارات. Même règle : intitulé commun aux deux filières = tronc commun arabe
+    (`filiere: ""`). Tronc commun — S1 مدخل لدراسة القانون، مدخل لدراسة الشريعة، النظرية العامة
+    للقانون الدستوري، مدخل إلى علم السياسة ؛ S2 النظرية العامة للالتزامات والعقود، القانون الجنائي
+    العام، مدخل للعلاقات الدولية، مدخل إلى القانون الإداري والتنظيم الإداري ؛ S3 قانون الأسرة،
+    القانون الاجتماعي، المالية العامة، النشاط الإداري ؛ S4 التنظيم القضائي، المنازعات الإدارية، حقوق
+    الإنسان والحريات العامة (« حقوق الإنسان والحريات » en droit public).
+    القانون الخاص (`prive-ar`) : علم الاجتماع القانوني (S1)، القانون التجاري الأساسي (S2)، القانون
+    الجنائي الخاص (S3)، قانون الشركات والقانون العقاري (S4).
+    القانون العام (`public-ar`) : مدخل لدراسة الاقتصاد والتدبير (S1)، الأنظمة الدستورية الكبرى (S2)،
+    القانون الدولي العام (S3)، تاريخ الفكر السياسي وقانون المساطر (S4).
+    Pas de renvoi vers la Licence FSJES (cours en arabe, pas un doublon de texte).
+  « ajoute le cours X » remplit la fiche existante (même `id`) au lieu d'en créer une.
+- **Rédigés** (2026-10-17, « ajoute les cours S1 de droit privé ») : tout le S1 de droit privé en
+  français. Théorie générale du droit constitutionnel, Introduction à la science politique,
+  Introduction à l'étude du droit musulman (tronc commun) et Sociologie du droit (`prive`), 7 chapitres
+  chacun avec compléments (résumé, exercices 2 et 3, 10 QCM). Un module qui relève du tronc commun sert
+  aux deux filières : le S1 de droit public est donc aussi complet depuis l'activation, le même jour,
+  du renvoi Introduction à l'économie et à la gestion → `introeco_cours`. Pour un autre semestre, ne
+  rédiger que les modules propres à la filière demandée et ceux du tronc commun encore vides. Procédure : celle de la norme
+  « cours détaillé » (scratchpad `k/<id>/head.md`, `cNN.md`, `sNN.js`, `annexe.md`), assemblée par un
+  script qui écrit `content`, `description`, `available`, le fichier `lib/droitContenu/<id>.js` et sa
+  ligne dans `index.js`, puis contrôle chapitres, mots, exercices, QCM et descriptions. Les chiffres
+  d'enquête sans source publique vérifiée sont présentés comme « données fictives ».
+- **Rédigés en arabe** (2026-10-17, « ajoute les cours de القانون الخاص s1 ») : tout le S1 de
+  القانون الخاص — مدخل لدراسة القانون، مدخل لدراسة الشريعة، النظرية العامة للقانون الدستوري، مدخل إلى
+  علم السياسة (tronc commun arabe) et علم الاجتماع القانوني (`prive-ar`). Le S1 de القانون العام ne
+  demande plus que مدخل لدراسة الاقتصاد والتدبير (cours en arabe à rédiger : pas de renvoi possible).
+  Règles pour l'arabe : rédiger directement en arabe (plan et cas pratiques propres, pas une traduction
+  du cours français) ; marqueurs du Markdown en français (`# CHAPITRE N — <titre arabe>`,
+  `## ✏️ EXERCICE`, `### Exercice N` dans les compléments, `Voir le corrigé` dans `<details>`) ;
+  chiffres occidentaux ; « الأسدس » pour le semestre, « الفصل » pour le chapitre. Seuil de longueur :
+  **1 000 mots arabes** par chapitre (l'arabe compte environ 20 % de mots de moins que le français pour
+  le même contenu) ; viser 1 100 dès le premier jet, sinon il faut rallonger chaque chapitre.
+- **Programme arabe complet** (2026-10-18, « continue les cours de droit ») : S3 (القانون الدولي العام)
+  et tout le S4 arabe rédigés — التنظيم القضائي، المنازعات الإدارية، حقوق الإنسان والحريات العامة (tronc
+  commun), قانون الشركات et القانون العقاري (`prive-ar`), تاريخ الفكر السياسي et قانون المساطر
+  (`public-ar`). Toutes les fiches de `droit.json` (S1 → S4, FR et AR) sont `available`. « قانون
+  المساطر » est traité comme les **deux** procédures (civile puis pénale, chapitres 1-4 et 5-7).
+  Méthode qui marche : un dossier scratchpad par cours (`head.md`, `c01.md`…`c07.md`, `annexe.md`),
+  le fichier `lib/droitContenu/<id>.js` écrit à la main, puis un script d'assemblage qui remplit la
+  fiche, ajoute l'import et la ligne `SUPPLEMENTS`, et contrôle mots/exercices/QCM/descriptions.
+  `next dev` ne voit une nouvelle page `/droit/<id>/<chapitre>` qu'après **redémarrage** du serveur
+  (`dynamicParams = false`). Étape suivante possible : S5-S6 (programme à saisir d'abord).
+  Quand un semestre s'ajoute, mettre à jour la ligne Droit de `public/llms.txt` (faite le 2026-10-18 pour S1 → S4).
+- **Un seul cours par matière** (règle 1.6) : une matière qui a déjà un cours dans `cours.json` ne
+  se rédige pas une 2ᵉ fois. La fiche porte `renvoi` (id du cours FSJES), `content` vide,
+  `available: true` et une description qui le dit ; sa carte sur `/droit` (et la recherche) mène au
+  cours FSJES, sans page `/droit/<id>` (`droitRenvois`, `lib/droit.js`). En place
+  depuis le 2026-10-16 : Introduction à l'étude du droit → `introdroit_cours`, Droit commercial
+  fondamental → `droitaffaires_cours`, Droit des sociétés → `droitsocietes_cours`. `renvoi` accepte plusieurs
+  ids séparés par une virgule (`/droit` affiche alors une carte par cours, la recherche une entrée par cours) :
+  une fiche en renvoi doit mener à **tous** les cours FSJES qui couvrent la matière.
+  **Exception décidée par Saad le 2026-11-19** : « Introduction à l'économie et à la gestion » (Droit public S1) est un
+  **module à part**, rédigé (`introduction-economie-gestion-s1`, 7 chapitres) : « pour filière gestion : intro aux
+  sciences de gestion ; pour filière économie : intro aux sciences économiques ; pour droit : intro à l'économie et
+  gestion (1 module qui combine les deux, donc sépare les 3 modules) ». Il était d'abord en renvoi vers `introeco_cours`
+  seul. Angle propre au Droit, pour éviter le doublon : deux parties (économie ch. 1-5, gestion ch. 6-7), une section
+  « Le regard du juriste » par chapitre (Constitution art. 8, 29, 31, 35, 36, 39, 75, 77, 147, 166 vérifiés sur le texte
+  d'adala ; Code de commerce art. 6 et 58 ; DOC art. 982 ; loi 114-13 art. 1-3), exemples et chiffres propres. Suites de
+  10 mots communes avec `introeco`, `introgestion`, `histpensee`, `ecoentreprise`, `droitsocietes` (cours + compléments) :
+  63 au premier jet, 12 après réécriture (définition de Robbins, titres d'ouvrages, intitulés de lois, art. 982 du DOC,
+  seuils de la SA). L'en-tête renvoie aux deux cours FSJES pour approfondir ; `MOTIFS_DROIT` : droit économique,
+  droit de la concurrence, économie générale. Point à corriger dans la version arabe (`introduction-economie-gestion-ar-s1`,
+  ch. 6) : la SAS y est rattachée à la loi 17.95, alors qu'elle est dans la loi 5-96 (loi 19-20). Organisation
+  judiciaire (S4) reste à rédiger : `introdroit_cours` n'en a qu'un chapitre. Un cours en arabe
+  sur la même matière n'est pas un doublon de texte.
+- **Module hors maquette nationale** (2026-11-20, « LA VIE POLITIQUE CONTEMPORAINE ajoute ce cours s1 droit prive ») :
+  `vie-politique-contemporaine-s1` (S1, `filiere: "prive"`, 7 chapitres + compléments). Le module n'est pas dans
+  `tcn_droit-prive_fr.pdf` (UMI, mars 2026 : 7 modules au S1, tous déjà sur le site) ; il vient du plan d'une faculté.
+  On l'ajoute quand même, en fiche nouvelle à la fin de `droit.json`, avec un angle qui ne recopie ni la science
+  politique ni le droit constitutionnel du S1 : **histoire politique du Maroc de 1956 à aujourd'hui** (1956-1965,
+  1965-1990, 1990-1999, 1999-2010, 2011-2021, 2021-2026), théorie renvoyée à `introduction-science-politique-s1`.
+  Actualité vérifiée le jour même (presse marocaine, plusieurs sources) : législatives du 23 septembre 2026,
+  participation **définitive 38,02 %** (38,08 % = provisoire), 15,8 millions d'inscrits, PAM 97, RNI 66, Istiqlal 65,
+  PJD 54, MP 29, USFP 26, PPS 19, UC 17 ; Fatima Ezzahra El Mansouri (PAM) nommée cheffe du gouvernement le
+  29 septembre 2026 (première femme) ; coalition PAM-Istiqlal-USFP-PPS (207 sièges), gouvernement de 32 membres
+  nommé le 16 octobre 2026. Loi organique 53-25 (fin 2025) : listes de moins de 35 ans remboursées jusqu'à 75 % de
+  leurs dépenses de campagne à partir de 2 % des voix. GenZ 212 : manifestations à partir du 27 septembre 2025.
+  Un titre de chapitre de plus de 65 caractères sans « : » a été raccourci avant publication (ch. 4).
+  `MOTIFS_DROIT` : vie politique, système politique marocain, histoire politique, science politique.
+- **Module arabe sans équivalent français** (2026-11-25, « علم الإجرام » tapé seul après l'état des lieux de la maquette
+  fsjesm.ma/12367-2/) : un intitulé seul = « ajoute ce cours ». `criminologie-ar-s4` (S4, `prive-ar`, `parcours: ""`,
+  7 chapitres + compléments), fiche **nouvelle** en fin de `droit.json` (pas de fiche FR « Criminologie » : à créer à
+  part si demandé). Plan : objet et méthodes, statistiques et chiffre noir, écoles (Beccaria → défense sociale), théories
+  individuelles, théories sociologiques, facteurs, formes modernes et prévention. Pas de LaTeX autour de mots arabes
+  (formules écrites en texte, en citation). Loi 43.22 vérifiée (dahir 1.24.32 du 24 juillet 2024, BO du 22 août 2024,
+  en vigueur le 22 août 2025 ; délits jusqu'à 5 ans ferme, 4 peines, exclusions, pas en récidive). `MOTIFS_DROIT_AR` :
+  criminologie, victimologie, sciences criminelles, politique criminelle. Premier jet du ch. 6 à 907 mots : ajouter une
+  section suffit (facteurs situationnels et rôle de la victime).
+- **Fiche absente de `droit.json`** (2026-12-03, « ajoute 2 cours left … le contenu dois etre marocaine non francais ») :
+  `responsabilite-civile-s3` (`prive`) et `droit-environnement-s3` (`public`), cochés dans « courses titles left.md »,
+  ajoutés en fin de `droit.json` (nouvelles fiches, `parcours: ""`). **Droit marocain seulement** : jamais le Code civil
+  ni le Code de l'environnement français. **La traduction française du DOC (adala.justice.gov.ma) a des erreurs** :
+  art. 106 (version de la loi 04-19 : 5 ans / 15 ans pour les mines / 20 ans, la traduction dit 3 / 15) et art. 769
+  (10 ans + 30 jours) ; vérifier sur le **texte arabe** du BO et le signaler dans le cours. Textes vérifiés sur leur PDF
+  officiel : DOC 77-106 ; dahir du 2 octobre 1984 réformé par la loi 70-24 (calculs refaits par `node`) ; loi 11-03
+  art. 63-79 (art. 63 = dommages **corporels ou matériels** seulement ; transaction **après** jugement définitif) ;
+  loi-cadre 99-12 ; loi 49-17 (en vigueur avec ses textes d'application, art. 32 ; amendes art. 26-30) ; décret
+  2-14-782 modifié par le 2-25-432 (BO 7480 du 5 février 2026). `MOTIFS_DROIT` : responsabilité civile ou délictuelle,
+  accidents de la circulation, indemnisation ; droit / protection de l'environnement, développement durable (au
+  2026-12-03, aucun sujet de Master Droit n'a ces épreuves : liens prêts pour les prochains).
+- **Deuxième « ajoute 2 cours left »** (2026-12-03) : `droit-transactions-electroniques-s2` (S2, `prive`) et
+  `criminologie-s4` (S4, `prive`). Une fiche FR dont l'id suit le motif de `droitIdArabe` (`criminologie-s4` ↔
+  `criminologie-ar-s4`) devient l'équivalent de la fiche arabe : retirer alors sa ligne de `MOTIFS_DROIT_AR` et mettre
+  le motif dans `MOTIFS_DROIT` (le sujet arabe passe par `droitIdArabe`). Textes vérifiés : lois 53-05 (DOC 2-1, 65-1 à
+  65-7, 417 à 417-3, 425, 426, 440, 443), 43-20 (BO 6970 du 18 mars 2021 ; décret 2-22-687 ; DGSSI), 31-08 (art. 25-44),
+  09-08, 05-20, Code pénal 607-3 à 607-11 (loi 07-03), 132-141 et 154-159 (récidive ; art. 158 = délits assimilés).
+  **Piège** : la version française consolidée de la loi 53-05 n'intègre pas la loi 43-20 (dit encore signature
+  « sécurisée » ; art. 76-77 de la 43-20 : « qualifiée », signature qualifiée + horodatage qualifié = date certaine) :
+  enseigner la version modifiée et le dire dans le cours. Ne pas citer de barème de l'article 155 ni l'article 611 sans
+  les avoir relus. Outil de contrôle des fiches : `assemble.mjs` (mots ≥ 1 100 avant l'exercice, 10 QCM, 2 exercices,
+  description 100-160, résumé 8-10 puces, liens existants, tableaux convertis).
+- **Troisième « ajoute cours left »** (2026-12-03) : `histoire-faits-institutions-sociales-s1` (S1, `public`, dernier module S1-S4
+  français de la liste) et `droit-transactions-electroniques-ar-s2` (S2, `prive-ar`, équivalent arabe automatique par `droitIdArabe` :
+  rien à ajouter dans `MOTIFS_DROIT_AR`). Histoire : angle **institutions**, pas idées (renvoi à `histoire-idees-politiques-s4`), arrêt
+  en 1956 (renvoi à `vie-politique-contemporaine-s1`), centré sur le Maroc : Antiquité (Maurétanie, Tingitane, Volubilis), État musulman
+  classique (bay'a, cadi, mazalim → Médiateur, hisba → loi 02-82, fiscalité), dynasties et Makhzen (comparaison avec la féodalité),
+  institutions sociales (jmaâ, azref, agadir, terres collectives → lois 62-17 à 64-17, habous → code de 2010, al-kadd wa al-si'aya →
+  article 49 du Code de la famille), XIXᵉ siècle (1844, 1856, 1860, 1863, 1880, tertib 1901, Algésiras 1906, bay'a conditionnelle de 1908),
+  Protectorat (traité de Fès, dahirs du 12 août 1913, dahir du 16 mai 1930, étapes jusqu'au 2 mars 1956). Cours arabe rédigé directement
+  en arabe avec ses propres nazilas, sur les textes déjà vérifiés pour la version française (lois 53-05, 43-20, 31-08, 09-08, 07-03,
+  05-20). Premier jet arabe souvent sous 1 000 mots : ajouter une section (méthode, pratique) plutôt que délayer. `index.js` de
+  `lib/droitContenu` est lu en CRLF : l'assemblage doit normaliser les fins de ligne avant de chercher l'ancre d'import.
+  `MOTIFS_DROIT` : histoire des institutions, faits / institutions sociales, histoire du Maroc (aucun sujet lié au 2026-12-03).
+- **Quatrième « ajoute 1 cours left check SEO »** (2026-12-03) : les modules Économie restants sans ↔ avaient tous été écartés pour
+  recoupement par les passes du 29 novembre (la liste ne le disait pas : ↔ ajoutés). Choix : l'équivalent arabe d'un cours français
+  publié, sans nouveau semestre à ouvrir → `droit-environnement-ar-s3` « قانون البيئة » (S3, `public-ar`, `parcours: ""`, 7 فصول : مفهوم
+  وتطور من ظهير 1914 إلى 49.17، المصادر، المبادئ، الفاعلون، المنشآت المصنفة والتقييم البيئي، الأوساط، المسؤولية والزجر). Faits repris
+  des textes déjà vérifiés pour la version française (lois 11-03, 99-12, 49-17, 36-15, 81-12, 28-00, 77-15, décret 2-14-782), cas
+  pratiques propres (dates recalculées : jours ouvrables, 30 jours, validité 5 ans). Ne pas citer de numéro de Bulletin officiel en arabe
+  quand seul celui de l'édition française est connu (il diffère). Lien FR ↔ AR automatique, motifs déjà dans `MOTIFS_DROIT`. Les
+  pages S5-S6 de Droit n'existent pas encore : un module S5-S6 demandera d'abord de saisir le programme du semestre.
+- **Cinquième « ajoute 2 cours left check SEO »** (2026-12-04) : premiers modules S5-S6 de Droit, ajoutés sans saisir tout le
+  programme du semestre (la taxonomie couvre déjà S1-S6 ; les autres modules S5-S6 restent dans « courses titles left.md »).
+  `contrats-speciaux-s6` (S6, `prive`, parcours `droit-financier-affaires`) : vente, VEFA (618-1 à 618-20), réserve de propriété,
+  réméré, échange, bail (DOC + lois 67-12, 07-03, renvoi à `droitaffaires_cours` pour le bail commercial), entreprise, dépôt, prêt,
+  mandat, cautionnement, transaction. `droit-international-prive-s5` (S5, `prive`, parcours `metiers-droit-justice`) : nationalité
+  (Code de 1958, lois 62-06 et 08-23), étrangers, théorie des conflits, statut personnel (Code de la famille art. 2, 14, 15, 39, 128,
+  149, 179, 277, 280, 332 ; DCC du 12 août 1913 art. 1-20), biens / contrats / délits, compétence et exequatur. **Le nouveau Code de
+  procédure civile est la loi 58-25** (projet 02-23 ; BO n° 7485 du 23 février 2026 ; en vigueur le 24 août 2026) : compétence
+  internationale art. 72-75, exequatur art. 451-456 ; texte officiel non relu article par article (lu via le commentaire publié sur
+  conflictoflaws.net, 2026) : le dire dans le cours. L'article 128 du Code de la famille renvoie encore aux anciens art. 430-432.
+  Pièges : action en reconnaissance de mariage (art. 16) close ; art. 769 du DOC (10 ans en arabe) ; loi 67-12 en arabe non
+  extractible (police) : pas de numéro d'article cité. Textes relus sur PDF : DOC, DCC, Code de la nationalité, Code de la famille,
+  loi 95-17 (art. 71-82), loi 39-08 (art. 4), Code du travail (516-518). `MOTIFS_DROIT` ajoutés (DIP, conflits de lois, exequatur ;
+  contrats spéciaux, bail, cautionnement) : aucun sujet de Master Droit lié au 2026-12-04. `llms.txt` : Droit « du S1 au S6 ».
+- **Sixième « ajoute 2 cours left »** (2026-12-05) : deux modules de Droit privé — Droit des affaires (`prive`, parcours
+  `droit-financier-affaires`). **Procédure civile écartée** : le nouveau Code (loi 58-25) n'a pas pu être relu article par article ;
+  « Entreprises en difficulté » et « Instruments de paiement » marqués ↔ `droitaffaires_cours` (ch. 9-10 et 6-7).
+  `droit-concurrence-consommation-s5` (S5, 7 ch.) : fondements, pratiques anticoncurrentielles et restrictives, concentrations, Conseil
+  de la concurrence, consommateur et clauses abusives, pratiques commerciales, garanties / crédit / action (lois 104-12 et 40-21,
+  20-13, 31-08 avec le décret 2-12-503 ; délais francs de l'article 203 de la loi 31-08 : dernier jour utile J+N+1).
+  `droit-propriete-intellectuelle-s6` (S6, 7 ch.) : notion et institutions, brevet (conditions, puis procédure et exploitation),
+  dessins et modèles + indications géographiques + concurrence déloyale, marques, droit d'auteur et droits voisins, contrefaçon
+  et peines. Sources : loi 17-97 consolidée publiée par l'OMPIC (le site de l'OMPI et celui de l'OMPIC refusent curl : passer par
+  le navigateur intégré pour obtenir le lien signé du PDF ; `pdftotext -enc UTF-8` **sans** `-layout`, qui mélange les deux colonnes),
+  loi 2-00 consolidée après la loi 66-19 (numéros d'article collés aux renvois de bas de page : « Article 6135 » = art. 61, note 35).
+  Pièges : la liste de saisine de l'article 5 de la loi 20-13 n'a pas pu être vérifiée (formulation générale) ; pas de marque réelle
+  dans les cas pratiques (noms inventés) ; un titre de chapitre de plus de 65 caractères sans « : » raccourci (PI, ch. 4) ; réponses
+  des QCM réparties par rotation à l'assemblage (le premier jet mettait presque toujours la bonne réponse au même rang).
+  `MOTIFS_DROIT` ajoutés : concurrence / consommation (7 sujets de Master liés), propriété intellectuelle (aucun sujet lié au
+  2026-12-05). `llms.txt` : les deux modules ajoutés à la liste Droit.
+- **Septième « ajoute 2 cours left check seo et qui il suit le system marocaine »** (2026-12-06) :
+  `marches-publics-s5` (S5, `public`, parcours `""` : le parcours « Études juridiques, administratives et
+  financières » de la maquette n'est pas dans `droitTaxonomy.js`) : décret 2-22-431 (version consolidée
+  Adala au 2 mars 2026, arabe ; seuils de 40 jours révisés par l'arrêté 441-26 : non cités), CCAG-T
+  (décret 2-14-394, arabe), décret 2-16-344. `modes-alternatifs-reglement-conflits-s6` (S6, `prive`,
+  `metiers-droit-justice`) : loi 95-17 relue en entier (traduction BO 7480 du 5 février 2026), transaction
+  (DOC 1098-1112), Code de la famille 81-82 et 94-97, Code du travail 41 et 549 s., conciliation pénale
+  (loi 03-23 : seuil de peine de l'article 41-1 contradictoire selon les sources, non cité). « Droits
+  réels » marqué ↔ `droit-foncier-s4`. Délais de la loi 95-17 francs (article 102 → 512 CPC) : dernier
+  jour utile J+N+1, reporté si férié. Inline LaTeX `$E$` admis (accents dans `\text{}`).
+- **Huitième « ajoute 1 cours left »** (2026-12-07) : modules FR restants sans ↔ tous lourds à vérifier (procédure pénale
+  réformée par la loi 03-23, droit fiscal ; successions déjà en partie dans `droit-famille-s3` ch. 7) : choix de l'équivalent arabe
+  d'un cours S5-S6 publié → `contrats-speciaux-ar-s6` « العقود الخاصة » (`prive-ar`, parcours `droit-finances-affaires`, 7 فصول :
+  التكييف، البيع والتبعة، التسليم والضمان، البيع في طور الإنجاز والثنيا والمقايضة، الكراء و67.12/07.03، المقاولة والوديعة والعارية،
+  الوكالة والكفالة والصلح). Articles du DOC repris de la version française déjà vérifiée, نوازل et chiffres propres (recalculés).
+  Vocabulaire : مكرر / مكرر مرتين / مكرر ثلاث مرات = bis / ter / quater ; عقد التخصيص، العقد الابتدائي، التقييد الاحتياطي ; بيع الثنيا ;
+  الدفع بالتجريد ; mois marocains (ماي، يوليوز، غشت، شتنبر، نونبر، دجنبر). Lien FR ↔ AR et motifs automatiques (`droitIdArabe`) :
+  le ℹ️ « absent de MOTIFS_DROIT » du contrôle §1.9 est alors normal. Bonnes réponses des QCM réparties par rotation à
+  l'assemblage (rang = (3 × n° de question + n° de chapitre) mod 4).
+- **Neuvième « ajoute 1 cours left »** (2026-12-08) : même logique → `droit-concurrence-consommation-ar-s5` « قانون الاستهلاك
+  والمنافسة » (`prive-ar`, `droit-finances-affaires`, 7 فصول calqués sur la version française). Textes arabes lus en entier :
+  104.12 consolidée par 40.21 (SGG, 29 nov. 2023) et 31.08 modifiée par 78.20 (Adala, 21 déc. 2020) ; aucun polycopié marocain
+  en ligne (résultats algériens écartés). Nouveauté par rapport à la version française : depuis 78.20, l'article 202 donne
+  compétence **exclusive au tribunal de première instance** (plus de tribunal de commerce face à un consommateur). Délais de
+  31.08 « آجال كاملة » (art. 203) → J+N+1 ; délais de 104.12 en simple date + N : **recalculer chaque date avec node**
+  (une erreur 24 mars + 7 → « 31 mars » au lieu du 1er avril a été rattrapée ainsi). Vocabulaire : الأعمال المدبرة، الاستغلال
+  التعسفي لوضع مهيمن، حالة تبعية اقتصادية، التصدي، الإتاوة، الصلح، الإعفاء من العقوبات، المقرر العام، مندوب الحكومة،
+  الاختلال الكبير، البيع خارج المحلات التجارية، البيع بالتخفيض، السعر الفعلي الإجمالي، دعوى التمثيل المشترك. Si `next dev`
+  tourne déjà sur le port 3000, l'arrêter avant de relancer (sinon la nouvelle page reste en 404, `dynamicParams = false`).
+  Le contrôle de la version française (passée en argument pour vérifier l'unicité des titres) a montré qu'elle était sous les
+  minimums §1.9 (3 exercices, 10 QCM) : complétée le 2026-12-09 avec les exercices 4 à 6 traduits des نوازل arabes déjà vérifiées
+  + 2 QCM par chapitre, et l'article 202 (loi 78-20) ajouté au cours. Réflexe : un cours FR ancien sous les minimums se complète
+  à partir de son équivalent arabe quand il existe.
+- **Dixième « ajoute 1 cours left »** (2026-12-09) : même logique → `droit-propriete-intellectuelle-ar-s6` « قانون الملكية
+  الفكرية » (`prive-ar`, `droit-finances-affaires`, 7 فصول calqués sur la version française). Textes arabes lus en entier
+  sur Adala : 17.97 (modifiée par 31.05 et 23.13) et 2.00 (modifiée par 34.05, 79.12 et 66.19). Les liens « new_ar_pdf »
+  d'Adala et les PDF de l'OMPI renvoient du HTML à curl : prendre l'URL `/api/uploads/...` (encodeURI), qui sert le vrai PDF.
+  Aucun polycopié marocain en ligne (résultats algériens écartés). À ne pas oublier : l'exception d'exposition (art. 186-187
+  de 17.97, protection provisoire de 6 mois, شهادة ضمان), le délai d'opposition de 2 mois en matière de marques, la retenue
+  douanière. Vocabulaire : رجل المهنة، الملاحظ الخبير، النشاط الابتكاري، القابلية للتطبيق الصناعي، الترخيص الإجباري، التعرض،
+  التزييف، المصنفات المشتقة، الحقوق المجاورة. Ne pas prendre un nom de produit générique marocain comme marque (« أملو » est
+  générique : il sert d'exemple de signe non distinctif). **Recalculer chaque date avec node** et repousser toute échéance
+  tombant un week-end ou un jour férié. Next 16 refuse un second `next dev` dans le même dossier (« Another next dev server
+  is already running ») : quand le port 3000 est tenu par une autre conversation, attendre quelques minutes que ce serveur
+  serve les nouvelles pages et lancer le contrôle dessus, sans l'arrêter. La version française (5 déc.) était sous les
+  minimums §1.9 (3 exercices, 10 QCM par chapitre) : complétée le même jour avec les exercices 4 à 6 traduits de l'arabe
+  (en retirant les questions qui doublaient ses exercices 2-3) + 2 QCM par chapitre. Oubli rattrapé : `npm run dates:contenu`
+  n'avait pas été lancé avant le commit du cours arabe ; le lancer à chaque ajout ou complément de cours.
+- **Onzième « ajoute 1 cours »** (2026-12-09) : même logique → `droit-international-prive-ar-s5` « القانون الدولي الخاص »
+  (`prive-ar`, parcours `metiers-juridiques-judiciaires`, 7 فصول calqués sur la version française : المفهوم والمصادر والمناهج،
+  الجنسية الأصلية والمكتسبة، الفقدان والتجريد والإثبات ومركز الأجانب، النظرية العامة لتنازع القوانين، الأحوال الشخصية الدولية،
+  الأموال والعقود والمسؤولية، الاختصاص القضائي الدولي والتذييل). Textes lus : Code de la nationalité en arabe (Adala, version
+  à jour au 27 février 2023) et DCC de 1913 ; articles de la loi 58-25 (72-75, 451-456) repris du cours français avec la même
+  réserve « à vérifier au BO ». Aucun polycopié marocain de DIP en ligne (résultats algériens et irakiens écartés). Correction
+  faite au cours français : la loi 08-23 est le dahir n° 1-23-19 du 10 février 2023 (BO n° 7173 du 27 février 2023), et non
+  « BO du 16 mai 2024 ». La version française était sous les minimums §1.9 (3 exercices, 10 QCM ; chapitres 1, 3 et 4 sous
+  1 500 mots) : complétée (exercices 4 à 6 + 2 QCM par chapitre, sections 1.6, 3.6 et 4.7 traduites de l'arabe). Les deux ⚠️
+  « Code civil espagnol » du chapitre 6 sont voulus (loi étrangère citée dans un exercice). Serveur local d'une autre
+  conversation : `lib/store.js` garde `droit.json` en mémoire (`memoryFallback`) ; après une modification du JSON, faire
+  `touch lib/store.js` pour que `next dev` le relise, au lieu d'arrêter le serveur. Vocabulaire : ضابط الإسناد، الإحالة،
+  التكييف، التنازع المتحرك، الغش نحو القانون، قوانين البوليس، الأداء المميز، الحالة الظاهرة، التجريد، التذييل بالصيغة التنفيذية.
+- Droit marocain : textes en vigueur (Constitution 2011, DOC, Code de commerce et réformes, Code
+  pénal, procédure civile et pénale, lois organiques) ; vérifier chaque article cité.
+- **Fait au lancement** (2026-10-17) : `RESUME` + `SECTIONS` de l'accueil (un lien par semestre,
+  quatre premiers modules), chapitres et QCM de Droit dans les chiffres de l'accueil, `/a-propos`,
+  `/faq`, titre et description du site, manifeste, image de partage, `llms.txt`.
+  Quand un semestre s'ajoute : mettre à jour la liste des modules dans `public/llms.txt` (règle 1.8).
+  Concours de droit : entrés dans la base le 2026-10-22 (recette C11) ; une fiche `master_droit` mène aux
+  cours de Droit de ses matières (`MOTIFS_DROIT`, `lib/concoursParModule.js`), dans la langue du sujet.

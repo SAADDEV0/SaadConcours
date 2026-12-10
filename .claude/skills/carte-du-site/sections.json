@@ -847,11 +847,12 @@
       "id": "pilotage",
       "name": "Pilotage (docs, recipes, backlogs)",
       "espace": "externe",
-      "role": "How the project is run: BANQUE_PROMPTS.md (commands → recipes), README (architecture rules), backlogs, strategy, and this map. Not deployed.",
+      "role": "How the project is run: BANQUE_PROMPTS.md (commands → recipes, split into recettes/*.md), README (architecture rules), backlogs, strategy, and this map. Not deployed.",
       "routes": [],
       "data": [],
       "files": [
         "*.md",
+        "recettes/*.md",
         "CARTE_DU_SITE.html",
         ".gitignore",
         ".gitattributes",
@@ -868,7 +869,7 @@
         }
       ],
       "rules": [
-        "Content requests go through BANQUE_PROMPTS.md first (CLAUDE.md)."
+        "Content requests go through BANQUE_PROMPTS.md first, then only the recettes/ file of that recipe (CLAUDE.md)."
       ]
     }
   ],

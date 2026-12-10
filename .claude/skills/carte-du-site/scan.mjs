@@ -157,10 +157,14 @@ for (const [f, ds] of deps) {
 }
 
 // ---------------------------------------------------------------- BANQUE recipes
-const banque = read("BANQUE_PROMPTS.md");
+// BANQUE_PROMPTS.md holds the sommaire + common rules; the recipes live in recettes/*.md.
+const banque = [
+  read("BANQUE_PROMPTS.md"),
+  ...fs.readdirSync(path.join(ROOT, "recettes")).filter((f) => f.endsWith(".md")).sort().map((f) => read("recettes/" + f)),
+].join("\n");
 const RECIPES = {};
 for (const m of banque.matchAll(/^###\s+([A-Z]\d+)\s+[—-]\s+(.+)$/gm)) RECIPES[m[1]] = { code: m[1], title: m[2].trim(), removed: /supprimé/i.test(m[2]), commands: [] };
-for (const m of banque.matchAll(/^\|\s*(.+?)\s*\|\s*\[([A-Z]\d+)\]\(#[^)]*\)\s*\|$/gm)) {
+for (const m of banque.matchAll(/^\|\s*(.+?)\s*\|\s*\[([A-Z]\d+)\]\([^)#]*#[^)]*\)\s*\|$/gm)) {
   if (!RECIPES[m[2]]) continue;
   RECIPES[m[2]].commands.push(...[...m[1].matchAll(/`([^`]+)`/g)].map((x) => x[1]));
 }
@@ -228,7 +232,7 @@ function drift() {
   for (const f of codeFiles) if (!ownerOf(f)) d.push({ kind: "file", what: f, fix: "add it (or a pattern) to \"files\" of a section" });
   for (const f of DATA_FILES) if (!ownerOf(f)) d.push({ kind: "data", what: f, fix: "add it to \"data\" of a section" });
   const used = new Set(SECTIONS.flatMap((s) => s.recipes || []));
-  for (const s of SECTIONS) for (const r of s.recipes || []) if (!RECIPES[r]) d.push({ kind: "recipe", what: `${s.id} → ${r}`, fix: "this recipe code no longer exists in BANQUE_PROMPTS.md" });
+  for (const s of SECTIONS) for (const r of s.recipes || []) if (!RECIPES[r]) d.push({ kind: "recipe", what: `${s.id} → ${r}`, fix: "this recipe code no longer exists in BANQUE_PROMPTS.md / recettes/" });
   for (const r of Object.values(RECIPES)) if (!r.removed && !used.has(r.code)) d.push({ kind: "recipe", what: `${r.code} — ${r.title}`, fix: "new BANQUE recipe: attach it to a section" });
   for (const c of claimers) if (c.hits === 0 && !/^public\/bac\//.test(c.p)) d.push({ kind: "stale", what: `${c.s}: ${c.p}`, fix: "pattern matches no file any more: remove or update it" });
   const ids = new Set(SECTIONS.map((s) => s.id));
@@ -269,7 +273,7 @@ function toMarkdown(M) {
   L.push("# Carte du site — SaadConcours", "");
   L.push(`> Generated ${M.generated} by \`.claude/skills/carte-du-site/scan.mjs\` — **do not edit by hand**.`);
   L.push("> To change the map: edit `.claude/skills/carte-du-site/sections.json`, then run the scan (skill `carte-du-site`).");
-  L.push("> Visual version: `CARTE_DU_SITE.html`. Recipes: `BANQUE_PROMPTS.md`.", "");
+  L.push("> Visual version: `CARTE_DU_SITE.html`. Recipes: `BANQUE_PROMPTS.md` (sommaire) + `recettes/*.md`.", "");
   L.push(`**${M.sections.length} sections · ${ROUTES.filter((r) => r.kind === "page").length} public page routes · ${ROUTES.filter((r) => r.kind === "admin").length} admin screens · ${ROUTES.filter((r) => r.kind === "api").length} API routes · drift: ${M.drift.length}**`, "");
   L.push("## 1. Sections at a glance", "");
   L.push("| Section | Space | Public routes | Data (entries) | Admin | Recipes | Last change |", "|---|---|---|---|---|---|---|");
@@ -423,7 +427,7 @@ function impact(target) {
   const sec = SECTIONS.find((s) => s.id === t);
   if (/^[A-Z]\d+$/.test(t)) {
     const r = RECIPES[t];
-    out.push(`# Recipe ${t} — ${r ? r.title : "NOT FOUND in BANQUE_PROMPTS.md"}`);
+    out.push(`# Recipe ${t} — ${r ? r.title : "NOT FOUND in BANQUE_PROMPTS.md / recettes/"}`);
     if (r && r.commands.length) out.push("Commands: " + r.commands.map((c) => `« ${c} »`).join(" · "));
     for (const s of SECTIONS.filter((s) => (s.recipes || []).includes(t))) out.push(`Section: ${s.name} (${s.id}) — data: ${(s.data || []).join(", ") || "—"}`);
     console.log(out.join("\n"));

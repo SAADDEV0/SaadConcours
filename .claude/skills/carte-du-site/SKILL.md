@@ -65,7 +65,7 @@ BANQUE recipe (BANQUE §1.5 asks for it). Regenerate and include `CARTE_DU_SITE.
 (adding concours, courses, articles) do not need a new map.
 
 ## Rules
-- `BANQUE_PROMPTS.md` stays the authority for *how* to do a content task; the map only says *where*
+- `BANQUE_PROMPTS.md` (sommaire + §1) and `recettes/*.md` stay the authority for *how* to do a content task; the map only says *where*
   and *what it touches*. Never copy recipe steps into `sections.json`.
 - Keep `role`, `why` and `rules` short, plain English, for the site owner (not for a developer).
 - Never edit `CARTE_DU_SITE.md` / `.html` by hand: edit `sections.json` and re-run.
