@@ -286,6 +286,22 @@ présenté comme règle marocaine.
   conversation : `lib/store.js` garde `droit.json` en mémoire (`memoryFallback`) ; après une modification du JSON, faire
   `touch lib/store.js` pour que `next dev` le relise, au lieu d'arrêter le serveur. Vocabulaire : ضابط الإسناد، الإحالة،
   التكييف، التنازع المتحرك، الغش نحو القانون، قوانين البوليس، الأداء المميز، الحالة الظاهرة، التجريد، التذييل بالصيغة التنفيذية.
+- **Douzième « ajoute 1 cours left »** (2026-12-11) : même logique → `modes-alternatifs-reglement-conflits-ar-s6`
+  « الوسائل البديلة لتسوية المنازعات » (`prive-ar`, S6, parcours `metiers-juridiques-judiciaires`, 7 فصول calqués sur la version
+  française : المفهوم والأنواع والمصادر، التفاوض وعقد الصلح، الوساطة الاتفاقية، اتفاق التحكيم والقابلية للتحكيم، الهيئة التحكيمية
+  والمسطرة، الحكم التحكيمي والطعن والتحكيم الدولي، الصلح الأسري والاجتماعي والزجري). Textes lus : loi 95-17 en arabe (Adala,
+  dahir 1-22-34, BO 7099 du 13 juin 2022, en vigueur le 14 juin 2022) et DOC en arabe (articles 1098 à 1116). Aucun polycopié
+  marocain en ligne (résultats algériens écartés). Pièges : le **dol** est à l'article **1111** du DOC (l'article 1112 dit
+  seulement : pas de recours pour erreur de droit, ni pour lésion sauf dol) ; les délais de la loi 95-17 sont **francs**
+  (article 102 → article 512 CPC : ni le jour de départ ni celui de l'échéance ne comptent, report au jour ouvrable suivant) ;
+  article 63 alinéa 2 (la cour ne juge le fond après annulation que sur accord préalable ou demande des parties) ; éviter
+  l'Aïd al-Adha (~27-28 mai 2026) dans les dates d'exercice ; un titre d'exercice contenant « تصحيح » est compté comme corrigé
+  par `controle-cours.mjs` (dire « الخطأ المادي »). Cours français corrigé et complété (§1.9) : dol 1111, quatre dates
+  recalculées en délai franc (30 mars, 4 mai/3 août, 11 mai/11 août, 2 septembre, 16 juillet), article 63 al. 2 ajouté,
+  sections 1.6 et 2.5 traduites de l'arabe, définitions de l'article 1er en 4.1, exercices 4 à 6 + 2 QCM par chapitre.
+  `TaskStop` sur `npm run dev` laisse `next dev` tourner : arrêter aussi son PID avant de relancer. Vocabulaire : عقد الوساطة،
+  شرط الوساطة، وثيقة الصلح، وثيقة عدم وقوع الصلح، عقد التحكيم، شرط التحكيم، الهيئة التحكيمية، التجريح، الصيغة التنفيذية،
+  الطعن بالبطلان، إعادة النظر، وسيط بالتراضي، توصيل تصفية كل حساب، الغرامة الصلحية.
 - Droit marocain : textes en vigueur (Constitution 2011, DOC, Code de commerce et réformes, Code
   pénal, procédure civile et pénale, lois organiques) ; vérifier chaque article cité.
 - **Fait au lancement** (2026-10-17) : `RESUME` + `SECTIONS` de l'accueil (un lien par semestre,
