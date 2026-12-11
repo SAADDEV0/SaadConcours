@@ -302,6 +302,21 @@ présenté comme règle marocaine.
   `TaskStop` sur `npm run dev` laisse `next dev` tourner : arrêter aussi son PID avant de relancer. Vocabulaire : عقد الوساطة،
   شرط الوساطة، وثيقة الصلح، وثيقة عدم وقوع الصلح، عقد التحكيم، شرط التحكيم، الهيئة التحكيمية، التجريح، الصيغة التنفيذية،
   الطعن بالبطلان، إعادة النظر، وسيط بالتراضي، توصيل تصفية كل حساب، الغرامة الصلحية.
+- **Treizième « ajoute 1 cours left »** (2026-12-11) : même logique → `marches-publics-ar-s5` « قانون الصفقات العمومية »
+  (S5, `prive-ar`, `parcours: ""` : la maquette arabe le range en droit privé, parcours « المستشار القانوني للمقاولة », absent
+  de `droitTaxonomy.js` ; la version française reste en `public`). 7 فصول calqués sur le français (المفهوم والمصادر والمبادئ،
+  التحضير، طرق الإبرام والإشهار، فحص العروض والثمن المرجعي، المسطرة التفاوضية وسندات الطلب، الأفضلية الوطنية والشكايات
+  والتجمعات، تنفيذ صفقات الأشغال وأداؤها). Textes lus : décret 2-22-431 consolidé en arabe (Adala, version au 2 mars 2026 ; le
+  `pdftotext` sort une police brouillée : lire les articles utiles dans le visualiseur) ; article de L. Elmoutaouakil, مجلة
+  القرار، n° 11, novembre 2024 (types de marchés, modes de passation). Polycopié fdc.ma (S6 droit public arabe) introuvable :
+  le domaine ne se résout plus (curl et navigateur). Points vérifiés : article 170 (procédures **lancées** avant le
+  1er septembre 2023 → décret 2-12-349 ; critère = date de l'avis, pas de l'approbation) ; article 91 : en cas d'égalité de
+  devis, préférence au concurrent du lieu d'exécution (commune, puis province ou préfecture, puis région, puis tirage au sort)
+  et affichage du résultat 3 jours — règle ajoutée au cours français (5.4). Ne pas recopier les chiffres français dans les
+  exemples arabes (nouveaux cas : Berkane, Tinghir, Midelt, Essaouira…). Cours français complété (§1.9) : exercices 4 à 6
+  (adaptés de l'arabe) + 2 QCM par chapitre. Vocabulaire : صاحب المشروع، السلطة المختصة، نائل الصفقة، صاحب الصفقة، الثمن
+  المرجعي، العرض الأقرب بتفريط، الضمان المؤقت/النهائي، الاقتطاع الضامن، سندات الطلب، الصفقة الإطار، الصفقة بأقساط اشتراطية،
+  الحوار التنافسي، العرض التلقائي، الشكاية، التعاقد من الباطن، التسلم المؤقت/النهائي، فوائد التأخير.
 - Droit marocain : textes en vigueur (Constitution 2011, DOC, Code de commerce et réformes, Code
   pénal, procédure civile et pénale, lois organiques) ; vérifier chaque article cité.
 - **Fait au lancement** (2026-10-17) : `RESUME` + `SECTIONS` de l'accueil (un lien par semestre,

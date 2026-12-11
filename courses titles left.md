@@ -8,7 +8,7 @@ Non comptés : modules transversaux (Français, Anglais, Langues étrangères, M
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-11) : 20 en Économie-Gestion, 22 en Droit français, 44 en Droit arabe, soit 86 cases non cochées, dont 25 ↔ (≈ 61 vrais cours à écrire).**
+**Reste (2026-12-11) : 20 en Économie-Gestion, 22 en Droit français, 43 en Droit arabe, soit 85 cases non cochées, dont 25 ↔ (≈ 60 vrais cours à écrire).**
 
 ---
 
@@ -42,6 +42,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] قانون الملكية الفكرية (S6, القانون الخاص — قانون المال والأعمال) — `droit-propriete-intellectuelle-ar-s6`, rédigé le 2026-12-09 (équivalent arabe de `droit-propriete-intellectuelle-s6`)
 - [x] القانون الدولي الخاص (S5, القانون الخاص — المهن القانونية والقضائية) — `droit-international-prive-ar-s5`, rédigé le 2026-12-09 (équivalent arabe de `droit-international-prive-s5`)
 - [x] الوسائل البديلة لتسوية المنازعات (S6, القانون الخاص — المهن القانونية والقضائية) — `modes-alternatifs-reglement-conflits-ar-s6`, rédigé le 2026-12-11 (équivalent arabe de `modes-alternatifs-reglement-conflits-s6`)
+- [x] قانون الصفقات العمومية (S5, القانون الخاص — المستشار القانوني للمقاولة) — `marches-publics-ar-s5`, rédigé le 2026-12-11 (équivalent arabe de `marches-publics-s5`)
 
 ---
 
@@ -180,7 +181,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 
 ### القانون الخاص — المستشار القانوني للمقاولة (S5 – S6)
 - [ ] مدخل المحاسبة الخاصة بالمقاولة
-- [ ] قانون الصفقات العمومية
+- [x] قانون الصفقات العمومية — `marches-publics-ar-s5` (S5, القانون الخاص, parcours `""`), rédigé le 2026-12-11 (version française : `marches-publics-s5`)
 - [ ] منازعات الشغل
 - [ ] تقنيات التعاقد
 - [ ] القانون الجنائي للأعمال
