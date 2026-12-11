@@ -1,5 +1,5 @@
 // Écrit lib/datesContenu.json : pour chaque page de cours (Licence FSJES,
-// Droit, 2ème Bac), l'empreinte de son contenu et le jour où il a changé pour
+// Droit, Prépa, 2ème Bac) et du plan comptable, l'empreinte de son contenu et le jour où il a changé pour
 // la dernière fois. Le sitemap s'en sert comme `lastmod` (lib/datesContenu.js).
 //
 //   npm run dates:contenu
@@ -27,7 +27,8 @@ import { droitModule, droitModuleHref, droitChapitreHref } from "../lib/droit.js
 import { prepaModule, prepaModuleHref, prepaChapitreHref } from "../lib/prepa.js";
 import { BAC_NIVEAUX, bacMatieres, bacChapitreHref } from "../lib/bacProgramme.js";
 import { bacMatiereContenu } from "../lib/bacContenu/index.js";
-import { empreinte, valeurChapitre, valeurModule, valeurBac } from "../lib/datesContenu.js";
+import * as planComptable from "../lib/planComptable.js";
+import { empreinte, valeurChapitre, valeurModule, valeurBac, valeurPcgeHub, valeurPcgeClasse, valeurPcgeFiche } from "../lib/datesContenu.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SORTIE = join(ROOT, "lib", "datesContenu.json");
@@ -153,6 +154,36 @@ async function rejouerBac() {
   return vu;
 }
 
+// --- Rejeu : plan comptable ------------------------------------------
+
+// Un seul fichier (lib/planComptable.js, sans import) : chaque version est
+// importée entière et chaque page reçoit la date de la version où ce qu'elle
+// affiche a changé pour la dernière fois.
+async function rejouerPcge() {
+  const fichier = "lib/planComptable.js";
+  const vu = new Map();
+  for (const { sha, date } of commits(fichier)) {
+    const id = blobs(sha, fichier).get(fichier);
+    if (!id) continue;
+    const f = join(TMP, `pcge-${id}.mjs`);
+    writeFileSync(f, texteBlob(id));
+    const m = await import(pathToFileURL(f).href);
+    for (const [cle, valeur] of pagesPcge(m)) {
+      const h = empreinte(valeur);
+      if (vu.get(cle)?.h !== h) vu.set(cle, { h, d: date });
+    }
+  }
+  return vu;
+}
+
+// Pages du plan comptable d'une version `m` du fichier : [chemin, valeur].
+function pagesPcge(m) {
+  const pages = [[m.PCGE_HUB, valeurPcgeHub(m)]];
+  for (const c of m.PCGE) pages.push([m.pcgeClasseHref(c), valeurPcgeClasse(m, c)]);
+  for (const code of m.pcgeFiches ? m.pcgeFiches() : []) pages.push([m.pcgeFicheHref(code), valeurPcgeFiche(m, code)]);
+  return pages;
+}
+
 // --- Contenu actuel → dates -------------------------------------------
 
 const dates = {};
@@ -210,6 +241,9 @@ for (const n of BAC_NIVEAUX.filter((x) => x.available)) {
     }
   }
 }
+
+const historiquePcge = await rejouerPcge();
+for (const [chemin, valeur] of pagesPcge(planComptable)) dater(chemin, valeur, historiquePcge.get(chemin));
 
 rmSync(TMP, { recursive: true, force: true });
 

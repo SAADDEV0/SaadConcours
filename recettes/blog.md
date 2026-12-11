@@ -63,7 +63,9 @@
 - Supprimer **ou dépublier** (`available: false`) : ajouter `/blog/<id> <page qui reprend le sujet> 301`
   dans `public/_redirects` — un article dépublié répond 404 et Googlebot le redemande pendant des
   semaines (guide « FSJES Fès », 404 quotidiennes un mois après, 2026-10-22). Un guide de ville peut
-  renvoyer vers `/concours?q=<Ville>`, la liste filtrée des sujets de la ville.
+  renvoyer vers `/concours?q=<Ville>`, la liste filtrée des sujets de la ville. Ajouter aussi, dans le
+  bloc des images de partage (au-dessus des règles à motif), `/blog/<id>/opengraph-image /opengraph-image 301`
+  et `/blog/<id>/opengraph-image/og /opengraph-image 301` (404/5xx Search Console, 2026-12-11).
 - **Avant de dépublier ou supprimer un article, vérifier ses clics dans Search Console**
   (Performances › Pages, propriété `https://www.saadconcours.space/`). Un article qui amène du trafic
   se **réécrit sous le même `id`**, il ne se supprime pas — précédent : les guides « FSJES Mohammedia »

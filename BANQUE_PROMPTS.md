@@ -246,7 +246,13 @@ Le site a été refusé par AdSense pour « low value content ». Les causes, co
   Sinon les éléments suivants ne sont liés que depuis la liste et restent « détectés, non indexés ».
 - Une adresse retirée que Googlebot redemande (404 dans Search Console, servie par le Worker) reçoit
   une règle dans `public/_redirects` vers la page qui la remplace (ex. anciennes images de partage
-  `/blog/:id/opengraph-image/og`, 2026-11-06).
+  `/blog/:id/opengraph-image/og`, 2026-11-06). Un article redirigé (fusionné, dépublié) reçoit aussi
+  deux règles exactes pour son image de partage, `/blog/<id>/opengraph-image` et `…/opengraph-image/og`
+  → `/opengraph-image` : sinon Googlebot-Image tombe en 404/5xx (2026-12-11).
+- `lastmod` du sitemap : une page de liste (`/cours`, `/droit`, `/prepa/<option>`, `/bac/2bac`,
+  `/boutique`) prend la plus récente des dates des pages qu'elle liste ; le plan comptable est daté par
+  `npm run dates:contenu` (historique de `lib/planComptable.js`) : le relancer après toute modification
+  de ce fichier (2026-12-11).
 
 ### 1.8 GEO (moteurs de réponse IA) : règles fixées par l'audit du 2026-10-02
 - Chaque type de fiche publique a son JSON-LD + `BreadcrumbList` (concours, chapitres FSJES et Bac,

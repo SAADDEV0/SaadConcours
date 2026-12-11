@@ -249,6 +249,82 @@
 /cours/maths_cours/integrales-generalisees-et-suites-d-integrales /prepa/ect/analyse/integrales-generalisees-et-suites-d-integrales 301
 /cours/maths_cours/suites-recurrentes-et-series-numeriques /prepa/ect/analyse/suites-recurrentes-et-series-numeriques 301
 
+
+# Images de partage des articles redirigés plus haut (fusionnés, dépubliés) : la
+# page renvoie ailleurs mais Googlebot-Image redemandait son image, ancienne
+# adresse /og comprise — 404 et 5xx dans Search Console (décembre 2026). Elles
+# mènent à l'image du site. Règles exactes : elles passent avant la règle à
+# motif /blog/:id/opengraph-image/og, qui pointerait vers une image disparue.
+/blog/master_actuariat_vs_master_finance_lequel_choisir/opengraph-image /opengraph-image 301
+/blog/master_actuariat_vs_master_finance_lequel_choisir/opengraph-image/og /opengraph-image 301
+/blog/master_cca_vs_master_gfcf_quelles_differences/opengraph-image /opengraph-image 301
+/blog/master_cca_vs_master_gfcf_quelles_differences/opengraph-image/og /opengraph-image 301
+/blog/master_finance_vs_master_gfcf_lequel_choisir/opengraph-image /opengraph-image 301
+/blog/master_finance_vs_master_gfcf_lequel_choisir/opengraph-image/og /opengraph-image 301
+/blog/master_grh_vs_marketing_lequel_choisir/opengraph-image /opengraph-image 301
+/blog/master_grh_vs_marketing_lequel_choisir/opengraph-image/og /opengraph-image 301
+/blog/fsjes_vs_encg_quelles_differences_pour_ton_master/opengraph-image /opengraph-image 301
+/blog/fsjes_vs_encg_quelles_differences_pour_ton_master/opengraph-image/og /opengraph-image 301
+/blog/master_vs_master_specialise_quelles_differences/opengraph-image /opengraph-image 301
+/blog/master_vs_master_specialise_quelles_differences/opengraph-image/og /opengraph-image 301
+/blog/fsjes_fes_concours_master_filieres_et_conseils/opengraph-image /opengraph-image 301
+/blog/fsjes_fes_concours_master_filieres_et_conseils/opengraph-image/og /opengraph-image 301
+/blog/fsjes_marrakech_concours_master_filieres_et_conseils/opengraph-image /opengraph-image 301
+/blog/fsjes_marrakech_concours_master_filieres_et_conseils/opengraph-image/og /opengraph-image 301
+/blog/fsjes_beni_mellal_concours_master_filieres_et_conseils/opengraph-image /opengraph-image 301
+/blog/fsjes_beni_mellal_concours_master_filieres_et_conseils/opengraph-image/og /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_cca/opengraph-image /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_cca/opengraph-image/og /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_finance/opengraph-image /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_finance/opengraph-image/og /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_banque_assurance_marches_financiers/opengraph-image /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_banque_assurance_marches_financiers/opengraph-image/og /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_fiscalite_gestion_financiere/opengraph-image /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_fiscalite_gestion_financiere/opengraph-image/og /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_actuariat/opengraph-image /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_actuariat/opengraph-image/og /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_grh/opengraph-image /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_grh/opengraph-image/og /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_entrepreneuriat/opengraph-image /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_entrepreneuriat/opengraph-image/og /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_marketing_strategie_commerciale/opengraph-image /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_marketing_strategie_commerciale/opengraph-image/og /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_commerce_international/opengraph-image /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_commerce_international/opengraph-image/og /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_logistique_supply_chain/opengraph-image /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_logistique_supply_chain/opengraph-image/og /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_economie_internationale_developpement/opengraph-image /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_economie_internationale_developpement/opengraph-image/og /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_econometrie/opengraph-image /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_econometrie/opengraph-image/og /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_droit_des_affaires/opengraph-image /opengraph-image 301
+/blog/les_matieres_a_preparer_pour_le_master_droit_des_affaires/opengraph-image/og /opengraph-image 301
+/blog/fsjes_casablanca_concours_master_filieres_et_conseils/opengraph-image /opengraph-image 301
+/blog/fsjes_casablanca_concours_master_filieres_et_conseils/opengraph-image/og /opengraph-image 301
+/blog/fsjes_rabat_concours_master_filieres_et_conseils/opengraph-image /opengraph-image 301
+/blog/fsjes_rabat_concours_master_filieres_et_conseils/opengraph-image/og /opengraph-image 301
+/blog/fsjes_agadir_concours_master_filieres_et_conseils/opengraph-image /opengraph-image 301
+/blog/fsjes_agadir_concours_master_filieres_et_conseils/opengraph-image/og /opengraph-image 301
+/blog/fsjes_meknes_concours_master_filieres_et_conseils/opengraph-image /opengraph-image 301
+/blog/fsjes_meknes_concours_master_filieres_et_conseils/opengraph-image/og /opengraph-image 301
+/blog/fsjes_mohammedia_concours_master_filieres_et_conseils/opengraph-image /opengraph-image 301
+/blog/fsjes_mohammedia_concours_master_filieres_et_conseils/opengraph-image/og /opengraph-image 301
+/blog/fsjes_settat_concours_master_filieres_et_conseils/opengraph-image /opengraph-image 301
+/blog/fsjes_settat_concours_master_filieres_et_conseils/opengraph-image/og /opengraph-image 301
+/blog/fsjes_kenitra_concours_master_filieres_et_conseils/opengraph-image /opengraph-image 301
+/blog/fsjes_kenitra_concours_master_filieres_et_conseils/opengraph-image/og /opengraph-image 301
+/blog/fsjes_sale_concours_master_filieres_et_conseils/opengraph-image /opengraph-image 301
+/blog/fsjes_sale_concours_master_filieres_et_conseils/opengraph-image/og /opengraph-image 301
+/blog/fsjes_tetouan_concours_master_filieres_et_conseils/opengraph-image /opengraph-image 301
+/blog/fsjes_tetouan_concours_master_filieres_et_conseils/opengraph-image/og /opengraph-image 301
+/blog/fsjes_el_jadida_concours_master_filieres_et_conseils/opengraph-image /opengraph-image 301
+/blog/fsjes_el_jadida_concours_master_filieres_et_conseils/opengraph-image/og /opengraph-image 301
+
+# La 1ère Bac n'est pas publiée (lib/bacProgramme.js) : ses anciennes pages
+# (/bac/1bac/<matière>) étaient encore demandées par Googlebot (404 dans Search
+# Console, décembre 2026). Les sous-pages : règle à motif en fin de fichier.
+/bac/1bac /bac/2bac 301
+
 # ── Règles à motif : TOUJOURS EN DERNIER ─────────────────────────────────────
 # « * » (tout ce qui suit) et « :nom » (un segment, repris dans la destination)
 # font d'une règle une règle dynamique : 100 au plus, contre 2 000 exactes. Et
@@ -282,3 +358,11 @@
 # redemandait encore les anciennes : 404 dans Search Console (novembre 2026),
 # servies par le Worker.
 /blog/:id/opengraph-image/og /blog/:id/opengraph-image 301
+
+# Anciennes pages de la 1ère Bac (voir /bac/1bac plus haut).
+/bac/1bac/* /bac/2bac 301
+
+# Adresses fabriquées par Googlebot à partir du champ `source` des sujets
+# (« - fsjesmaster.com — … : https://… », lu dans /data/concours.json) : aucun
+# identifiant de sujet ne commence par « - ». 404 dans Search Console (octobre 2026).
+/concours/-* /concours 301

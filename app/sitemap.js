@@ -9,8 +9,9 @@ import { contenuOuvert } from "@/lib/espaces";
 import { droitModule, droitModuleHref, droitChapitreHref, droitOuvert, droitRenvois, isDroitPublie } from "@/lib/droit";
 import { PREPA_OPTIONS, prepaModule, prepaModuleHref, prepaChapitreHref, prepaOptionHref, prepaOptionOuverte, isPrepaPublie } from "@/lib/prepa";
 import { masterHref, masterHubs, villeHref, villeHubs } from "@/lib/concoursHubs";
-import { dateContenu, plusRecente, valeurChapitre, valeurModule, valeurBac } from "@/lib/datesContenu";
+import { dateContenu, plusRecente, valeurChapitre, valeurModule, valeurBac, valeurPcgeHub, valeurPcgeClasse, valeurPcgeFiche } from "@/lib/datesContenu";
 import DATES_CONTENU from "@/lib/datesContenu.json";
+import * as planComptable from "@/lib/planComptable";
 import { PCGE, PCGE_HUB, pcgeClasseHref, pcgeFicheHref, pcgeFiches } from "@/lib/planComptable";
 
 const SITE_URL = "https://www.saadconcours.space";
@@ -33,6 +34,12 @@ function latestDate(items, field) {
     if (value && (!max || value > max)) max = value;
   }
   return max;
+}
+
+// Page de liste dont les cartes sont des pages datées par ailleurs : la plus
+// récente de leurs dates connues (même règle que /concours ou /blog).
+function plusRecenteConnue(dates) {
+  return dates.filter(Boolean).sort().pop() || null;
 }
 
 export default async function sitemap() {
@@ -66,9 +73,12 @@ export default async function sitemap() {
   const homeUpdated = [concoursUpdated, licenceUpdated, droitConcoursUpdated, cnaemUpdated, blogUpdated].filter(Boolean).sort().pop() || null;
   const produits = boutique.filter(isProduitVisible);
 
-  // /cours, /evaluation, /faq, /a-propos, /contact and /confidentialite carry no lastModified on
-  // purpose: their datasets have no date field (and the two legal/info pages
-  // are hand-edited), so any value here would be invented.
+  // /evaluation, /faq, /a-propos, /contact and /confidentialite carry no lastModified on
+  // purpose: their datasets have no date field (and the legal/info pages
+  // are hand-edited), so any value here would be invented. /cours, /droit,
+  // /boutique and /plan-comptable take theirs from the pages they list
+  // (dates computed further down, then patched in).
+  const pcgeDate = (path, valeur) => dateContenu(DATES_CONTENU, path, valeur);
   const staticRoutes = [
     { path: "", changeFrequency: "daily", priority: 1, lastModified: homeUpdated },
     { path: "/concours", changeFrequency: "weekly", priority: 0.9, lastModified: concoursUpdated },
@@ -84,15 +94,16 @@ export default async function sitemap() {
     // Section QCM cachée (QCM_LANCE) : ni /evaluation ni ses fiches.
     ...(contenuOuvert("qcm") ? [{ path: "/evaluation", changeFrequency: "weekly", priority: 0.8 }] : []),
     // Boutique vide = page « bientôt » : hors sitemap tant qu'aucun cahier n'est publié.
-    ...(produits.length ? [{ path: "/boutique", changeFrequency: "weekly", priority: 0.7 }] : []),
+    ...(produits.length ? [{ path: "/boutique", changeFrequency: "weekly", priority: 0.7, lastModified: latestDate(produits, "dateAjout") }] : []),
     // Hubs par ville et par master (lib/concoursHubs.js) : aussi frais que le
     // plus récent de leurs sujets.
     ...villeHubs(concours).map((v) => ({ path: villeHref(v.ville), changeFrequency: "weekly", priority: 0.8, lastModified: concoursDate(v.sujets) })),
     ...masterHubs(concours).map((h) => ({ path: masterHref(h), changeFrequency: "weekly", priority: 0.8, lastModified: concoursDate(h.sujets) })),
     // Plan comptable marocain (lib/planComptable.js) : la page d'entrée et une page par classe.
-    { path: PCGE_HUB, changeFrequency: "monthly", priority: 0.8 },
-    ...PCGE.map((c) => ({ path: pcgeClasseHref(c), changeFrequency: "monthly", priority: 0.7 })),
-    ...pcgeFiches().map((code) => ({ path: pcgeFicheHref(code), changeFrequency: "monthly", priority: 0.6 })),
+    // Dates : historique Git de lib/planComptable.js (npm run dates:contenu).
+    { path: PCGE_HUB, changeFrequency: "monthly", priority: 0.8, lastModified: pcgeDate(PCGE_HUB, valeurPcgeHub(planComptable)) },
+    ...PCGE.map((c) => ({ path: pcgeClasseHref(c), changeFrequency: "monthly", priority: 0.7, lastModified: pcgeDate(pcgeClasseHref(c), valeurPcgeClasse(planComptable, c)) })),
+    ...pcgeFiches().map((code) => ({ path: pcgeFicheHref(code), changeFrequency: "monthly", priority: 0.6, lastModified: pcgeDate(pcgeFicheHref(code), valeurPcgeFiche(planComptable, code)) })),
     { path: "/faq", changeFrequency: "monthly", priority: 0.5 },
     { path: "/a-propos", changeFrequency: "monthly", priority: 0.5 },
     { path: "/contact", changeFrequency: "yearly", priority: 0.3 },
@@ -196,6 +207,18 @@ export default async function sitemap() {
     priority: 0.6,
     ...(p.dateAjout ? { lastModified: p.dateAjout } : {}),
   }));
+
+  // Pages de liste datées par les pages qu'elles listent.
+  const dateDe = (routes) => plusRecenteConnue(routes.map((r) => r.lastModified));
+  const datesListes = {
+    [`${SITE_URL}/cours`]: dateDe(coursRoutes),
+    [`${SITE_URL}/droit`]: dateDe(droitRoutes),
+  };
+  for (const o of PREPA_OPTIONS) datesListes[`${SITE_URL}${prepaOptionHref(o.code)}`] = dateDe(prepaRoutes.filter((r) => r.url.startsWith(`${SITE_URL}${prepaOptionHref(o.code)}/`)));
+  for (const n of BAC_NIVEAUX) datesListes[`${SITE_URL}/bac/${n.code}`] = dateDe(bacRoutes.filter((r) => r.url.startsWith(`${SITE_URL}/bac/${n.code}/`)));
+  for (const r of [...staticRoutes, ...prepaRoutes, ...bacRoutes]) {
+    if (!r.lastModified && datesListes[r.url]) r.lastModified = datesListes[r.url];
+  }
 
   return [...staticRoutes, ...concoursRoutes, ...coursRoutes, ...droitRoutes, ...prepaRoutes, ...quizRoutes, ...blogRoutes, ...boutiqueRoutes, ...bacRoutes];
 }
