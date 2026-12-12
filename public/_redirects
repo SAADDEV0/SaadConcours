@@ -119,6 +119,24 @@
 /blog/fsjes_vs_encg_quelles_differences_pour_ton_master /blog/master_public_vs_master_prive_au_maroc_que_choisir 301
 /blog/master_vs_master_specialise_quelles_differences /blog/master_public_vs_master_prive_au_maroc_que_choisir 301
 
+# Articles courts (320 à 600 mots, 0 ou 1 clic en 3 mois) fusionnés le 2026-12-12 en
+# trois guides longs (AdSense « contenu de faible valeur ») : candidature, concours, choix du master.
+/blog/dossier_de_candidature_au_master_checklist /blog/quand_postuler_le_calendrier_des_concours_master_au_maroc 301
+/blog/modele_de_lettre_de_motivation_pour_candidater_a_un_master /blog/quand_postuler_le_calendrier_des_concours_master_au_maroc 301
+/blog/quelle_moyenne_faut_il_pour_integrer_un_master_au_maroc /blog/quand_postuler_le_calendrier_des_concours_master_au_maroc 301
+/blog/peut_on_candidater_a_un_master_dans_une_autre_ville_que_sa_licence /blog/quand_postuler_le_calendrier_des_concours_master_au_maroc 301
+/blog/quand_les_resultats_du_concours_de_master_sont_ils_publies /blog/quand_postuler_le_calendrier_des_concours_master_au_maroc 301
+/blog/combien_de_temps_dure_un_master_economie_gestion_au_maroc /blog/quand_postuler_le_calendrier_des_concours_master_au_maroc 301
+/blog/note_eliminatoire_au_concours_de_master_comment_ca_marche /blog/comment_se_deroule_le_concours_d_entree_en_master_economie_gestion_au_maroc 301
+/blog/erreurs_a_eviter_au_concours_d_entree_en_master_economie_gestion /blog/comment_se_deroule_le_concours_d_entree_en_master_economie_gestion_au_maroc 301
+/blog/comment_reviser_efficacement_pour_le_concours_de_master_economie_gestion /blog/comment_se_deroule_le_concours_d_entree_en_master_economie_gestion_au_maroc 301
+/blog/comment_reussir_oral_du_concours_de_master /blog/comment_se_deroule_le_concours_d_entree_en_master_economie_gestion_au_maroc 301
+/blog/ou_trouver_des_annales_gratuites_de_concours_de_master_au_maroc /blog/comment_se_deroule_le_concours_d_entree_en_master_economie_gestion_au_maroc 301
+/blog/que_faire_si_tu_rates_le_concours_de_master /blog/comment_se_deroule_le_concours_d_entree_en_master_economie_gestion_au_maroc 301
+/blog/liste_des_masters_economie_gestion_accessibles_sur_concours_au_maroc /blog/quel_master_economie_gestion_le_plus_demande_au_maroc 301
+/blog/master_economie_internationale_vs_econometrie_lequel_choisir /blog/quel_master_economie_gestion_le_plus_demande_au_maroc 301
+/blog/petites_facultes_oujda_guelmim_ait_melloul_moins_de_concurrence /blog/quel_master_economie_gestion_le_plus_demande_au_maroc 301
+
 # Guides « FSJES <ville> » dépubliés le 2026-09-24 comme quasi-doublons
 # (available: false dans blog.json) : Googlebot redemandait encore celui de Fès
 # chaque jour en octobre 2026 (404). Ils renvoient vers les sujets de la ville,
@@ -256,6 +274,36 @@
 /blog/fsjes_vs_encg_quelles_differences_pour_ton_master/opengraph-image/og /opengraph-image 301
 /blog/master_vs_master_specialise_quelles_differences/opengraph-image /opengraph-image 301
 /blog/master_vs_master_specialise_quelles_differences/opengraph-image/og /opengraph-image 301
+/blog/dossier_de_candidature_au_master_checklist/opengraph-image /opengraph-image 301
+/blog/dossier_de_candidature_au_master_checklist/opengraph-image/og /opengraph-image 301
+/blog/modele_de_lettre_de_motivation_pour_candidater_a_un_master/opengraph-image /opengraph-image 301
+/blog/modele_de_lettre_de_motivation_pour_candidater_a_un_master/opengraph-image/og /opengraph-image 301
+/blog/quelle_moyenne_faut_il_pour_integrer_un_master_au_maroc/opengraph-image /opengraph-image 301
+/blog/quelle_moyenne_faut_il_pour_integrer_un_master_au_maroc/opengraph-image/og /opengraph-image 301
+/blog/peut_on_candidater_a_un_master_dans_une_autre_ville_que_sa_licence/opengraph-image /opengraph-image 301
+/blog/peut_on_candidater_a_un_master_dans_une_autre_ville_que_sa_licence/opengraph-image/og /opengraph-image 301
+/blog/quand_les_resultats_du_concours_de_master_sont_ils_publies/opengraph-image /opengraph-image 301
+/blog/quand_les_resultats_du_concours_de_master_sont_ils_publies/opengraph-image/og /opengraph-image 301
+/blog/combien_de_temps_dure_un_master_economie_gestion_au_maroc/opengraph-image /opengraph-image 301
+/blog/combien_de_temps_dure_un_master_economie_gestion_au_maroc/opengraph-image/og /opengraph-image 301
+/blog/note_eliminatoire_au_concours_de_master_comment_ca_marche/opengraph-image /opengraph-image 301
+/blog/note_eliminatoire_au_concours_de_master_comment_ca_marche/opengraph-image/og /opengraph-image 301
+/blog/erreurs_a_eviter_au_concours_d_entree_en_master_economie_gestion/opengraph-image /opengraph-image 301
+/blog/erreurs_a_eviter_au_concours_d_entree_en_master_economie_gestion/opengraph-image/og /opengraph-image 301
+/blog/comment_reviser_efficacement_pour_le_concours_de_master_economie_gestion/opengraph-image /opengraph-image 301
+/blog/comment_reviser_efficacement_pour_le_concours_de_master_economie_gestion/opengraph-image/og /opengraph-image 301
+/blog/comment_reussir_oral_du_concours_de_master/opengraph-image /opengraph-image 301
+/blog/comment_reussir_oral_du_concours_de_master/opengraph-image/og /opengraph-image 301
+/blog/ou_trouver_des_annales_gratuites_de_concours_de_master_au_maroc/opengraph-image /opengraph-image 301
+/blog/ou_trouver_des_annales_gratuites_de_concours_de_master_au_maroc/opengraph-image/og /opengraph-image 301
+/blog/que_faire_si_tu_rates_le_concours_de_master/opengraph-image /opengraph-image 301
+/blog/que_faire_si_tu_rates_le_concours_de_master/opengraph-image/og /opengraph-image 301
+/blog/liste_des_masters_economie_gestion_accessibles_sur_concours_au_maroc/opengraph-image /opengraph-image 301
+/blog/liste_des_masters_economie_gestion_accessibles_sur_concours_au_maroc/opengraph-image/og /opengraph-image 301
+/blog/master_economie_internationale_vs_econometrie_lequel_choisir/opengraph-image /opengraph-image 301
+/blog/master_economie_internationale_vs_econometrie_lequel_choisir/opengraph-image/og /opengraph-image 301
+/blog/petites_facultes_oujda_guelmim_ait_melloul_moins_de_concurrence/opengraph-image /opengraph-image 301
+/blog/petites_facultes_oujda_guelmim_ait_melloul_moins_de_concurrence/opengraph-image/og /opengraph-image 301
 /blog/fsjes_fes_concours_master_filieres_et_conseils/opengraph-image /opengraph-image 301
 /blog/fsjes_fes_concours_master_filieres_et_conseils/opengraph-image/og /opengraph-image 301
 /blog/fsjes_marrakech_concours_master_filieres_et_conseils/opengraph-image /opengraph-image 301
@@ -434,53 +482,53 @@
 
 # Concours incomplets supprimés le 2026-12-12 (corrigé de moins de 200 mots, ou
 # sujet non daté de moins de 700 mots en tout) : motif « low value content »
-# d'AdSense. Fiche et scans renvoient vers les sujets de la même ville.
-/concours/2023_Kenitra_FEG_MarketingManagementCommercial /concours?q=K%C3%A9nitra 301
-/images/K%C3%A9nitra/2023_Kenitra_FEG_MarketingManagementCommercial/2023_Kenitra_FEG_MarketingManagementCommercial_p1.webp /concours?q=K%C3%A9nitra 301
-/concours/2023_Rabat_FSJESSouissi_CommerceInternational2 /concours?q=Rabat 301
-/images/Rabat/2023_Rabat_FSJESSouissi_CommerceInternational2/2023_Rabat_FSJESSouissi_CommerceInternational2_p1.webp /concours?q=Rabat 301
-/concours/2015_Settat_FSJES_MarketingActionCommerciale /concours?q=Settat 301
-/images/Settat/2015_Settat_FSJES_MarketingActionCommerciale/2015_Settat_FSJES_MarketingActionCommerciale_p1.webp /concours?q=Settat 301
-/concours/2016_Agadir_ENCG_MarketingManagementTouristique /concours?q=Agadir 301
-/images/Agadir/2016_Agadir_ENCG_MarketingManagementTouristique/2016_Agadir_ENCG_MarketingManagementTouristique_p1.webp /concours?q=Agadir 301
-/concours/2019_Agadir_ENCG_MarketingManagementTouristique /concours?q=Agadir 301
-/images/Agadir/2019_Agadir_ENCG_MarketingManagementTouristique/2019_Agadir_ENCG_MarketingManagementTouristique_p1.webp /concours?q=Agadir 301
-/concours/2017_Agadir_ENCG_MarketingManagementTouristique /concours?q=Agadir 301
-/images/Agadir/2017_Agadir_ENCG_MarketingManagementTouristique/2017_Agadir_ENCG_MarketingManagementTouristique_p1.webp /concours?q=Agadir 301
-/concours/2016_Meknes_FSJES_MarketingStrategiesCommerciales2 /concours?q=Mekn%C3%A8s 301
-/images/Mekn%C3%A8s/2016_Meknes_FSJES_MarketingStrategiesCommerciales2/2016_Meknes_FSJES_MarketingStrategiesCommerciales2_p1.webp /concours?q=Mekn%C3%A8s 301
-/concours/2019_Settat_FSJES_MarketingActionCommerciale2 /concours?q=Settat 301
-/images/Settat/2019_Settat_FSJES_MarketingActionCommerciale2/2019_Settat_FSJES_MarketingActionCommerciale2_p1.webp /concours?q=Settat 301
-/concours/2018_AinSebaa_FSJES_EconomieSpatialeGouvernanceTerritoriale /concours?q=Casablanca 301
-/images/Casablanca/2018_AinSebaa_FSJES_EconomieSpatialeGouvernanceTerritoriale/2018_AinSebaa_FSJES_EconomieSpatialeGouvernanceTerritoriale_p1.webp /concours?q=Casablanca 301
-/concours/SD_Agadir_FSJES_ManagementStrategiqueLogistiqueCulture /concours?q=Agadir 301
-/images/Agadir/SD_Agadir_FSJES_ManagementStrategiqueLogistiqueCulture/SD_Agadir_FSJES_ManagementStrategiqueLogistiqueCulture_p1.webp /concours?q=Agadir 301
-/concours/2017_Tetouan_FSJES_ManagementRessourcesHumaines2 /concours?q=T%C3%A9touan 301
-/images/T%C3%A9touan/2017_Tetouan_FSJES_ManagementRessourcesHumaines2/2017_Tetouan_FSJES_ManagementRessourcesHumaines2_p1.webp /concours?q=T%C3%A9touan 301
-/concours/2017_Rabat_FSJESAgdal_MSRH2 /concours?q=Rabat 301
-/images/Rabat/2017_Rabat_FSJESAgdal_MSRH2/2017_Rabat_FSJESAgdal_MSRH2_p1.webp /concours?q=Rabat 301
-/concours/2015_Rabat_FSJESSouissi_EntrepreneuriatManagementProjet /concours?q=Rabat 301
-/images/Rabat/2015_Rabat_FSJESSouissi_EntrepreneuriatManagementProjet/2015_Rabat_FSJESSouissi_EntrepreneuriatManagementProjet_p1.webp /concours?q=Rabat 301
-/concours/2014_Rabat_FSJESSouissi_EntrepreneuriatManagementProjet /concours?q=Rabat 301
-/images/Rabat/2014_Rabat_FSJESSouissi_EntrepreneuriatManagementProjet/2014_Rabat_FSJESSouissi_EntrepreneuriatManagementProjet_p1.webp /concours?q=Rabat 301
-/concours/2016_Rabat_FSJESAgdal_MSRH3 /concours?q=Rabat 301
-/images/Rabat/2016_Rabat_FSJESAgdal_MSRH3/2016_Rabat_FSJESAgdal_MSRH3_p1.webp /concours?q=Rabat 301
-/concours/2015_Sale_FSJES_EntrepreneuriatIngenierieManageriale2 /concours?q=Sal%C3%A9 301
-/images/Sal%C3%A9/2015_Sale_FSJES_EntrepreneuriatIngenierieManageriale2/2015_Sale_FSJES_EntrepreneuriatIngenierieManageriale2_p1.webp /concours?q=Sal%C3%A9 301
-/concours/SD_Casablanca_FSJES_AinChock_GestionRessourcesHumaines /concours?q=Casablanca 301
-/images/Casablanca/SD_Casablanca_FSJES_AinChock_GestionRessourcesHumaines/SD_Casablanca_FSJES_AinChock_GestionRessourcesHumaines_p1.webp /concours?q=Casablanca 301
-/concours/SD_Fes_FSJES_Dhar_El_Mahraz_MI /concours?q=F%C3%A8s 301
-/images/F%C3%A8s/SD_Fes_FSJES_Dhar_El_Mahraz_MI/SD_Fes_FSJES_Dhar_El_Mahraz_MI_p1.webp /concours?q=F%C3%A8s 301
-/concours/SD_Agadir_FSJES_AitMelloul_DPSN /concours?q=Agadir 301
-/images/Agadir/SD_Agadir_FSJES_AitMelloul_DPSN/SD_Agadir_FSJES_AitMelloul_DPSN_p1.webp /concours?q=Agadir 301
-/concours/SD_Settat_FSJP_Settat_DCTND /concours?q=Settat 301
-/images/Settat/SD_Settat_FSJP_Settat_DCTND/SD_Settat_FSJP_Settat_DCTND_p1.webp /concours?q=Settat 301
-/concours/SD_Agadir_FSJP_AitMelloul_DCITN /concours?q=Agadir 301
-/images/Agadir/SD_Agadir_FSJP_AitMelloul_DCITN/SD_Agadir_FSJP_AitMelloul_DCITN_p1.webp /concours?q=Agadir 301
-/concours/SD_Casablanca_FSJES_AinChock_DA /concours?q=Casablanca 301
-/images/Casablanca/SD_Casablanca_FSJES_AinChock_DA/SD_Casablanca_FSJES_AinChock_DA_p1.webp /concours?q=Casablanca 301
-/concours/SD_Mohammedia_FSJES_Mohammedia_DA /concours?q=Mohammedia 301
-/images/Mohammedia/SD_Mohammedia_FSJES_Mohammedia_DA/SD_Mohammedia_FSJES_Mohammedia_DA_p1.webp /concours?q=Mohammedia 301
+# d'AdSense. Fiche et scans renvoient vers la page des sujets de la ville.
+/concours/2023_Kenitra_FEG_MarketingManagementCommercial /concours/ville/kenitra 301
+/images/K%C3%A9nitra/2023_Kenitra_FEG_MarketingManagementCommercial/2023_Kenitra_FEG_MarketingManagementCommercial_p1.webp /concours/ville/kenitra 301
+/concours/2023_Rabat_FSJESSouissi_CommerceInternational2 /concours/ville/rabat 301
+/images/Rabat/2023_Rabat_FSJESSouissi_CommerceInternational2/2023_Rabat_FSJESSouissi_CommerceInternational2_p1.webp /concours/ville/rabat 301
+/concours/2015_Settat_FSJES_MarketingActionCommerciale /concours/ville/settat 301
+/images/Settat/2015_Settat_FSJES_MarketingActionCommerciale/2015_Settat_FSJES_MarketingActionCommerciale_p1.webp /concours/ville/settat 301
+/concours/2016_Agadir_ENCG_MarketingManagementTouristique /concours/ville/agadir 301
+/images/Agadir/2016_Agadir_ENCG_MarketingManagementTouristique/2016_Agadir_ENCG_MarketingManagementTouristique_p1.webp /concours/ville/agadir 301
+/concours/2019_Agadir_ENCG_MarketingManagementTouristique /concours/ville/agadir 301
+/images/Agadir/2019_Agadir_ENCG_MarketingManagementTouristique/2019_Agadir_ENCG_MarketingManagementTouristique_p1.webp /concours/ville/agadir 301
+/concours/2017_Agadir_ENCG_MarketingManagementTouristique /concours/ville/agadir 301
+/images/Agadir/2017_Agadir_ENCG_MarketingManagementTouristique/2017_Agadir_ENCG_MarketingManagementTouristique_p1.webp /concours/ville/agadir 301
+/concours/2016_Meknes_FSJES_MarketingStrategiesCommerciales2 /concours/ville/meknes 301
+/images/Mekn%C3%A8s/2016_Meknes_FSJES_MarketingStrategiesCommerciales2/2016_Meknes_FSJES_MarketingStrategiesCommerciales2_p1.webp /concours/ville/meknes 301
+/concours/2019_Settat_FSJES_MarketingActionCommerciale2 /concours/ville/settat 301
+/images/Settat/2019_Settat_FSJES_MarketingActionCommerciale2/2019_Settat_FSJES_MarketingActionCommerciale2_p1.webp /concours/ville/settat 301
+/concours/2018_AinSebaa_FSJES_EconomieSpatialeGouvernanceTerritoriale /concours/ville/casablanca 301
+/images/Casablanca/2018_AinSebaa_FSJES_EconomieSpatialeGouvernanceTerritoriale/2018_AinSebaa_FSJES_EconomieSpatialeGouvernanceTerritoriale_p1.webp /concours/ville/casablanca 301
+/concours/SD_Agadir_FSJES_ManagementStrategiqueLogistiqueCulture /concours/ville/agadir 301
+/images/Agadir/SD_Agadir_FSJES_ManagementStrategiqueLogistiqueCulture/SD_Agadir_FSJES_ManagementStrategiqueLogistiqueCulture_p1.webp /concours/ville/agadir 301
+/concours/2017_Tetouan_FSJES_ManagementRessourcesHumaines2 /concours/ville/tetouan 301
+/images/T%C3%A9touan/2017_Tetouan_FSJES_ManagementRessourcesHumaines2/2017_Tetouan_FSJES_ManagementRessourcesHumaines2_p1.webp /concours/ville/tetouan 301
+/concours/2017_Rabat_FSJESAgdal_MSRH2 /concours/ville/rabat 301
+/images/Rabat/2017_Rabat_FSJESAgdal_MSRH2/2017_Rabat_FSJESAgdal_MSRH2_p1.webp /concours/ville/rabat 301
+/concours/2015_Rabat_FSJESSouissi_EntrepreneuriatManagementProjet /concours/ville/rabat 301
+/images/Rabat/2015_Rabat_FSJESSouissi_EntrepreneuriatManagementProjet/2015_Rabat_FSJESSouissi_EntrepreneuriatManagementProjet_p1.webp /concours/ville/rabat 301
+/concours/2014_Rabat_FSJESSouissi_EntrepreneuriatManagementProjet /concours/ville/rabat 301
+/images/Rabat/2014_Rabat_FSJESSouissi_EntrepreneuriatManagementProjet/2014_Rabat_FSJESSouissi_EntrepreneuriatManagementProjet_p1.webp /concours/ville/rabat 301
+/concours/2016_Rabat_FSJESAgdal_MSRH3 /concours/ville/rabat 301
+/images/Rabat/2016_Rabat_FSJESAgdal_MSRH3/2016_Rabat_FSJESAgdal_MSRH3_p1.webp /concours/ville/rabat 301
+/concours/2015_Sale_FSJES_EntrepreneuriatIngenierieManageriale2 /concours/ville/sale 301
+/images/Sal%C3%A9/2015_Sale_FSJES_EntrepreneuriatIngenierieManageriale2/2015_Sale_FSJES_EntrepreneuriatIngenierieManageriale2_p1.webp /concours/ville/sale 301
+/concours/SD_Casablanca_FSJES_AinChock_GestionRessourcesHumaines /concours/ville/casablanca 301
+/images/Casablanca/SD_Casablanca_FSJES_AinChock_GestionRessourcesHumaines/SD_Casablanca_FSJES_AinChock_GestionRessourcesHumaines_p1.webp /concours/ville/casablanca 301
+/concours/SD_Fes_FSJES_Dhar_El_Mahraz_MI /concours/ville/fes 301
+/images/F%C3%A8s/SD_Fes_FSJES_Dhar_El_Mahraz_MI/SD_Fes_FSJES_Dhar_El_Mahraz_MI_p1.webp /concours/ville/fes 301
+/concours/SD_Agadir_FSJES_AitMelloul_DPSN /concours/ville/agadir 301
+/images/Agadir/SD_Agadir_FSJES_AitMelloul_DPSN/SD_Agadir_FSJES_AitMelloul_DPSN_p1.webp /concours/ville/agadir 301
+/concours/SD_Settat_FSJP_Settat_DCTND /concours/ville/settat 301
+/images/Settat/SD_Settat_FSJP_Settat_DCTND/SD_Settat_FSJP_Settat_DCTND_p1.webp /concours/ville/settat 301
+/concours/SD_Agadir_FSJP_AitMelloul_DCITN /concours/ville/agadir 301
+/images/Agadir/SD_Agadir_FSJP_AitMelloul_DCITN/SD_Agadir_FSJP_AitMelloul_DCITN_p1.webp /concours/ville/agadir 301
+/concours/SD_Casablanca_FSJES_AinChock_DA /concours/ville/casablanca 301
+/images/Casablanca/SD_Casablanca_FSJES_AinChock_DA/SD_Casablanca_FSJES_AinChock_DA_p1.webp /concours/ville/casablanca 301
+/concours/SD_Mohammedia_FSJES_Mohammedia_DA /concours/ville/mohammedia 301
+/images/Mohammedia/SD_Mohammedia_FSJES_Mohammedia_DA/SD_Mohammedia_FSJES_Mohammedia_DA_p1.webp /concours/ville/mohammedia 301
 
 # ── Règles à motif : TOUJOURS EN DERNIER ─────────────────────────────────────
 # « * » (tout ce qui suit) et « :nom » (un segment, repris dans la destination)

@@ -31,16 +31,13 @@ SaadConcours est un site indépendant, non affilié aux universités, à destina
 
 ## Guides de référence
 
-- [Liste des masters économie-gestion accessibles sur concours au Maroc](https://www.saadconcours.space/blog/liste_des_masters_economie_gestion_accessibles_sur_concours_au_maroc)
-- [Comment se déroule le concours d'entrée en master économie-gestion](https://www.saadconcours.space/blog/comment_se_deroule_le_concours_d_entree_en_master_economie_gestion_au_maroc)
-- [Le calendrier des concours master au Maroc](https://www.saadconcours.space/blog/quand_postuler_le_calendrier_des_concours_master_au_maroc)
-- [Quelle moyenne faut-il pour intégrer un master](https://www.saadconcours.space/blog/quelle_moyenne_faut_il_pour_integrer_un_master_au_maroc)
-- [Note éliminatoire au concours de master](https://www.saadconcours.space/blog/note_eliminatoire_au_concours_de_master_comment_ca_marche)
+- [Quel master économie-gestion choisir au Maroc](https://www.saadconcours.space/blog/quel_master_economie_gestion_le_plus_demande_au_maroc): classement des filières par nombre de concours, familles de masters, facultés moins demandées.
+- [Concours d'entrée en master : déroulement, révisions, oral, note éliminatoire](https://www.saadconcours.space/blog/comment_se_deroule_le_concours_d_entree_en_master_economie_gestion_au_maroc)
+- [Candidater à un master : calendrier, dossier, lettre de motivation, moyenne](https://www.saadconcours.space/blog/quand_postuler_le_calendrier_des_concours_master_au_maroc)
 - [Les 5 masters les plus difficiles au Maroc](https://www.saadconcours.space/blog/les_5_masters_les_plus_difficiles_au_maroc): classement calculé sur la difficulté des sujets de la base.
 - [CCA, GFCF, Finance ou Actuariat : quel master choisir](https://www.saadconcours.space/blog/master_cca_vs_master_finance_lequel_choisir)
 - [GRH, Marketing ou Entrepreneuriat : quel master choisir](https://www.saadconcours.space/blog/master_grh_vs_entrepreneuriat_lequel_choisir)
 - [FSJES, ENCG, Master Spécialisé, public ou privé](https://www.saadconcours.space/blog/master_public_vs_master_prive_au_maroc_que_choisir)
-- [Dossier de candidature au master : la checklist](https://www.saadconcours.space/blog/dossier_de_candidature_au_master_checklist)
 
 ## Pages utiles
 
