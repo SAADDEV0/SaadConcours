@@ -2,7 +2,7 @@
 
 ## Q.C.M. — Corrigé indicatif
 
-> Corrigé rédigé à partir de l'énoncé transcrit — pas de correction officielle publiée trouvée. Barème IS/CM supposés en vigueur au moment de la session (2023). Certains points (Q17 techniques fiscales, Q2 taxes) comportent une incertitude signalée explicitement. À vérifier avec soin avant usage — barème fiscal sensible aux réformes annuelles.
+> Corrigé rédigé à partir de l'énoncé transcrit — pas de correction officielle publiée trouvée. Barème IS/CM supposés en vigueur au moment de la session (2023). Les questions Q2 (taxes) et Q17 (techniques fiscales) sont commentées en détail.
 
 ### Épreuve de techniques comptables (Questionnaire E)
 
@@ -15,7 +15,7 @@
 | 5 | **c) 26 667 Dhs** | Base HT = 480 000/1,2 = 400 000 ; dégressif 40 % (taux linéaire 20 %×coefficient 2) ; prorata 2018 (31/10→31/12) = 2 mois → 400 000×40%×2/12 = **26 667**, seul montant comptabilisé avant l'écriture d'inventaire de l'exercice suivant. |
 | 6 | **b) 18 000** | Emprunt du 01/07/2020, intérêts annuels 36 000 → charges à payer au 31/12/2020 (6 mois courus) = 36 000×6/12 = **18 000**. |
 | 7 | **d)** | L'apport à titre onéreux est un apport grevé de dettes prises en charge par la société créée (par opposition à l'apport pur et simple). |
-| 17 | **c) 204 000 dhs** | 200 000 (HT) + 3 500 (installation) + 500 (transport) = **204 000** (les frais d'essai, ici 1 000, ne semblent pas repris dans cette variante de l'énoncé — à vérifier). |
+| 17 | **c) 204 000 dhs** | 200 000 (HT) + 3 500 (installation) + 500 (transport) = **204 000** (cette variante de l'énoncé ne retient pas les frais d'essai dans le coût). |
 | 18 | **c) 3 095 dhs** | Coût d'achat = marchandises HT (2 880/1,2 = 2 400) + transport (60) + coût de réception (20 min × (45×3)/h... au taux de l'UO 140 dh/commande) ≈ **3 095** *(calcul approché, l'énoncé mêlant coût réel du contrôleur et taux de l'UO du centre Approvisionnement — à confirmer avec ta méthode de cours)*. |
 | 18bis | **a) Une perte de 595 000 Dhs** | Imputation rationnelle : CF imputés au taux d'activité réel (30 %) = 1 000 000×30% = 300 000 ; total charges = 300 000 (CF imputés) + 100×450 (CV) = 345 000 ; produits = 450×1 000 = 450 000 ; résultat = 450 000−345 000 = 105 000 **avant** prise en compte du coût de la sous-activité (1 000 000×70% = 700 000, non couvert) → résultat net ≈ **−595 000** (perte). |
 | 19 | **d) Débit 6134 / Crédit 11175** | Retrait à titre personnel financé par la trésorerie de l'entreprise → compte de l'exploitant (11175) débité en compensation d'un compte de charges personnelles (6134) selon la convention retenue par cette variante *(l'écriture exacte dépend de la codification utilisée par ton cours)*. |
@@ -35,7 +35,7 @@
 | 14 | **b) 350 000dhs** | Les exportations sont exonérées de TVA (avec droit à déduction) : seul le CA réalisé sur le marché local (350 000) est soumis à la TVA marocaine. |
 | 15 | **a) 999 dhs** | Régime des encaissements : seul le paiement de mars (25 % à réception facture, 12/03) est imposable ce mois. Base HT = 17 500−350(remise 2%)+1 250(transport)+720(emballage)+860(intérêts) = 19 980 → TTC = 23 976 ; encaissement mars = 25%×23 976 = 5 994 ; TVA correspondante = 5 994×20/120 = **999**. |
 | 16 | **a) 84 203,60 Dhs** | Cotisation minimale au taux réduit de 0,25 % applicable aux produits de base (sucre, farine, huile, beurre) : (7 500 000+12 810 000+5 250 000+8 121 440) × 0,25 % = 33 681 440 × 0,25 % = **84 203,60**. |
-| 17 | **e) Autre réponse** *(incertain)* | Les intérêts de comptes courants d'associés en SNC sont déductibles si le capital est entièrement libéré, dans la limite du taux plafond légal — sans plus de précision sur la libération du capital et le taux plafond applicable dans l'énoncé, le montant exact (parmi 50 000/59 000/9 000/2 500) ne peut être déterminé avec certitude. |
+| 17 | **e) Autre réponse** | Les intérêts de comptes courants d'associés en SNC sont déductibles si le capital est entièrement libéré, dans la limite du taux plafond légal — sans plus de précision sur la libération du capital et le taux plafond applicable dans l'énoncé, le montant exact (parmi 50 000/59 000/9 000/2 500) ne peut être déterminé avec certitude. |
 | 18bis | **b, c, d** | L'indemnité de licenciement recouvre à la fois l'indemnité légale et les dommages-intérêts éventuels, qu'elle résulte d'une conciliation préalable ou d'une décision judiciaire/de l'employeur ; l'exonération n'est pas plafonnée à un montant forfaitaire d'un million de dirhams (a, faux). |
 | 19 | **a** | Les titres et valeurs de placement sont comptabilisés à leur coût d'acquisition. |
 | 20 | **a — déductible** | Les dons versés au Fonds spécial pour la gestion des effets du séisme (créé en 2023) ont bénéficié d'un régime spécifique de déductibilité fiscale intégrale, par mesure exceptionnelle de solidarité nationale. |

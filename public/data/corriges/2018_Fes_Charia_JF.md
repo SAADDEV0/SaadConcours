@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté de Charia de Fès. Le scan d'origine est très petit : l'axe 1 (« دور الخبرة ») et une partie de l'axe 3 (« لأحد دور الأيتام ») sont lus avec prudence, à vérifier. À vérifier aussi, la règle de compétence territoriale de la question 2 de l'axe 2. Calculs de l'axe 3 refaits : les parts s'additionnent exactement.
+> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté de Charia de Fès. Le scan d'origine est très petit : l'axe 1 (« دور الخبرة ») et une partie de l'axe 3 (« لأحد دور الأيتام ») sont lus avec prudence. Calculs de l'axe 3 refaits : les parts s'additionnent exactement.
 >
 > تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : الجواب مبني على مدونة الأسرة، وعند غياب النص يرجع إلى المذهب المالكي (المادة 400).
 

@@ -20,7 +20,7 @@
 
 **10. b)** — La rémunération individualisée vise avant tout à encourager le développement personnel et la performance individuelle du salarié.
 
-**11. c) 15,55 Dhs/Heure** — Barème du SMIG marocain applicable au moment de ce concours (2023) ; ce taux évolue régulièrement par décret, à vérifier auprès des barèmes en vigueur.
+**11. c) 15,55 Dhs/Heure** — SMIG horaire en vigueur au moment du concours : 15,55 DH depuis septembre 2022.
 
 **12. b) et c)** — La motivation est généralement définie comme un processus qui pousse l'individu à mobiliser ses forces internes pour agir en direction d'un objectif.
 

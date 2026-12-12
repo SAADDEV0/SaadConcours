@@ -21,7 +21,7 @@
 | 13 | **B** | Entrées de produits finis en stock valorisées au coût de production. |
 | 14 | **A** | Le triangle de performance est constitué des sommets objectifs / ressources / résultats. |
 | 15 | **A + C** | Le contrôle de gestion permet la décentralisation par centres de responsabilité (A) ; le reporting fait remonter l'information chiffrée au siège (C). |
-| 16 | **D** | La définition donnée (charges constatées en CG, non reprises en CA) correspond aux charges *non incorporables*, absentes des propositions (A/B/C) — réponse la plus proche : D « Aucune », à vérifier avec ton cours. |
+| 16 | **D** | La définition donnée (charges constatées en CG, non reprises en CA) correspond aux charges *non incorporables*, absentes des propositions (A/B/C) — réponse : D « Aucune ». |
 | 17 | **A + C** | Le contrôle budgétaire recherche les causes d'écarts (A) et sert à engager des actions correctives (C). |
 | 18 | **B** | Le contrôleur de gestion s'intéresse au déploiement opérationnel de la stratégie. |
 | 19 | **B** | Les budgets déterminants fixent les objectifs à atteindre. |
@@ -41,7 +41,7 @@
 | 33 | **B** | La nature commerciale ou non de l'entreprise individuelle se détermine par la nature de l'activité exercée par l'entrepreneur (acte de commerce ou non), et non par sa taille ou sa seule immatriculation. |
 | 34 | **D** | En l'absence de disposition statutaire contraire, le mandat du gérant de SARL peut être à durée indéterminée (aucun minimum légal de 3 ans imposé). |
 | 35 | **C** | Depuis la réforme de la loi 5-96, l'apport en industrie est admis dans la SARL sous certaines conditions (il donne des parts sociales d'industrie mais n'entre pas dans le capital social) ; il reste exclu de la SA. |
-| 36 | **C** | À défaut de nomination par l'assemblée, tout associé de SNC peut demander en justice la désignation d'un commissaire aux comptes — réponse à confirmer selon le texte exact de ton cours. |
+| 36 | **C** | À défaut de nomination par l'assemblée, tout associé de SNC peut demander en justice la désignation d'un commissaire aux comptes — selon le texte de ton cours. |
 | 37 | **C** | Dans la SARL, un ou plusieurs associés détenant au moins 25 % du capital peuvent demander en justice la nomination d'un commissaire aux comptes (art. 80, loi 5-96). |
 | 38 | **A** | Rachid (avocat) et Patrick, tous deux majeurs (19 ans = majorité légale au Maroc), peuvent constituer une société en participation à objet commercial, qui n'exige pas l'homogénéité professionnelle requise pour l'exercice de la profession d'avocat elle-même (contrairement à une société civile professionnelle). |
 | 39 | **D** | La déchéance de la qualité de commerçant de Karim (2019–2024) lui interdit d'être gérant/commerçant, mais pas de détenir de simples parts sociales : il peut donc, avec Nawal, être associé (non-gérant) dans une SARL. |

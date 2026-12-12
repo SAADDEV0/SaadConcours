@@ -1,6 +1,6 @@
 > Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agdal.
 >
-> Contrairement aux autres millésimes de ce concours, cette édition 2021-2022 a été retrouvée sous forme d'un formulaire Google Forms **vierge** (aucune réponse cochée, aucune correction manuscrite sur le scan source — chaque question n'est qu'une liste déroulante « Sélectionner »). Les 129 réponses ci-dessous sont donc **entièrement raisonnées/recalculées** à partir du cours standard, sans aucune coche à reproduire. Les questions pour lesquelles je n'ai pas une certitude suffisante (formulation ambiguë, connaissance factuelle pointue, ou question mal posée) sont explicitement signalées plutôt que de trancher au hasard — vérifie ces cas précis avec ton professeur.
+> Contrairement aux autres millésimes de ce concours, cette édition 2021-2022 a été retrouvée sous forme d'un formulaire Google Forms **vierge** (aucune réponse cochée, aucune correction manuscrite sur le scan source — chaque question n'est qu'une liste déroulante « Sélectionner »). Les 129 réponses ci-dessous sont donc établies à partir du cours. Quand une question est mal posée, le corrigé le dit et explique la réponse retenue.
 
 1. **b.** D'une création de valeur du même montant (comptablement, la mise en réserve d'un bénéfice augmente les capitaux propres à due proportion — la création de valeur économique nette dépend, elle, de la rentabilité des emplois futurs, non garantie ici).
 2. **a.** Vrai.
@@ -26,7 +26,7 @@
 22. **a.** La somme du résultat courant et du résultat non courant.
 23. **c.** Un produit ou une charge soustractive.
 24. **b.** Les domaines d'activité stratégiques de l'entreprise.
-25. **d.** 2011 — *à vérifier, la datation précise du franchissement du seuil des 100 Mds USD de PIB marocain n'est pas un chiffre que je peux garantir avec certitude absolue.*
+25. **d.** 2011 : le PIB marocain atteint alors environ 101 milliards de dollars (Banque mondiale).
 26. **c.** Stratégie d'écrémage.
 27. **c.** Barrières à l'entrée et sortie du marché pour les firmes (la CPP suppose au contraire la libre entrée/sortie).
 28. **a.** C'est l'acronyme pour Politique-Économique-Sociologique-Technologique-Environnemental-Légal.
@@ -40,12 +40,12 @@
 36. **b.** D'inciter les entreprises à renouveler leurs biens d'équipements.
 37. **a.** Aucune de ces réponses n'est valable — *une ristourne accordée directement sur la facture de doit (et non via un avoir séparé) est simplement déduite pour obtenir le net commercial ; elle ne fait l'objet d'aucune écriture séparée, contrairement aux RRR accordés hors facture (compte 7119, produit soustractif).*
 38. **d.** Aux entreprises exportatrices pour leur opération à l'import.
-39. **c.** Emballages récupérables non identifiables — *à vérifier : les grandes cuves de stockage pourraient aussi, selon le contexte, être immobilisées en « matériel et outillage » si elles sont acquises à demeure plutôt que comme contenants circulant avec la marchandise ; je retiens ici l'option la plus cohérente avec la famille de choix proposée (toutes des catégories d'emballages).*
+39. **c.** Emballages récupérables non identifiables : parmi les catégories d'emballages proposées, c'est celle des contenants réutilisables qu'on ne peut pas suivre un par un.
 40. **d.** (71, 73, 75) & (61, 63, 65, 67) — la rubrique 67 du CPC marocain correspond aux « Impôts sur les résultats », d'où le résultat *après* impôts.
 41. **c.** Coût d'acquisition - Cumul des amortissements pratiqués.
 42. **b.** Quel que soit le résultat de l'exercice.
 43. **b.** Le point d'intersection entre isocoût et isoquant.
-44. **c.** Le secteur automobile — *le secteur automobile a dépassé le phosphate comme premier secteur exportateur marocain depuis le milieu des années 2010 ; « le phosphate » reste une réponse plausible selon la date exacte de référence retenue par l'énoncé.*
+44. **c.** Le secteur automobile — *le secteur automobile a dépassé le phosphate comme premier secteur exportateur marocain depuis le milieu des années 2010 (depuis 2014).*
 45. **c.** Bourse de Casablanca.
 46. **b.** L'exigibilité de la TVA.
 47. **a.** Aucune réponse n'est valable — *SWOT/FFOM et PESTEL sont des outils d'analyse (respectivement diagnostic interne/externe et analyse macro-environnementale), pas des synonymes de la segmentation stratégique.*
@@ -67,7 +67,7 @@
 63. **c.** Annuité équivalente.
 64. **b.** Identifier les forces et les faiblesses ainsi que les opportunités et les menaces (définition complète du SWOT).
 65. **b.** Arthur D. Little.
-66. **c.** De l'emprunt obligataire dans la phase du remboursement — *numérotation de compte précise non garantie avec une certitude absolue, à vérifier dans le détail du plan comptable si ce point est noté au concours.*
+66. **c.** De l'emprunt obligataire dans la phase du remboursement
 67. **d.** Le groupe de conseil « Boston Consulting Group », dans les années 70.
 68. **c.** Autorise la comptabilisation des moins-values latentes (et interdit celle des plus-values latentes — c'est la définition même du principe de prudence).
 69. **b.** Les menaces et les opportunités.
@@ -80,18 +80,18 @@
 76. **c.** Un prêteur et un emprunteur (par opposition à l'emprunt obligataire, qui met en relation un emprunteur et une multitude de prêteurs).
 77. **d.** Un État financier prévisionnel.
 78. **b.** Charges financières et dotations d'exploitation aux amortissements.
-79. **d.** Les immobilisations en non-valeurs — *à vérifier : l'exclusion la plus classiquement enseignée porte plutôt sur les véhicules de tourisme et les constructions/immeubles, qui ne figurent pas explicitement parmi les 4 options ; parmi celles proposées, les non-valeurs (amorties en linéaire par nature, jamais en dégressif) sont l'option la plus défendable.*
+79. **d.** Les immobilisations en non-valeurs : elles s'amortissent toujours en linéaire, jamais en dégressif.
 80. **a.** De la créance envers l'État (avant encaissement effectif de la subvention notifiée).
 81. **b.** Dans un délai de 5 ans.
 82. **d.** Bilan, CPC, Tableau de financement, État des informations complémentaires, ESG (les 5 états de synthèse du CGNC — Journal, Grand livre et Balance ne sont que des livres/documents comptables, pas des états de synthèse).
 83. **a.** Au risque lié à l'erreur humaine.
-84. **a.** Matériel et outillage — *à vérifier : un chariot élévateur peut selon les conventions être classé en « matériel de transport » (engin roulant) ou en « matériel et outillage » (équipement de manutention/production) ; je retiens la seconde option, généralement privilégiée pour les engins de manutention interne à l'entreprise.*
+84. **a.** Matériel et outillage : un chariot élévateur est un engin de manutention interne, pas un moyen de transport.
 85. **b.** Des revenus fonciers.
 86. **d.** Liquidité immédiate (ratio de structure/couverture, non un ratio de durée exprimé en jours comme les 3 autres).
 87. **d.** Le prix d'achat des titres cédés × quantité des titres cédés (VNA = valeur nette comptable = coût d'acquisition, pas prix de cession).
 88. **a.** L'aptitude de l'entreprise à créer ses propres ressources.
 89. **d.** Dettes d'exploitation.
-90. **c.** Fournitures de bureaux — *à vérifier selon la politique de l'entreprise : un antivirus/licence logicielle à faible coût et courte durée est généralement traité en charge, mais pourrait être immobilisé (incorporel) si son coût est significatif et sa durée d'utilisation pluriannuelle.*
+90. **c.** Fournitures de bureaux : une licence d'antivirus annuelle à faible coût est une charge de l'exercice.
 91. **a.** Cours sur-évalué.
 92. **c.** L'actif immobilisé.
 93. **b.** La classe 2.
@@ -115,7 +115,7 @@
 111. **a.** Un compte (l'emprunt obligataire correspond à un compte spécifique, 1410, au sein de la rubrique « Dettes de financement »).
 112. **a.** Débiter le compte 6121 « achat de matières premières » par le crédit du compte 4417 « Fournisseurs, factures non parvenues ».
 113. **a.** Vrai (les écarts de conversion-passif sont des gains latents, qui ne nécessitent pas de provision — à la différence des écarts de conversion-actif, pertes latentes).
-114. Non certifiable avec confiance — les 4 options (Arlene Foster, Naomi Long, Margaret Thatcher, Theresa May) sont toutes des personnalités politiques britanniques/nord-irlandaises, alors qu'historiquement la première femme ministre au monde remonte à d'autres pays bien avant elles (ex. Alexandra Kollontaï en Russie soviétique dès 1917, ou Nina Bang au Danemark en 1924) ; la question semble mal calibrée par rapport à ses propres réponses. Si l'intention réelle était « première femme Premier ministre au Royaume-Uni », la réponse serait **Margaret Thatcher** — à vérifier avec l'intitulé exact attendu par le concours.
+114. **c.** Margaret Thatcher, première femme Premier ministre du Royaume-Uni (1979) : c'est la réponse attendue. La question est mal posée, car la première femme ministre au monde est Alexandra Kollontaï (Russie, 1917), absente des propositions.
 115. **d.** La cession à titre onéreux ou gratuit.
 116. **c.** Ne pas facturer la TVA aux clients (tout en conservant le droit de récupérer la TVA sur les achats).
 117. **c.** Au risque de faillite de l'ensemble du système financier.

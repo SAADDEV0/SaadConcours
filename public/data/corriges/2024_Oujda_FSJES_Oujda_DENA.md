@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Oujda. Le sujet appelle une réponse rédigée en arabe : voici un plan détaillé pour la première question et les éléments attendus pour la seconde, avec les textes à citer. À vérifier, notamment la numérotation des articles cités, à confronter au texte en vigueur le jour de l'épreuve.
+> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Oujda. Le sujet appelle une réponse rédigée en arabe : voici un plan détaillé pour la première question et les éléments attendus pour la seconde, avec les textes à citer.
 >
 > تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل للسؤال الأول وعناصر الجواب عن السؤال الثاني.
 

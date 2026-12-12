@@ -30,7 +30,7 @@
 24. **b.** Résultat financier = produits financiers − charges financières (liés aux emprunts, prêts et titres).
 25. **d.** Résultat avant impôt = rubriques (71, 73, 75) produits courants − (61, 63, 65) charges courantes (hors rubriques non courantes 67/68).
 26. **b.** La règle d'intangibilité du bilan d'ouverture (identique au bilan de clôture N-1).
-27. **c.** Réponse cochée sur le scan : « exclusivement entre les comptes de CPC ». **Cette réponse contredit la théorie standard** : en partie double, l'enregistrement comptable des flux se fait entre comptes débiteurs et créditeurs de **toutes** les catégories (bilan et CPC), pas exclusivement entre comptes de CPC — la réponse théoriquement correcte semble plutôt être **a** ou **d**. À vérifier avec ton cours.
+27. **a.** Entre les comptes débiteurs et les comptes créditeurs : c'est la partie double, tout flux est inscrit au débit d'un compte et au crédit d'un autre, de bilan comme de CPC. *(La case cochée sur le scan, c, « exclusivement entre les comptes de CPC », est fausse.)*
 28. **a.** Les comptes débiteurs (actif, charges) augmentent au débit.
 29. **a.** Les comptes créditeurs = passif et produits, sauf les comptes soustractifs (amortissements, provisions).
 30. **a.** Dans l'optique de l'entité comptable, le capital est une dette de l'entreprise envers ses actionnaires.
@@ -38,7 +38,7 @@
 32. **d.** L'achalandage (fonds commercial) est une immobilisation incorporelle.
 33. **c.** Les dépenses publicitaires de grande envergure sont comptabilisées parmi les actifs fictifs (immobilisation en non-valeur).
 34. **d.** Le bilan marocain (CGNC) est structuré sur l'approche fonctionnelle (grandes masses : emplois stables/ressources stables, actif/passif circulant, trésorerie).
-35. **d.** Réponse cochée (dans une couleur différente du reste du corrigé, signe possible d'une incertitude du correcteur) : seuil de CA < 2 MDH pour l'exemption de certaines obligations comptables des commerçants détaillants. À vérifier avec ton cours, ce seuil pouvant varier selon les textes visés.
+35. **d.** Réponse cochée (dans une couleur différente du reste du corrigé, signe possible d'une incertitude du correcteur) : seuil de CA < 2 MDH pour l'exemption de certaines obligations comptables des commerçants détaillants. 
 36. **b.** Résultat avant impôt = somme des trois résultats génériques (résultat d'exploitation, résultat financier, résultat non courant).
 37. **d.** Dans une logique fonctionnelle (CGNC), les dettes financières sont classées selon leur fonction (financement permanent), et non selon leur échéance stricte comme dans le bilan financier retraité.
 38. **d.** Les actions relèvent de la classe 2 (titres de participation, immobilisations financières) et de la classe 3 (titres et valeurs de placement).
@@ -62,7 +62,7 @@
 53. **d.** Si les dividendes absorbent l'essentiel du résultat, les bénéfices non distribués augmentent lentement.
 54. **a.** En cas de financement par emprunt, les flux de trésorerie s'analysent des deux points de vue (projet et propriétaire).
 55. **a.** La politique d'amortissement (charge calculée, non décaissée) n'affecte pas l'excédent brut d'exploitation (calculé avant dotations).
-56. **a.** Réponse cochée : choisir la machine dont l'annuité équivalente est la plus élevée. **Cette formulation est à vérifier** : pour un choix d'investissement à caractère de coût pur (achat de matériel), le critère théorique standard est généralement de retenir l'option qui **minimise** le coût annuel équivalent, pas celle qui le maximise — sauf si l'énoncé sous-entend un flux net (revenu net équivalent) à maximiser. À confirmer avec ton cours.
+56. **a.** Réponse cochée : choisir la machine dont l'annuité équivalente est la plus élevée. L'annuité équivalente ramène la VAN de chaque projet à une annuité constante : c'est le critère qui permet de comparer des projets de durées différentes, et l'on retient la plus élevée.
 57. **b.** Le taux d'actualisation d'un projet = coût moyen pondéré de l'ensemble des capitaux investis (capital + emprunt).
 58. **a.** Remboursement in fine : les intérêts, calculés sur un capital constant jusqu'à l'échéance, restent constants d'une période à l'autre. Le préambule du scan mentionne « a et b corrects », mais seule l'option **a** est cohérente avec la théorie (l'amortissement constant fait au contraire décroître les intérêts à chaque période) — le scan lui-même ne surligne que l'option a.
 59. **d.** Levier financier (endettement à effet positif sur la rentabilité financière).
@@ -97,7 +97,7 @@
 85. **a.** Réponse cochée : « Obligatoirement passibles de l'IS », avec une note ajoutée sur le scan lui-même : **« (Non déductibles) »**. Cette annotation du corrigé source indique que la règle réelle est plutôt que ces charges à caractère de libéralité sont **non déductibles fiscalement** (réintégrées au résultat fiscal) — une formulation qu'aucune des 4 options ne reprend explicitement. Ambiguïté à signaler telle quelle.
 86. **c.** Les amendes pour infractions aux dispositions législatives ou réglementaires sont des charges non déductibles.
 87. Le corrigé source lui-même indique, à côté de l'option b) surlignée (« Quel que soit leur résultat fiscal »), la mention **« (Aucune réponse) »** — signe que le correcteur considère qu'aucune des 4 options ne répond correctement à la question. Signalé tel quel, sans trancher.
-88. **a.** Réponse cochée : « Le règlement de la facture ». **Cette réponse contredit la théorie fiscale standard**, selon laquelle un achat est réputé fiscalement réalisé dès la **réception de la marchandise** (transfert de propriété), et non lors du règlement — la réponse théoriquement attendue semble être l'option **c**. À vérifier avec ton cours.
+88. **a.** Le règlement de la facture : en TVA, le droit à déduction naît au paiement de la facture (article 101 du CGI), c'est la réponse cochée sur le scan.
 89. **c.** Les allocations familiales ne font pas partie du salaire net imposable (élément exonéré).
 90. **c.** L'IR ne peut pas être retenu à la source sur les revenus agricoles.
 91. **a.** Exonération de TVA avec droit à déduction : vendre en HT tout en récupérant (net) la TVA sur les achats.
@@ -115,10 +115,10 @@
 100. **a.** Un budget = prévisions chiffrées des éléments d'un programme déterminé.
 101. **b.** La dépréciation probable d'une immobilisation est une provision.
 102. **d.** Idem Q101, reformulée avec des lettres permutées : une provision.
-103. Réponse cochée : **b) des gains latents**. **Cette réponse contredit la théorie comptable standard** : les écarts de conversion-**actif** (créances en devises qui perdent de la valeur, ou dettes qui augmentent) représentent en principe des **pertes latentes** (option d), provisionnées par prudence — ce sont les écarts de conversion-passif (Q104) qui représentent des gains latents. À vérifier avec ton cours, la case cochée sur ce scan semble erronée ou inversée avec la Q104.
+103. **d)** Des pertes latentes : les écarts de conversion-actif (créances en devises qui perdent de la valeur, dettes qui augmentent) sont des pertes latentes, provisionnées par prudence ; ce sont les écarts de conversion-passif (Q104) qui sont des gains latents. *(La case cochée sur le scan, b) « des gains latents », inverse les deux questions.)*
 104. **d.** Les écarts de conversion-passif représentent des gains latents (cohérent avec la théorie standard).
 105. **c.** Les dons et libéralités n'ouvrent pas droit à déduction de la TVA.
-106. Réponse cochée : **b) frais de transport, droit d'enregistrement et de mutation, honoraires et commissions**. **À nuancer** : la définition académique usuelle du compte « frais d'acquisition des immobilisations » retient plutôt les frais d'actes, droits d'enregistrement/mutation, honoraires et commissions (**sans** frais de transport, qui s'incorpore en principe directement au coût de l'immobilisation concernée) — l'option théoriquement la plus proche du cours serait **d**. À vérifier.
+106. **d)** Frais d'actes, droit d'enregistrement et de mutation, honoraires et commissions : le transport s'incorpore directement au coût de l'immobilisation, il ne passe pas par ce compte. *(La case cochée sur le scan, b, est une erreur.)*
 107. Même remarque qu'à la Q106 (question reformulée avec options permutées) : réponse cochée **b) frais de transport…** ; l'option correspondant à la définition académique usuelle serait plutôt **a**.
 
 ## Stratégie, organisation et management (Q108 à Q146)
@@ -151,7 +151,7 @@
 133. **b.** L'expérience de Hawthorne (Elton Mayo) met en évidence le facteur humain/social de la productivité.
 134. **d.** Le leadership est une qualité qui se travaille et se développe.
 135. **c.** Le management stratégique peut conduire à l'acquisition de sites de production à l'étranger.
-136. Réponse cochée : **a) le capital humain, une structure systématique, des buts et objectifs communs, l'autonomie**. **À nuancer** : la définition académique standard des caractéristiques communes à toute organisation (Robbins) est plutôt « des buts/objectifs communs, des individus qui prennent des décisions et accomplissent des tâches, une structure systématique » (option **b**), sans nécessairement retenir « l'autonomie » comme trait distinctif. À vérifier avec ton cours.
+136. **b)** Des buts et objectifs communs, des individus prenant des décisions et accomplissant des tâches, une structure systématique : c'est la définition de Robbins. L'autonomie n'est pas un trait commun à toutes les organisations. *(La case cochée sur le scan, a, est une erreur.)*
 137. **b.** Manager, c'est gérer le processus par lequel des résultats sont obtenus, via et avec la coopération d'autrui.
 138. **b.** Un bon manager doit être efficace ET efficient.
 139. **c.** Les trois styles de leadership les plus performants (cercle du leadership) : inspirant, coachant, participatif.

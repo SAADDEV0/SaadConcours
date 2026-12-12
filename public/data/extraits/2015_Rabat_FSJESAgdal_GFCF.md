@@ -70,7 +70,7 @@ En tant qu'analyste financier, vous êtes sollicité pour effectuer une analyse 
 | Résultats après impôts | | 585 | 520 | | | | |
 | **Totaux** | **4040** | **5100** | **5250** | **Totaux** | **4040** | **5100** | **5250** |
 
-*(\*) La colonne 2010 est peu lisible sur le scan source (photo basse résolution) — elle n'est de toute façon pas nécessaire pour répondre au travail demandé, qui ne porte que sur 2011 et 2012 ; elle est reproduite ici à titre indicatif seulement, à vérifier si besoin.*
+*(\*) La colonne 2010 est peu lisible sur le scan source (photo basse résolution) — elle n'est de toute façon pas nécessaire pour répondre au travail demandé, qui ne porte que sur 2011 et 2012 ; elle est reproduite ici à titre indicatif.*
 
 **Informations complémentaires — Dotations et reprises (en milliers de DH)**
 

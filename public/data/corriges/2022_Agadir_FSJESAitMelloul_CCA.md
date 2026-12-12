@@ -20,11 +20,11 @@
 | 12 | **B** | Entrées de produits finis en stock valorisées au coût de production. |
 | 13 | **A** | Le triangle de performance (Gilbert) est formé par les sommets Objectifs / Ressources / Résultats (Efficacité, Efficience et Pertinence en sont les relations, pas les sommets — à distinguer de C). |
 | 14 | **A + C** | Le contrôle de gestion permet la décentralisation par centres de responsabilité (A) et le reporting fait remonter l'information chiffrée (C) ; B et D sont trop restrictifs/inexacts. |
-| 15 | **B** | Charges supplétives = logique inverse (ajoutées en CA, absentes de la CG) ; à l'inverse la définition donnée (constatées en CG, non reprises en CA) correspond aux charges *non incorporables*, absentes des propositions — réponse la plus proche : B, à vérifier avec ton cours. |
+| 15 | **B** | Charges supplétives = logique inverse (ajoutées en CA, absentes de la CG) ; à l'inverse la définition donnée (constatées en CG, non reprises en CA) correspond aux charges *non incorporables*, absentes des propositions — réponse la plus proche : B. |
 | 16 | **A + C** | Le contrôle budgétaire recherche les causes d'écarts (A) et permet des actions correctives (C) ; ce n'est pas la première étape de la gestion budgétaire (B, faux) ni un calcul de budget (D, faux). |
 | 17 | **B** | Le contrôleur de gestion s'intéresse au déploiement opérationnel de la stratégie (le risque relève plutôt de l'audit interne, les lois du juridique/fiscal, l'audit opérationnel d'une autre fonction). |
 | 18 | **B** | Le stock d'alerte est le niveau qui déclenche la commande. |
-| 19 | **E** | Aucune proposition ne décrit précisément un centre de dépense discrétionnaire (ex. R&D, administratif — budget fixé par jugement de gestion, non indexé sur un volume physique) ; à vérifier avec ton cours. |
+| 19 | **E** | Aucune proposition ne décrit précisément un centre de dépense discrétionnaire (ex. R&D, administratif — budget fixé par jugement de gestion, non indexé sur un volume physique) : réponse E. |
 | 20 | **B** | Les budgets déterminants fixent les objectifs à atteindre (ex. budget des ventes) ; les budgets résultants/dérivés (production, achats) en déduisent les ressources nécessaires. |
 | 21 | **B** | Prime de remboursement = Prix de remboursement − Prix d'émission. |
 | 22 | **B** | Billets de trésorerie = titres de créance négociables émis par les entreprises. |
@@ -32,7 +32,7 @@
 | 24 | **A + C** | FIFO et CMUP sont autorisés en comptabilité générale ; le LIFO est interdit et le coût standard n'est pas une méthode de valorisation des stocks en CG. |
 | 25 | **D** | Une avance reçue par le fournisseur avant livraison constitue une dette de ce dernier envers son client (obligation de livrer ou de rembourser). |
 | 26 | **C** | Le rabais est accordé sur le prix de vente pour tenir compte d'un défaut de qualité ou de non-conformité. |
-| 27 | **E** | Résultat avant IS = 100 − 34 = 66 ; IS = 66 × 33,33 % = 22 ; Résultat net = 44 ; CAF = 44 + 34 = **78**, absent des propositions (56/64/74/88) — à vérifier avec la méthode enseignée dans ton cours. |
+| 27 | **E** | Résultat avant IS = 100 − 34 = 66 ; IS = 66 × 33,33 % = 22 ; Résultat net = 44 ; CAF = 44 + 34 = **78**, absent des propositions (56/64/74/88) : réponse E. |
 | 28 | **E** | Stock moyen (valeur) = 30 j × 1 500 = 45 000 DH ; exprimé en jours de CA HT journalier (4 500) : 45 000 / 4 500 = **10 jours**, absent des propositions (6/12/17/32) — calcul à confronter à la méthode de ton cours. |
 | 29 | **A** | Taux de marge brute d'exploitation = EBE / CA HT. |
 | 30 | **C + D** | Résultat courant avant impôt et résultat financier relèvent des SIG *périphériques* (liés au financement/à la fiscalité), pas des SIG centraux (marge commerciale, VA...) — classification à confirmer selon ton support de cours, ce découpage variant parfois d'un manuel à l'autre. |

@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Il propose un plan détaillé et les arguments attendus, à rédiger avec vos propres mots. Les chiffres cités sont des ordres de grandeur à vérifier, notamment les soldes publics et extérieurs de 2012.
+> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Il propose un plan détaillé et les arguments attendus, à rédiger avec vos propres mots. Les chiffres cités (soldes publics et extérieurs de 2012) sont des ordres de grandeur.
 
 ## Comprendre le sujet
 

@@ -92,7 +92,7 @@
 
 *Application* :
 - L'absence de M. Khaldi (deux ans et demi) dépasse largement le seuil de 180 jours : METALUX avait la faculté de le considérer comme démissionnaire. Elle n'avait donc pas à le licencier ni à justifier d'un motif disciplinaire.
-- Deux points faibles : l'entreprise a accepté chaque certificat **sans réserve** pendant plus de deux ans, ce que le salarié présentera comme le maintien volontaire du contrat ; et elle ne lui a **pas notifié** sa décision par écrit avant son retour. Le juge pourrait y voir une rupture sans respect de la procédure et accorder des dommages-intérêts. À vérifier, notamment : la position de la jurisprudence sur l'acceptation des certificats après 180 jours.
+- Deux points faibles : l'entreprise a accepté chaque certificat **sans réserve** pendant plus de deux ans, ce que le salarié présentera comme le maintien volontaire du contrat ; et elle ne lui a **pas notifié** sa décision par écrit avant son retour. Le juge pourrait y voir une rupture sans respect de la procédure et accorder des dommages-intérêts.
 
 *Conclusion* : la décision est fondée en droit sur l'article 272 (absence de plus de 180 jours), mais METALUX aurait dû notifier clairement et par écrit qu'elle considérait le salarié comme démissionnaire, dès le seuil dépassé. Il faut régulariser par une lettre et verser les sommes restant dues (congés payés acquis, etc.).
 

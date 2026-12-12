@@ -97,4 +97,4 @@ Autres retraitements acceptés : provisions pour risques et charges sans objet (
 | Taux particulier | — | taux plus élevé pour certaines professions libérales (avocats, médecins, architectes…) |
 | Sort de la CM payée en plus de l'impôt | **non imputable** : l'excédent reste acquis au Trésor | imputable sur l'IR dû au titre du même revenu ; l'excédent reste acquis au Trésor |
 
-À vérifier, notamment le taux des professions libérales à l'IR, qui a été modifié par plusieurs lois de finances.
+

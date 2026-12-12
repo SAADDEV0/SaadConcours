@@ -1,6 +1,6 @@
 > Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agadir (Ibn Zohr).
 >
-> QCM à réponses multiples possibles (l'énoncé le précise : « cochez la ou les bonne(s) réponse(s) »). **Aucune réponse n'est cochée sur le scan source** — contrairement à d'autres corrigés de ce site, tout ce qui suit est un raisonnement (économie, gestion financière, comptabilité, fiscalité) sans clé externe à vérifier. Justifications volontairement courtes vu le volume ; les calculs sont détaillés quand la question en comporte.
+> QCM à réponses multiples possibles (l'énoncé le précise : « cochez la ou les bonne(s) réponse(s) »). **Aucune réponse n'est cochée sur le scan source** : chaque réponse est justifiée à partir du cours (économie, gestion financière, comptabilité, fiscalité), avec le détail des calculs quand la question en comporte.
 
 1. **C.** TMS décroissant de gauche à droite (convexité des courbes d'indifférence).
 2. **D.** Cobb-Douglas = exposants positifs (souvent fractionnaires) ; les autres options ont des exposants négatifs ou un coefficient négatif.

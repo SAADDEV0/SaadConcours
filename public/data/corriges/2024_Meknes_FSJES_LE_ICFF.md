@@ -14,7 +14,7 @@
 | 6 | **B** | Règle d'autonomie financière : les capitaux propres doivent être supérieurs aux dettes de financement (ratio CP / dettes de financement > 1). |
 | 7 | **A** | Facture non parvenue : on constate la charge et la TVA au 31/12. TVA $= 70\,000 \times 20\,\% = 14\,000$ ; total TTC $= 84\,000$. Débit 6121 Achats de MP 70 000 et 34552 État, TVA récupérable sur charges 14 000 ; crédit 4417 Fournisseurs, factures non parvenues 84 000. |
 | 8 | **A** | Coût budgété = coût **prévisionnel**, tiré du budget établi avant la période. Le coût déterminé par observation statistique (B) est un coût standard calculé, pas un coût budgété. |
-| 9 | **A** | Meilleure réponse parmi celles proposées : le fait générateur est lié à la **réalisation de l'opération**. À vérifier, notamment pour le Maroc : en droit commun (art. 95 du CGI), le fait générateur est l'**encaissement** du prix ; la facturation (régime des débits) est une option. B, C et D sont sans rapport. |
+| 9 | **A** | Meilleure réponse parmi celles proposées : le fait générateur est lié à la **réalisation de l'opération**. Au Maroc, en droit commun (art. 95 du CGI), le fait générateur est l'**encaissement** du prix ; la facturation (régime des débits) est une option. B, C et D sont sans rapport. |
 | 10 | **A** | Le report à nouveau créditeur est la part du bénéfice que l'assemblée n'a pas affectée : elle sera réaffectée lors de la décision sur le résultat de l'exercice suivant. Un report à nouveau **débiteur** (C) existe aussi (pertes non apurées), mais la définition attendue est celle du bénéfice mis en attente. |
 
 ## Calculs de comptabilité générale (Q 11 à Q 16)

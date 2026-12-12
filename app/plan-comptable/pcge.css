@@ -90,8 +90,7 @@
 .pcge-ecriture td.cr{padding-left:28px;}
 .pcge-ecriture a{color:var(--accent); text-decoration:none; font-weight:600;}
 
-.pcge-fiche-link{display:inline-block; margin-top:8px; font-size:.88rem; font-weight:600; color:var(--accent); text-decoration:none;}
-.pcge-fiche-link:hover{text-decoration:underline;}
+.pcge-note p + p{margin-top:6px;}
 
 /* ---------- Fiche d'un compte ---------- */
 .pcge-fiche-code{display:inline-block; font-family:var(--font-mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace); color:var(--accent);}

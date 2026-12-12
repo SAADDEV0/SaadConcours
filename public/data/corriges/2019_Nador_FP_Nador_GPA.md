@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté polydisciplinaire de Nador. La question 1 est coupée à droite sur la photo : son objet reste clair, mais la fin de la phrase manque. Plans détaillés, un seul sujet à traiter. À vérifier, notamment la numérotation des articles de la loi organique 111-14.
+> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté polydisciplinaire de Nador. La question 1 est coupée à droite sur la photo : son objet reste clair, mais la fin de la phrase manque. Plans détaillés, un seul sujet à traiter.
 >
 > تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم لكل سؤال، والمطلوب سؤال واحد.
 

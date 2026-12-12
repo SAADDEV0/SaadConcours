@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Marrakech. Plan détaillé d'une dissertation juridique, avec les textes du Code de commerce à citer (loi n° 15-95, livre II sur le fonds de commerce, et livre V sur les difficultés de l'entreprise tel que réformé par la loi n° 73-17). À vérifier, notamment la numérotation exacte des articles, à confronter au texte en vigueur.
+> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Marrakech. Plan détaillé d'une dissertation juridique, avec les textes du Code de commerce à citer (loi n° 15-95, livre II sur le fonds de commerce, et livre V sur les difficultés de l'entreprise tel que réformé par la loi n° 73-17).
 
 ## Introduction
 

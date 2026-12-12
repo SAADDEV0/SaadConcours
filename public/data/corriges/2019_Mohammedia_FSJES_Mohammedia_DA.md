@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Mohammedia. Plan détaillé à replacer en 2019 : les réformes postérieures (charte de l'investissement de 2022) ne pouvaient pas être citées.
+> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Mohammedia. Plan détaillé écrit à la date de l'épreuve (2019) : les réformes postérieures (charte de l'investissement de 2022) ne pouvaient pas être citées.
 
 ## Introduction
 

@@ -50,14 +50,14 @@
 | 34 | **B** | Cycle d'exploitation : achats, production, ventes, règlements, opérations **répétitives**. |
 | 35 | **B** | Le chiffre d'affaires est un **produit** de l'activité, pas une source de financement. L'autofinancement (D) en est une (interne). |
 | 36 | **C** | Solvabilité : l'actif réel suffit à rembourser **toutes** les dettes (actif net positif). A décrit la liquidité des actifs, B la trésorerie. |
-| 37 | **D** | Dans l'approche patrimoniale (bilan financier), le bien en crédit-bail, retraité, figure parmi les **actifs à plus d'un an** (avec une dette ventilée selon les échéances). *À vérifier, notamment selon le cours suivi : certains ne le font apparaître qu'en engagement hors bilan.* |
+| 37 | **D** | Dans l'approche patrimoniale (bilan financier), le bien en crédit-bail, retraité, figure parmi les **actifs à plus d'un an** (avec une dette ventilée selon les échéances). *Certains ne le font apparaître qu'en engagement hors bilan.* |
 | 38 | **C** | L'obligation convertible **donne le droit** (option du porteur) d'obtenir des actions. Le remboursement obligatoire en actions (B) caractérise l'obligation **remboursable** en actions (ORA). |
 | 39 | **C** | $\text{Autofinancement} = \text{CAF} - \text{dividendes distribués}$. |
 | 40 | **C** | Le « levier » (bras de levier) se mesure par le rapport dettes de financement / capitaux propres ; l'effet de levier $= (R_e - i) \times \dfrac{D}{CP}$. B n'est que le **différentiel** $(R_e - i)$. |
 | 41 | **C** | Dans le CPC marocain, le CA = ventes de marchandises en l'état (711) + ventes de biens et services produits (712). |
 | 42 | **C** | Le bilan fonctionnel reprend les immobilisations à leur **valeur d'origine** (brute) ; amortissements et provisions passent en ressources stables. |
 | 43 | **A** | Le stock outil est le stock **minimum permanent** indispensable à l'activité, assimilé au stock de sécurité. |
-| 44 | **B** | Un fonds commercial créé n'est pas comptabilisé (seul le fonds acquis l'est) ; le **bilan financier**, établi en valeurs réelles, peut faire apparaître sa valeur de marché. *À vérifier, notamment selon le cours suivi.* |
+| 44 | **B** | Un fonds commercial créé n'est pas comptabilisé (seul le fonds acquis l'est) ; le **bilan financier**, établi en valeurs réelles, peut faire apparaître sa valeur de marché. |
 | 45 | **A** | Équilibre fonctionnel : le fonds de roulement finance tout le BFR, soit une trésorerie nette positive ou nulle. |
 | 46 | **C** | Dotations = charges **calculées** (« fictives ») : aucune sortie de trésorerie. Elles sont en général déductibles (B), mais ce n'est pas leur nature. |
 | 47 | **A et C** | Pertes cumulées (capitaux propres qui fondent) et endettement croissant sont des signaux de **défaillance**. Les bénéfices non distribués renforcent au contraire l'entreprise. |

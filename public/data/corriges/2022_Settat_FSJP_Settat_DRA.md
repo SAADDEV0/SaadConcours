@@ -22,7 +22,7 @@
 
 **11-** **a et b** — La SA n'admet pas d'apport en industrie ; « apports de biens » (d) recoupe les apports en nature.
 
-**12-** **b et c** — La clause léonine attribue à un associé la totalité des bénéfices ou l'exonère des pertes ; en droit marocain elle est nulle et rend nul le contrat de société (art. 1034 du DOC). À vérifier : le droit français la répute seulement non écrite.
+**12-** **b et c** — La clause léonine attribue à un associé la totalité des bénéfices ou l'exonère des pertes ; en droit marocain elle est nulle et rend nul le contrat de société (art. 1034 du DOC). Le droit français, lui, la répute seulement non écrite.
 
 **13-** **a et c** — Libération d'un quart au moins à la souscription, le reste dans un délai de trois ans à compter de l'immatriculation (loi 17-95).
 
@@ -68,7 +68,7 @@
 
 **34-** **b** — La déchéance du terme rend la dette immédiatement exigible (faillite, diminution des sûretés : art. 139 du DOC).
 
-**35-** **b et c** — Modèle du droit français ; en droit marocain, délais modérés de l'art. 243 du DOC. À vérifier.
+**35-** **b et c** — Modèle du droit français ; en droit marocain, délais modérés de l'art. 243 du DOC.
 
 **36-** **a** — La cession emporte les accessoires de la créance (art. 190 du DOC).
 

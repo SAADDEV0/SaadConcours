@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Ain Chock (Faculté de droit, Université Hassan II). Le sujet ne précise pas si une question peut avoir plusieurs bonnes réponses : quand deux propositions sont juridiquement exactes, les deux sont indiquées. À vérifier, notamment les questions 6, 16, 31, 32, 34 et 35, où la réponse dépend de la lecture exacte du texte ou de la jurisprudence.
+> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Ain Chock (Faculté de droit, Université Hassan II). Le sujet ne précise pas si une question peut avoir plusieurs bonnes réponses : quand deux propositions sont juridiquement exactes, les deux sont indiquées. Aux questions 6, 16, 31, 32, 34 et 35, la réponse dépend de la lecture exacte du texte ou de la jurisprudence : elle est expliquée.
 >
 > تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية. النصوص المعتمدة: ظهير 12 غشت 1913 المتعلق بالتحفيظ العقاري كما وقع تغييره وتتميمه بالقانون رقم 14.07، والقانون رقم 39.08 المتعلق بمدونة الحقوق العينية، وقانون المسطرة المدنية.
 

@@ -38,7 +38,7 @@
 | 12 | **B** | La distribution exclusive (un seul distributeur par zone) protège l'**image** d'un produit haut de gamme et permet un service personnalisé, au prix d'une couverture réduite. |
 | 13 | **A** | Avec plusieurs canaux (magasin, site, application), l'enjeu est la cohérence de l'expérience client, ce qui suppose d'**intégrer** les données des canaux (logique omnicanale). |
 | 15 | **A** | Contraction = **suppression** de lignes ou d'articles peu rentables. B, C et D décrivent l'extension de la gamme. |
-| 16 | **B** | Réponse attendue. *À vérifier, notamment la définition retenue :* dans le vocabulaire courant du marketing français, la **gamme** est l'ensemble des produits de l'entreprise et la **ligne** un sous-ensemble de produits proches ; aucune proposition n'est alors rigoureusement exacte. B correspond au sens de « gamme » au sens étroit (produits d'une même famille). A, C et D sont fausses dans tous les cas. |
+| 16 | **B** | Réponse attendue. Nuance : dans le vocabulaire courant du marketing français, la **gamme** est l'ensemble des produits de l'entreprise et la **ligne** un sous-ensemble de produits proches ; aucune proposition n'est alors rigoureusement exacte. B correspond au sens de « gamme » au sens étroit (produits d'une même famille). A, C et D sont fausses dans tous les cas. |
 | 20 | **D** | La télévision est un **média** (comme la presse, la radio, l'affichage, le cinéma, Internet). Marketing direct, sponsoring et relations presse sont des techniques **hors média**. |
 
 ## Management

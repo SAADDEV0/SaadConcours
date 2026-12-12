@@ -18,7 +18,7 @@
 
 ## Épreuve pratique — SKYGLAS (comptabilité analytique)
 
-> ⚠️ **Le tableau des clés de répartition des charges indirectes, tel que disponible dans le scan source, contient une incohérence qui empêche un calcul fiable.** Par exemple, la ligne « Fournitures consommables » (55 000 DH) affiche des clés de répartition qui, additionnées telles quelles (4 % + 60 % + 16 % + 50 % + 20 % = 150 %), dépassent 100 % — ce qui est impossible pour une répartition directe d'une charge. Cela indique une erreur de transcription/lecture du tableau original (colonnes mal alignées sur la photo disponible) que je ne peux pas corriger avec certitude sans le document source net. **Je préfère te donner la méthode complète plutôt que des chiffres qui pourraient être faux** — reprends les calculs ci-dessous avec le tableau de ta propre copie du sujet.
+> ⚠️ **Le tableau des clés de répartition des charges indirectes, tel que disponible dans le scan source, contient une incohérence qui empêche un calcul fiable.** Par exemple, la ligne « Fournitures consommables » (55 000 DH) affiche des clés de répartition qui, additionnées telles quelles (4 % + 60 % + 16 % + 50 % + 20 % = 150 %), dépassent 100 % — ce qui est impossible pour une répartition directe d'une charge. Cela indique une erreur de transcription/lecture du tableau original (colonnes mal alignées sur la photo disponible). Le corrigé donne donc la méthode complète : reprends les calculs ci-dessous avec le tableau de ta propre copie du sujet.
 
 ### Méthode à suivre (question par question)
 

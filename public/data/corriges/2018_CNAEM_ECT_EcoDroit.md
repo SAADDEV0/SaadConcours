@@ -88,7 +88,7 @@
 
 **2. La responsabilité des constructeurs (art. 769 du DOC)**
 - L'architecte, l'ingénieur et l'entrepreneur répondent de l'ouvrage qui s'écroule en tout ou en partie ou présente un danger évident de s'écrouler, par vice de construction ou vice du sol, pendant le délai légal qui court à compter de la réception des travaux ; l'action doit être intentée **dans les 30 jours** à partir du jour où le désordre est apparu.
-- Des lézardes structurelles qui réapparaissent après réparation peuvent caractériser un danger pour la solidité de l'ouvrage. Si le groupe ANNAMAE a fait construire l'immeuble (il était alors maître de l'ouvrage), la garantie des constructeurs suit l'immeuble et peut être invoquée par l'acquéreur. À vérifier, notamment : la date de réception des travaux, l'identité des constructeurs et le respect du délai de 30 jours, à compter de la réapparition des fissures.
+- Des lézardes structurelles qui réapparaissent après réparation peuvent caractériser un danger pour la solidité de l'ouvrage. Si le groupe ANNAMAE a fait construire l'immeuble (il était alors maître de l'ouvrage), la garantie des constructeurs suit l'immeuble et peut être invoquée par l'acquéreur. Il faudra établir la date de réception des travaux, l'identité des constructeurs et le respect du délai de 30 jours à compter de la réapparition des fissures.
 
 **3. La preuve : une expertise judiciaire**
 - Le vendeur invoque les réaménagements. VETRASOFT doit demander une **expertise judiciaire** pour établir l'origine structurelle des fissures et écarter le rôle de ses propres travaux. Si les aménagements sont la cause, aucune action ne prospérera.
@@ -122,7 +122,7 @@
 
 **2. La qualification de la rupture**
 - Le départ du salarié n'est assimilé par la loi à un **licenciement abusif** que s'il est provoqué par une faute grave de l'employeur listée par l'article 40 (insulte grave, violence, harcèlement sexuel, incitation à la débauche). Le non-paiement du salaire n'y figure pas.
-- Les tribunaux admettent toutefois que le manquement de l'employeur à ses obligations essentielles, en particulier le **non-paiement répété du salaire**, rend la rupture imputable à l'employeur : M. Bentaleb soutiendra qu'il a été poussé au départ. À vérifier, notamment : la position de la jurisprudence de la Cour de cassation au moment du litige.
+- Les tribunaux admettent toutefois que le manquement de l'employeur à ses obligations essentielles, en particulier le **non-paiement répété du salaire**, rend la rupture imputable à l'employeur : M. Bentaleb soutiendra qu'il a été poussé au départ.
 - Par ailleurs, une démission valable doit être écrite et porter la **signature légalisée** du salarié (art. 34) : une simple lettre de départ non légalisée sera difficilement opposable au salarié comme démission.
 
 **3. Les conséquences pour VETRASOFT si la rupture lui est imputée**

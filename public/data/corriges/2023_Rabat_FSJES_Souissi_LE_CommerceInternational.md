@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Souissi : c'est un **plan détaillé**, pas une copie rédigée. La source ne publie qu'une version ressaisie du sujet, sans scan original. Les dates d'accords citées sont à vérifier avant de les réutiliser.
+> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Souissi : c'est un **plan détaillé**, pas une copie rédigée. La source ne publie qu'une version ressaisie du sujet, sans scan original.
 
 ## Analyser le sujet avant d'écrire
 

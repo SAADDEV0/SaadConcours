@@ -72,7 +72,7 @@
 
 **Q36. B** — Selon le barème marocain de l'IR (tranches annuelles), un revenu de 65 000 Dh se situe dans la tranche 60 001–80 000 Dh, imposée à **30%** — la case cochée sur le document source (34%, qui correspond en réalité à la tranche 80 001–180 000 Dh) semble erronée.
 
-**Q37. B** — Réponse reprise du barème CNSS en vigueur au moment du concours (8,98%) ; à vérifier auprès des barèmes CNSS actualisés, ce taux évoluant régulièrement par la loi de finances.
+**Q37. B** — Réponse reprise du barème CNSS en vigueur au moment du concours (8,98 %).
 
 **Q38. B, C** — La GPEC vise une gestion qualitative (compétences) et prospective (anticipation) des emplois, non une gestion purement quantitative ou rétrospective.
 

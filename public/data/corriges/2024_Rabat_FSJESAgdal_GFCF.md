@@ -1,6 +1,6 @@
 > Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agdal.
 >
-> QCM de 90 questions, une seule réponse correcte par question, barème +1/-1/0. Seules les 20 premières questions (page 1-2) portent des réponses cerclées sur le scan source (`public/images/Rabat/2024_Rabat_FSJESAgdal_GFCF/`) ; au-delà, tout est raisonné (finance, comptabilité CGNC, contrôle de gestion, économie, statistiques, culture générale, management), sans clé externe à vérifier — logique déjà annoncée en début de session pour les sujets sans annotations. Justifications volontairement courtes vu le volume.
+> QCM de 90 questions, une seule réponse correcte par question, barème +1/-1/0. Seules les 20 premières questions (page 1-2) portent des réponses cerclées sur le scan source ; les suivantes sont corrigées à partir du cours (finance, comptabilité CGNC, contrôle de gestion, économie, statistiques, culture générale, management).
 
 1. **b.** Maximiser la richesse des actionnaires (objectif de la politique de dividende).
 2. **b.** VAN = différence entre flux de trésorerie actualisés et investissement initial.
@@ -16,7 +16,7 @@
 12. **a.** Rating Kettering (n'est pas une agence de notation réelle).
 13. **d.** Réponse b) et c) (bêta mesure la sensibilité au risque de marché).
 14. **c.** Les dividendes progressent sur un horizon infini (modèle de Gordon-Shapiro).
-15. *(Réponse cerclée sur le scan : b, « au coût d'endettement ». La règle standard en finance d'entreprise est plutôt **a. au coût des capitaux investis** (CMPC/WACC) — à vérifier.)*
+15. **a.** Au coût des capitaux investis (CMPC) : on actualise au coût moyen pondéré du capital, pas au seul coût de la dette. *(La case cerclée sur le scan, b, « au coût d'endettement », est une erreur.)*
 16. **d.** Les réponses b et c (méthode probabiliste et arbre de décision).
 17. Marge brute = 500 000 − 300 000 = **a. 200 000** *(calcul vérifié).*
 18. **a.** Contrôler les accords commerciaux et les délais de paiement (gestion du poste clients).

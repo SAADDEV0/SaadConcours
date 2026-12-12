@@ -96,7 +96,7 @@ Coût annuel de production propre = Amortissement (2 000 000/5 = 400 000) + Coû
 
 ### Cas 7 — Choix de financement (emprunt vs crédit-bail, taux 7 %)
 
-> Hypothèse retenue pour le « différé d'intérêt des deux premières années » : ni intérêts ni capital ne sont payés pendant les années 1 et 2, les intérêts courus étant capitalisés (ajoutés au principal) ; le remboursement (amortissement constant) reprend sur les 3 années restantes. Une convention différente (intérêts payés dès l'année 1, seul le capital étant différé) donnerait un résultat chiffré différent — à vérifier avec ton cours.
+> Hypothèse retenue pour le « différé d'intérêt des deux premières années » : ni intérêts ni capital ne sont payés pendant les années 1 et 2, les intérêts courus étant capitalisés (ajoutés au principal) ; le remboursement (amortissement constant) reprend sur les 3 années restantes. Une convention différente (intérêts payés dès l'année 1, seul le capital étant différé) donnerait un résultat chiffré différent.
 
 **Emprunt (800 000 à 11 %, différé 2 ans, frais de dossier 30 000 sur 5 ans) :** intérêts capitalisés années 1-2 → dette = 800 000×1,11² ≈ 985 680, remboursée par amortissement constant sur 3 ans (328 560/an de capital).
 Coût actualisé (7 %) ≈ 30 000 (frais, à t=0) + 436 985/1,07³ + 400 843/1,07⁴ + 364 702/1,07⁵ ≈ **952 531 DH**.

@@ -9,10 +9,10 @@ import { contenuOuvert } from "@/lib/espaces";
 import { droitModule, droitModuleHref, droitChapitreHref, droitOuvert, droitRenvois, isDroitPublie } from "@/lib/droit";
 import { PREPA_OPTIONS, prepaModule, prepaModuleHref, prepaChapitreHref, prepaOptionHref, prepaOptionOuverte, isPrepaPublie } from "@/lib/prepa";
 import { masterHref, masterHubs, villeHref, villeHubs } from "@/lib/concoursHubs";
-import { dateContenu, plusRecente, valeurChapitre, valeurModule, valeurBac, valeurPcgeHub, valeurPcgeClasse, valeurPcgeFiche } from "@/lib/datesContenu";
+import { dateContenu, plusRecente, valeurChapitre, valeurModule, valeurBac, valeurPcgeHub, valeurPcgeClasse } from "@/lib/datesContenu";
 import DATES_CONTENU from "@/lib/datesContenu.json";
 import * as planComptable from "@/lib/planComptable";
-import { PCGE, PCGE_HUB, pcgeClasseHref, pcgeFicheHref, pcgeFiches } from "@/lib/planComptable";
+import { PCGE, PCGE_HUB, pcgeClasseHref } from "@/lib/planComptable";
 
 const SITE_URL = "https://www.saadconcours.space";
 
@@ -103,7 +103,6 @@ export default async function sitemap() {
     // Dates : historique Git de lib/planComptable.js (npm run dates:contenu).
     { path: PCGE_HUB, changeFrequency: "monthly", priority: 0.8, lastModified: pcgeDate(PCGE_HUB, valeurPcgeHub(planComptable)) },
     ...PCGE.map((c) => ({ path: pcgeClasseHref(c), changeFrequency: "monthly", priority: 0.7, lastModified: pcgeDate(pcgeClasseHref(c), valeurPcgeClasse(planComptable, c)) })),
-    ...pcgeFiches().map((code) => ({ path: pcgeFicheHref(code), changeFrequency: "monthly", priority: 0.6, lastModified: pcgeDate(pcgeFicheHref(code), valeurPcgeFiche(planComptable, code)) })),
     { path: "/faq", changeFrequency: "monthly", priority: 0.5 },
     { path: "/a-propos", changeFrequency: "monthly", priority: 0.5 },
     { path: "/contact", changeFrequency: "yearly", priority: 0.3 },

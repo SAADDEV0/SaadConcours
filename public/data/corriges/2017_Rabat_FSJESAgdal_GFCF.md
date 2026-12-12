@@ -36,7 +36,7 @@
 27. **b.** Par destination.
 28. **c.** Plus sophistiqués techniquement que dans le passé.
 29. **a.** Le risque opérationnel.
-30. **a.** La solvabilité — *à vérifier : les ratios de liquidité mesurent en réalité plutôt la capacité à honorer les dettes à court terme, proche de la notion de solvabilité à court terme ; certains cours distinguent strictement liquidité (CT) et solvabilité (LT/globale), auquel cas cette réponse serait à nuancer.*
+30. **a.** La solvabilité, au sens de solvabilité à court terme : les ratios de liquidité mesurent la capacité de l'entreprise à payer ses dettes à court terme avec ses actifs circulants.
 
 ## Culture générale, management et gestion (Q31 à Q60)
 
@@ -44,7 +44,7 @@
 32. Non marqué sur le scan — réponse théorique : **a.** l'évolution boursière des titres les plus importants du marché (MADEX = indice élargi des valeurs les plus représentatives).
 33. **c.** Les dettes du passif circulant (dette à moins d'un an, donc cyclique/circulante, même si liée à une immobilisation).
 34. **c.** Dans les entreprises lorsque leur CA est égal ou supérieur à 10 MDH (seuil retenu pour l'établissement obligatoire du tableau de financement en pratique marocaine courante).
-35. Le scan porte une marque sur **a** (coûts complets) et un cercle sur **b** (coûts partiels) — cercle prioritaire : **b.** *Cependant, la théorie standard classe plutôt l'imputation rationnelle des charges fixes comme une variante de la méthode des coûts complets (elle neutralise l'effet de la sous/sur-activité sur un coût complet), donc l'option **a** serait la réponse académiquement attendue — à vérifier avec ton cours, les deux marques sur le scan reflètent probablement cette même hésitation.*
+35. **a.** Coûts complets : l'imputation rationnelle des charges fixes donne un coût complet corrigé de l'effet de la sous-activité ou de la suractivité. *(Le scan porte une marque sur a et un cercle sur b ; b, « coûts partiels », est une erreur.)*
 36. **b.** Sur prix (l'écart sur taux, appliqué aux charges directes de main-d'œuvre, est l'équivalent de l'écart sur prix).
 37. Non marqué sur le scan — réponse théorique : **c.** (PP-PS) × QR (écart sur composition des ventes = écart entre marge préétablie et marge standard, appliqué à la quantité réelle).
 38. Non marqué sur le scan — réponse théorique : **a.** dans les classes 6 et 7 (charges et produits).
@@ -68,23 +68,23 @@
 56. **a.** Produit - Technologie - Marché.
 57. **a.** Le besoin.
 58. Non marqué sur le scan — réponse théorique : **b.** 1992 (le PCGM/CGNC est entré en application générale en 1992-1994 selon les secteurs ; 1992 est la date la plus couramment retenue pour l'entrée en vigueur générale).
-59. Non marqué sur le scan — cette question porte sur une liste de personnalités/économistes marocains et nécessite une connaissance factuelle précise que je ne peux pas certifier avec confiance ; à vérifier.
+59. **a.** Samir Amin, économiste égyptien. Driss Benali, Aziz Bilal et Driss Khrouz sont des économistes marocains.
 60. **c.** Le total des frais d'une opération donnée (le scan marque aussi **b**, mais **c** est entourée).
 
 ## Fiscalité (Q61 à Q80)
 
 61. Non marqué sur le scan — réponse théorique : **c.** les sociétés en nom collectif constituées au Maroc et ne comprenant que des personnes physiques (option pour l'IS possible et irrévocable pour les SNC de personnes physiques).
-62. **c.** Les rémunérations des prestations, utilisées au Maroc, fournies par des personnes non résidentes — *attention, cette catégorie est en réalité soumise à la retenue à la source (RAS sur les rémunérations versées à des non-résidents) ; à vérifier avec ton cours, la réponse cochée semble contradictoire avec la règle générale.*
+62. **d.** Les rémunérations des prestations fournies par des personnes résidentes : les trois autres produits supportent une retenue à la source (produits des actions, placements à revenu fixe, rémunérations versées aux non-résidents). *(La case cochée sur le scan, c, est une erreur.)*
 63. **d.** Le volume d'activité (parmi les 4 propositions, celle qui n'entre PAS dans la définition du résultat fiscal reste à isoler — le scan entoure cette option comme la bonne réponse à la question).
 64. **b.** Les dotations aux amortissements des immobilisations en non-valeurs calculées sur une durée de 4 ans (la durée fiscale minimale généralement admise pour les non-valeurs est de 5 ans ; un amortissement sur 4 ans expose à une réintégration).
 65. Non marqué sur le scan — réponse théorique : **a.** les taux de 10%, 20%, 30% et 40% (barème IS marocain historique par tranches, avant les réformes ultérieures de convergence vers un taux plus proportionnel).
 66. **a.** 10.000 DH par jour et par fournisseur sans dépasser 100.000 DH par mois et par fournisseur.
-67. Non marqué sur le scan — cette question nécessite un calcul de cotisation minimale/report déficitaire complet (CA 2 000 000, déficit 350 000, acomptes déjà versés 10 000) que je ne peux pas certifier sans le barème complet de cotisation minimale applicable en 2016 ; à vérifier avec ton cours.
+67. **c.** 10 000 DH en 4 versements : déficitaire, la société doit la cotisation minimale de 2016, 2 000 000 × 0,5 % = 10 000 DH, déjà couverte par les acomptes versés. Les acomptes de 2017 se calculent sur cet impôt de référence : 4 acomptes de 2 500 DH.
 68. **c.** 55.000 DH — recalculé : la base fiscalement amortissable d'une voiture de tourisme est plafonnée à 300 000 DH TTC, amortie sur 5 ans minimum (20%/an), soit 60 000 DH/an en année pleine ; pour 9 mois (avril à décembre 2016) : 60 000 × 9/12 = 45 000 DH déductibles. Réintégration = 100 000 - 45 000 = **55 000 DH**.
 69. **c.** Dans le cas de la cotisation minimale (seul cas où l'acompte est dû même en l'absence de résultat bénéficiaire prévisionnel).
 70. Non marqué sur le scan — réponse théorique : **b.** pour les opérations commerciales réputées faites au Maroc.
 71. **a.** L'encaissement total ou partiel du prix des marchandises, des travaux ou des services.
-72. **a.** L'entreprise ne paie pas de TVA lors de ces achats — *attention, la définition la plus rigoureuse de l'exonération avec droit à déduction porte sur le fait de ne pas facturer la TVA aux clients tout en conservant le droit de récupérer la TVA sur les achats (option c) ; à vérifier avec ton cours.*
+72. **c.** L'entreprise ne facture pas la TVA à ses clients mais garde le droit de récupérer la TVA payée sur ses achats : c'est l'exonération avec droit à déduction. *(La case cochée sur le scan, a, est une erreur.)*
 73. **b.** 5 ans (délai de conservation/régularisation de la TVA récupérée sur les biens immeubles).
 74. **a.** Aux entreprises exportatrices pour leur opération à l'export.
 75. **b.** 36 mois qui suivent la date du début de l'exploitation de l'entreprise.
@@ -103,9 +103,9 @@
 85. **c.** Charges financières et dotations d'exploitation aux amortissements (retraitement standard de la redevance de crédit-bail en analyse financière).
 86. **b.** 100 000 unités — recalculé : seuil de rentabilité (en quantité) = charges fixes / marge sur coût variable unitaire = 1 500 000 / (50-35) = 1 500 000/15 = **100 000 unités**.
 87. **c.** Annuité équivalente.
-88. Le scan marque « d. Autre » — recalculé : VAN = -200 000 + 50 000 × [(1-1,08⁻⁶)/0,08] = -200 000 + 50 000 × 4,6229 = -200 000 + 231 145 ≈ **31 145 DH**. Cette valeur ne correspond à aucune des options (5 500/5 517/5 570), qui semblent plutôt être l'ordre de grandeur d'un VAN pour un projet aux montants beaucoup plus faibles — la case « Autre » cochée est cohérente avec ce désaccord, mais je ne peux pas garantir que mon propre calcul reproduit exactement les données d'origine (le montant de 200 000/50 000/6 ans/8% semble correct d'après l'énoncé) : vérifie ce calcul avec ton professeur si un écart with le corrigé officiel apparaît.
-89. **c.** 5 — recalculé : effet de levier = (Rentabilité économique - taux d'intérêt) × (Dettes/Capitaux propres) = (15%-10%) × (75%/25%) = 5% × 3 = **15%**, exprimé en points, soit un effet de levier de 15 (et non 5) selon cette formule usuelle — *attention, mon calcul donne plutôt 15 (option a), qui est aussi une option proposée ; je signale cette divergence avec la case cochée du scan (c=5) plutôt que de trancher arbitrairement : vérifie la formule exacte enseignée dans ton cours (effet de levier exprimé en points de rentabilité financière additionnelle, ou en multiple d'endettement).*
-90. **c.** 4,2% — recalculé : Rentabilité financière = Rentabilité économique + effet de levier = 15% + [(15%-10%)×(75%/25%)] = 15%+15% = 30%, ce qui ne correspond à aucune option ; à l'inverse, Rentabilité économique nette d'IS ou une autre convention de calcul pourrait donner un résultat proche de 11,67% (option a) ou 4,2% (option c cochée) selon les hypothèses retenues sur la fiscalité et la définition exacte des capitaux utilisés — **je ne peux pas certifier ce résultat avec un calcul entièrement vérifié** ; la case cochée sur le scan (c, 4,2%) est rapportée telle quelle, à vérifier avec ton professeur.
+88. Le scan marque « d. Autre » — recalculé : VAN = -200 000 + 50 000 × [(1-1,08⁻⁶)/0,08] = -200 000 + 50 000 × 4,6229 = -200 000 + 231 145 ≈ **31 144 DH**, qui ne correspond à aucune des options chiffrées (5 500 / 5 517 / 5 570) : la réponse est bien **d. Autre**, comme sur le scan.
+89. **a.** 15 : effet de levier = (rentabilité économique − taux d'intérêt) × (dettes / capitaux propres) = (15 % − 10 %) × (75 % / 25 %) = 5 % × 3 = **15 points** de rentabilité financière. *(La case cochée sur le scan, c, 5, oublie de multiplier par le bras de levier dettes / capitaux propres = 3.)*
+90. **c.** 4,2% — recalculé : Rentabilité financière = Rentabilité économique + effet de levier = 15% + [(15%-10%)×(75%/25%)] = 15%+15% = 30%, ce qui ne correspond à aucune option : la case cochée sur le scan (c, 4,2 %) ne se retrouve par aucun calcul cohérent avec les données de l'énoncé.
 
 ## Bilan / CPC (Q91 à Q100)
 

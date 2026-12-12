@@ -2,7 +2,7 @@
 
 ## Q.C.M. — Corrigé indicatif (60 questions, une ou plusieurs réponses possibles)
 
-> Corrigé rédigé à partir de l'énoncé transcrit — pas de correction officielle publiée trouvée. Les questions 11, 13 et 28 comportent des propositions qui ne correspondent pas clairement aux définitions théoriques attendues (deux caractéristiques demandées, une seule identifiable, ou définitions inversées) — signalées explicitement. À vérifier avant de t'y fier pour réviser.
+> Corrigé rédigé à partir de l'énoncé transcrit — pas de correction officielle publiée trouvée. Les questions 11, 13 et 28 comportent des propositions qui ne correspondent pas clairement aux définitions théoriques attendues (deux caractéristiques demandées, une seule identifiable, ou définitions inversées) — signalées explicitement.
 
 ### Audit et gouvernance (Q1–20)
 
@@ -18,7 +18,7 @@
 | 8 | **b, c** | Normes ISA (audit) et IFRS (information financière). |
 | 9 | **c** | Indépendance totale entre l'auditeur externe et l'entreprise cliente. |
 | 10 | **a, c** | Audit externe réalisé par des experts externes ; vérifie la conformité aux normes comptables. |
-| 11 | **— ambiguë** | Aucune des propositions ne décrit avec exactitude la « prééminence de la réalité économique sur l'apparence juridique » (substance over form) — à vérifier avec ton cours. |
+| 11 | **— ambiguë** | Aucune des propositions ne décrit avec exactitude la « prééminence de la réalité économique sur l'apparence juridique » (substance over form) : la question est mal posée. |
 | 12 | **a, b** | Coût historique et juste valeur sont les deux conventions d'évaluation usuelles. |
 | 13 | **a** *(une seule identifiable)* | La continuité d'exploitation suppose que l'entreprise poursuivra ses activités pour une durée indéterminée ; aucune seconde option ne correspond à une véritable hypothèse de ce principe. |
 | 14 | **b, c** | Divulgation obligatoire des méthodes utilisées ; changement possible s'il est justifié. |

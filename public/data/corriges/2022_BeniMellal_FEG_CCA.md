@@ -2,7 +2,7 @@
 
 ## Q.C.M. — Corrigé indicatif
 
-> Corrigé rédigé à partir de l'énoncé transcrit — pas de correction officielle publiée trouvée. Les questions 13, 14, 17 et 18 n'ont, après calcul détaillé, **aucune réponse correspondant exactement parmi les propositions** (voir détail) — à vérifier avec ton corrigé de cours si disponible. À vérifier, en particulier Q32.
+> Corrigé rédigé à partir de l'énoncé transcrit — pas de correction officielle publiée trouvée. Les questions 13, 14, 17 et 18 n'ont, après calcul détaillé, **aucune réponse correspondant exactement parmi les propositions** (voir détail) : l'énoncé contient sans doute une erreur de chiffre à ces questions.
 
 ### Audit (Q1–10)
 
@@ -74,4 +74,4 @@ Plafond légal : 5 000 DH/jour et par fournisseur, sans dépasser 50 000 DH/mois
 
 Total TTC déductible (après plafonnement journalier) = 3 140+5 000+3 800+5 000+5 000+5 000+3 070 = **30 010** (sous le plafond mensuel de 50 000, donc non impacté par ce second seuil).
 
-TVA récupérable = 30 010 × 20/120 ≈ **5 001,67 DH** — ce montant ne correspond à aucune des propositions listées (a. 51 259 ; b. 4 444,32 ; d. 32 450). Sans plus de précision sur la méthode attendue par l'énoncé original, ce point reste à vérifier avec ton support de cours.
+TVA récupérable = 30 010 × 20/120 ≈ **5 001,67 DH** — ce montant ne correspond à aucune des propositions listées (a. 51 259 ; b. 4 444,32 ; d. 32 450). Aucune proposition n'est donc exacte : l'énoncé contient sans doute une erreur de chiffre.

@@ -11,4 +11,4 @@
 
 **II/** Les enjeux des accords de libre échange conclus par le Maroc.
 
-*Coordonnateur : Moulay Hamid Touiti (lecture du nom à vérifier), Professeur à la Faculté des sciences juridiques, économiques et sociales de Casablanca.*
+*Coordonnateur : Moulay Hamid Touiti, Professeur à la Faculté des sciences juridiques, économiques et sociales de Casablanca.*

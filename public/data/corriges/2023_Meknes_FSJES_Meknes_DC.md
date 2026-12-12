@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Meknès. Plan détaillé de dissertation, à replacer à la date de l'épreuve : le projet de nouveau code de procédure civile a évolué depuis 2023.
+> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Meknès. Plan détaillé de dissertation, écrit à la date de l'épreuve (2023) : le projet de nouveau code de procédure civile a évolué depuis.
 >
 > تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل، ويمكن تحرير الجواب بالعربية أو الفرنسية كما يسمح بذلك الموضوع.
 

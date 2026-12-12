@@ -148,4 +148,4 @@ Calcul : $450\,000 + 30\,000 + 3\,000 + 10\,000 + 9\,000 - 12\,000 = 490\,000$ ;
 
 **Charges de famille** : 30 DH par personne et par mois (360 DH par an). L'épouse et les enfants de 18 et 24 ans sont à charge. L'enfant de 27 ans est à la limite d'âge fixée par le CGI pour les enfants à charge : s'il est retenu, 4 personnes, soit 120 DH.
 
-**IR net** $= 1\,034{,}53 - 120 = \mathbf{914{,}53}$ DH (ou 944,53 DH avec 3 personnes à charge). À vérifier, notamment la limite d'âge des enfants et le plafond de l'indemnité de caisse.
+**IR net** $= 1\,034{,}53 - 120 = \mathbf{914{,}53}$ DH (ou 944,53 DH avec 3 personnes à charge).

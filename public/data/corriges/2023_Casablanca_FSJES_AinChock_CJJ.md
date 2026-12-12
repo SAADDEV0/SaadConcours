@@ -1,9 +1,9 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Voici un plan détaillé de dissertation ; le projet de loi a évolué depuis 2023, à replacer à la date de l'épreuve.
+> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Voici un plan détaillé de dissertation ; il est écrit à la date de l'épreuve (2023), le projet de loi ayant évolué depuis.
 
 ## Introduction
 
 - **Accroche :** le code de procédure civile date du dahir du 28 septembre 1974 ; il organise l'accès au juge de millions de justiciables mais n'a été réformé que par touches.
-- **Contexte :** la réforme de la justice (Charte de 2013, loi 38-15 sur l'organisation judiciaire) a appelé un nouveau code ; le projet de loi n° 02-23 relatif à la procédure civile a été déposé en 2023 au Parlement. À vérifier selon l'état d'avancement à la date où l'on rédige.
+- **Contexte :** la réforme de la justice (Charte de 2013, loi 38-15 sur l'organisation judiciaire) a appelé un nouveau code ; le projet de loi n° 02-23 relatif à la procédure civile a été déposé en 2023 au Parlement.
 - **Problématique :** en quoi le projet répond-il aux lacunes du code de 1974 et quelles difficultés soulève-t-il ?
 - **Plan :** I. Un code en vigueur vieilli. II. Les nouveautés du projet et leurs limites.
 

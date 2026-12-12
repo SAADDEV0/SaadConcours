@@ -40,7 +40,7 @@
 
 **19 -** **A** — الترصد يتعلق بكيفية ارتكاب الجريمة (انتظار الضحية في مكان ما)، فهو ظرف عيني، بخلاف سبق الإصرار الذي هو ظرف شخصي.
 
-**20 -** **A** — يشترط العود صدور حكم سابق بالإدانة حائز لقوة الشيء المقضي به. À vérifier, notamment les conditions propres à chaque cas de récidive (art. 154 à 160 du Code pénal).
+**20 -** **A** — يشترط العود صدور حكم سابق بالإدانة حائز لقوة الشيء المقضي به. Les conditions propres à chaque cas de récidive sont aux articles 154 à 160 du Code pénal.
 
 **21 -** **B** — التجريد من الحقوق الوطنية عقوبة جنائية أصلية (الفصل 16 من ق.ج)، ويمكن أن تكون عقوبة إضافية في حالات أخرى.
 
@@ -50,7 +50,7 @@
 
 **24 -** **A و B** — الخطأ الواجب الإثبات (الحقيقي) والخطأ المفترض؛ تحمل التبعة أساس للمسؤولية بدون خطأ.
 
-**25 -** **A** — الجواب المنتظر هو الشريعة الإسلامية مصدرا احتياطيا (ومثاله المادة 400 من مدونة الأسرة التي تحيل على المذهب المالكي)، ثم العرف. À vérifier : le DOC ne contient pas de règle générale de renvoi.
+**25 -** **A** — الجواب المنتظر هو الشريعة الإسلامية مصدرا احتياطيا (ومثاله المادة 400 من مدونة الأسرة التي تحيل على المذهب المالكي)، ثم العرف. Le DOC ne contient pas de règle générale de renvoi.
 
 **26 -** **B و C و D** — النصيحة والتوصية لا تلزم إلا في الحالات المنصوص عليها (الفصل 83 من ق.ل.ع)، ولا مسؤولية في الدفاع الشرعي (الفصل 95)، ولا على من فعل ما كان له الحق في فعله دون قصد الإضرار (الفصل 94).
 
@@ -62,15 +62,15 @@
 
 **30 -** **C** — حيازة السلاح جريمة تتم بمجرد الحيازة دون نتيجة، فهي شكلية؛ وتصنفها كتب أخرى جريمة مستمرة (خيار غير مقترح).
 
-**31 -** **B** — À vérifier : règle de majorité pour donner à bail un bien indivis (art. 971 du DOC et code des droits réels). La réponse attendue semble être la majorité absolue.
+**31 -** **B** — Pour donner à bail un bien indivis (art. 971 du DOC et code des droits réels), la réponse attendue est la majorité absolue.
 
 **32 -** **B** — الضرر المرتد يصيب الغير بالتبعية للضرر الأصلي الذي أصاب الضحية المباشرة (ذوو حقوق الهالك مثلا).
 
 **33 -** **C** — الموطن أساس الاختصاص المحلي (الفصل 27 من ق.م.م)، ويفيد أيضا في تحديد مكان الوفاء (B).
 
-**34 -** **A** — يجب أن يكون الحكم القاضي بظروف التخفيف معللا (الفصل 146 من ق.ج). À vérifier selon la rédaction en vigueur.
+**34 -** **A** — يجب أن يكون الحكم القاضي بظروف التخفيف معللا (الفصل 146 من ق.ج).
 
-**35 -** **B** — À vérifier : le jugement d'exequatur ne tranche pas à nouveau le litige ; il constate la régularité de la décision et lui donne force exécutoire, d'où la qualification « كاشف » généralement retenue.
+**35 -** **B** — Le jugement d'exequatur ne tranche pas à nouveau le litige ; il constate la régularité de la décision et lui donne force exécutoire, d'où la qualification « كاشف » généralement retenue.
 
 **36 -** **A** — حوالة الحق المتنازع فيه صحيحة، مع حق المدين في التخلص منها بأداء الثمن الحقيقي للحوالة ومصروفاتها (استرداد الحق المتنازع فيه).
 

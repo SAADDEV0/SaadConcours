@@ -7,7 +7,7 @@
 1. **c)** 5 tranches (barème IR marocain : 0%, 10%, 20%, 30%, 34%, 37% — 5 tranches imposables au-delà de la tranche à 0%).
 2. **b)** L'abattement de 20% pour frais professionnels est plafonné (plafond légal sur le montant de l'abattement).
 3. **c)** La cession d'une résidence occupée à titre d'habitation principale depuis au moins 6 ans (exonération de la plus-value immobilière).
-4. **a)** Les dividendes d'actions étrangères — coché sur le scan ; à vérifier avec ton cours, car les revenus habituellement cités comme exonérés sont plutôt les intérêts du compte/plan d'épargne (options b et c) sous conditions de plafond et de durée.
+4. **b) et c)** Les intérêts du livret d'épargne et du plan d'épargne logement, exonérés sous conditions de plafond et de durée. Les dividendes d'actions étrangères et les revenus d'obligations sont imposables. *(La case cochée sur le scan, a), est une erreur.)*
 5. **b)** L'échange de titres (fait générateur des profits sur cession de valeurs mobilières).
 6. **d)** L'imposition au taux réduit permanent (régime des zones franches d'exportation, imposition à taux réduit après la période d'exonération initiale).
 7. **a)** La nature de l'activité.
@@ -57,7 +57,7 @@
 48. **a)** Le rapprochement bancaire.
 49. **a)** Marge commerciale + production - consommations intermédiaires.
 50. **c)** Est pertinente dans les entreprises qui produisent par lots de produits complexes.
-51. **a)** Dette envers l'État — coché sur le scan ; attention, la réponse théorique standard est plutôt **c) créance envers l'État** (le crédit de TVA est un excédent de TVA déductible que l'entreprise peut reporter ou se faire rembourser, donc un actif/créance, pas une dette). À vérifier avec ton cours.
+51. **c)** Créance envers l'État : le crédit de TVA est un excédent de TVA déductible que l'entreprise reporte sur les déclarations suivantes ou se fait rembourser, c'est donc une créance. *(La case cochée sur le scan, a) « dette envers l'État », est fausse.)*
 52. **a)** Qu'il est composé de coûts dont les comportements sont différents.
 53. **a)** D'amplifier les erreurs dues aux clés de répartition.
 54. **c)** Est pertinente dans les entreprises qui produisent par lots de produits complexes (même question que Q50).
@@ -66,8 +66,8 @@
 57. **a)** Toujours.
 58. **b)** LIFO (méthode non retenue par le CGNC marocain, seuls FIFO et CMUP sont admis).
 59. **d)** Aucune parmi les réponses citées ne convient.
-60. **a)** Financement permanent — coché sur le scan (option listée en premier, « e » dans la numérotation imprimée). Attention, la classification fonctionnelle standard rattache une dette fournisseur — quelle que soit son échéance — au passif circulant d'exploitation (« dettes cycliques », option b), car le classement fonctionnel dépend de la nature (cycle d'exploitation) et non de la durée. À vérifier avec ton cours.
-61. **a)** 30-85 — coché sur le scan. Attention, la loi comptable marocaine relative aux obligations comptables des commerçants est en réalité la **loi n° 9-88** (option c) — à vérifier avec ton cours, la case cochée sur ce scan semble erronée.
+60. **b)** Dettes cycliques : le bilan fonctionnel classe une dette fournisseur au passif circulant d'exploitation, quelle que soit son échéance, car il retient la nature de la dette et non sa durée. *(La case cochée sur le scan, « financement permanent », est une erreur.)*
+61. **c)** Loi n° 9-88 : c'est la loi relative aux obligations comptables des commerçants. *(La case cochée sur le scan, a) 30-85, est une erreur : la loi 30-85 est celle de la TVA.)*
 62. **c)** Tout dépend du chiffre d'affaires.
 63. **c)** Tout dépend du chiffre d'affaires (même question que Q62).
 64. **b)** Une charge non courante.
@@ -101,7 +101,7 @@
 86. **a)** 1452 — coché sur le scan. Un recalcul rapide à partir du seul CPC (marge commerciale 175 + production 2960 - consommations de l'exercice 1880 ≈ 1255) ne rejoint pas exactement ce montant ; l'écart tient probablement à des retraitements supplémentaires (production immobilisée, autres produits d'exploitation à réintégrer) qui ne sont pas isolés dans le CPC fourni — retiens la case cochée du scan.
 87. **c)** 803 & 128 — non coché sur le scan, mais recalculable directement à partir du CPC : dotations non courantes = dotations d'exploitation (768) + dotations financières (35) = 803 ; reprises non courantes = reprises d'exploitation (79) + reprises financières (49) = 128.
 88. **c)** 1260 — non coché sur le scan, mais recalculable par la méthode additive : CAF = résultat net (585) + dotations d'exploitation (768) + dotations financières (35) + VNA des immobilisations cédées (240) - reprises d'exploitation (79) - reprises financières (49) - produits de cessions d'immobilisations (240) = 1260.
-89. Non coché sur le scan. Un recalcul partiel donne un Actif Immobilisé retraité proche de 3380 (total des immobilisations nettes 3501, moins les immobilisations en non-valeurs 122 traitées en actif fictif), ce qui pointe vers l'option **b) 3380 & 6128** ; le second montant (Financement Permanent retraité) nécessite en plus le traitement des provisions non justifiées et l'échéancier des dettes de financement (annexe), non détaillé sur le scan disponible — à vérifier avec le corrigé officiel ou ton professeur.
+89. Non coché sur le scan. Un recalcul partiel donne un Actif Immobilisé retraité proche de 3380 (total des immobilisations nettes 3501, moins les immobilisations en non-valeurs 122 traitées en actif fictif), d'où la réponse **b) 3380 & 6128**, seule proposition compatible avec ce montant (le financement permanent retraité intègre en plus les provisions non justifiées et l'échéancier des dettes de financement de l'annexe).
 90. Non coché sur le scan. La variation brute du capital social (5000 - 3500 = 1500) ne correspond à aucune des 4 propositions telles quelles ; l'énoncé précise que l'augmentation provient de l'incorporation des réserves et du report à nouveau, ce qui suppose un rapprochement plus fin avec l'annexe « Répartition des résultats » que le scan disponible ne permet pas de reconstituer avec certitude — vérifie ce calcul avec ton professeur.
 91. Non coché sur le scan (nécessite l'actif circulant hors stocks et le passif circulant du bilan financier retraité) — à recalculer avec le bilan fonctionnel/financier complet.
 92. Non coché sur le scan. Avec CAF 2014 = 1260 (Q88) et dettes de financement 2014 = 1900, le ratio brut Dettes de financement / CAF ≈ 1,5, ce qui ne correspond exactement à aucune option — la définition exacte retenue en cours (dettes nettes de disponibilités, capacité de remboursement sur plusieurs exercices, etc.) doit être vérifiée avec ton professeur.
@@ -110,7 +110,7 @@
 ## Données de l'entreprise SAD (Q94 à Q100)
 
 94. **c)** 358 960 — non coché sur le scan, recalculé : seuil de rentabilité (CA) = frais fixes / taux de marge sur coût variable = 200 000 / [(70-31)/70] ≈ 358 974, ce qui correspond à l'option c (léger écart d'arrondi).
-95. Non coché sur le scan et non recalculable de façon fiable : le coefficient du levier d'exploitation (= marge sur coût variable / résultat d'exploitation) suppose de connaître le volume réellement produit et vendu par SAD, qui n'est pas donné explicitement (25 000 unités n'est que la capacité maximale) — à vérifier avec ton professeur ou le corrigé officiel.
+95. Le coefficient de levier d'exploitation (marge sur coût variable / résultat d'exploitation) exige le volume réellement produit et vendu par SAD, que l'énoncé ne donne pas (25 000 unités n'est que la capacité maximale) : avec les données transcrites, la question ne peut pas être tranchée.
 96. Non coché sur le scan et non recalculable sans le volume réel d'activité de SAD (mêmes réserves qu'à la Q95).
 97. Non coché sur le scan et non recalculable sans le volume réel d'activité de SAD (mêmes réserves qu'à la Q95).
 98. **c)** Annuité équivalente (critère standard de comparaison de projets de durées de vie différentes, avec la méthode des chaînes de remplacement en alternative).

@@ -2,7 +2,7 @@
 
 **1-** **b** — Obligation alternative : plusieurs prestations, l'exécution de l'une libère le débiteur (art. 143 du DOC).
 
-**2-** **a** — Si l'une des prestations devient impossible ou illicite, l'obligation se reporte sur les autres ; le choix appartient au débiteur sauf stipulation contraire, d'où la formule « peut faire son choix parmi les autres » quand le choix revient au créancier. À vérifier selon la rédaction attendue.
+**2-** **a** — Si l'une des prestations devient impossible ou illicite, l'obligation se reporte sur les autres ; le choix appartient au débiteur sauf stipulation contraire, d'où la formule « peut faire son choix parmi les autres » quand le choix revient au créancier.
 
 **3-** **c** — Obligation cumulative (conjonctive) : plusieurs prestations dues en vertu d'une seule obligation, toutes doivent être exécutées.
 
@@ -22,7 +22,7 @@
 
 **11-** **b** — Chaque débiteur d'une obligation indivisible est tenu pour le tout. L'affirmation a est également exacte ; c est fausse (le solvens a un recours contre les autres).
 
-**12-** **c** — Fausse par sa rédaction : l'interruption de la prescription contre un débiteur solidaire vaut à l'égard des autres débiteurs, non « des autres créanciers ». À vérifier : effet de la mise en demeure (a) selon le DOC.
+**12-** **c** — Fausse par sa rédaction : l'interruption de la prescription contre un débiteur solidaire vaut à l'égard des autres débiteurs, non « des autres créanciers ».
 
 **13-** **b** — Le codébiteur peut opposer les exceptions qui lui sont personnelles et celles qui sont communes à tous, mais non les exceptions personnelles aux autres.
 
@@ -44,7 +44,7 @@
 
 **22-** **b** — Prorogation, renouvellement et tacite reconduction supposent un contrat à durée déterminée, donc un terme extinctif.
 
-**23-** **b et c** — Réponse modelée sur le droit français (art. 1343-5 du Code civil). En droit marocain, l'art. 243 du DOC permet au juge d'accorder des délais modérés. À vérifier selon l'intention du jury.
+**23-** **b et c** — Réponse modelée sur le droit français (art. 1343-5 du Code civil). En droit marocain, l'art. 243 du DOC permet au juge d'accorder des délais modérés.
 
 **24-** **b** — L'action paulienne attaque les actes frauduleux du débiteur ; a décrit l'action oblique.
 
@@ -76,6 +76,6 @@
 
 **38-** **c** — Le CDD irrégulier est requalifié en contrat à durée indéterminée.
 
-**39-** **a** — À vérifier : durée maximale de la mission d'intérim pour accroissement temporaire d'activité selon l'art. 500 du Code du travail.
+**39-** **a** — La durée maximale de la mission d'intérim pour accroissement temporaire d'activité est fixée par l'article 500 du Code du travail.
 
 **40-** **a** — Le CDD conclu pour un poste nouveau peut être renouvelé une fois (art. 17 du Code du travail).

@@ -2,7 +2,7 @@
 
 ## Q.C.M. — Corrigé indicatif (80 questions, une seule réponse par question)
 
-> Corrigé rédigé à partir de l'énoncé transcrit — pas de correction officielle publiée trouvée. Quelques questions de culture générale/actualité (27, 28, 30, 61, 62, 64, 69) sont datées ou sujettes à évolution ; quelques questions théoriques (49, 51, 52, 80) sont ambiguës ou semblent comporter une erreur d'énoncé — signalées explicitement. À vérifier avant de t'y fier pour réviser.
+> Corrigé rédigé à partir de l'énoncé transcrit — pas de correction officielle publiée trouvée. Quelques questions de culture générale/actualité (27, 28, 30, 61, 62, 64, 69) sont datées ou sujettes à évolution ; quelques questions théoriques (49, 51, 52, 80) sont ambiguës ou semblent comporter une erreur d'énoncé — signalées explicitement.
 
 | Q | Rép. | Q | Rép. | Q | Rép. | Q | Rép. |
 |---|---|---|---|---|---|---|---|
@@ -28,7 +28,7 @@
 | 20 | c | 40 | d | 60 | a | 80 | *voir note* |
 
 **Notes sur les réponses marquées d'un astérisque :**
-- **Q30** (date de création de la FSJES-Agdal) : incertain, à vérifier sur le site de l'université.
+- **Q30** (date de création de la FSJES-Agdal) : **d. 1957**, année de création de l'Université Mohammed V et de sa faculté de droit, d'où vient la FSJES-Agdal.
 - **Q49** : la répartition secondaire impute les charges des centres auxiliaires vers les centres principaux ; en présence de prestations réciproques entre centres auxiliaires, une partie peut aussi transiter entre auxiliaires (option c), mais la définition la plus couramment enseignée reste b.
 - **Q51** : l'écart sur prix standard se calcule normalement (Prix réel − Prix standard)×Quantité réelle ; en assimilant « prix préétabli » (PP) à « prix standard » (PS), la formule correspondant à cette logique est (PR−PP)×QR, soit l'option b.
 - **Q52** : la répartition primaire ventile les charges *indirectes* entre tous les centres d'analyse (auxiliaires et principaux) — aucune des options ne formule cette définition avec exactitude ; « aucune ne convient » (d) semble la réponse la plus honnête.

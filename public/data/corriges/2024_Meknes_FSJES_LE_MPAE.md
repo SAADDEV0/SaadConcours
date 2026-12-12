@@ -7,7 +7,7 @@
 | Q | Réponse | Justification |
 |---|---|---|
 | 1 | **A** | Les décisions stratégiques se contrôlent a posteriori par un **audit** (audit stratégique ou de management). Dans la typologie d'Anthony, le contrôle opérationnel porte sur les tâches courantes et le contrôle de gestion (« organisationnel ») sur la mise en œuvre de la stratégie, pas sur les décisions stratégiques elles-mêmes. |
-| 2 | **D** | Le contrôleur de gestion raisonne en termes de **prévisions** et de résultats ; l'auditeur raisonne en termes de **risques** et de **causes** (il remonte aux procédures pour expliquer les anomalies). Aucune des trois premières propositions ne correspond. *À vérifier, notamment selon le cours suivi : certains manuels résument la différence par « prévisions » (contrôle de gestion) contre « conséquences » (audit).* |
+| 2 | **D** | Le contrôleur de gestion raisonne en termes de **prévisions** et de résultats ; l'auditeur raisonne en termes de **risques** et de **causes** (il remonte aux procédures pour expliquer les anomalies). Aucune des trois premières propositions ne correspond. *Certains manuels résument la différence par « prévisions » (contrôle de gestion) contre « conséquences » (audit).* |
 | 4 | **B** | Les éléments probants sont les **preuves** sur lesquelles l'auditeur fonde son opinion : pièces justificatives, confirmations de tiers, inventaires physiques. Systèmes et domaines significatifs (A) sont ce que l'auditeur choisit d'examiner, pas les preuves. |
 
 ## Économie générale (Q 3, Q 5 à Q 8, Q 11 à Q 17, Q 20)

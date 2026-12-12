@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Il propose un plan détaillé et les arguments attendus, à rédiger avec vos propres mots. Les chiffres viennent du HCP et de Bank Al-Maghrib ; à vérifier, notamment les montants budgétaires, qui ont changé en cours d'année.
+> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Il propose un plan détaillé et les arguments attendus, à rédiger avec vos propres mots. Les chiffres viennent du HCP et de Bank Al-Maghrib.
 
 ## Comprendre le sujet
 

@@ -7,7 +7,7 @@
 | Q | Réponse | Justification |
 |---|---|---|
 | 1.1 ♣ | **d et e** | Taux de pénétration $= \dfrac{\text{marché actuel}}{\text{marché potentiel}} = 25\,\%$ : 25 % du marché potentiel consomme déjà le produit (e). Marché potentiel = marché actuel + **non-consommateurs relatifs** (les non-consommateurs absolus n'en font pas partie), donc les 75 % restants sont des non-consommateurs relatifs (d). |
-| 1.2 ♣ | **a, b, c et d** | Une étude de marché réussie repose sur une **méthodologie** rigoureuse, est menée **rapidement** (le marché bouge), répond à un besoin de décision (**utilité**) et reste **objective**. *À vérifier, notamment selon le cours suivi : la « simplicité » n'est pas une condition classique.* |
+| 1.2 ♣ | **a, b, c et d** | Une étude de marché réussie repose sur une **méthodologie** rigoureuse, est menée **rapidement** (le marché bouge), répond à un besoin de décision (**utilité**) et reste **objective**. *La « simplicité » n'est pas une condition classique.* |
 | 1.3 | **c** | Le diagnostic externe fournit l'**information** nécessaire pour décider et agir. Le manager n'agit pas sur les facteurs macroéconomiques (b), et l'analyse ne se limite pas à observer (a, e). |
 | 1.4 | **b** | La « firme » est l'entreprise vue par la théorie **économique** : un agent qui combine des facteurs de production pour vendre sur un marché. |
 | 1.5 ♣ | **a et b** | Les stratégies *corporate* (niveau groupe) choisissent les **domaines d'activité** : spécialisation, diversification, intégration, internationalisation. Extension de gamme, ciblage et sur-mesure de masse relèvent des stratégies par domaine (*business*) ou du marketing. |

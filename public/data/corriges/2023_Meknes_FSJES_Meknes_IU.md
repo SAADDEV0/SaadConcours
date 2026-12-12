@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Meknès. Plan détaillé. À vérifier, notamment les durées de validité, à contrôler sur le texte de l'article 85 en vigueur à la date de l'épreuve.
+> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Meknès. Plan détaillé.
 >
 > تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل يراعي طلب الإيجاز والتركيز.
 

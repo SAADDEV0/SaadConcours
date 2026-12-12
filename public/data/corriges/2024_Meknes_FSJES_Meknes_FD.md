@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Meknès. Les coches d'un candidat, souvent fausses, ont été effacées du scan. À vérifier, notamment les questions 8, 10, 15 et 19, où la réponse dépend de la lecture retenue par le jury.
+> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Meknès. Les coches d'un candidat, souvent fausses, ont été effacées du scan. Aux questions 8, 10, 15 et 19, la réponse dépend de la lecture retenue par le jury : elle est expliquée.
 >
 > تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية. حذفت من النسخة الممسوحة علامات وضعها مترشح، وكان كثير منها خاطئا. النص الأساسي : القانون رقم 70.03 بمثابة مدونة الأسرة.
 

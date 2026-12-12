@@ -4,7 +4,7 @@ import ChromeInit from "../../_shared/ChromeInit";
 import JsonLd from "../../_shared/JsonLd";
 import { breadcrumbJsonLd } from "../../_shared/listingSchema";
 import { fitTitle, clampDescription } from "../../_shared/seoText";
-import { PCGE, PCGE_HUB, NOTES, pcgeAFiche, pcgeAncre, pcgeClasse, pcgeClasseHref, pcgeFicheHref, pcgeNbComptes } from "../../../lib/planComptable";
+import { PCGE, PCGE_HUB, NOTES, NOTES_PLUS, pcgeAncre, pcgeClasse, pcgeClasseHref, pcgeNbComptes } from "../../../lib/planComptable";
 import Ecriture from "../Ecriture";
 import "../pcge.css";
 
@@ -158,12 +158,8 @@ export default async function PcgeClassePage(props) {
                             {note && (
                               <div className="pcge-note">
                                 <p>{note.t}</p>
+                                {NOTES_PLUS[code] && <p className="pcge-note-plus">{NOTES_PLUS[code]}</p>}
                                 {note.e && <Ecriture e={note.e} />}
-                                {pcgeAFiche(code) && (
-                                  <a className="pcge-fiche-link" href={pcgeFicheHref(code)}>
-                                    Fiche du compte {code} : pièges et comptes liés →
-                                  </a>
-                                )}
                               </div>
                             )}
                           </li>

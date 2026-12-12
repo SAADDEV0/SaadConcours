@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté polydisciplinaire de Nador. La question 1 est transcrite telle qu'on la lit sur la photo, où une ligne est peu nette (« مقاطعة تمت لهذه المباراة ») : à vérifier sur le scan. Celui-ci garde quelques annotations manuscrites d'un candidat sous la question 12.
+> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté polydisciplinaire de Nador. La question 1 est transcrite telle qu'on la lit sur la photo, où une ligne est peu nette (« مقاطعة تمت لهذه المباراة »). Celui-ci garde quelques annotations manuscrites d'un candidat sous la question 12.
 >
 > تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : أجوبة مركزة مع الفصول القانونية.
 

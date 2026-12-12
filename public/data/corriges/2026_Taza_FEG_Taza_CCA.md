@@ -249,7 +249,7 @@ VO = 25 000, durée 5 ans, taux 20 %, annuité = 25 000 × 20 % = **5 000**.
 
 Le plan s'arrête à la cession (30/09/2025). Sans cession, il aurait continué jusqu'en 2027 (annuités de 5 000, VNA nulle au 31/12/2027).
 
-**Remarque sur la balance :** le compte 2835 affiche 13 750, soit exactement le cumul au 30/09/2025 (10 000 + 3 750), et le compte 2834 affiche déjà l'annuité 2025 du matériel de transport. Le sujet présente donc des soldes qui incluent les dotations de 2025, alors qu'il demande de les passer. On les passe ci-dessous comme le sujet le demande ; en pratique, si elles étaient déjà comptabilisées, on ne les repasserait pas. À vérifier, notamment, avec la lecture retenue par votre enseignant.
+**Remarque sur la balance :** le compte 2835 affiche 13 750, soit exactement le cumul au 30/09/2025 (10 000 + 3 750), et le compte 2834 affiche déjà l'annuité 2025 du matériel de transport. Le sujet présente donc des soldes qui incluent les dotations de 2025, alors qu'il demande de les passer. On les passe ci-dessous comme le sujet le demande ; en pratique, si elles étaient déjà comptabilisées, on ne les repasserait pas.
 
 ### Question 3a : dotations aux amortissements de l'exercice 2025
 

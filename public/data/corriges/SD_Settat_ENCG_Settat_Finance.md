@@ -2,7 +2,7 @@
 
 ## Corrigé indicatif
 
-> Corrigé rédigé à partir de l'énoncé transcrit — pas de correction officielle publiée trouvée. Le QCM (partie III) est incomplet dans la source disponible (seules 2 questions visibles, la suite manque) — voir note dédiée. À vérifier sur les hypothèses de calendrier des flux du projet d'investissement (partie II).
+> Corrigé rédigé à partir de l'énoncé transcrit — pas de correction officielle publiée trouvée. Le QCM (partie III) est incomplet dans la source disponible (seules 2 questions visibles, la suite manque) — voir note dédiée.
 
 ### I. Entreprise EMBALEX (en milliers de dh)
 

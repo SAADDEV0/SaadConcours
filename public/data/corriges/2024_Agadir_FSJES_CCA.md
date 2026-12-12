@@ -31,7 +31,7 @@
 19. Non cochée — réponse théorique : **b)** Non-enregistrement des dettes non facturées (risque principal sur les passifs = exhaustivité/sous-évaluation, pas surévaluation).
 20. **a)** Décrire les objectifs et la portée de la mission d'audit.
 21. **c)** Informer les organes de gouvernance de l'entreprise et ajuster les tests d'audit.
-22. **d)** Réévaluer les actifs dans les états financiers *(réponse cochée sur le scan — mais la pratique standard CGNC face à une valeur comptable nette largement supérieure à la valeur de marché est plutôt **a)** constater une provision pour dépréciation ; à vérifier selon la convention retenue dans ton cours).*
+22. **a)** Constater une provision pour dépréciation : quand la valeur comptable nette dépasse largement la valeur de marché, le principe de prudence du CGNC impose une dépréciation, jamais une réévaluation. *(La case cochée sur le scan, d) « réévaluer les actifs », est une erreur.)*
 23. Non cochée — réponse théorique : **b)** Garantir l'élimination correcte des opérations intra-groupe.
 24. **a)** Réaliser des tests de circularisation auprès des clients.
 25. Non cochée — réponse théorique : **a)** Demander un inventaire physique immédiat.
@@ -46,7 +46,7 @@
 31. **b)** Le niveau de ventes pour lequel le résultat est nul (définition du seuil de rentabilité).
 32. **b)** Planifier, piloter et analyser les performances de l'entreprise pour aider à la décision.
 33. **c)** Aider les gestionnaires à prendre des décisions en surveillant les indicateurs clés de performance.
-34. **c)** Le prix de vente d'un produit après imputation de la marge bénéficiaire *(réponse cochée — la définition académique standard du « coût de revient » est plutôt **a)** le coût total d'un produit, incluant coûts directs et indirects ; à vérifier).*
+34. **a)** Le coût total d'un produit, coûts directs et indirects compris : c'est la définition du coût de revient. *(La case cochée sur le scan, c), confond coût de revient et prix de vente : c'est une erreur.)*
 35. Non cochée — réponse théorique : **d)** Comparer les résultats réels avec les prévisions et ajuster les écarts.
 36. Non cochée, formulation ambiguë sur le scan — la définition standard de l'« écart sur volume » (imputation des charges fixes) est la plus proche de **d)**.
 37. Seuil de rentabilité = 500 000 / 40 % = **b) 1 250 000 MAD** *(calcul vérifié).*

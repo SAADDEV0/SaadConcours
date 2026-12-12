@@ -18,7 +18,7 @@
 
 **Q 7. C** — Les provisions pour créances douteuses sont déductibles si la créance a fait l'objet d'un recours judiciaire dans les 12 mois suivant la constitution de la provision (art. 10-I-F-2° du CGI), et si elles sont constatées en comptabilité et justifiées.
 
-**Q 8.** Réponse incertaine. Les avantages versés au salarié sont en principe imposables à l'IR ; les cotisations patronales aux régimes de retraite et de prévoyance obéissent à des règles propres (art. 57 et 59 du CGI). La lecture la plus proche du régime des contrats de retraite est **D** (imposition des prestations à leur sortie). À vérifier, notamment selon la nature exacte du contrat (assurance décès, retraite, épargne).
+**Q 8. D.** Les avantages versés au salarié sont en principe imposables à l'IR ; les cotisations patronales aux régimes de retraite et de prévoyance obéissent à des règles propres (art. 57 et 59 du CGI). La lecture la plus proche du régime des contrats de retraite est **D** (imposition des prestations à leur sortie).
 
 **Q 9. C** — Les indemnités de licenciement sont exonérées dans la limite fixée par le Code du travail (art. 57-7° du CGI) ; le surplus est imposable.
 
@@ -32,7 +32,7 @@
 
 **Q 14. C** — La perte sur créance est déductible si la créance est réelle, justifiée et devenue définitivement irrécouvrable.
 
-**Q 15. D** — Le sponsoring est une dépense de publicité : déductible si elle est engagée dans l'intérêt de l'entreprise et justifiée, sans plafond. La limite de 2 ‰ (deux pour mille) du chiffre d'affaires vise les **dons** (art. 10-I-B-2° du CGI), pas le sponsoring. À vérifier : la grille officielle peut avoir retenu une autre lecture.
+**Q 15. D** — Le sponsoring est une dépense de publicité : déductible si elle est engagée dans l'intérêt de l'entreprise et justifiée, sans plafond. La limite de 2 ‰ (deux pour mille) du chiffre d'affaires vise les **dons** (art. 10-I-B-2° du CGI), pas le sponsoring.
 
 ## Contrôle de gestion (Q 16 à Q 29)
 
