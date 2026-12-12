@@ -1,4 +1,5 @@
 import { getPublicQuiz } from "@/lib/store";
+import { estExercices, evalCompte } from "../../_shared/evalCard";
 import { buildOgImage, ogImageSize, ogImageContentType } from "../../_shared/ogImage";
 
 export const size = ogImageSize;
@@ -26,11 +27,11 @@ export default async function Image(props) {
   if (!q) {
     return buildOgImage({ eyebrow: "SaadConcours", title: "QCM introuvable" });
   }
-  const nb = (q.questions || []).length;
+  const nb = evalCompte(q);
   return buildOgImage({
     kind: "qcm",
     eyebrow: q.module,
     title: q.title,
-    subtitle: `${nb} questions corrigées`,
+    subtitle: estExercices(q) ? `${nb} exercices corrigés pas à pas` : `${nb} questions corrigées`,
   });
 }

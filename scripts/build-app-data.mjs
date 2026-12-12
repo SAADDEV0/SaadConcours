@@ -278,7 +278,9 @@ writeIndex("bac.json", { niveaux: BAC_NIVEAUX.filter((n) => n.available).map(({ 
 
 // --------------------------------------------------------- Évaluations QCM
 const quiz = readJson("quiz.json", [])
-  .filter((q) => q.available)
+  // Les séries d'exercices corrigés (type « exercices ») restent sur le site :
+  // l'appli ne sait afficher que les QCM.
+  .filter((q) => q.available && Array.isArray(q.questions) && q.questions.length)
   .map((q) => {
     const questions = qcmEvaluation(q.questions);
     return {

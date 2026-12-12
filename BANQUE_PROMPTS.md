@@ -18,7 +18,7 @@ redemander ce qui est déjà défini ici.** Ne pose une question que si la recet
 > | [`recettes/cours-droit.md`](recettes/cours-droit.md) | K5 cours de droit FR / arabe |
 > | [`recettes/controle-cours.md`](recettes/controle-cours.md) | §1.9 contrôle d'un cours (avec toute recette de cours) |
 > | [`recettes/bac.md`](recettes/bac.md) | B1, B2 |
-> | [`recettes/evaluations.md`](recettes/evaluations.md) | E1, E2 |
+> | [`recettes/evaluations.md`](recettes/evaluations.md) | E1, E2, E3 exercices corrigés |
 > | [`recettes/blog.md`](recettes/blog.md) | A1, A2, A3 |
 > | [`recettes/news.md`](recettes/news.md) | N1 |
 > | [`recettes/boutique.md`](recettes/boutique.md) | V1 fiche boutique, V3 posters |
@@ -54,6 +54,7 @@ redemander ce qui est déjà défini ici.** Ne pose une question que si la recet
 | `ajoute les nationaux (bac)` · `ajoute les nationaux 2026` | [B2](recettes/bac.md#b2--examens-nationaux-2ème-bac) |
 | `ajoute une évaluation <module>` · `ajoute un QCM de 100 questions en X` | [E1](recettes/evaluations.md#e1--ajouter-une-évaluation-qcm) |
 | `modifie / supprime l'évaluation X` · `corrige la question N de X` | [E2](recettes/evaluations.md#e2--modifier-ou-supprimer-une-évaluation) |
+| `ajoute des exercices corrigés de <module>` · `une série d'exercices en X` | [E3](recettes/evaluations.md#e3--ajouter-une-série-dexercices-corrigés-ajoute-des-exercices-corrigés-de-module) |
 | `ajoute un article sur …` · `ajoute 3 articles blog` | [A1](recettes/blog.md#a1--ajouter-un-article-de-blog) |
 | `mets à jour l'article X` · `supprime l'article X` | [A2](recettes/blog.md#a2--modifier-ou-supprimer-un-article) |
 | `fais le même cahier PDF pour <master> <fac>` · `cahier de préparation + article` | [A3](recettes/blog.md#a3--cahier-de-préparation-pdf--article--fais-le-même-cahier-pour-master-fac-) |

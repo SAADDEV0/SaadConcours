@@ -546,6 +546,18 @@
 /* Chapitres couverts par un QCM. */
 .eval-chapters{margin:0 0 4px; padding-left:1.3em; columns:2 280px; column-gap:28px; font-size:.9rem; color:var(--text-dim); line-height:1.55;}
 .eval-chapters li{break-inside:avoid; padding:2px 0;}
+/* Séries d'exercices corrigés (quiz.json, type « exercices ») : énoncé visible,
+   corrigé replié sous l'exercice. */
+.eval-exo{margin:34px 0 0; padding-top:22px; border-top:1px solid var(--border);}
+.eval-exo > h2{margin:0 0 6px;}
+.eval-exo-meta{display:flex; flex-wrap:wrap; gap:4px 14px; margin:0 0 14px; font-size:.88rem; color:var(--text-dim);}
+.eval-corrige{margin:18px 0 0; border:1px solid var(--border); border-radius:var(--radius); background:var(--bg-elev);}
+.eval-corrige > summary{cursor:pointer; list-style:none; padding:12px 16px; font-weight:600; color:var(--accent-ink); display:flex; align-items:center; justify-content:space-between; gap:10px;}
+.eval-corrige > summary::-webkit-details-marker{display:none;}
+.eval-corrige > summary::after{content:'+'; font-size:1.2rem; color:var(--text-faint);}
+.eval-corrige[open] > summary::after{content:'−';}
+.eval-corrige > .enonce-content{padding:0 16px 14px;}
+@media print{ .eval-corrige > summary::after{content:none;} }
 
 /* ---------- Concours Licence d'excellence ---------- */
 .sp-le-steps{display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:0 0 24px;}

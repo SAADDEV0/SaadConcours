@@ -1,3 +1,4 @@
+import { estExercices } from "../_shared/evalCard";
 import { getPublicConcours, getAllCours, getAllDroit, getPublicQuiz, getAllBlog, getCorrigeIdsLocal } from "@/lib/store";
 import { droitModule, droitOuvert, isDroitPublie } from "../../lib/droit";
 import { BAC_MATIERES } from "../../lib/bacProgramme";
@@ -53,7 +54,7 @@ async function getFigures() {
     droitArabe: droit.some((c) => isDroitPublie(c) && c.langue === "ar"),
     matieresBac: BAC_MATIERES.filter((m) => m.niveau === "2bac").length,
     chapitresBac: BAC_MATIERES.filter((m) => m.niveau === "2bac").reduce((n, m) => n + m.chapitres.length, 0),
-    quiz: quiz.filter((q) => q.available).length,
+    quiz: quiz.filter((q) => q.available && !estExercices(q)).length,
     questions: quiz.filter((q) => q.available).reduce((n, q) => n + (q.questions?.length || 0), 0),
     articles: blog.filter((b) => b.available).length,
     // Fiches corrigées ou complétées après leur mise en ligne (date_maj, posée

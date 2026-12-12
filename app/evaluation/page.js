@@ -1,7 +1,7 @@
 import { getPublicQuiz, getSettings } from "@/lib/store";
 import AdSlot from "../_shared/AdSlot";
 import { chromeHtml, footerHtml } from "../_shared/chrome";
-import { evalCardHtml } from "../_shared/evalCard";
+import { evalCardHtml, estExercices } from "../_shared/evalCard";
 import { breadcrumbJsonLd, collectionJsonLd } from "../_shared/listingSchema";
 import JsonLd from "../_shared/JsonLd";
 import EvaluationExplorer from "./EvaluationExplorer";
@@ -38,7 +38,10 @@ export default async function EvaluationPage() {
   const quiz = await getPublicQuiz().catch(() => []);
   const settings = await getSettings().catch(() => null);
   const disponibles = quiz.filter((q) => q.available);
+  const series = disponibles.filter(estExercices);
+  const qcm = quiz.filter((q) => !estExercices(q));
   const nbQuestions = disponibles.reduce((n, q) => n + (q.questions || []).length, 0);
+  const nbExercices = series.reduce((n, q) => n + (q.exercices || []).length, 0);
 
   return (
     <>
@@ -63,15 +66,18 @@ export default async function EvaluationPage() {
           <section className="bac-hero">
             <h1>Évaluation par module</h1>
             <p>
-              Des concours blancs sous forme de QCM, module par module, pour t'auto-évaluer en conditions de concours
-              d'accès au Master. Ton score et la correction détaillée s'affichent à la fin de chaque série.
+              Des séries d'exercices corrigés pas à pas pour les examens de licence, et des concours blancs en QCM pour
+              t'auto-évaluer en conditions de concours d'accès au Master. Chaque exercice a son corrigé détaillé ; chaque
+              QCM affiche ton score et la correction à la fin.
             </p>
             <div className="bac-hero-stats">
+              {nbExercices > 0 && (
+                <span className="bac-stat">
+                  <strong>{nbExercices}</strong> exercices corrigés
+                </span>
+              )}
               <span className="bac-stat">
-                <strong>{disponibles.length}</strong> modules
-              </span>
-              <span className="bac-stat">
-                <strong>{nbQuestions}</strong> questions
+                <strong>{nbQuestions}</strong> questions de QCM
               </span>
               <span className="bac-stat">
                 <strong>100 %</strong> corrigé
@@ -79,9 +85,16 @@ export default async function EvaluationPage() {
             </div>
           </section>
 
+          {series.length > 0 && (
+            <section className="bac-group">
+              <h2 className="bac-section-title">Exercices corrigés par module</h2>
+              <div className="sp-rows" dangerouslySetInnerHTML={{ __html: series.map(evalCardHtml).join("") }} />
+            </section>
+          )}
+
           <section className="bac-group">
-            <h2 className="bac-section-title">Concours blancs par module</h2>
-            <div className="sp-rows" id="evalModuleGrid" dangerouslySetInnerHTML={{ __html: quiz.map(evalCardHtml).join("") }} />
+            <h2 className="bac-section-title">Concours blancs en QCM par module</h2>
+            <div className="sp-rows" id="evalModuleGrid" dangerouslySetInnerHTML={{ __html: qcm.map(evalCardHtml).join("") }} />
           </section>
 
           <AdSlot settings={settings} placement="list_bottom" />

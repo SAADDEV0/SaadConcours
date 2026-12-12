@@ -1,10 +1,11 @@
 <!-- Partie de la banque de prompts. Sommaire et règles communes (§1) : ../BANQUE_PROMPTS.md (à lire d'abord). -->
-> E. Évaluations (QCM) : E1, E2.
+> E. Évaluations (QCM et exercices corrigés) : E1, E2, E3.
 > Sommaire, règles communes (§1) et publication (P1) : [`BANQUE_PROMPTS.md`](../BANQUE_PROMPTS.md).
 
-## E. ÉVALUATIONS (QCM — `/evaluation`)
+## E. ÉVALUATIONS (QCM et exercices corrigés — `/evaluation`)
 
-> **Section cachée depuis le 2026-10-28** (`QCM_LANCE = false`, `lib/contenusPublies.mjs`) : ni
+> **Section relancée le 2026-12-12** à la demande de Saad (`QCM_LANCE = true`), avec la première série
+> d'exercices corrigés (recette E3). Historique : **cachée du 2026-10-28 au 2026-12-12** (`QCM_LANCE = false`, `lib/contenusPublies.mjs`) : ni
 > pages, ni liens, ni sitemap ; `/evaluation` et ses fiches redirigent en 302 vers `/concours`
 > (`public/_redirects`) et `quiz.json` n'est pas déployé. Les QCM des chapitres de cours ne sont
 > pas concernés. **Relancer** : `QCM_LANCE = true`, retirer le bloc « Section QCM cachée » de
@@ -49,3 +50,38 @@
 - Supprimer : retirer l'entrée de `quiz.json` + liens `/evaluation/<id>` dans le blog.
 
 ---
+
+### E3 — Ajouter une série d'exercices corrigés (`ajoute des exercices corrigés de <module>`)
+Première série : `comptagen1_exercices` (Comptabilité générale S1, 12 exercices, 2026-12-12), pour la requête
+« comptabilité générale s1 exercices corrigés » où le site n'apparaissait pas. Même fichier `quiz.json`, avec
+`type: "exercices"` : la page (`app/evaluation/[id]/page.js`, `SerieExercices`) est statique, énoncé visible,
+corrigé replié dans un `<details>` sous chaque exercice (dans le HTML, donc indexé). Pas de score, pas d'appli
+(`build-app-data.mjs` ne prend que les QCM).
+```json
+{
+  "id": "<module_court>_exercices",
+  "type": "exercices",
+  "module": "Comptabilité générale 1",
+  "title": "Comptabilité générale S1 : 12 exercices corrigés",
+  "seoTitle": "(facultatif, ≤ 65 caractères)",
+  "description": "≤ 155 caractères, dit ce que couvrent les exercices",
+  "publishedAt": "AAAA-MM-JJ",
+  "available": true,
+  "intro": "Markdown : à quoi sert la série + tableau des exercices lié aux ancres #exercice-N",
+  "exercices": [
+    { "titre": "…", "theme": "…", "niveau": 1, "revoir": { "label": "…", "href": "/cours/<id>/<chapitre>" },
+      "enonce": "Markdown (données + **Travail à faire**)", "corrige": "Markdown pas à pas" }
+  ],
+  "conclusion": "Markdown : erreurs fréquentes, ## En résumé, ## FAQ"
+}
+```
+1. **Exercices écrits pour la page** : jamais repris ni adaptés d'un cahier payant (le cahier reste propre à
+   l'acheteur, consigne de Saad du 2026-12-12), ni des exercices et exemples du cours (comparer noms d'entreprises
+   et chiffres avec `lib/fsjesContenu/<module>.js`, `cours.json` et `docs/cahier-*/contenu/`). Recouvrement en
+   5-grammes avec le cours et le cahier : moins de 10 % (12 déc. : 6,3 % et 4,9 %, noms de comptes seulement).
+2. Un ou deux exercices par chapitre du programme, entreprises fictives marocaines, chiffres en DH, comptes et
+   conventions **du cours** du module (ex. comptabilité : 71275, 61317, 63115, TVA 10 % sur commissions).
+3. Chaque calcul refait avec Node, chaque écriture équilibrée ; `niveau` 1 à 3 (★ à ★★★).
+4. Liens : `revoir` vers le chapitre du cours, une seule mention discrète du cahier en fin de `conclusion`.
+5. Contrôles : `npm run check` ; sur `next dev`, `.katex-error` = 0 et aucun `$` brut sur la page.
+

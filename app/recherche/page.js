@@ -1,3 +1,4 @@
+import { evalCompteLibelle } from "../_shared/evalCard";
 import { getPublicConcours, getAllCours, getAllDroit, getAllPrepa, getPublicQuiz, getAllBlog } from "@/lib/store";
 import { chromeHtml, footerHtml } from "../_shared/chrome";
 import { isCnaem, isLicenceExcellence, isMasterDroit, optionCnaem } from "@/lib/concoursNiveaux";
@@ -98,7 +99,7 @@ export default async function RecherchePage() {
     }
   }
   for (const q of quiz.filter((x) => x.available)) {
-    index.push(entree("qcm", q.title, `${(q.questions || []).length} questions corrigées`, `/evaluation/${encodeURIComponent(q.id)}`, q.module || ""));
+    index.push(entree("qcm", q.title, evalCompteLibelle(q), `/evaluation/${encodeURIComponent(q.id)}`, q.module || ""));
   }
   for (const p of blog.filter((x) => x.available)) {
     index.push(entree("article", p.title, categoryLabel(p.category), `/blog/${encodeURIComponent(p.id)}`, p.excerpt || ""));

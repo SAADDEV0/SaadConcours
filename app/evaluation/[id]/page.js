@@ -1,8 +1,13 @@
 import { notFound } from "next/navigation";
+import { marked } from "marked";
 import { getPublicQuiz } from "@/lib/store";
 import { chromeHtml, footerHtml } from "../../_shared/chrome";
 import Commentaires from "../../_shared/Commentaires";
 import EvaluationDetailClient from "./EvaluationDetailClient";
+import ExercicesClient from "./ExercicesClient";
+import MathScripts from "../../_shared/MathScripts";
+import { estExercices, evalCompteLibelle } from "../../_shared/evalCard";
+import { renderMarkdownWithMath } from "../../_shared/mathMarkdown";
 import { fitTitle, clampDescription } from "../../_shared/seoText";
 
 const SITE_URL = "https://www.saadconcours.space";
@@ -18,10 +23,27 @@ function getRelatedQuiz(list, current, limit = 4) {
   return list.filter((x) => x.id !== current.id && x.module === current.module && x.available).slice(0, limit);
 }
 
+const md = (texte) => renderMarkdownWithMath(marked, texte || "");
+const ETOILES = { 1: "★", 2: "★★", 3: "★★★" };
+
 export async function generateMetadata(props) {
   const params = await props.params;
   const { q } = await findQuiz(params.id);
   if (!q || !q.available) return {};
+
+  if (estExercices(q)) {
+    const nbExo = (q.exercices || []).length;
+    const titleExo = fitTitle([q.seoTitle, q.title, `${q.module} : ${nbExo} exercices corrigés`]);
+    const descriptionExo = clampDescription(q.description || `${nbExo} exercices corrigés pas à pas de ${q.module}.`);
+    const urlExo = `${SITE_URL}/evaluation/${q.id}`;
+    return {
+      title: titleExo,
+      description: descriptionExo,
+      alternates: { canonical: urlExo },
+      openGraph: { type: "article", title: titleExo, description: descriptionExo, url: urlExo },
+      twitter: { card: "summary_large_image", title: titleExo, description: descriptionExo },
+    };
+  }
 
   const nb = (q.questions || []).length;
 
@@ -66,6 +88,7 @@ export default async function EvaluationDetailPage(props) {
   const params = await props.params;
   const { q, list } = await findQuiz(params.id);
   if (!q || !q.available) notFound();
+  if (estExercices(q)) return <SerieExercices q={q} related={getRelatedQuiz(list, q)} />;
 
   const nb = (q.questions || []).length;
   const url = `${SITE_URL}/evaluation/${q.id}`;
@@ -181,6 +204,133 @@ export default async function EvaluationDetailPage(props) {
       </div>
 
       <div dangerouslySetInnerHTML={{ __html: footerHtml() }} />
+    </>
+  );
+}
+
+// Série d'exercices corrigés (`type: "exercices"`) : page entièrement
+// statique, l'énoncé visible et le corrigé replié dans un <details> sous chaque
+// exercice (dans le HTML, donc lu par les moteurs de recherche).
+function SerieExercices({ q, related }) {
+  const url = `${SITE_URL}/evaluation/${q.id}`;
+  const exercices = q.exercices || [];
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    name: q.title,
+    description: q.description,
+    url,
+    learningResourceType: "Exercices corrigés",
+    educationalLevel: "Licence",
+    about: q.module,
+    inLanguage: "fr",
+    ...(q.publishedAt ? { datePublished: q.publishedAt } : {}),
+    ...(q.updatedAt || q.publishedAt ? { dateModified: q.updatedAt || q.publishedAt } : {}),
+    provider: { "@type": "Organization", name: "SaadConcours", url: SITE_URL },
+  };
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Accueil", item: SITE_URL },
+      { "@type": "ListItem", position: 2, name: "Évaluation", item: `${SITE_URL}/evaluation` },
+      { "@type": "ListItem", position: 3, name: q.title, item: url },
+    ],
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        // eslint-disable-next-line react/no-danger
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        // eslint-disable-next-line react/no-danger
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+      <div dangerouslySetInnerHTML={{ __html: chromeHtml({ active: "eval" }) }} />
+
+      <div className="bac-space">
+        <div className="bac-wrap sp-detail">
+          <nav className="cd-breadcrumb">
+            <a href="/">Accueil</a> <span>/</span> <a href="/evaluation">Évaluation</a> <span>/</span> <span>{q.title}</span>
+          </nav>
+
+          <div className="bac-chap-hero sp-detail-hero">
+            <div className="bac-eyebrow">Évaluation · Exercices corrigés</div>
+            <h1>{q.title}</h1>
+            <div className="bac-hero-stats">
+              <span className="bac-stat">{q.module}</span>
+              <span className="bac-stat">{evalCompteLibelle(q)}</span>
+            </div>
+          </div>
+
+          <article className="sp-article">
+            <div className="enonce-content" dangerouslySetInnerHTML={{ __html: md(q.intro) }} />
+
+            {exercices.map((e, i) => (
+              <section key={i} className="eval-exo" id={`exercice-${i + 1}`}>
+                <h2>
+                  Exercice {i + 1} — {e.titre}
+                </h2>
+                <p className="eval-exo-meta">
+                  <span>{e.theme}</span>
+                  {ETOILES[e.niveau] && <span>Niveau {ETOILES[e.niveau]}</span>}
+                  {e.revoir && (
+                    <span>
+                      À revoir : <a href={e.revoir.href}>{e.revoir.label}</a>
+                    </span>
+                  )}
+                </p>
+                <div className="enonce-content" dangerouslySetInnerHTML={{ __html: md(e.enonce) }} />
+                <details className="eval-corrige">
+                  <summary>Voir le corrigé de l&apos;exercice {i + 1}</summary>
+                  <div className="enonce-content" dangerouslySetInnerHTML={{ __html: md(e.corrige) }} />
+                </details>
+              </section>
+            ))}
+
+            <div className="enonce-content" dangerouslySetInnerHTML={{ __html: md(q.conclusion) }} />
+          </article>
+
+          <div className="cd-actions">
+            <a
+              className="reset-btn"
+              style={{ width: "auto", textDecoration: "none", display: "inline-flex", alignItems: "center" }}
+              href="/evaluation"
+            >
+              ← Toutes les évaluations
+            </a>
+          </div>
+
+          <Commentaires type="qcm" />
+
+          {related.length > 0 && (
+            <section className="bac-group">
+              <h2 className="bac-section-title">Autres évaluations — {q.module}</h2>
+              <div className="sp-rows">
+                {related.map((r) => (
+                  <a key={r.id} className="sp-row" href={`/evaluation/${r.id}`}>
+                    <span className="sp-row-main">
+                      <span className="sp-row-title">{r.title}</span>
+                      <span className="sp-row-meta">
+                        <span>{evalCompteLibelle(r)}</span>
+                      </span>
+                    </span>
+                  </a>
+                ))}
+              </div>
+            </section>
+          )}
+        </div>
+      </div>
+
+      <div dangerouslySetInnerHTML={{ __html: footerHtml() }} />
+      <MathScripts />
+      <ExercicesClient />
     </>
   );
 }
