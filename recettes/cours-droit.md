@@ -317,6 +317,20 @@ présenté comme règle marocaine.
   (adaptés de l'arabe) + 2 QCM par chapitre. Vocabulaire : صاحب المشروع، السلطة المختصة، نائل الصفقة، صاحب الصفقة، الثمن
   المرجعي، العرض الأقرب بتفريط، الضمان المؤقت/النهائي، الاقتطاع الضامن، سندات الطلب، الصفقة الإطار، الصفقة بأقساط اشتراطية،
   الحوار التنافسي، العرض التلقائي، الشكاية، التعاقد من الباطن، التسلم المؤقت/النهائي، فوائد التأخير.
+- **Premier « refais le cours » de Droit** (2026-12-12, « refais le cours Théorie générale du droit constitutionnel (S1) ») :
+  réécriture complète de `theorie-generale-droit-constitutionnel-s1` (K3 + §1.9). Plan fixé sur le descriptif national
+  (`tcn_droit-prive_fr.pdf`, UMI : I. définition de l'État … VII. révision) : les 7 chapitres publiés gardent leur titre
+  (URL) et un **chapitre 4 nouveau** « Les fonctions de l'État et l'État de droit » (point IV de la maquette, absent avant)
+  décale les suivants. Supports de professeurs : fdc.ma ne se résout plus, mais la **Wayback Machine** garde ses fichiers
+  (`archive.org/wayback/available?url=…`, puis l'URL `web.archive.org/web/<date>id_/<url>`) : El Fatine (Aïn Chock, TGDC),
+  Darwich (UMI, Moodle `fad.umi.ac.ma`, PDF arabe à police brouillée), Rahmouni (État de droit). Texte **français** officiel de
+  la Constitution : `adala.justice.gov.ma/api/uploads/2024/02/28/costitution-1709118294788.pdf` (celui du SGG est scanné) ;
+  articles découpés par script pour vérifier chaque citation. Pièges relevés : saisine sur une loi = **un cinquième** des
+  représentants (79) ou 40 conseillers (art. 132), sur un traité = un sixième (66) ou un quart (30) (art. 55) ; art. 175 =
+  quatre limites. Exception d'inconstitutionnalité (art. 133) : décisions 70/18 (6 mars 2018) et 207/23 (février 2023), puis
+  **loi organique 35-24** publiée au BO le 6 juillet 2026, en vigueur **24 mois** après (juillet 2028) ; filtrage par la Cour de
+  cassation (15 jours), Cour constitutionnelle (90 jours). Quotient électoral sur les **inscrits** depuis 2021 (305 sièges
+  locaux + 90 régionaux). Le cours arabe (`…-ar-s1`, 7 فصول) reste sous les minimums §1.9 : à refaire à part.
 - Droit marocain : textes en vigueur (Constitution 2011, DOC, Code de commerce et réformes, Code
   pénal, procédure civile et pénale, lois organiques) ; vérifier chaque article cité.
 - **Fait au lancement** (2026-10-17) : `RESUME` + `SECTIONS` de l'accueil (un lien par semestre,
