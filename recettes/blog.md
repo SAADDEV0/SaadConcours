@@ -39,6 +39,14 @@
    fin de hub sous « Guide », 301 dans `public/_redirects`). Un nouveau type de master : une entrée
    dans `MASTER_HUBS` (sous-filière de `lib/taxonomy.js`), jamais un article de plus. Un lien vers ces
    sujets dans un article : vers le hub, pas vers `/concours?q=`.
+   **Guides de méthode (2026-12-12)** : les questions courtes sur la candidature et le concours ne
+   font plus un article chacune. Candidature (calendrier, dossier, lettre de motivation, moyenne,
+   autre ville, résultats, durée) → `quand_postuler_le_calendrier_des_concours_master_au_maroc` ;
+   concours (déroulement, note éliminatoire, révisions, annales, erreurs, oral, échec) →
+   `comment_se_deroule_le_concours_d_entree_en_master_economie_gestion_au_maroc` ; choix du master
+   (classement des filières, familles, petites facultés) → `quel_master_economie_gestion_le_plus_demande_au_maroc`.
+   Une nouvelle question de ce type devient une section du guide, jamais un article de 400 mots
+   (15 articles de ce genre y ont été fusionnés : retirés de `blog.json`, 301 vers le guide).
 2. **Fondé sur les données du site** : analyser les concours en base (modules qui reviennent,
    format d'épreuve, difficulté, questions recyclées d'une année à l'autre) et donner des chiffres
    (« Comptabilité analytique : 8 sessions sur 8 »). C'est ce qui distingue l'article (AdSense).

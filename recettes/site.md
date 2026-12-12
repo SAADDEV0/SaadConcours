@@ -95,10 +95,11 @@ par numéro (`#c6111`). La recherche du site (`app/recherche/page.js`, famille �
   par nous ; `e` = écriture type `{ titre, l: [["D"|"C", compte, montant]] }`, débit = crédit, montants en DH,
   TVA 20 % sauf cas contraire. Contrôle : chaque code cité dans une note existe, chaque écriture est équilibrée
   (script de vérification : importer `pcgeListe()` et `NOTES`).
-- **Fiche d'un compte** (`/plan-comptable/compte/<code>`, ajoutée le 2026-11-22) : générée seulement pour un compte
-  qui a une note (`NOTES`) **et** un complément (`NOTES_PLUS` : pièges, confusions, usage en exercice, 40 mots au
-  moins, propre au compte — jamais une phrase gabarit répétée). Les liens vers un compte passent par
-  `pcgeCompteHref` : fiche si elle existe, sinon ancre de la classe. Pour ajouter une fiche, écrire les deux textes.
+- **Complément d'un compte** (`NOTES_PLUS[code]` : pièges, confusions, usage en exercice, 40 mots au moins, propre au
+  compte — jamais une phrase gabarit) : affiché sous la note, sur la page de la classe. **Pas de page par compte** :
+  les 114 fiches `/plan-comptable/compte/<code>` (2026-11-22) ont été retirées le 2026-12-12, trop courtes pour
+  AdSense (§1.6) ; leurs adresses renvoient en 301 vers la classe (`public/_redirects`). Les liens vers un compte
+  passent par `pcgeCompteHref`, qui donne l'ancre de la classe (`/plan-comptable/classe-6#c6111`).
 - Un compte du plan comptable ne remplace pas un cours : règle §1.6 « un seul cours par matière ». Les pages renvoient
   aux cours de comptabilité (`COURS_LIES`), elles ne les réécrivent pas.
 - Fin : `npm run check`, puis P1.

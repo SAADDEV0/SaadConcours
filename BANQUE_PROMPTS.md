@@ -129,8 +129,11 @@ Un nombre dans la commande (« 10 concours », « 3 articles ») = quantité à 
 - Vérifier chaque calcul d'un corrigé (refaire les calculs avec Node si besoin).
 - **Ne jamais écrire que quelque chose est fait par l'IA** sur le site public : ni « rédigé par IA »,
   ni « avec l'aide d'une intelligence artificielle », ni « relecture humaine recommandée / non
-  garantie » (décision du 2026-10-10). Un corrigé est « proposé par SaadConcours », non officiel ;
-  pour signaler un doute, écrire « À vérifier, notamment … ». L'IA reste un sujet normal dans les
+  garantie » (décision du 2026-10-10). Un corrigé est « proposé par SaadConcours », non officiel.
+  **Un corrigé tranche** (décision du 2026-12-12) : jamais « à vérifier », « à replacer selon la
+  date », « réponse probable », « incertain ». Chercher la réponse (cours, texte de loi, calcul),
+  la donner et l'expliquer. Si la question est mal posée, si aucune proposition n'est juste ou si
+  le scan est illisible, le dire en une phrase et donner la réponse la plus défendable. L'IA reste un sujet normal dans les
   énoncés et les cours (marketing, GRH, numérique). Ne pas non plus prétendre à une relecture
   qui n'a pas eu lieu (« relu par un professeur », etc.).
 
@@ -190,6 +193,13 @@ Le site a été refusé par AdSense pour « low value content ». Les causes, co
   parcourt le site construit depuis l'accueil et échoue sur une page « Bientôt / en préparation »,
   une page de moins de 120 mots ou un lien interne cassé. **Ne pas l'affaiblir pour le faire
   passer** : corriger la page, ou ne pas la générer et retirer les liens qui y mènent.
+- **7e refus (décembre 2026), causes retirées le 2026-12-12** : 114 fiches
+  `/plan-comptable/compte/<code>` de 100 à 180 mots (texte remis sur la page de la classe),
+  23 concours incomplets (corrigé de moins de 200 mots, ou sujet « SD_ » sans date de moins de
+  700 mots énoncé et corrigé compris), environ 120 corrigés qui hésitaient (« à vérifier »,
+  voir 1.3) et 15 articles de blog de 320 à 600 mots fusionnés en 3 guides. D'où : pas de page
+  par petite unité (compte, question, définition) ; un concours ne se publie qu'avec un énoncé
+  complet et un corrigé développé ; un article court s'ajoute au guide de son thème (A1).
 
 ### 1.7 SEO : règles fixées par l'audit du 2026-09-26
 - Titre ≤ 65 caractères, meta description ≤ 155 : passer par `fitTitle` / `clampDescription`
