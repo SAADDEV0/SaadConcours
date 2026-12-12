@@ -2,13 +2,13 @@
 
 Source : maquette Licence de la FSJES Mohammedia — https://fsjesm.ma/12367-2/
 (15 filières, S1 → S6). Comparaison faite le 2026-11-25 avec `public/data/cours.json` et `public/data/droit.json`.
-Mise à jour le 2026-12-11.
+Mise à jour le 2026-12-12.
 
 Non comptés : modules transversaux (Français, Anglais, Langues étrangères, MTU, Compétences numériques et IA,
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-11) : 20 en Économie-Gestion, 22 en Droit français, 43 en Droit arabe, soit 85 cases non cochées, dont 25 ↔ (≈ 60 vrais cours à écrire).**
+**Reste (2026-12-12) : 20 en Économie-Gestion, 22 en Droit français, 42 en Droit arabe, soit 84 cases non cochées, dont 25 ↔ (≈ 59 vrais cours à écrire).**
 
 ---
 
@@ -43,6 +43,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] القانون الدولي الخاص (S5, القانون الخاص — المهن القانونية والقضائية) — `droit-international-prive-ar-s5`, rédigé le 2026-12-09 (équivalent arabe de `droit-international-prive-s5`)
 - [x] الوسائل البديلة لتسوية المنازعات (S6, القانون الخاص — المهن القانونية والقضائية) — `modes-alternatifs-reglement-conflits-ar-s6`, rédigé le 2026-12-11 (équivalent arabe de `modes-alternatifs-reglement-conflits-s6`)
 - [x] قانون الصفقات العمومية (S5, القانون الخاص — المستشار القانوني للمقاولة) — `marches-publics-ar-s5`, rédigé le 2026-12-11 (équivalent arabe de `marches-publics-s5`)
+- [x] القانون البنكي (S6, القانون الخاص — قانون المال والأعمال) — `droit-bancaire-ar-s6`, rédigé le 2026-12-12 (équivalent arabe de `droitbancaire_cours`, cours FSJES TBA S5)
 
 ---
 
@@ -165,7 +166,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [ ] قانون التأمين
 - [ ] قانون الجنسية والمواطنة
 - [ ] المسطرة المدنية
-- [ ] القانون البنكي
+- [x] القانون البنكي — `droit-bancaire-ar-s6` (S6, قانون المال والأعمال), rédigé le 2026-12-12 (version française : `droitbancaire_cours`, Économie-Gestion)
 - [x] قانون الملكية الفكرية — `droit-propriete-intellectuelle-ar-s6` (S6, قانون المال والأعمال), rédigé le 2026-12-09 (version française : `droit-propriete-intellectuelle-s6`)
 - [ ] قانون الرقمنة والذكاء الاصطناعي
 - [x] العقود الخاصة — `contrats-speciaux-ar-s6` (S6, قانون المال والأعمال), rédigé le 2026-12-07 (version française : `contrats-speciaux-s6`)

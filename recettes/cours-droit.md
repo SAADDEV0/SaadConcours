@@ -317,6 +317,25 @@ présenté comme règle marocaine.
   (adaptés de l'arabe) + 2 QCM par chapitre. Vocabulaire : صاحب المشروع، السلطة المختصة، نائل الصفقة، صاحب الصفقة، الثمن
   المرجعي، العرض الأقرب بتفريط، الضمان المؤقت/النهائي، الاقتطاع الضامن، سندات الطلب، الصفقة الإطار، الصفقة بأقساط اشتراطية،
   الحوار التنافسي، العرض التلقائي، الشكاية، التعاقد من الباطن، التسلم المؤقت/النهائي، فوائد التأخير.
+- **Quatorzième « ajoute 1 cours left »** (2026-12-12) : tous les cours français S5-S6 de Droit ont leur version arabe ; on
+  prend donc l'équivalent arabe d'un cours **FSJES** (`droitbancaire_cours`, TBA S5, rédigé le 2026-12-03) →
+  `droit-bancaire-ar-s6` « القانون البنكي » (S6, `prive-ar`, `droit-finances-affaires`). Pas de fiche française
+  `droit-bancaire-s6` dans droit.json (sa page n'existerait pas) : le lien vers les concours passe par un motif dans
+  `MOTIFS_DROIT_AR` (`lib/concoursParModule.js`), et le contrôle affiche un ℹ️ « pas d'équivalent français », accepté.
+  7 فصول (المفهوم والمصادر والاحتكار، البنوك التشاركية، الاعتماد والمراقبة، الحساب البنكي، السر وغسل الأموال، حماية العملاء
+  ومسؤولية البنك، الصعوبات وضمان الودائع والتصفية). Textes lus : loi 103.12 en arabe (Adala, version consolidée au
+  29 juillet 2021, articles découpés par script), Code de commerce en arabe (Adala, version au 29 janvier 2026, art. 5,
+  487-507, 524-526), texte français de 103.12 ; exposé de Master « الحساب البنكي في التشريع المغربي » (maroclaw) pour le plan
+  قيام/حياة/نهاية du compte. Aucun polycopié marocain de professeur trouvé (résultats algériens). Pièges : le numéro de la loi
+  de 2021 (dahir 1.21.77) diffère entre l'en-tête Adala (51.20) et ses notes (50.21) → citer le dahir, pas le numéro ;
+  déclaration à 5 % = **art. 93** (l'art. 92 est l'opposition à la nomination d'un dirigeant) ; art. 503 : un an à compter de
+  la **dernière opération créditrice** sur un compte débiteur ; art. 11 après la loi 44.20 = établissements de paiement,
+  microfinance, **banques libres**, compagnies financières, CDG, **Tamwilcom** (plus de « banques offshore » ni de « CCG ») ;
+  art. 34 : décision sous **4 mois** ; plafond de garantie des dépôts fixé par BAM (80 000 DH seulement en hypothèse
+  d'exercice) ; loi 87.21 (dahir 1.26.65 du 28 juillet 2026) connue par la presse seulement → réserve dans le cours. Cours
+  français corrigé sur ces quatre points (cours.json + `lib/fsjesContenu/droitbancaire.js`). Vocabulaire : تلقي الأموال من
+  الجمهور، الائتمان بالتوقيع، الاحتكار البنكي، النافذة التشاركية، المرابحة، الوديعة الاستثمارية، الحساب بالاطلاع، الأثر
+  التجديدي، القيد العكسي، الحسابات الخاملة، فتح الاعتماد، القطع التعسفي، الدعم التعسفي، المدير المؤقت، الخطر الشمولي.
 - **Premier « refais le cours » de Droit** (2026-12-12, « refais le cours Théorie générale du droit constitutionnel (S1) ») :
   réécriture complète de `theorie-generale-droit-constitutionnel-s1` (K3 + §1.9). Plan fixé sur le descriptif national
   (`tcn_droit-prive_fr.pdf`, UMI : I. définition de l'État … VII. révision) : les 7 chapitres publiés gardent leur titre
