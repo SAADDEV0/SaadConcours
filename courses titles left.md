@@ -8,7 +8,7 @@ Non comptés : modules transversaux (Français, Anglais, Langues étrangères, M
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-13) : 20 en Économie-Gestion, 22 en Droit français, 41 en Droit arabe, soit 83 cases non cochées, dont 25 ↔ (≈ 58 vrais cours à écrire).**
+**Reste (2026-12-13) : 20 en Économie-Gestion, 22 en Droit français, 40 en Droit arabe, soit 82 cases non cochées, dont 25 ↔ (≈ 57 vrais cours à écrire).**
 
 ---
 
@@ -45,6 +45,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] قانون الصفقات العمومية (S5, القانون الخاص — المستشار القانوني للمقاولة) — `marches-publics-ar-s5`, rédigé le 2026-12-11 (équivalent arabe de `marches-publics-s5`)
 - [x] القانون البنكي (S6, القانون الخاص — قانون المال والأعمال) — `droit-bancaire-ar-s6`, rédigé le 2026-12-12 (équivalent arabe de `droitbancaire_cours`, cours FSJES TBA S5)
 - [x] قانون التأمين (S5, القانون الخاص — قانون المال والأعمال) — `droit-assurances-ar-s5`, rédigé le 2026-12-13 (équivalent arabe de `droitassurances_cours`, cours FSJES TBA S5)
+- [x] المالية المحلية (S5, القانون العام — الدراسات القانونية والإدارية والمالية) — `finances-locales-ar-s5`, rédigé le 2026-12-13 (équivalent arabe de `finlocales_cours`, cours FSJES S5, approche juridique : budget, visa, comptable, fiscalité locale, contrôle)
 
 ---
 
@@ -74,7 +75,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [ ] Méthodes de prévision et séries chronologiques (S6) ↔ déjà en partie dans `stats_cours` (ch. 6), `econometrie_cours` (ch. 8) et `rologistique_cours` (ch. 4) : n'écrire que les modèles ARIMA, lissages avancés et évaluation des prévisions
 
 ### Politiques économiques et territoires
-- [x] Finances locales (S5) — `finlocales_cours` ; sert de renvoi pour « Finance locale » / « المالية المحلية » en Droit public
+- [x] Finances locales (S5) — `finlocales_cours` ; sert de renvoi pour « Finance locale » en Droit public (« المالية المحلية » a son cours arabe depuis le 2026-12-13 : `finances-locales-ar-s5`)
 - [x] Planification et développement régional (S5) — `devregional_cours`
 - [x] Statistiques territoriales (S5) — `statterritoriales_cours`
 - [x] Management public et gouvernance territoriale (S6) — `mgtpublic_cours` ; sert de renvoi pour « Gouvernance territoriale » en Droit public
@@ -201,7 +202,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [ ] القانون الضريبي
 - [ ] حكامة المرافق العمومية
 - [ ] الحكامة الترابية
-- [ ] المالية المحلية
+- [x] المالية المحلية — `finances-locales-ar-s5` (S5), rédigé le 2026-12-13 (version française, orientée économie : `finlocales_cours`)
 - [ ] قانون المحاسبة العمومية
 - [ ] قانون التعمير والبيئة
 - [ ] تدبير الممتلكات العامة

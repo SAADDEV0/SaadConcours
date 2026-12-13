@@ -353,6 +353,24 @@ présenté comme règle marocaine.
   Vocabulaire : المكتتب، المستفيد، مذكرة التغطية، الملحق، الحروف الجد بارزة، الامتداد الضمني، الإنذار، توقيف الضمان، تفاقم
   الخطر، الكتمان العمدي، القاعدة النسبية، الإعفاء الجزئي، الإحلال، الاحتياطي الحسابي، التخفيض، الاسترداد، التسبيق، صندوق
   ضمان حوادث السير، الوقائع الكارثية، ساعي التأمين.
+- **Seizième « ajoute 1 cours left »** (2026-12-13) : même logique → équivalent arabe du cours FSJES `finlocales_cours`
+  (S5, orienté économie) : `finances-locales-ar-s5` « المالية المحلية » (S5, `public-ar`, `parcours: ""` : le parcours de
+  Mohammedia « الدراسات القانونية والإدارية والمالية » n'existe pas dans `droitTaxonomy.js`). Premier module S5 de `public-ar`.
+  Approche **juridique**, pas de doublon avec le cours français (ratios) ni avec المالية العامة S3 (finances de l'État).
+  Lien concours par `MOTIFS_DROIT_AR` (motif repris de `finlocales_cours`), ℹ️ « pas d'équivalent français » accepté.
+  7 فصول (المفهوم والإطار، الميزانية ومبادئها، الإعداد والتصويت والتأشير، التنفيذ والتعديل والحصر، الموارد الذاتية،
+  الموارد المحولة والاقتراض، الرقابة). Textes lus (texte aplati, lu article par article) : LO 113.14 arabe (Adala), LO 111.14
+  **à jour au 10 août 2026** (LO **031.26**, BO 7533 : art. 188 nouveau = 5 % IS + 5 % IR + 20 % taxe sur les contrats
+  d'assurance, ≥ 12 Md DH/an dès 2027), décret 2.17.451 (comptabilité des communes), loi 62.99 (à jour 2025), loi 15.97.
+  Aucun polycopié marocain de professeur trouvé (résultats algériens). Pièges : la **région** a ses propres dates (budget
+  adopté le 5 novembre, art. 198 ; visa du ministère de l'Intérieur au 20 novembre, art. 202 ; après refus avant le
+  20 décembre, visa au 30 décembre, art. 204 de la LO 111.14) ≠ commune (15 novembre, gouverneur) ; **art. 196** = ordonnateur
+  et **art. 198** = mise en demeure (7 jours puis art. 76), l'art. 202 de la LO 113.14 ne parle pas de reports mais du
+  rétablissement de crédits après restitution ; **réquisition** (art. 81 du décret) refusée pour 4 motifs seulement
+  (crédits, fonds, visa préalable, caractère libératoire) ; part de TVA 30 % → **au moins 32 %** (LF 2025, loi 60.24) ; éviter
+  les exemples datés un jour férié (6 et 18 novembre, 11 et 14 janvier) quand on compte des jours ouvrables.
+  Vocabulaire : الآمر بالصرف، القابض، التأشير، التعرض، الحلول، الإعذار، التسخير، الصفة الإبرائية، المحاسب بحكم الواقع،
+  الاعتمادات المرحلة، فائض السنة السابقة، الباقي استخلاصه، الادخار الخام، مدة القدرة على السداد، صندوق التجهيز الجماعي.
 - **Premier « refais le cours » de Droit** (2026-12-12, « refais le cours Théorie générale du droit constitutionnel (S1) ») :
   réécriture complète de `theorie-generale-droit-constitutionnel-s1` (K3 + §1.9). Plan fixé sur le descriptif national
   (`tcn_droit-prive_fr.pdf`, UMI : I. définition de l'État … VII. révision) : les 7 chapitres publiés gardent leur titre
