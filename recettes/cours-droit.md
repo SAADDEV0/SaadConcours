@@ -371,6 +371,29 @@ présenté comme règle marocaine.
   les exemples datés un jour férié (6 et 18 novembre, 11 et 14 janvier) quand on compte des jours ouvrables.
   Vocabulaire : الآمر بالصرف، القابض، التأشير، التعرض، الحلول، الإعذار، التسخير، الصفة الإبرائية، المحاسب بحكم الواقع،
   الاعتمادات المرحلة، فائض السنة السابقة، الباقي استخلاصه، الادخار الخام، مدة القدرة على السداد، صندوق التجهيز الجماعي.
+- **Dix-septième « ajoute 1 cours left »** (2026-12-13) : même logique → équivalent arabe du cours FSJES `mgtpublic_cours`
+  (S6, orienté management) : `gouvernance-territoriale-ar-s5` « الحكامة الترابية » (S5, `public-ar`, `parcours: ""`, même
+  parcours absent de `droitTaxonomy.js`). Approche **juridique et institutionnelle** pour ne doublonner ni le cours français
+  (NPM, pilotage) ni `finances-locales-ar-s5` (budget, visa budgétaire, fiscalité : on y renvoie par lien). 7 فصول (المفهوم
+  والأسس الدستورية، المجالس وقواعد التداول، الرئيس والنظام الأساسي للمنتخب، توزيع الاختصاصات، التخطيط والديمقراطية
+  التشاركية، التعاون وأدوات التنفيذ، المراقبة الإدارية والمنازعات وقواعد الحكامة واللاتمركز). Lien concours par
+  `MOTIFS_DROIT_AR` (gouvernance territoriale, régionalisation, décentralisation, déconcentration, collectivités
+  territoriales). Textes lus article par article : LO 113.14 (Adala, texte aplati et nettoyé des marques bidi), LO 112.14,
+  LO 111.14 **à jour au 10 août 2026** (LO 031.26 : art. 82 = développement économique, **développement numérique**, routes
+  non classées entre provinces, coopération internationale ; PDR en **18 mois** (art. 83) ; AREP → **« الشركة الجهوية لتنفيذ
+  المشاريع »**, SA à majorité régionale, sans actionnaire privé (art. 128-135) ; SDR art. 145-146), décret 2.17.618 (charte
+  de déconcentration, art. 30-33). Aucun polycopié marocain trouvé. Pièges : l'**art. 43** (majorité des membres en
+  exercice) vise 5 décisions dont **pas le budget** ; l'**art. 65** couvre conjoint, ascendants, descendants et associations
+  dont l'élu est membre, **pas les frères** ; l'autorisation d'occupation du domaine public est un acte du **président**
+  (pas une délibération) ; l'**art. 140** dissout un EPCI de plein droit après **un an sans aucune activité depuis sa
+  création** (pas « un an d'inactivité ») ; l'**art. 5** de la charte = la région **et le rôle pivot du wali** (pas la
+  province) ; région : notification en **10 jours ouvrables** (art. 113), visa et saisine du juge par le **ministère de
+  l'Intérieur** (art. 114-115). Le contrôle signale « aucun repère marocain » si un chapitre ne cite que « القانون التنظيمي
+  رقم » : il faut un mot de `REPERES_MA` (المغرب/المغربي, درهم…).
+  Vocabulaire : التدبير الحر، التفريع، الأعضاء المزاولون، الدورة الاستثنائية، ملتمس الاستقالة، التجريد، تنازع المصالح،
+  النيابة المؤقتة، الاختصاصات الذاتية والمشتركة والمنقولة، العرائض، مؤسسة التعاون بين الجماعات، مجموعة الجماعات الترابية،
+  شركة التنمية المحلية، التعرض، التأشير، الحلول، اللجنة الخاصة، المذكرة القبلية، الوكيل القضائي للجماعات الترابية،
+  اللجنة الجهوية للتنسيق.
 - **Premier « refais le cours » de Droit** (2026-12-12, « refais le cours Théorie générale du droit constitutionnel (S1) ») :
   réécriture complète de `theorie-generale-droit-constitutionnel-s1` (K3 + §1.9). Plan fixé sur le descriptif national
   (`tcn_droit-prive_fr.pdf`, UMI : I. définition de l'État … VII. révision) : les 7 chapitres publiés gardent leur titre

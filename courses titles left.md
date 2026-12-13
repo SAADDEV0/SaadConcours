@@ -8,7 +8,7 @@ Non comptés : modules transversaux (Français, Anglais, Langues étrangères, M
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-13) : 20 en Économie-Gestion, 22 en Droit français, 40 en Droit arabe, soit 82 cases non cochées, dont 25 ↔ (≈ 57 vrais cours à écrire).**
+**Reste (2026-12-13) : 20 en Économie-Gestion, 22 en Droit français, 39 en Droit arabe, soit 81 cases non cochées, dont 25 ↔ (≈ 56 vrais cours à écrire).**
 
 ---
 
@@ -46,6 +46,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] القانون البنكي (S6, القانون الخاص — قانون المال والأعمال) — `droit-bancaire-ar-s6`, rédigé le 2026-12-12 (équivalent arabe de `droitbancaire_cours`, cours FSJES TBA S5)
 - [x] قانون التأمين (S5, القانون الخاص — قانون المال والأعمال) — `droit-assurances-ar-s5`, rédigé le 2026-12-13 (équivalent arabe de `droitassurances_cours`, cours FSJES TBA S5)
 - [x] المالية المحلية (S5, القانون العام — الدراسات القانونية والإدارية والمالية) — `finances-locales-ar-s5`, rédigé le 2026-12-13 (équivalent arabe de `finlocales_cours`, cours FSJES S5, approche juridique : budget, visa, comptable, fiscalité locale, contrôle)
+- [x] الحكامة الترابية (S5, القانون العام — الدراسات القانونية والإدارية والمالية) — `gouvernance-territoriale-ar-s5`, rédigé le 2026-12-13 (équivalent arabe de `mgtpublic_cours`, approche juridique et institutionnelle : conseils et présidents, compétences, planification, pétitions, coopération, contrôle administratif, déconcentration)
 
 ---
 
@@ -78,7 +79,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] Finances locales (S5) — `finlocales_cours` ; sert de renvoi pour « Finance locale » en Droit public (« المالية المحلية » a son cours arabe depuis le 2026-12-13 : `finances-locales-ar-s5`)
 - [x] Planification et développement régional (S5) — `devregional_cours`
 - [x] Statistiques territoriales (S5) — `statterritoriales_cours`
-- [x] Management public et gouvernance territoriale (S6) — `mgtpublic_cours` ; sert de renvoi pour « Gouvernance territoriale » en Droit public
+- [x] Management public et gouvernance territoriale (S6) — `mgtpublic_cours` ; sert de renvoi pour « Gouvernance territoriale » en Droit public (« الحكامة الترابية » a son cours arabe depuis le 2026-12-13 : `gouvernance-territoriale-ar-s5`)
 - [ ] Politiques monétaires et financières (S6) ↔ politique monétaire déjà traitée dans `ecomonetaire_cours` (ch. 6) et `ecomaroc_cours` (ch. 8) : angle à définir avant d'écrire
 - [ ] Politiques budgétaires et fiscales (S6) ↔ solde, dette et soutenabilité dans `ecomaroc_cours` (ch. 7), multiplicateur et IS-LM dans `macro_cours`, loi de finances dans `finances-publiques-s3` : angle à définir avant d'écrire
 - [x] Économie et environnement (S6) — `ecoenvironnement_cours`
@@ -201,7 +202,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 ### القانون العام — الدراسات القانونية والإدارية والمالية (S5 – S6)
 - [ ] القانون الضريبي
 - [ ] حكامة المرافق العمومية
-- [ ] الحكامة الترابية
+- [x] الحكامة الترابية — `gouvernance-territoriale-ar-s5` (S5), rédigé le 2026-12-13 (version française, orientée management : `mgtpublic_cours`)
 - [x] المالية المحلية — `finances-locales-ar-s5` (S5), rédigé le 2026-12-13 (version française, orientée économie : `finlocales_cours`)
 - [ ] قانون المحاسبة العمومية
 - [ ] قانون التعمير والبيئة
