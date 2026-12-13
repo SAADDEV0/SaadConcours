@@ -2,13 +2,13 @@
 
 Source : maquette Licence de la FSJES Mohammedia — https://fsjesm.ma/12367-2/
 (15 filières, S1 → S6). Comparaison faite le 2026-11-25 avec `public/data/cours.json` et `public/data/droit.json`.
-Mise à jour le 2026-12-12.
+Mise à jour le 2026-12-13.
 
 Non comptés : modules transversaux (Français, Anglais, Langues étrangères, MTU, Compétences numériques et IA,
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-12) : 20 en Économie-Gestion, 22 en Droit français, 42 en Droit arabe, soit 84 cases non cochées, dont 25 ↔ (≈ 59 vrais cours à écrire).**
+**Reste (2026-12-13) : 20 en Économie-Gestion, 22 en Droit français, 41 en Droit arabe, soit 83 cases non cochées, dont 25 ↔ (≈ 58 vrais cours à écrire).**
 
 ---
 
@@ -34,7 +34,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] Finances locales (S5, Politiques économiques et territoires → filière Économétrie appliquée) — `finlocales_cours`, rédigé le 2026-11-30
 - [x] Management public et gouvernance territoriale (S6, Politiques économiques et territoires → filière Économétrie appliquée) — `mgtpublic_cours`, rédigé le 2026-11-30
 - [x] Droit bancaire (S5, Banque et assurance → filière TBA) — `droitbancaire_cours`, rédigé le 2026-12-03 ; sert aussi de renvoi pour « Droit bancaire » (Droit privé) et « القانون البنكي »
-- [x] Réglementation et code des assurances (S5, Banque et assurance → filière TBA) — `droitassurances_cours`, rédigé le 2026-12-03 ; sert aussi de renvoi pour « Droit des assurances » (Droit privé) et « قانون التأمين »
+- [x] Réglementation et code des assurances (S5, Banque et assurance → filière TBA) — `droitassurances_cours`, rédigé le 2026-12-03 ; sert aussi de renvoi pour « Droit des assurances » (Droit privé) et « قانون التأمين » (qui a son cours arabe depuis le 2026-12-13 : `droit-assurances-ar-s5`)
 - [x] Analyse des données avec le logiciel R (S5, Économétrie) — `logicielr_cours` (filière Économétrie appliquée), rédigé le 2026-12-06
 - [x] Informatique appliquée à la finance (S5, Banque et assurance → filière TBA) — `infofinance_cours`, rédigé le 2026-12-06 ; bases du tableur renvoyées à `/prepa/ect/informatique-gestion`
 - [x] العقود الخاصة (S6, القانون الخاص — قانون المال والأعمال) — `contrats-speciaux-ar-s6`, rédigé le 2026-12-07 (équivalent arabe de `contrats-speciaux-s6`)
@@ -44,6 +44,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] الوسائل البديلة لتسوية المنازعات (S6, القانون الخاص — المهن القانونية والقضائية) — `modes-alternatifs-reglement-conflits-ar-s6`, rédigé le 2026-12-11 (équivalent arabe de `modes-alternatifs-reglement-conflits-s6`)
 - [x] قانون الصفقات العمومية (S5, القانون الخاص — المستشار القانوني للمقاولة) — `marches-publics-ar-s5`, rédigé le 2026-12-11 (équivalent arabe de `marches-publics-s5`)
 - [x] القانون البنكي (S6, القانون الخاص — قانون المال والأعمال) — `droit-bancaire-ar-s6`, rédigé le 2026-12-12 (équivalent arabe de `droitbancaire_cours`, cours FSJES TBA S5)
+- [x] قانون التأمين (S5, القانون الخاص — قانون المال والأعمال) — `droit-assurances-ar-s5`, rédigé le 2026-12-13 (équivalent arabe de `droitassurances_cours`, cours FSJES TBA S5)
 
 ---
 
@@ -163,7 +164,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [ ] قانون صعوبات المقاولة
 - [ ] وسائل الأداء والائتمان
 - [x] قانون الاستهلاك والمنافسة — `droit-concurrence-consommation-ar-s5` (S5, قانون المال والأعمال), rédigé le 2026-12-08 (version française : `droit-concurrence-consommation-s5`)
-- [ ] قانون التأمين
+- [x] قانون التأمين — `droit-assurances-ar-s5` (S5, قانون المال والأعمال), rédigé le 2026-12-13 (version française : `droitassurances_cours`, Économie-Gestion)
 - [ ] قانون الجنسية والمواطنة
 - [ ] المسطرة المدنية
 - [x] القانون البنكي — `droit-bancaire-ar-s6` (S6, قانون المال والأعمال), rédigé le 2026-12-12 (version française : `droitbancaire_cours`, Économie-Gestion)

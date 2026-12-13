@@ -336,6 +336,23 @@ présenté comme règle marocaine.
   français corrigé sur ces quatre points (cours.json + `lib/fsjesContenu/droitbancaire.js`). Vocabulaire : تلقي الأموال من
   الجمهور، الائتمان بالتوقيع، الاحتكار البنكي، النافذة التشاركية، المرابحة، الوديعة الاستثمارية، الحساب بالاطلاع، الأثر
   التجديدي، القيد العكسي، الحسابات الخاملة، فتح الاعتماد، القطع التعسفي، الدعم التعسفي، المدير المؤقت، الخطر الشمولي.
+- **Quinzième « ajoute 1 cours left »** (2026-12-13) : même logique que la 14ᵉ → équivalent arabe du cours FSJES
+  `droitassurances_cours` (TBA S5, rédigé le 2026-12-03) : `droit-assurances-ar-s5` « قانون التأمين » (S5, `prive-ar`,
+  `droit-finances-affaires` ; la maquette de Mohammedia le place au S5 du parcours قانون الأعمال). Lien concours par
+  `MOTIFS_DROIT_AR` (aucun concours d'assurance en Droit pour l'instant), ℹ️ « pas d'équivalent français » accepté.
+  7 فصول (المفهوم والمصادر والتكافلي، الإبرام والمدة، القسط وحياة العقد، التصريح والبطلان والتقادم، تأمينات الأضرار،
+  تأمينات الأشخاص، التأمينات الإجبارية والمقاولات والوسطاء). Texte lu : مدونة التأمينات en arabe (Adala, version consolidée
+  au 22 août 2024, après la loi 43.24), aplatie en texte et lue article par article. Aucun polycopié marocain de professeur
+  trouvé (résultats algériens, articles maroclaw). Pièges : les numéros de note d'Adala collent aux numéros d'article
+  (« المادة 46 » = art. 6 + note 4) → chercher les phrases, pas les numéros ; le compteur `wc -w` sous-compte l'arabe → compter
+  avec node ; **délais francs** (art. 331) : ni le jour de départ ni celui d'échéance, chaque date recalculée avec node (mise
+  en demeure → suspension au 21ᵉ jour, résiliation à la fin du 30ᵉ, 41ᵉ/50ᵉ à l'étranger) ; règle proportionnelle de
+  **capitaux** (art. 43, rapport des sommes) ≠ réduction de l'art. 31 (rapport des **primes**) ; EVCAT : 60 jours (loi
+  43.24) et plafonds 2 Md/4 Md et 300/600 M DH ; pas de LaTeX autour des mots arabes, les formules s'écrivent en texte
+  (« التعويض = الضرر × … ÷ … »). L'onglet Cours compte sans l'exercice 1 et sa correction : viser 1 800 mots hors exercice.
+  Vocabulaire : المكتتب، المستفيد، مذكرة التغطية، الملحق، الحروف الجد بارزة، الامتداد الضمني، الإنذار، توقيف الضمان، تفاقم
+  الخطر، الكتمان العمدي، القاعدة النسبية، الإعفاء الجزئي، الإحلال، الاحتياطي الحسابي، التخفيض، الاسترداد، التسبيق، صندوق
+  ضمان حوادث السير، الوقائع الكارثية، ساعي التأمين.
 - **Premier « refais le cours » de Droit** (2026-12-12, « refais le cours Théorie générale du droit constitutionnel (S1) ») :
   réécriture complète de `theorie-generale-droit-constitutionnel-s1` (K3 + §1.9). Plan fixé sur le descriptif national
   (`tcn_droit-prive_fr.pdf`, UMI : I. définition de l'État … VII. révision) : les 7 chapitres publiés gardent leur titre
