@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Kénitra. Il est rédigé à partir du programme standard des modules (microéconomie du consommateur, probabilités, statistique descriptive) et d'un calcul vérifié — aucune grille de correction officielle disponible pour ce sujet.
-
 ### Exercice 1
 
 **1.** Pour une fonction d'utilité Cobb-Douglas $U=X^aY^b$ maximisée sous la contrainte budgétaire $P_XX+P_YY=R$, les demandes optimales sont :

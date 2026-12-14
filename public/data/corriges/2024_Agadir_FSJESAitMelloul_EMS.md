@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aït Melloul. Les cercles, flèches et surlignages visibles sur la photo du sujet ont été faits par un ancien candidat : ce ne sont pas des réponses officielles et ils n'ont pas été pris en compte ici.
+> Les cercles, flèches et surlignages visibles sur la photo du sujet ont été faits par un ancien candidat : ce ne sont pas des réponses officielles et ils n'ont pas été pris en compte ici.
 
 ## Stratégie
 

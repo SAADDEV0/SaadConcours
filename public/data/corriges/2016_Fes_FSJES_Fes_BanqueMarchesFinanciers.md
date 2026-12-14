@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Il est rédigé à partir du programme standard du module (relations économiques internationales, statistique inférentielle) et d'un calcul vérifié — aucune grille de correction officielle disponible pour ce sujet.
-
 ### I. Portée et limites de la politique de flexibilité du taux de change au Maroc
 
 **Introduction**

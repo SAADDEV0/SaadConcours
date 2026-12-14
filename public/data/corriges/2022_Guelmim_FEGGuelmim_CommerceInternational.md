@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FEG Guelmim. Il est rédigé à partir du programme standard du module (statistique/probabilités et recherche opérationnelle) et d'un calcul vérifié — aucune source officielle disponible pour ce sujet.
-
 ### Question 1
 
 **1. Signification des variables $Y_1, \ldots, Y_n$**

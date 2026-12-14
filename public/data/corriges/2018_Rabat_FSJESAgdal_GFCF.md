@@ -1,4 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agdal.
 >
 > QCM de 80 questions, une seule réponse correcte par question, barème +1/-1/0, durée 80 mn. Le scan source ne porte pas de correction : le corrigé ci-dessous est établi à partir du cours (comptabilité générale CGNC, fiscalité marocaine IS/TVA/IR, contrôle de gestion, analyse financière, management). Les montants des questions 72 et 74 sont en partie illisibles sur le scan (photo penchée, ombre portée) : la méthode de calcul est donnée. La question 52 reprend mot pour mot la question 51 : c'est une erreur du document source.
 

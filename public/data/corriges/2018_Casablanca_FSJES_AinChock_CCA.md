@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Le sujet impose le barème progressif de l'IS de la loi de finances 2018 : 10 % jusqu'à 300 000, 20 % de 300 001 à 1 000 000 et 31 % au-delà, avec des sommes à déduire de 30 000 et 140 000. Pour la cotisation minimale, nous retenons le taux de 0,5 % en vigueur à la date de l'épreuve. Sur le scan, un chiffre de la base de CM de N est surchargé à la main : nous montrons qu'il ne change pas la conclusion.
+> Le sujet impose le barème progressif de l'IS de la loi de finances 2018 : 10 % jusqu'à 300 000, 20 % de 300 001 à 1 000 000 et 31 % au-delà, avec des sommes à déduire de 30 000 et 140 000. Pour la cotisation minimale, nous retenons le taux de 0,5 % en vigueur à la date de l'épreuve. Sur le scan, un chiffre de la base de CM de N est surchargé à la main : nous montrons qu'il ne change pas la conclusion.
 
 ## I/ Comptabilité générale
 

@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Meknès. Plan détaillé ; la loi 43-22 sur les peines alternatives est postérieure à l'épreuve et se cite en ouverture.
+> Plan détaillé ; la loi 43-22 sur les peines alternatives est postérieure à l'épreuve et se cite en ouverture.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل مع معطيات يتعين تحيينها.
+> تصميم مفصل مع معطيات يتعين تحيينها.
 
 ## المقدمة
 

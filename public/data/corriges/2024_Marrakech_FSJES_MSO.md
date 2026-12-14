@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Marrakech. Les deux sujets sont à traiter (« répondez à toutes les questions en commençant par le sujet de votre choix »). Sur 2 h 30, comptez environ 1 h 10 par sujet et gardez 10 minutes de relecture. Les règles fiscales citées sont celles du CGI (art. 144) ; vérifiez les taux dans la loi de finances de l'année de votre concours.
+> Les deux sujets sont à traiter (« répondez à toutes les questions en commençant par le sujet de votre choix »). Sur 2 h 30, comptez environ 1 h 10 par sujet et gardez 10 minutes de relecture. Les règles fiscales citées sont celles du CGI (art. 144) ; vérifiez les taux dans la loi de finances de l'année de votre concours.
 
 ## Sujet 1 : Stratégie (Apple)
 

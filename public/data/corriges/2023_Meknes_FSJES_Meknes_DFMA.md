@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Meknès. Le sujet général (commun à tous les masters) est traité sur la fiche [Droit civil économique 2023](/concours/2023_Meknes_FSJES_Meknes_DCE) ; voici un plan détaillé du sujet de spécialité, en français comme le sujet.
+> Le sujet général (commun à tous les masters) est traité sur la fiche [Droit civil économique 2023](/concours/2023_Meknes_FSJES_Meknes_DCE) ; voici un plan détaillé du sujet de spécialité, en français comme le sujet.
 
 ## Sujet de spécialité : les enjeux de la transformation digitale de l'ANCFCC
 

@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Plusieurs retraitements du bilan financier admettent deux traitements selon les manuels ; nous indiquons à chaque fois celui retenu, en suivant les informations complémentaires du sujet.
+> Plusieurs retraitements du bilan financier admettent deux traitements selon les manuels ; nous indiquons à chaque fois celui retenu, en suivant les informations complémentaires du sujet.
 
 ## Méthode
 

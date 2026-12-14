@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Il s'agit d'un plan détaillé, pas d'une copie rédigée.
+> Il s'agit d'un plan détaillé, pas d'une copie rédigée.
 
 ## Méthode
 

@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Il s'agit d'un plan détaillé, pas d'une copie rédigée. Le sujet est proche de celui de 2016 (effets de la régionalisation sur les ressources humaines) mais il est formulé autrement : il demande les **missions** et les **nouveaux enjeux** de la GRH, ce qui impose un plan différent.
+> Il s'agit d'un plan détaillé, pas d'une copie rédigée. Le sujet est proche de celui de 2016 (effets de la régionalisation sur les ressources humaines) mais il est formulé autrement : il demande les **missions** et les **nouveaux enjeux** de la GRH, ce qui impose un plan différent.
 
 ## Méthode
 

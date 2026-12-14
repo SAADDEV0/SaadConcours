@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours (non officiel) — aucun corrigé officiel de la FSJES Mohammedia n'a été retrouvé pour ce concours.
-
 ## Exercice 1 — Bilan et facturation (M. Yassir)
 
 **1. Détermination du capital**

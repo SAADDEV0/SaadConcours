@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Sebaâ. Deux plans détaillés : vous ne traitez qu'un sujet. En 1 h 30, comptez 15 minutes pour choisir le sujet et bâtir le plan au brouillon, 65 minutes de rédaction et 10 minutes de relecture. Le jury d'un master de marketing digital attend des notions précises (consentement, données propriétaires, preuve sociale, crédibilité de la source) et des exemples marocains, pas des généralités sur « le numérique ».
+> Deux plans détaillés : vous ne traitez qu'un sujet. En 1 h 30, comptez 15 minutes pour choisir le sujet et bâtir le plan au brouillon, 65 minutes de rédaction et 10 minutes de relecture. Le jury d'un master de marketing digital attend des notions précises (consentement, données propriétaires, preuve sociale, crédibilité de la source) et des exemples marocains, pas des généralités sur « le numérique ».
 
 ## Comment choisir
 

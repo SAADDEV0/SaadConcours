@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES d'Agadir. Plan détaillé ; le sujet réserve la première page au plan, soignez-le.
+> Plan détaillé ; le sujet réserve la première page au plan, soignez-le.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل مع النصوص الواجب الاستشهاد بها.
+> تصميم مفصل مع النصوص الواجب الاستشهاد بها.
 
 ## المقدمة
 

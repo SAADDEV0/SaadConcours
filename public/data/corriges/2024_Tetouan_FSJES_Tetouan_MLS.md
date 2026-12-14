@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Tétouan. Les chiffres d'Apple sont ceux de l'énoncé. Pour le sujet 2, l'énoncé ne dit pas s'il y a du stock aux étapes intermédiaires : la réponse principale suppose qu'il n'y en a pas, les autres cas sont indiqués.
+> Les chiffres d'Apple sont ceux de l'énoncé. Pour le sujet 2, l'énoncé ne dit pas s'il y a du stock aux étapes intermédiaires : la réponse principale suppose qu'il n'y en a pas, les autres cas sont indiqués.
 
 ## Sujet 1 — Apple : écosystème, marge et diversification (9 points)
 

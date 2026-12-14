@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Souissi. Le sujet reprend des QCM classiques des manuels anglo-saxons (comptabilité, recherche opérationnelle, gouvernance, économie managériale, e-commerce, finance, marketing, anglais, statistique, comptabilité de gestion, gestion des risques). Les questions 125 à 134 manquent dans le scan. Quand une question a deux propositions défendables, la réponse retenue est celle des grilles habituelles et l'autre est signalée.
+> Le sujet reprend des QCM classiques des manuels anglo-saxons (comptabilité, recherche opérationnelle, gouvernance, économie managériale, e-commerce, finance, marketing, anglais, statistique, comptabilité de gestion, gestion des risques). Les questions 125 à 134 manquent dans le scan. Quand une question a deux propositions défendables, la réponse retenue est celle des grilles habituelles et l'autre est signalée.
 
 ## Comptabilité générale (Q 1 à Q 12)
 

@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Marrakech. La page de garde n'ayant pas été publiée, la durée et le barème ne sont pas connus ; chaque candidat traite le sujet de son parcours. Tous les calculs ont été refaits.
+> La page de garde n'ayant pas été publiée, la durée et le barème ne sont pas connus ; chaque candidat traite le sujet de son parcours. Tous les calculs ont été refaits.
 
 ## Sujet N° 1 (parcours SO-EFP) : quelles stratégies pour les entreprises de Marrakech après le séisme ?
 

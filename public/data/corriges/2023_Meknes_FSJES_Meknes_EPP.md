@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Meknès : plans détaillés des deux dissertations.
+> Plans détaillés des deux dissertations.
 
 # Sujet d'ordre général — Transformation digitale et performance des entreprises marocaines
 

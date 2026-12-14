@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Ain Sebaâ, avec calculs détaillés.
-
 **I. Impact du système d'information sur la performance de l'activité logistique (plan de réponse)**
 
 - Le système d'information logistique (SIL) assure la traçabilité et la visibilité en temps réel des flux physiques (stocks, transport, commandes), condition indispensable à une gestion en flux tendus/juste-à-temps.

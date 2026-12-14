@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Salé. Plan détaillé en français, langue de l'épreuve de compétences linguistiques. Attention à l'orthographe : c'est aussi ce qui est noté.
+> Plan détaillé en français, langue de l'épreuve de compétences linguistiques. Attention à l'orthographe : c'est aussi ce qui est noté.
 
 ## Introduction
 

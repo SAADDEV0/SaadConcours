@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Souissi. 40 QCM en 1 heure, soit 1 min 30 par question : répondez d'abord aux questions de culture générale (33 à 40), les plus rapides. Le scan porte une réponse entourée par un candidat (question 11) : elle n'a pas été reprise sans vérification.
+> 40 QCM en 1 heure, soit 1 min 30 par question : répondez d'abord aux questions de culture générale (33 à 40), les plus rapides. Le scan porte une réponse entourée par un candidat (question 11) : elle n'a pas été reprise sans vérification.
 
 ## Marketing et gestion commerciale
 

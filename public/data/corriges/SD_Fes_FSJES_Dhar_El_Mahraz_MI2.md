@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Le sujet pose quatre questions qui suivent les étapes d'une démarche d'internationalisation : nous y répondons dans cet ordre, sous forme de plan détaillé.
+> Le sujet pose quatre questions qui suivent les étapes d'une démarche d'internationalisation : nous y répondons dans cet ordre, sous forme de plan détaillé.
 
 ## Méthode
 

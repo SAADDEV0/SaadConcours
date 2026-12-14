@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Meknès. Plan détaillé.
+> Plan détaillé.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل يراعي طلب الإيجاز والتركيز.
+> تصميم مفصل يراعي طلب الإيجاز والتركيز.
 
 ## المقدمة
 

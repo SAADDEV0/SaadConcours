@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Marrakech. La question 1 est obligatoire ; **un seul** des trois sujets de la question 2 est à traiter. Les trois sont corrigés ci-dessous. **Le sujet 3 est rédigé de façon ambiguë** (des ressources de financement figurent dans la liste des « besoins ») : l'interprétation retenue est expliquée ; présentez-la clairement sur votre copie.
+> La question 1 est obligatoire ; **un seul** des trois sujets de la question 2 est à traiter. Les trois sont corrigés ci-dessous. **Le sujet 3 est rédigé de façon ambiguë** (des ressources de financement figurent dans la liste des « besoins ») : l'interprétation retenue est expliquée ; présentez-la clairement sur votre copie.
 
 # Question 1 — Rôle et enjeux du digital pour les startups marocaines et les PME
 

@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours (non officiel) — aucun corrigé officiel de la FSJES Mohammedia n'a été retrouvé pour ce concours.
-
 ## I. Définitions
 
 - **Charges** : consommations de ressources (biens, services, travail) rattachées à un exercice, qui viennent en diminution du résultat, qu'elles aient ou non donné lieu à un décaissement sur la période.

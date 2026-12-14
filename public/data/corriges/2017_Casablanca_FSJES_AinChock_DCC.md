@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. La page ne porte pas d'en-tête : elle est rattachée au master Droit civil et commercial d'Aïn Chock par la publication qui l'accompagne. Réponses de cours.
+> La page ne porte pas d'en-tête : elle est rattachée au master Droit civil et commercial d'Aïn Chock par la publication qui l'accompagne. Réponses de cours.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : أجوبة مركزة.
+> أجوبة مركزة.
 
 **السؤال 1 : عناصر الأصل التجاري.** حسب المادة 79 من مدونة التجارة، الأصل التجاري مال منقول معنوي يشمل جميع الأموال المنقولة المخصصة لممارسة نشاط تجاري. ويلزم لوجوده **الزبناء والسمعة التجارية** (المادة 80). وقد يشمل عناصر أخرى : الاسم التجاري، والشعار، والحق في الكراء، والأثاث، والبضائع، وبراءات الاختراع.
 

@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aït Melloul (Université Ibn Zohr). Aucune grille officielle n'a été publiée. Les annotations au stylo visibles sur le scan sont celles d'un candidat : elles n'ont pas été reprises. Vérifie avant de t'y fier.
+> Les annotations au stylo visibles sur le scan sont celles d'un candidat : elles n'ont pas été reprises.
 >
 > **Une ou plusieurs réponses justes par question** (0,5 point chacune, 20 points au total). La partie 2, en anglais, reprend le programme de management et de comptabilité de gestion du DEUG.
 

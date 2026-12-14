@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES d'Agadir. Le candidat traite un seul des trois sujets : voici un plan détaillé de chacun, en arabe.
+> Le candidat traite un seul des trois sujets : voici un plan détaillé de chacun, en arabe.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل مع العناصر الواجب الاستشهاد بها.
+> تصميم مفصل مع العناصر الواجب الاستشهاد بها.
 
 ## الموضوع الأول : السيادة بين الفكر السياسي الغربي والفكر السياسي الإسلامي
 

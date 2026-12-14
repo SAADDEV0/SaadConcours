@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté d'Économie et de Gestion de Taza. Les écritures suivent le plan comptable marocain (CGNC). Le sujet ne donne pas de barème ; quand il est ambigu ou incohérent, l'hypothèse retenue est signalée.
+> Les écritures suivent le plan comptable marocain (CGNC). Le sujet ne donne pas de barème ; quand il est ambigu ou incohérent, l'hypothèse retenue est signalée.
 
 ## Méthode
 

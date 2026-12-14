@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Le candidat traite une seule thématique : voici une problématique et un plan court pour chacune, en privilégiant l'angle de la communication politique attendu par ce master.
+> Le candidat traite une seule thématique : voici une problématique et un plan court pour chacune, en privilégiant l'angle de la communication politique attendu par ce master.
 
 ## 1. La généralisation de la protection sociale
 

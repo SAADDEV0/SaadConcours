@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agdal, avec calculs détaillés.
-
 **Sujet de dissertation en économie**
 
 Plan indicatif — Protection sociale, enjeux et perspectives pour le Maroc : (I) état des lieux — couverture fragmentée (CNSS, CMR, RAMED puis AMO généralisée), taux de couverture historiquement limité, notamment dans l'informel et le monde rural ; (II) enjeux — soutenabilité financière face au vieillissement et à l'élargissement de la couverture, équité territoriale et sociale, articulation avec la lutte contre la pauvreté ; (III) perspectives — chantier de généralisation de la protection sociale (AMO, allocations familiales, retraite, indemnité pour perte d'emploi) lancé à partir de 2020-2021, nécessitant une réforme de la gouvernance des caisses et un élargissement de l'assiette de financement.

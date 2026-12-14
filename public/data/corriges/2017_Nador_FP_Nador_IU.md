@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté polydisciplinaire de Nador. Plan détaillé ; le texte du sujet est écrit à la main sur la feuille.
+> Plan détaillé ; le texte du sujet est écrit à la main sur la feuille.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل.
+> تصميم مفصل.
 
 ## المقدمة
 

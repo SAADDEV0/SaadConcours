@@ -550,6 +550,12 @@
 /bac/2bac/:matiere/examens/* /bac/2bac/:matiere 301
 /bac/2bac/:matiere/examens /bac/2bac/:matiere 301
 
+# Philosophie 2ème Bac masquée le 2026-12-14 (8e refus AdSense « contenu de
+# faible valeur ») : 8 fiches d'environ 600 mots. Voir masquee dans
+# lib/bacProgramme.js. À RETIRER quand la matière revient en cours complets.
+/bac/2bac/philosophie/* /bac/2bac 301
+/bac/2bac/philosophie /bac/2bac 301
+
 # Espaces ENCG et Taalim supprimés le 2026-10-29 (voir plus haut) : toute autre
 # adresse sous leurs chemins (modules, chapitres, scans des sujets Taalim) mène
 # à la page qui les remplace, sans 404 servie par le Worker.

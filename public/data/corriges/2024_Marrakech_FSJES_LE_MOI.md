@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Marrakech (Université Cadi Ayyad). Aucune grille officielle n'a été publiée. Les lettres a), b), c)… suivent l'ordre des cases sur le sujet. Chaque calcul a été refait.
+> Les lettres a), b), c)… suivent l'ordre des cases sur le sujet. Chaque calcul a été refait.
 >
 > **Attention au barème implicite** : les questions marquées ♣ admettent plusieurs bonnes réponses, et les réponses numériques se noircissent chiffre par chiffre. Une erreur d'arrondi suffit à perdre la question : posez vos calculs avec deux décimales jusqu'au bout.
 

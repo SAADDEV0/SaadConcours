@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agdal. Calculs refaits pour toutes les questions chiffrées (Q 25 à Q 34, Q 37, Q 51 à Q 53). Les règles comptables et fiscales renvoient au CGNC et au CGI marocains. Quelques questions admettent plusieurs lectures : elles sont signalées.
+> Calculs refaits pour toutes les questions chiffrées (Q 25 à Q 34, Q 37, Q 51 à Q 53). Les règles comptables et fiscales renvoient au CGNC et au CGI marocains. Quelques questions admettent plusieurs lectures : elles sont signalées.
 
 ## Analyse financière (Q 1 à Q 11)
 

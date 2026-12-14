@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Tanger. Quatre questions de cours : pour chacune, la réponse attendue en une page environ, avec les articles du DOC et du Code de commerce à citer.
+> Quatre questions de cours : pour chacune, la réponse attendue en une page environ, avec les articles du DOC et du Code de commerce à citer.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية. أربعة أسئلة دروس : الجواب المنتظر عن كل سؤال في صفحة تقريبا، مع الفصول الواجب ذكرها.
+> أربعة أسئلة دروس : الجواب المنتظر عن كل سؤال في صفحة تقريبا، مع الفصول الواجب ذكرها.
 
 ## السؤال الأول : هل يعتبر السكوت تعبيرا عن الإرادة؟
 

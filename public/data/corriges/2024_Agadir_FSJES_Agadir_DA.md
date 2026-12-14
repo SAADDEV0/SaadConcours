@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agadir. L'arrêt est une décision française (Cour de cassation, chambre commerciale) : le jury attend une fiche d'arrêt rigoureuse puis un commentaire structuré, que l'on peut enrichir par une comparaison avec le droit marocain (DOC, Code de commerce). Voici la fiche d'arrêt complète et un plan détaillé.
+> L'arrêt est une décision française (Cour de cassation, chambre commerciale) : le jury attend une fiche d'arrêt rigoureuse puis un commentaire structuré, que l'on peut enrichir par une comparaison avec le droit marocain (DOC, Code de commerce). Voici la fiche d'arrêt complète et un plan détaillé.
 
 ## 1. Fiche d'arrêt
 

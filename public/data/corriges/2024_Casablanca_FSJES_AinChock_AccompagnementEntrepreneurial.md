@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Ain Chock. Plan de dissertation détaillé pour 1 h 30 : 20 minutes de plan au brouillon, 70 minutes de rédaction.
+> Plan de dissertation détaillé pour 1 h 30 : 20 minutes de plan au brouillon, 70 minutes de rédaction.
 
 ## Introduction
 - **Accroche** : au Maroc, le chômage touche plus d'un jeune sur trois en milieu urbain, et les diplômés ont plus de mal que les autres à s'insérer.

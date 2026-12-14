@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Meknès, avec calculs détaillés.
-
 **Sujet général — L'entreprise marocaine face au conflit russo-ukrainien après la crise Covid-19**
 
 **Introduction :** après une crise sanitaire ayant durement affecté l'activité économique (fermetures, chute de la demande, ruptures de chaînes d'approvisionnement), l'économie marocaine entamait une phase de relance lorsqu'a éclaté le conflit russo-ukrainien (février 2022), générateur d'un choc exogène supplémentaire (« double peine »).

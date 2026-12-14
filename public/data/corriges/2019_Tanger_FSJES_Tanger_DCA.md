@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Tanger. Plan détaillé d'une dissertation ; les lois citées postérieures à 2019 sont signalées.
+> Plan détaillé d'une dissertation ; les lois citées postérieures à 2019 sont signalées.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل يربط المبدأ بالنصوص الجديدة.
+> تصميم مفصل يربط المبدأ بالنصوص الجديدة.
 
 ## المقدمة
 

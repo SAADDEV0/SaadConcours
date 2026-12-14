@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Le sujet autorise **plusieurs bonnes réponses** par question : nous donnons toutes celles qui sont exactes. Sur la copie photographiée, un candidat a coché des réponses ; elles ne sont pas toutes justes (par exemple Q27 ou Q36) et nous ne les avons pas suivies. Deux questions posent problème et sont signalées (Q35 et Q36).
+> Le sujet autorise **plusieurs bonnes réponses** par question : nous donnons toutes celles qui sont exactes. Sur la copie photographiée, un candidat a coché des réponses ; elles ne sont pas toutes justes (par exemple Q27 ou Q36) et nous ne les avons pas suivies. Deux questions posent problème et sont signalées (Q35 et Q36).
 
 ## Méthode et barème
 

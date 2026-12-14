@@ -92,7 +92,7 @@ export default async function RecherchePage() {
       index.push(entree("cours", titre, ["Droit", c.semestre, "cours de la Licence FSJES"].filter(Boolean).join(" · "), `/cours/${encodeURIComponent(cible.id)}`, [c.description, "droit"].filter(Boolean).join(" ")));
     }
   }
-  for (const m of BAC_MATIERES.filter((x) => x.niveau === "2bac")) {
+  for (const m of BAC_MATIERES.filter((x) => x.niveau === "2bac" && !x.masquee)) {
     index.push(entree("cours", m.nom, `2ᵉ Bac SEG · ${m.chapitres.length} chapitres`, bacMatiereHref(m), m.description || ""));
     for (const ch of m.chapitres) {
       index.push(entree("chapitre", ch.titre, `${m.court || m.nom} · 2ᵉ Bac · Chapitre ${ch.numero}`, bacChapitreHref(m, ch)));

@@ -61,7 +61,7 @@ export default async function HomePage() {
 
   const coursPublies = cours.filter((c) => c.available);
   const chapitresFsjes = coursPublies.reduce((n, c) => n + fsjesModule(c).chapitres.length, 0);
-  const matieresBac = BAC_MATIERES.filter((m) => m.niveau === "2bac");
+  const matieresBac = BAC_MATIERES.filter((m) => m.niveau === "2bac" && !m.masquee);
   const chapitresBac = matieresBac.reduce((n, m) => n + m.chapitres.length, 0);
   const quizPublies = quiz.filter((q) => q.available);
 

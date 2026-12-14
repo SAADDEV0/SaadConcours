@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours (non officiel) — aucun corrigé officiel de la FSJES Mohammedia n'a été retrouvé pour ce concours.
-
 ## Exercice 1 — COVAR
 
 **1. Tableau de répartition des charges indirectes**

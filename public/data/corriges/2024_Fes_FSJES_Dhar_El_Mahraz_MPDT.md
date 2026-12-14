@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Le sujet ne donne ni durée ni barème. Les calculs du dossier 1 ont été refaits. Le sujet laisse une ambiguïté sur le nombre de puits à budgéter (12 prévus, 10 réalisés) : la lecture retenue est indiquée, et la variante est donnée.
+> Le sujet ne donne ni durée ni barème. Les calculs du dossier 1 ont été refaits. Le sujet laisse une ambiguïté sur le nombre de puits à budgéter (12 prévus, 10 réalisés) : la lecture retenue est indiquée, et la variante est donnée.
 
 ## Méthode
 

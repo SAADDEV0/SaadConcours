@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Sebaâ. Les règles fiscales sont celles du CGI en vigueur en 2026. Les quelques points faibles ou marques visibles sur les photos du sujet ne sont pas des réponses et n'ont pas été pris en compte.
+> Les règles fiscales sont celles du CGI en vigueur en 2026. Les quelques points faibles ou marques visibles sur les photos du sujet ne sont pas des réponses et n'ont pas été pris en compte.
 
 ## Stratégie : barème négatif
 

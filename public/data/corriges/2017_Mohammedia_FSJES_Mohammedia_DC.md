@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Mohammedia. Le sujet de 2022 du même master pose la même question : on propose ici un plan centré sur le changement du droit, différent de celui de la fiche 2022.
+> Le sujet de 2022 du même master pose la même question : on propose ici un plan centré sur le changement du droit, différent de celui de la fiche 2022.
 
 ## Introduction
 

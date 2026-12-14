@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Tétouan. La photo publiée s'arrête au « premier sujet » : un second sujet a pu figurer ailleurs. Plan détaillé d'analyse de citation.
+> La photo publiée s'arrête au « premier sujet » : un second sujet a pu figurer ailleurs. Plan détaillé d'analyse de citation.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل لتحليل القولة.
+> تصميم مفصل لتحليل القولة.
 
 ## المقدمة
 

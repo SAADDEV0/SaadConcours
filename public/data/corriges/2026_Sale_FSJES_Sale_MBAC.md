@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Salé. Les réponses du QCM sont justifiées en français, avec le terme anglais du sujet entre guillemets. Pour la dissertation, nous proposons un plan détaillé pour chacun des deux sujets, pas une copie rédigée.
+> Les réponses du QCM sont justifiées en français, avec le terme anglais du sujet entre guillemets. Pour la dissertation, nous proposons un plan détaillé pour chacun des deux sujets, pas une copie rédigée.
 
 ## Méthode
 

@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Meknès. L'épreuve comprend un sujet général (en arabe ou en français) et un sujet de spécialité en français : voici un plan détaillé de chacun, en français.
+> L'épreuve comprend un sujet général (en arabe ou en français) et un sujet de spécialité en français : voici un plan détaillé de chacun, en français.
 
 ## Sujet général : le Droit et les défis technologiques
 

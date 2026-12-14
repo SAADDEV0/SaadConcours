@@ -1,4 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agdal.
 >
 > Contrairement aux autres millésimes de ce concours, cette édition 2021-2022 a été retrouvée sous forme d'un formulaire Google Forms **vierge** (aucune réponse cochée, aucune correction manuscrite sur le scan source — chaque question n'est qu'une liste déroulante « Sélectionner »). Les 129 réponses ci-dessous sont donc établies à partir du cours. Quand une question est mal posée, le corrigé le dit et explique la réponse retenue.
 

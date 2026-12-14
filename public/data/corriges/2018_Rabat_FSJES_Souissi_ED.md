@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Souissi. Trois plans détaillés ; le candidat n'en traite qu'un. N'oubliez pas de recopier le sujet choisi sur la copie.
+> Trois plans détaillés ; le candidat n'en traite qu'un. N'oubliez pas de recopier le sujet choisi sur la copie.
 
 ## Sujet 1 : le rôle de l'ONU dans le maintien de la paix et de la sécurité internationale
 

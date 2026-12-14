@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle du CNAEM. Les puissances de $A$ et les suites ont été vérifiées par calcul direct pour $n = 1, 2, 3$.
+> Les puissances de $A$ et les suites ont été vérifiées par calcul direct pour $n = 1, 2, 3$.
 
 ## Exercice 1
 

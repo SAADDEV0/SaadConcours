@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. L'énoncé original n'est pas publié sur cette fiche. Chaque question est donc rappelée en italique avant sa réponse. Les questions sont connues par un document de correction qui circule entre candidats. Nous avons vérifié chaque réponse, et nous signalons celles où nous ne retenons pas la réponse qui y figure (questions 4, 9 et 11). Les règles fiscales sont celles de l'exercice 2023, sur lequel porte le sujet.
+> L'énoncé original n'est pas publié sur cette fiche. Chaque question est donc rappelée en italique avant sa réponse. Les questions sont connues par un document de correction qui circule entre candidats. Nous avons vérifié chaque réponse, et nous signalons celles où nous ne retenons pas la réponse qui y figure (questions 4, 9 et 11). Les règles fiscales sont celles de l'exercice 2023, sur lequel porte le sujet.
 >
 > Format : QCM à trois propositions (A, B, C), dont une ou plusieurs peuvent être justes, deux écritures à passer, et deux questions de cours (fiscalité et audit). La question 15 manque dans le document : elle n'est pas traitée.
 

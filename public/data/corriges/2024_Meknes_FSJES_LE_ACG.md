@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Meknès (Université Moulay Ismaïl). Aucune grille officielle n'a été publiée. Chaque calcul a été refait.
+> Chaque calcul a été refait.
 >
 > **Une seule case à noircir par question** : 20 questions en 1 h 30. Le sujet couvre la comptabilité générale et analytique, l'analyse financière, l'économie de l'entreprise, la microéconomie, les mathématiques financières et la statistique descriptive : tout le programme du DEUG.
 

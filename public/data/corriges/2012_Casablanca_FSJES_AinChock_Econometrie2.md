@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Ain Chock, avec calculs détaillés.
-
 **Question 1** — Fonctions de la monnaie : unité de compte, intermédiaire des échanges, réserve de valeur. La moins bien remplie en période d'inflation est la réserve de valeur (perte de pouvoir d'achat de la monnaie détenue dans le temps).
 
 **Question 2** — Modèle : Impₜ = 23,06 FBCFₜ - 0,43 IprixMₜ + 45,20, écarts-types (10,14), (0,21), (40,38), R²=0,95, DW=2,103.

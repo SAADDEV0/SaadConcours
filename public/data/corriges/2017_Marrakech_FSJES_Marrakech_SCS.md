@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Marrakech. Plan détaillé ; ne citez pas comme acquis les réformes postérieures à 2017 sans le préciser.
+> Plan détaillé ; ne citez pas comme acquis les réformes postérieures à 2017 sans le préciser.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل يربط التطور التشريعي بالعمل الأمني.
+> تصميم مفصل يربط التطور التشريعي بالعمل الأمني.
 
 ## المقدمة
 

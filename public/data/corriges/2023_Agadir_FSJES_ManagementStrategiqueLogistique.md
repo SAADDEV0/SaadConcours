@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agadir (Ibn Zohr). Il est rédigé à partir du programme standard des modules (management stratégique, marketing, contrôle de gestion, microéconomie, statistique, gestion des stocks) et d'un raisonnement vérifié — aucune source officielle disponible pour ce sujet.
-
 ### I. Cochez la ou les bonnes réponses
 
 **1.** Réponse **c) Stratégie de tarification.** Ajuster le prix d'un produit pour le vendre au-dessus de son coût de production relève de la tarification (pricing par les coûts, « cost-plus pricing »).

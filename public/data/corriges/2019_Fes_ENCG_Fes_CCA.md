@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de l'ENCG Fès. Le scan est de faible résolution et les données des dossiers 1 et 2 ne sont pas entièrement cohérentes entre elles : nous signalons chaque hypothèse. Le dossier 3, lisible et cohérent, est corrigé en entier (le BFRE tombe sur un montant rond, 321 200 DH, ce qui confirme la méthode).
+> Le scan est de faible résolution et les données des dossiers 1 et 2 ne sont pas entièrement cohérentes entre elles : nous signalons chaque hypothèse. Le dossier 3, lisible et cohérent, est corrigé en entier (le BFRE tombe sur un montant rond, 321 200 DH, ce qui confirme la méthode).
 
 ## Méthode
 

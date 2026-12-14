@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de l'ENCG Agadir.
-
 **1. Définitions**
 
 a. **Destination touristique** : espace géographique perçu par le touriste comme une entité unique, offrant un ensemble de produits et services touristiques coordonnés (hébergement, attractions, transport) autour d'une identité propre.

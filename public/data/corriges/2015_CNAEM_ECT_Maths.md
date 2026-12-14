@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle du CNAEM. Tous les résultats ont été recalculés (puissances de $A$, suites, intégrales, lois de probabilité).
+> Tous les résultats ont été recalculés (puissances de $A$, suites, intégrales, lois de probabilité).
 
 ## EXERCICE 1
 

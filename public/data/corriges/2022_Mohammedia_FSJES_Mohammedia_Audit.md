@@ -1,8 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Mohammedia.
-
 ## Corrigé indicatif
-
-> Corrigé rédigé à partir de l'énoncé transcrit — pas de correction officielle publiée trouvée.
 
 ### Cas N°1 — Augmentation de capital et droit de souscription
 

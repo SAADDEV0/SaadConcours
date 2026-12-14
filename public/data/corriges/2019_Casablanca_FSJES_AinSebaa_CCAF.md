@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours : il n'émane pas de la FSJES Aïn Sebâa et n'a pas été relu par un enseignant. **L'épreuve pénalise chaque mauvaise réponse de −0,5 pt** : refais les calculs avant de t'y fier, et abstiens-toi plutôt que de cocher au hasard.
+> **L'épreuve pénalise chaque mauvaise réponse de −0,5 pt** : refais les calculs avant de t'y fier, et abstiens-toi plutôt que de cocher au hasard.
 >
 > Attention particulière aux **Q6, Q8 et Q9** : le sujet contient une erreur de calcul sur la variance de X, qui se propage à la droite de régression et au coefficient de corrélation. Les deux lectures sont détaillées ci-dessous.
 

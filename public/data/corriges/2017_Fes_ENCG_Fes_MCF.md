@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de l'ENCG Fès. Nous proposons un plan détaillé pour chacun des deux sujets, avec des références arrêtées à la date du concours (2017).
+> Nous proposons un plan détaillé pour chacun des deux sujets, avec des références arrêtées à la date du concours (2017).
 
 ## Méthode
 

@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Souissi. Un seul sujet est à traiter : deux plans détaillés sont proposés. La durée n'est pas indiquée dans la publication.
+> Un seul sujet est à traiter : deux plans détaillés sont proposés. La durée n'est pas indiquée dans la publication.
 
 ## Sujet 1 : Le projet de dirham électronique au Maroc
 

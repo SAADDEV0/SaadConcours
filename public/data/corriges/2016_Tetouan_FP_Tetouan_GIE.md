@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté Polydisciplinaire de Tétouan : plan détaillé d'une note de synthèse, à rédiger avec vos propres mots.
+> Plan détaillé d'une note de synthèse, à rédiger avec vos propres mots.
 
 ## Analyse du sujet
 

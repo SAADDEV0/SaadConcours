@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FEG Kénitra. L'exercice 2 se prête à deux lectures : celle retenue est expliquée, et la seconde est donnée en fin de corrigé.
+> L'exercice 2 se prête à deux lectures : celle retenue est expliquée, et la seconde est donnée en fin de corrigé.
 
 ## Exercice 1 — Covariances, rendement et risque de portefeuilles
 

@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Salé. L'épreuve compte deux sujets à traiter tous les deux : un plan détaillé en arabe pour le premier, une trame de dialogue en français pour le second.
+> L'épreuve compte deux sujets à traiter tous les deux : un plan détaillé en arabe pour le premier, une trame de dialogue en français pour le second.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل مع العناصر الواجب الاستشهاد بها.
+> تصميم مفصل مع العناصر الواجب الاستشهاد بها.
 
 ## الموضوع الأول : المؤهلات القانونية — الضوابط المؤسسة للقانون
 

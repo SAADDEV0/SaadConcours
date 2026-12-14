@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES d'Aït Melloul. Le sujet demande une dissertation de science politique rédigée en arabe : voici un plan détaillé, avec les repères à citer, et non une copie rédigée.
+> Le sujet demande une dissertation de science politique rédigée en arabe : voici un plan détaillé, avec les repères à citer, et non une copie rédigée.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل للموضوع مع المعطيات الواجب الاستشهاد بها.
+> تصميم مفصل للموضوع مع المعطيات الواجب الاستشهاد بها.
 
 ## المقدمة
 

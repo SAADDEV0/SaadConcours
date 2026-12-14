@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours : il n'émane pas de la FSJES Aïn Sebâa et n'a pas été relu par un enseignant. Les réponses marquées au crayon sur le scan sont celles d'un candidat, pas un barème officiel — elles n'ont pas été reprises telles quelles. Vérifie avant de t'y fier.
+> Les réponses marquées au crayon sur le scan sont celles d'un candidat, pas un barème officiel — elles n'ont pas été reprises telles quelles.
 >
 > Le sous-test 3 précise « quels sont / quelles sont » : **plusieurs réponses peuvent être correctes** par question.
 

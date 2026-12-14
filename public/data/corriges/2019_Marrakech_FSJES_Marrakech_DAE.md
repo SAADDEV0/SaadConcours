@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Marrakech. Le candidat traite une seule question : voici un plan détaillé de chacune. Le sujet écrit « loi 17.73 » : il s'agit de la loi 73-17 de 2018.
+> Le candidat traite une seule question : voici un plan détaillé de chacune. Le sujet écrit « loi 17.73 » : il s'agit de la loi 73-17 de 2018.
 
 ## Question I : l'augmentation du capital de la SA
 

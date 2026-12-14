@@ -1,4 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agdal.
 >
 > QCM de 90 questions, une seule réponse correcte par question, barème +1/-1/0. Seules les 20 premières questions (page 1-2) portent des réponses cerclées sur le scan source ; les suivantes sont corrigées à partir du cours (finance, comptabilité CGNC, contrôle de gestion, économie, statistiques, culture générale, management).
 

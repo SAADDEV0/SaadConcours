@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours. **Ce n'est pas un sujet officiel** de la FSJES Aïn Chock : c'est un concours d'entraînement, une reconstitution non officielle de l'épreuve CCA 2022/2023, dans le format du concours (QCM à quatre propositions et une seule réponse, plus des questions de réflexion). L'énoncé n'est pas publié sur cette fiche. Chaque question est donc rappelée en italique avant sa réponse. Toutes les réponses ont été recalculées.
+> **Ce n'est pas un sujet officiel** de la FSJES Aïn Chock : c'est un concours d'entraînement, une reconstitution non officielle de l'épreuve CCA 2022/2023, dans le format du concours (QCM à quatre propositions et une seule réponse, plus des questions de réflexion). L'énoncé n'est pas publié sur cette fiche. Chaque question est donc rappelée en italique avant sa réponse. Toutes les réponses ont été recalculées.
 >
 > Le document source compte 31 pages. Les captures reçues s'arrêtent après la question de réflexion 2 : les dernières pages, s'il y en a, ne sont pas traitées.
 

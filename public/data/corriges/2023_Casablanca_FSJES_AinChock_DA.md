@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Voici un plan détaillé, avec les textes à citer, et non une copie rédigée.
+> Voici un plan détaillé, avec les textes à citer, et non une copie rédigée.
 
 ## Introduction
 

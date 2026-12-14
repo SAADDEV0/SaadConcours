@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. La partie 2 (IR) n'est pas corrigée, faute d'énoncé : seules les pages 1, 2, 5 et 6 ont été publiées. Pour la partie 3, nous appliquons le barème progressif de l'IS de la LF 2018 et une CM de 0,5 %, règles en vigueur à la date du concours.
+> La partie 2 (IR) n'est pas corrigée, faute d'énoncé : seules les pages 1, 2, 5 et 6 ont été publiées. Pour la partie 3, nous appliquons le barème progressif de l'IS de la LF 2018 et une CM de 0,5 %, règles en vigueur à la date du concours.
 
 ## Partie 1 — Comptabilité
 

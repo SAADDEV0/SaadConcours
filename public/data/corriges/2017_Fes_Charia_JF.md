@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté de Charia de Fès. Dans le cas pratique, le sujet écrit « جد » sans préciser : le corrigé retient le grand-père paternel, seul héritier à ce titre. Calculs refaits : les parts s'additionnent exactement.
+> Dans le cas pratique, le sujet écrit « جد » sans préciser : le corrigé retient le grand-père paternel, seul héritier à ce titre. Calculs refaits : les parts s'additionnent exactement.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : الجواب مبني على مدونة الأسرة، وعند غياب النص يرجع إلى المذهب المالكي (المادة 400).
+> الجواب مبني على مدونة الأسرة، وعند غياب النص يرجع إلى المذهب المالكي (المادة 400).
 
 ## المحور الأول : دور النيابة العامة في مجال الأسرة
 

@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté polydisciplinaire de Nador. Réponses de cours, à développer en quelques lignes chacune.
+> Réponses de cours, à développer en quelques lignes chacune.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : أجوبة مركزة على طريقة أسئلة الدرس.
+> أجوبة مركزة على طريقة أسئلة الدرس.
 
 **السؤال 1 : مبدأ التفريع.** يعني أن يسند الاختصاص إلى المستوى الأقرب إلى المواطن والأقدر على ممارسته بنجاعة، ولا يتدخل المستوى الأعلى إلا إذا تعذر ذلك. نص عليه الفصل 140 من الدستور، وعلى أساسه تتوزع الاختصاصات إلى ذاتية ومشتركة ومنقولة (القوانين التنظيمية 111.14 و112.14 و113.14). وهو يخفف تداخل الاختصاصات لأنه يضع معيارا للاختيار لا لائحة جامدة.
 

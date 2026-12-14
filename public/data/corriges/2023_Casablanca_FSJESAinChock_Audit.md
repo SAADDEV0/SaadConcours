@@ -1,8 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Ain Chock.
-
 ## Q.C.M. — Corrigé indicatif
 
-> Corrigé rédigé à partir de l'énoncé transcrit — pas de correction officielle publiée trouvée. Barème IS/CM supposés en vigueur au moment de la session (2023). Les questions Q2 (taxes) et Q17 (techniques fiscales) sont commentées en détail.
+> Barème IS/CM supposés en vigueur au moment de la session (2023). Les questions Q2 (taxes) et Q17 (techniques fiscales) sont commentées en détail.
 
 ### Épreuve de techniques comptables (Questionnaire E)
 

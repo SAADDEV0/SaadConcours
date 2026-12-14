@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Meknès (Université Moulay Ismaïl). Aucune grille officielle n'a été publiée. Les petites marques visibles sur la photo viennent d'un candidat : elles n'ont pas été reprises. Chaque calcul a été refait.
+> Les petites marques visibles sur la photo viennent d'un candidat : elles n'ont pas été reprises. Chaque calcul a été refait.
 >
 > **Une seule case à noircir par question** : 20 questions en 1 h 30. Le sujet mêle questions de cours (analyse financière, GRH, comptabilité analytique) et dix petits calculs de comptabilité générale. Quatre calculs (Q 13, 14, 15 et 20) ne tombent sur aucune des valeurs proposées : la bonne case est alors « Autre ».
 

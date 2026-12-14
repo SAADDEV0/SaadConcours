@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Pour les définitions, visez 3 à 5 lignes chacune avec un auteur ou une institution de référence ; pour la question 2, un **tableau comparatif** suivi d'un court commentaire est très apprécié.
+> Pour les définitions, visez 3 à 5 lignes chacune avec un auteur ou une institution de référence ; pour la question 2, un **tableau comparatif** suivi d'un court commentaire est très apprécié.
 
 ## Question 1 — Définitions
 

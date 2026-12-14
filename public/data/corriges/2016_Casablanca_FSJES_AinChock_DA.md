@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la faculté de droit Aïn Chock. Voici une introduction et un plan de commentaire.
+> Voici une introduction et un plan de commentaire.
 
 ## Introduction
 

@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agadir (Ibn Zohr). Il est rédigé à partir du programme standard du module (économie monétaire et financière) — aucune grille de correction officielle disponible pour ce sujet.
-
 **Introduction**
 - Les marchés de capitaux désignent l'ensemble des marchés sur lesquels s'échangent des capitaux, c'est-à-dire l'offre et la demande de financement à court, moyen et long terme.
 - Au Maroc, ces marchés se sont structurés et modernisés depuis les réformes de libéralisation financière des années 1990 (réforme du marché des capitaux de 1993, création du Conseil Déontologique des Valeurs Mobilières, réforme de la Bourse de Casablanca).

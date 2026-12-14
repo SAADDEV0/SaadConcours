@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aït Melloul (Université Ibn Zohr). Aucune grille officielle n'a été publiée. Les croix visibles sur le scan sont celles d'un candidat et plusieurs sont fausses (Q 25, Q 26, Q 37…) : ne t'y fie pas. Vérifie avant de t'y fier.
+> Les croix visibles sur le scan sont celles d'un candidat et plusieurs sont fausses (Q 25, Q 26, Q 37…) : ne t'y fie pas.
 >
 > **« Cochez la ou les bonnes réponses »** : plusieurs lettres peuvent être justes par question.
 

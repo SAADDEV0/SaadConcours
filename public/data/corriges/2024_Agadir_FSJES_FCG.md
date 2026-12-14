@@ -1,4 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agadir (Ibn Zohr).
 >
 > QCM à réponses multiples possibles (l'énoncé le précise : « cochez la ou les bonne(s) réponse(s) »). **Aucune réponse n'est cochée sur le scan source** : chaque réponse est justifiée à partir du cours (économie, gestion financière, comptabilité, fiscalité), avec le détail des calculs quand la question en comporte.
 

@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Souissi. Les calculs ont été refaits et arrondis à trois décimales, comme le demande le sujet. Le scan porte des annotations manuscrites d'un candidat autour de l'équation (2) : elles ne font pas partie du sujet.
+> Les calculs ont été refaits et arrondis à trois décimales, comme le demande le sujet. Le scan porte des annotations manuscrites d'un candidat autour de l'équation (2) : elles ne font pas partie du sujet.
 
 ## Partie I : la fonction de Cobb-Douglas $Q = A L^{1/4} K^{3/4}$
 

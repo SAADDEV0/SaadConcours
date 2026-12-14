@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJP de Settat. Plusieurs réponses peuvent être justes pour une même question ; références : lois 5-96 et 17-95, DOC.
+> Plusieurs réponses peuvent être justes pour une même question ; références : lois 5-96 et 17-95, DOC.
 
 **1-** **b** — Aucune proposition n'est une définition juridique satisfaisante ; b, qui parle de « règles », est la moins éloignée. Le droit des sociétés est l'ensemble des règles de droit privé régissant la constitution, le fonctionnement et la dissolution des sociétés.
 

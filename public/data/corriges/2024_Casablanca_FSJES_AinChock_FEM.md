@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Pour chaque question : un plan détaillé, puis une proposition de réponse à la longueur demandée, à adapter et non à recopier. La question 2 se traite **en anglais**.
+> Pour chaque question : un plan détaillé, puis une proposition de réponse à la longueur demandée, à adapter et non à recopier. La question 2 se traite **en anglais**.
 
 ## Méthode commune aux deux questions
 

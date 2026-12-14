@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Souissi. Les points visibles devant certaines propositions sur le scan viennent d'un candidat, et beaucoup sont faux (Q 3, Q 4, Q 5, Q 11, Q 13…) : ils n'ont pas été repris. Le document diffusé s'arrête à la question 65. Vérifie avant de t'y fier.
+> Les points visibles devant certaines propositions sur le scan viennent d'un candidat, et beaucoup sont faux (Q 3, Q 4, Q 5, Q 11, Q 13…) : ils n'ont pas été repris. Le document diffusé s'arrête à la question 65.
 >
 > **Une seule bonne réponse par question**, en 1 heure : le sujet se joue sur la **vitesse**.
 

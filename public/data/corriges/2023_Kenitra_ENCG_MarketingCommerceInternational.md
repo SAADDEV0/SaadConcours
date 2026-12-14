@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de l'ENCG Kénitra. Il est rédigé à partir du programme standard du module (marketing digital et communication) — question de réflexion ouverte, aucune grille de correction officielle disponible pour ce sujet.
-
 ### Le concept de marketing d'influence
 
 Le marketing d'influence consiste, pour une marque, à s'associer à des « influenceurs » (personnalités disposant d'une communauté engagée sur les réseaux sociaux — blogueurs, YouTubeurs, Instagrammeurs...) pour promouvoir ses produits ou services auprès de leur audience, en s'appuyant sur la confiance et la proximité perçue entre l'influenceur et ses followers plutôt que sur la publicité classique descendante.

@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Meknès, avec calculs détaillés.
-
 **Question préliminaire — Intérêt de l'actuariat pour l'entreprise**
 
 L'actuariat permet de quantifier et de tarifer les risques (assurance, retraite, prévoyance), d'assurer la solvabilité financière de l'entreprise face à des engagements futurs incertains, et d'éclairer les décisions de gestion des risques (provisionnement, réassurance).

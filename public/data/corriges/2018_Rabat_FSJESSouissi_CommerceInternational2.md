@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Souissi. Sujet de dissertation, sans grille de notation officielle publiée.
+> Sujet de dissertation.
 
 **Plan indicatif — Le commerce international, entre droit et économie**
 

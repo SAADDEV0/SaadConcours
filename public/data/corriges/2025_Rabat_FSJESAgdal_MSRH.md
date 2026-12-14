@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agdal. Le sujet admet « la ou les » bonnes réponses ; le corrigé donne la lettre attendue et signale les questions où une autre proposition se défend. Le début de la question 12 manque sur les photos : sa réponse est déduite des propositions.
+> Le sujet admet « la ou les » bonnes réponses ; le corrigé donne la lettre attendue et signale les questions où une autre proposition se défend. Le début de la question 12 manque sur les photos : sa réponse est déduite des propositions.
 
 ## Méthode
 

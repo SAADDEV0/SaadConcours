@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agdal : plans détaillés pour les deux sujets. **Un seul sujet est à traiter.**
+> Plans détaillés pour les deux sujets. **Un seul sujet est à traiter.**
 
 # Sujet 1 — La régionalisation avancée, nouveau cadre de la gouvernance territoriale
 

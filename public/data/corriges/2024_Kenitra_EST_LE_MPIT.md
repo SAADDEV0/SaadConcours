@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de l'EST de Kénitra (Université Ibn Tofaïl). Les passages surlignés et les flèches visibles sur le scan viennent d'un candidat, et plusieurs sont faux (Q 11, Q 16, Q 18, Q 24…) : ils n'ont pas été repris. Vérifie avant de t'y fier.
+> Les passages surlignés et les flèches visibles sur le scan viennent d'un candidat, et plusieurs sont faux (Q 11, Q 16, Q 18, Q 24…) : ils n'ont pas été repris.
 >
 > **Une seule bonne réponse par question.** La source ne publie que les pages 1 à 3 (questions 1 à 31).
 

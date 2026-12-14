@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Les points sur le scan à côté de certaines propositions sont les marques d'un candidat. Elles ne sont pas toujours justes et n'ont pas été reprises. **Barème négatif** : une mauvaise réponse coûte autant qu'une bonne en rapporte. Quand les propositions ne correspondent pas au calcul juste, nous le disons : il vaut alors mieux s'abstenir.
+> Les points sur le scan à côté de certaines propositions sont les marques d'un candidat. Elles ne sont pas toujours justes et n'ont pas été reprises. **Barème négatif** : une mauvaise réponse coûte autant qu'une bonne en rapporte. Quand les propositions ne correspondent pas au calcul juste, nous le disons : il vaut alors mieux s'abstenir.
 
 ## Épreuve de comptabilité
 

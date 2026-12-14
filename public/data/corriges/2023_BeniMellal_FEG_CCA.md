@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FEG Béni Mellal. 50 QCM en 2 heures. Tous les calculs ont été refaits. Les annotations au stylo d'un candidat visibles sur le scan ne sont pas des réponses fiables. **Le cas de paie (Q 12 à Q 15) contient des incohérences** : les montants proposés ne se retrouvent pas par un calcul conforme aux règles de 2023 ; le corrigé donne le bon calcul et signale l'écart.
+> 50 QCM en 2 heures. Tous les calculs ont été refaits. Les annotations au stylo d'un candidat visibles sur le scan ne sont pas des réponses fiables. **Le cas de paie (Q 12 à Q 15) contient des incohérences** : les montants proposés ne se retrouvent pas par un calcul conforme aux règles de 2023 ; le corrigé donne le bon calcul et signale l'écart.
 
 ## Partie 1 : Comptabilité - Fiscalité
 

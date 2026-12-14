@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Mohammedia. Il est rédigé à partir du programme standard du module (économétrie appliquée, macroéconomie, marchés monétaires) et d'un raisonnement vérifié — aucune source officielle disponible pour ce sujet.
-
 ### Questions
 
 1. **Les trois approches du PIB** : l'approche par la production (somme des valeurs ajoutées des unités productrices), l'approche par la dépense (somme de la consommation finale, de l'investissement, des dépenses publiques et du solde extérieur), et l'approche par le revenu (somme des revenus distribués : salaires, profits, impôts nets de subventions).

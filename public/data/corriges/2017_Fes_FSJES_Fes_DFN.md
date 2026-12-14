@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Fès. Respectez la consigne des deux lignes aux questions 1 et 2 : le jury attend de la précision, pas du volume. La question 3 appelle une réponse nuancée et argumentée, sans prise de position militante.
+> Respectez la consigne des deux lignes aux questions 1 et 2 : le jury attend de la précision, pas du volume. La question 3 appelle une réponse nuancée et argumentée, sans prise de position militante.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : أجوبة مركزة وتصميم للسؤال الأخير.
+> أجوبة مركزة وتصميم للسؤال الأخير.
 
 ## السؤال الأول : التعليل
 

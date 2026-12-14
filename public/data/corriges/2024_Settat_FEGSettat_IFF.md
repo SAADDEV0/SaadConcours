@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FEG Settat. Les coches et flèches visibles sur le scan sont celles d'un candidat, souvent fausses (Q 11, Q 13, Q 30, Q 33…) : ne vous y fiez pas. Calculs refaits pour les questions 30 à 35. Les règles fiscales renvoient au CGI marocain.
+> Les coches et flèches visibles sur le scan sont celles d'un candidat, souvent fausses (Q 11, Q 13, Q 30, Q 33…) : ne vous y fiez pas. Calculs refaits pour les questions 30 à 35. Les règles fiscales renvoient au CGI marocain.
 
 ## Analyse financière et choix d'investissement (Q 1 à Q 6)
 

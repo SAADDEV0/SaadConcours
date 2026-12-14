@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJP de Settat. Le sujet ne précise pas si une seule proposition est juste par question : plusieurs questions en admettent deux ou plus, et elles sont signalées. Les lettres A à D correspondent aux propositions 1 à 4 du sujet.
+> Le sujet ne précise pas si une seule proposition est juste par question : plusieurs questions en admettent deux ou plus, et elles sont signalées. Les lettres A à D correspondent aux propositions 1 à 4 du sujet.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل مع العناصر الواجب الاستشهاد بها.
+> تصميم مفصل مع العناصر الواجب الاستشهاد بها.
 
 **1 -** **D** — قبل صدور حكم نهائي، يحول العفو الخاص دون المتابعة أو يوقفها؛ وبعد الحكم يعفي من تنفيذ العقوبة كلا أو بعضا. ولا يمس حقوق الغير ولا الدعوى المدنية. الجواب المنتظر D، مع العلم أن أثره يختلف بحسب وقت صدوره.
 

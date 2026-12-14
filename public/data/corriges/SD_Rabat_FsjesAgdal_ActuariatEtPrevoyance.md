@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agdal, avec calculs détaillés.
-
 **Partie 1 — Mathématiques**
 
 **Exercice 1 — déterminant de M :**

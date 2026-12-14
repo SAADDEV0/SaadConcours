@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agdal, avec calculs détaillés.
-
 **Partie I — Analyse mathématique et mathématiques financières**
 
 **Exercice 1 — Comparaison de 3 placements sur 2 ans :**

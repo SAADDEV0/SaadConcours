@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Souissi (Université Mohammed V de Rabat). Aucune grille officielle n'a été publiée. Chaque calcul a été refait.
+> Chaque calcul a été refait.
 >
 > **Une ou plusieurs bonnes réponses par question** (« Cochez la ou les bonnes réponses ») : 40 QCM et un paragraphe bilingue en **une heure**. Plusieurs questions sont des pièges : la Q 8 (un amortissement n'est jamais décaissé) et les Q 23, 25, 27 et 30, qui demandent le montant porté au **débit** (ou au crédit) d'un compte qui ne fonctionne pas dans ce sens pour l'opération. La bonne réponse est alors **0**.
 >

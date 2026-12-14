@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Meknès (Université Moulay Ismaïl). Les coches visibles sur le scan viennent d'un candidat et plusieurs sont fausses (Q 1, Q 7, Q 45…) : elles n'ont pas été reprises. Chaque calcul a été refait. Vérifie avant de t'y fier.
+> Les coches visibles sur le scan viennent d'un candidat et plusieurs sont fausses (Q 1, Q 7, Q 45…) : elles n'ont pas été reprises. Chaque calcul a été refait.
 >
 > **Une seule bonne réponse par question** (50 questions en 1 h 30, soit moins de 2 minutes par question).
 

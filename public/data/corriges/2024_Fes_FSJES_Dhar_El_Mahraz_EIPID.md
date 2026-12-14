@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Le sujet ne donne ni durée ni barème. Pour chacun des deux sujets au choix, voici un plan détaillé à rédiger sur la copie, avec des exemples marocains à mobiliser.
+> Le sujet ne donne ni durée ni barème. Pour chacun des deux sujets au choix, voici un plan détaillé à rédiger sur la copie, avec des exemples marocains à mobiliser.
 
 ## Méthode
 

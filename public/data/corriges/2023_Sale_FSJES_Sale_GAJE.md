@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Salé. Le sujet demande une réponse concise et structurée en arabe : voici un plan détaillé, avec les textes à citer.
+> Le sujet demande une réponse concise et structurée en arabe : voici un plan détaillé, avec les textes à citer.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل مع العناصر الواجب الاستشهاد بها.
+> تصميم مفصل مع العناصر الواجب الاستشهاد بها.
 
 ## المقدمة
 

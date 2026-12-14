@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté Polydisciplinaire de Taroudant. Pour chaque sujet au choix, on donne une problématique, un plan détaillé et les références attendues. La partie II est personnelle : on propose une méthode et une trame, à adapter à son propre parcours.
+> Pour chaque sujet au choix, on donne une problématique, un plan détaillé et les références attendues. La partie II est personnelle : on propose une méthode et une trame, à adapter à son propre parcours.
 
 ## I) Sujet 1 : modèles et théories de la communication
 

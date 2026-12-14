@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Settat.
-
 **I. Marketing général**
 
 1. **Motivations SONCAS** : Sécurité, Orgueil, Nouveauté, Confort, Argent, Sympathie — grille utilisée en argumentation commerciale pour identifier le ou les leviers psychologiques dominants chez un client et adapter le discours de vente en conséquence.

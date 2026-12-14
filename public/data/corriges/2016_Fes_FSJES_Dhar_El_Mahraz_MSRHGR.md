@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Il s'agit d'un plan détaillé, pas d'une copie rédigée. Le sujet date de septembre 2016, juste après l'entrée en vigueur des lois organiques sur les collectivités territoriales (2015) : on peut l'actualiser avec la Charte de la déconcentration (2018), mais l'analyse doit d'abord s'appuyer sur le cadre de 2015.
+> Il s'agit d'un plan détaillé, pas d'une copie rédigée. Le sujet date de septembre 2016, juste après l'entrée en vigueur des lois organiques sur les collectivités territoriales (2015) : on peut l'actualiser avec la Charte de la déconcentration (2018), mais l'analyse doit d'abord s'appuyer sur le cadre de 2015.
 
 ## Méthode
 

@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Souissi, avec calculs détaillés.
-
 **Partie 1 — Mathématiques**
 
 **Exercice 1 :** f(x,y,z)=(x, -3y+4z, -2y+3z), matrice M=[[1,0,0],[0,-3,4],[0,-2,3]].

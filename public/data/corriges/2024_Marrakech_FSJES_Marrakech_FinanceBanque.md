@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Marrakech. Il est rédigé à partir du programme standard des modules concernés (système financier marocain, gestion de portefeuille, mathématiques financières) et de calculs vérifiés — aucune grille de correction officielle disponible pour ce sujet.
-
 ### Exercice 1 (au choix)
 
 **Sujet 1 — Le système bancaire marocain : caractéristiques et limites dans le financement de l'entreprise**

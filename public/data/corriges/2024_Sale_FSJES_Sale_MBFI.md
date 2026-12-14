@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Salé. Le sujet ne donne ni durée ni consigne : il appelle une dissertation qui relie les trois notions. Chiffres arrondis, à citer comme ordres de grandeur.
+> Le sujet ne donne ni durée ni consigne : il appelle une dissertation qui relie les trois notions. Chiffres arrondis, à citer comme ordres de grandeur.
 
 ## Introduction
 - **Accroche** : en 2022, l'inflation a atteint 6,6 % au Maroc, du jamais-vu depuis le début des années 1990 ; Bank Al-Maghrib a alors relevé son taux directeur pour la première fois depuis 2008.

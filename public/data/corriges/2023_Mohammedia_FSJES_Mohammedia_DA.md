@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Mohammedia. Le candidat traite une seule question : voici un plan détaillé de chacune.
+> Le candidat traite une seule question : voici un plan détaillé de chacune.
 
 ## Question 1 : l'encadrement juridique de l'entreprise
 

@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle du CNAEM. Il propose une problématique et un plan pour les deux exercices d'économie, puis une solution argumentée pour chacun des quatre dossiers de droit, avec les textes marocains en vigueur en mai 2017 (Code du travail, Dahir des obligations et contrats, loi 17-97 sur la propriété industrielle).
+> Il propose une problématique et un plan pour les deux exercices d'économie, puis une solution argumentée pour chacun des quatre dossiers de droit, avec les textes marocains en vigueur en mai 2017 (Code du travail, Dahir des obligations et contrats, loi 17-97 sur la propriété industrielle).
 
 ## I. ÉCONOMIE
 

@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Meknès. L'épreuve comprend un sujet général commun et un sujet de spécialité : voici un plan détaillé de chacun.
+> L'épreuve comprend un sujet général commun et un sujet de spécialité : voici un plan détaillé de chacun.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل مع العناصر الواجب الاستشهاد بها.
+> تصميم مفصل مع العناصر الواجب الاستشهاد بها.
 
 ## الموضوع العام : القانون والوسائل التكنولوجية الحديثة : أية علاقة ؟
 

@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES d'El Kelâa des Sraghna. Le sujet tient en trois notions : voici un plan détaillé de dissertation en arabe, avec les textes à citer, et non une copie rédigée.
+> Le sujet tient en trois notions : voici un plan détaillé de dissertation en arabe, avec les textes à citer, et non une copie rédigée.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل للموضوع مع النصوص الواجب الاستشهاد بها.
+> تصميم مفصل للموضوع مع النصوص الواجب الاستشهاد بها.
 
 ## المقدمة
 

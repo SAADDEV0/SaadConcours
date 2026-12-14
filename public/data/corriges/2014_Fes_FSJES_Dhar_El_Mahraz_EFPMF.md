@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Il s'agit d'un plan détaillé, pas d'une copie rédigée, replacé dans le contexte de 2014 : les banques participatives n'existaient pas encore au Maroc.
+> Il s'agit d'un plan détaillé, pas d'une copie rédigée, replacé dans le contexte de 2014 : les banques participatives n'existaient pas encore au Maroc.
 
 ## Méthode
 

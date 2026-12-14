@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours (non officiel) — aucun corrigé officiel de la FSJES Mohammedia n'a été retrouvé pour ce concours.
-
 ## Exercice 1 — Coût de production avec sous-produit (ERRAOUI)
 
 *Hypothèse retenue, non précisée explicitement dans l'énoncé mais nécessaire au calcul :* l'ensemble de la matière traitée en atelier 1 se retrouve, sans perte, dans le produit fini P et le sous-produit S. Le sous-produit représentant 20 % du poids de P : P + 0,2P = 9 000 kg ⇒ **P = 7 500 kg** et **S = 1 500 kg**.

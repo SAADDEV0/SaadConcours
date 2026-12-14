@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agdal. Le sujet est volontairement large : le risque principal est la liste de lois. Plan détaillé ; les textes postérieurs à 2018 sont à citer comme prolongement seulement.
+> Le sujet est volontairement large : le risque principal est la liste de lois. Plan détaillé ; les textes postérieurs à 2018 sont à citer comme prolongement seulement.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل يتجنب السرد التاريخي.
+> تصميم مفصل يتجنب السرد التاريخي.
 
 ## المقدمة
 

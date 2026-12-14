@@ -1,8 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FEG Guelmim.
-
 ## Corrigé indicatif
 
-> Corrigé rédigé à partir de l'énoncé transcrit — pas de correction officielle publiée trouvée pour cette session. Épreuve de dissertation/questions de cours : ce corrigé propose une trame de réponse structurée, pas une réponse unique figée.
+> Épreuve de dissertation/questions de cours : ce corrigé propose une trame de réponse structurée, pas une réponse unique figée.
 
 ### Partie 1
 

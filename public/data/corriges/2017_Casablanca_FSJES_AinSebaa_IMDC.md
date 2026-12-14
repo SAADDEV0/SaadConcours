@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours : il n'émane pas de la FSJES Aïn Sebâa et n'a pas été relu par un enseignant. Le barème du sujet est explicite — **14 points** pour la question de synthèse, **6 points** pour les trois définitions, soit 2 points chacune. Ne sacrifie pas la partie II : elle rapporte davantage au temps passé.
+> Le barème du sujet est explicite — **14 points** pour la question de synthèse, **6 points** pour les trois définitions, soit 2 points chacune. Ne sacrifie pas la partie II : elle rapporte davantage au temps passé.
 
 ## I — Comment les entreprises peuvent-elles gérer leur e-réputation en gérant leur marque via les médias sociaux ? (14 points)
 

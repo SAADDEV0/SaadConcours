@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Oujda. Le sujet appelle une réponse rédigée en arabe : voici un plan détaillé pour la première question et les éléments attendus pour la seconde, avec les textes à citer.
+> Le sujet appelle une réponse rédigée en arabe : voici un plan détaillé pour la première question et les éléments attendus pour la seconde, avec les textes à citer.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل للسؤال الأول وعناصر الجواب عن السؤال الثاني.
+> تصميم مفصل للسؤال الأول وعناصر الجواب عن السؤال الثاني.
 
 ## السؤال الأول : ميثاق الاستثمار الجديد والمعاملات الإلكترونية (10 نقط)
 

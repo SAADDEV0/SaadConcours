@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJP de Settat. Le candidat ne traite qu'un des deux sujets : voici un plan détaillé pour chacun, avec les textes à citer.
+> Le candidat ne traite qu'un des deux sujets : voici un plan détaillé pour chacun, avec les textes à citer.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل لكل موضوع، ويكفي المترشح أن يعالج موضوعا واحدا.
+> تصميم مفصل لكل موضوع، ويكفي المترشح أن يعالج موضوعا واحدا.
 
 ## الموضوع الأول : الوسائل البديلة لحل المنازعات كضمانة لتشجيع الاستثمار
 

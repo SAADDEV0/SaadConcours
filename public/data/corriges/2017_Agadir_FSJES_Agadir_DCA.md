@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES d'Agadir. Le sujet demande de choisir des règles : trois ou quatre suffisent, à condition de les discuter.
+> Le sujet demande de choisir des règles : trois ou quatre suffisent, à condition de les discuter.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل يعتمد قواعد مختارة كما يطلب الموضوع.
+> تصميم مفصل يعتمد قواعد مختارة كما يطلب الموضوع.
 
 ## المقدمة
 

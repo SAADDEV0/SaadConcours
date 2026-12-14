@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté polydisciplinaire de Nador. Le sujet porte une coquille dans l'année (« 20120/2019 ») : il s'agit de la session 2019-2020, l'épreuve datant du 27 septembre 2019. La question 5 appelle un raisonnement plutôt qu'un texte.
+> Le sujet porte une coquille dans l'année (« 20120/2019 ») : il s'agit de la session 2019-2020, l'épreuve datant du 27 septembre 2019. La question 5 appelle un raisonnement plutôt qu'un texte.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : أجوبة مركزة مع الفصول القانونية.
+> أجوبة مركزة مع الفصول القانونية.
 
 ## القانون المدني
 

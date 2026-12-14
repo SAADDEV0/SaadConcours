@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Meknès. Le sujet de spécialité se traite en arabe ou en français : voici un plan détaillé en arabe ; le sujet général est traité sur une autre fiche.
+> Le sujet de spécialité se traite en arabe ou en français : voici un plan détaillé en arabe ; le sujet général est traité sur une autre fiche.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل مع العناصر الواجب الاستشهاد بها.
+> تصميم مفصل مع العناصر الواجب الاستشهاد بها.
 
 ## الموضوع العام : القانون والوسائل التكنولوجية الحديثة
 

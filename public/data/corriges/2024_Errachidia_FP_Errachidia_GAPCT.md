@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté polydisciplinaire de l'Université Moulay Ismaïl. Le sujet ne nomme pas la ville : l'université n'ayant qu'une faculté polydisciplinaire, à Errachidia, la fiche y est rattachée. Voici un plan détaillé pour chacun des deux sujets, pas une copie rédigée.
+> Le sujet ne nomme pas la ville : l'université n'ayant qu'une faculté polydisciplinaire, à Errachidia, la fiche y est rattachée. Voici un plan détaillé pour chacun des deux sujets, pas une copie rédigée.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل لكل موضوع، والمطلوب من المترشح معالجة موضوع واحد.
+> تصميم مفصل لكل موضوع، والمطلوب من المترشح معالجة موضوع واحد.
 
 ## الموضوع الأول : تدبير مالية الجماعات الترابية في ظل الأزمات
 

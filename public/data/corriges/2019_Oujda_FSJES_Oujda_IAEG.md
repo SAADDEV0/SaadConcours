@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Oujda. La consigne demande de **répondre en bref** : le jury attend une réponse structurée et technique (1 à 2 copies doubles), pas une dissertation. Les éléments de contexte marocain sont à actualiser avant le concours.
+> La consigne demande de **répondre en bref** : le jury attend une réponse structurée et technique (1 à 2 copies doubles), pas une dissertation. Les éléments de contexte marocain sont à actualiser avant le concours.
 
 ## Structure conseillée
 

@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle. **Établissement :** le sujet ne porte pas de nom de faculté. D'après nos recherches, la filière d'excellence « Entrepreneuriat et Gestion de Projet » ouverte en 2024-2025 avec test écrit est celle de la **Faculté Polydisciplinaire de Safi** (Université Cadi Ayyad), d'où l'attribution retenue ici. Si tu as passé ce concours ailleurs, signale-le-nous. Vérifie avant de t'y fier.
+> **Établissement :** le sujet ne porte pas de nom de faculté. D'après nos recherches, la filière d'excellence « Entrepreneuriat et Gestion de Projet » ouverte en 2024-2025 avec test écrit est celle de la **Faculté Polydisciplinaire de Safi** (Université Cadi Ayyad), d'où l'attribution retenue ici. Si tu as passé ce concours ailleurs, signale-le-nous.
 >
 > **Une seule bonne réponse par question** : 40 questions en 1 h 30, **sans calculatrice**.
 

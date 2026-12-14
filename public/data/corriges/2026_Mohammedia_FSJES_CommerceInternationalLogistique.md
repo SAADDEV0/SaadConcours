@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Mohammedia. Hypothèses retenues :
+> Hypothèses retenues :
 > - la « valeur des marchandises » (80 000 USD) est le prix de la marchandise seule, hors transport et assurance ;
 > - l'assurance est calculée à 0,50 % de la valeur marchandise + transport, la lecture la plus courante en examen. Le calcul exact sur une valeur CIF qui inclut l'assurance elle-même est donné en complément : l'écart est d'une vingtaine de dirhams ;
 > - la TVA à l'importation est récupérable : elle pèse sur la trésorerie, pas sur le coût de revient ;

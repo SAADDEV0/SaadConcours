@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Mohammedia, avec calculs détaillés.
-
 **I. Sujets de culture générale (plans de réponse)**
 
 **1. Logistique et politique d'entreprise**

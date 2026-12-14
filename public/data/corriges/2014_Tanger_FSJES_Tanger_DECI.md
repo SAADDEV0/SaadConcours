@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Tanger. Le sujet comporte deux questions en une heure : voici des éléments de réponse structurés pour chacune.
+> Le sujet comporte deux questions en une heure : voici des éléments de réponse structurés pour chacune.
 
 ## 1. Morale, déontologie, droit
 

@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Le sujet n'est pas daté et ne donne ni le taux de l'IS ni celui de la CM. Nous montrons que la conclusion fiscale ne dépend pas de l'hypothèse choisie : la cotisation minimale l'emporte dans tous les régimes.
+> Le sujet n'est pas daté et ne donne ni le taux de l'IS ni celui de la CM. Nous montrons que la conclusion fiscale ne dépend pas de l'hypothèse choisie : la cotisation minimale l'emporte dans tous les régimes.
 
 ## Comptabilité générale
 

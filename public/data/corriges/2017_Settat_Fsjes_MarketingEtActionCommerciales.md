@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Settat, avec justifications.
-
 **I - Management**
 
 1. **a, b, d** — Le modèle du cabinet A.D. Little distingue trois catégories de technologies selon leur importance concurrentielle : technologies **de base** (maîtrisées par tous), technologies **clés** (fondent l'avantage concurrentiel) et technologies **émergentes** (encore en développement, à fort potentiel futur).

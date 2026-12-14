@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de l'ENCG Kénitra. Il est rédigé à partir du programme standard des modules concernés (économie monétaire et financière, statistique descriptive, comptabilité générale et CGNC) et d'un calcul vérifié — aucune grille de correction officielle disponible pour ce sujet. Le scan source porte des cases cochées à la main par un candidat ; ces coches n'ont pas été utilisées comme source de vérité (elles peuvent être erronées) — chaque réponse ci-dessous a été redéterminée indépendamment.
+> Le scan source porte des cases cochées à la main par un candidat ; ces coches n'ont pas été utilisées comme source de vérité (elles peuvent être erronées) — chaque réponse ci-dessous a été redéterminée indépendamment.
 
 ### Sujet n°1 — Le rôle du système financier
 

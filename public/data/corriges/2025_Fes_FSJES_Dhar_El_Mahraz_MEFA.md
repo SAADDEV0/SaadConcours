@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Le sujet ne donne ni durée ni barème. Tous les calculs de l'exercice ont été refaits ; le sujet demande trois chiffres après la virgule, mais l'estimation des coefficients doit se faire avec la matrice inverse exacte (voir le piège de la question 3).
+> Le sujet ne donne ni durée ni barème. Tous les calculs de l'exercice ont été refaits ; le sujet demande trois chiffres après la virgule, mais l'estimation des coefficients doit se faire avec la matrice inverse exacte (voir le piège de la question 3).
 
 ## Méthode
 

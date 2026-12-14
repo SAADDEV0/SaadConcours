@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Casablanca. Le candidat traite un seul sujet en une heure : voici un plan court pour chacun.
+> Le candidat traite un seul sujet en une heure : voici un plan court pour chacun.
 
 ## Sujet 1 : la démocratie participative, méthode innovante pour le développement
 

@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Le sujet de réflexion est corrigé sous forme de plan détaillé ; les calculs de l'exercice sont posés et vérifiés.
+> Le sujet de réflexion est corrigé sous forme de plan détaillé ; les calculs de l'exercice sont posés et vérifiés.
 
 ## Méthode
 

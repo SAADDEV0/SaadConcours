@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Le dossier II contient une incohérence : 25 pièces à 307,20 DH donnent un chiffre d'affaires de 6 400 DH, alors que les charges sont exprimées **en milliers de dirhams** (5 190 milliers). Nous retenons la seule lecture cohérente : **25 000 pièces**, soit un chiffre d'affaires de 6 400 milliers de DH. Tous les montants du dossier II sont donc en milliers de dirhams (KDH).
+> Le dossier II contient une incohérence : 25 pièces à 307,20 DH donnent un chiffre d'affaires de 6 400 DH, alors que les charges sont exprimées **en milliers de dirhams** (5 190 milliers). Nous retenons la seule lecture cohérente : **25 000 pièces**, soit un chiffre d'affaires de 6 400 milliers de DH. Tous les montants du dossier II sont donc en milliers de dirhams (KDH).
 
 ## Méthode
 

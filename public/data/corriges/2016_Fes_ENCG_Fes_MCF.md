@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de l'ENCG Fès. Trois points du sujet sont imprécis et nous indiquons l'hypothèse retenue : la date « 10/10 » de l'exercice 3 (lue 10/03, puisque toutes les opérations sont de mars), la valeur des deux lettres de change (lue 9 000 DH chacune), et la durée $n$ de l'exercice 1, qui n'est pas cohérente avec les données (voir ci-dessous).
+> Trois points du sujet sont imprécis et nous indiquons l'hypothèse retenue : la date « 10/10 » de l'exercice 3 (lue 10/03, puisque toutes les opérations sont de mars), la valeur des deux lettres de change (lue 9 000 DH chacune), et la durée $n$ de l'exercice 1, qui n'est pas cohérente avec les données (voir ci-dessous).
 
 ## Méthode
 

@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Le sujet autorise **plusieurs bonnes réponses** par question : nous donnons toutes celles qui sont exactes. La copie photographiée porte les coches d'un candidat, que nous n'avons pas suivies (plusieurs sont fausses : Q3, Q6, Q15…). Quatre questions posent problème et sont signalées : Q25 (aucune proposition exacte), Q33 (total ambigu), Q36 (exposant illisible) et Q38 (deux réponses justes).
+> Le sujet autorise **plusieurs bonnes réponses** par question : nous donnons toutes celles qui sont exactes. La copie photographiée porte les coches d'un candidat, que nous n'avons pas suivies (plusieurs sont fausses : Q3, Q6, Q15…). Quatre questions posent problème et sont signalées : Q25 (aucune proposition exacte), Q33 (total ambigu), Q36 (exposant illisible) et Q38 (deux réponses justes).
 
 ## Méthode et barème
 

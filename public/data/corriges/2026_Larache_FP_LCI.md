@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté Polydisciplinaire de Larache. La copie photographiée portait les coches d'un candidat sur les questions 1 à 6 (dont une fausse, EXW à la question 3) : elles ont été retirées du scan et ne sont pas reprises ici.
+> La copie photographiée portait les coches d'un candidat sur les questions 1 à 6 (dont une fausse, EXW à la question 3) : elles ont été retirées du scan et ne sont pas reprises ici.
 
 ## Stratégie
 

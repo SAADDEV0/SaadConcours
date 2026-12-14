@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Sebaâ. Chaque calcul a été refait ; les lettres renvoient aux propositions du sujet (A à D, E si toutes sont fausses). La dernière colonne du tableau statistique, l'énoncé de la Q13 et les propositions B et C de la Q24 manquent sur le scan : les réponses concernées le signalent.
+> Chaque calcul a été refait ; les lettres renvoient aux propositions du sujet (A à D, E si toutes sont fausses). La dernière colonne du tableau statistique, l'énoncé de la Q13 et les propositions B et C de la Q24 manquent sur le scan : les réponses concernées le signalent.
 
 ## Stratégie : barème négatif
 

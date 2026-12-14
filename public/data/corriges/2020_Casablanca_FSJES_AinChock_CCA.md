@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. L'épreuve (formation continue, rentrée 2020) ne date pas l'exercice N : nous l'assimilons à 2020, et N-1 à 2019. Nous appliquons donc :
+> L'épreuve (formation continue, rentrée 2020) ne date pas l'exercice N : nous l'assimilons à 2020, et N-1 à 2019. Nous appliquons donc :
 > - IS de N-1 (2019) : barème progressif 10 % / 17,5 % / 31 % (sommes à déduire 0 ; 22 500 ; 157 500) ;
 > - IS de N (2020, loi de finances 2020) : barème progressif 10 % / 20 % / 31 % (sommes à déduire 0 ; 30 000 ; 140 000). CCAFC est une société commerciale : le taux de 28 % des sociétés industrielles ne la concerne pas ;
 > - cotisation minimale (CM) : 0,5 % pour les deux exercices. La LF 2020 a ramené à 0,5 % le taux de 0,75 % voté pour 2019, qui n'a jamais été appliqué ;

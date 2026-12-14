@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Le sujet n'est pas daté et ne donne pas le taux de l'IS. Il fixe la CM à 0,5 %. Nous appliquons donc les règles antérieures à la LF 2018 : taux de 30 % pour un bénéfice compris entre 1 et 5 millions de dh, barème proportionnel. En fin de corrigé, nous montrons ce qui changerait avec le barème progressif. Le sujet présente deux incohérences, signalées au fil du texte.
+> Le sujet n'est pas daté et ne donne pas le taux de l'IS. Il fixe la CM à 0,5 %. Nous appliquons donc les règles antérieures à la LF 2018 : taux de 30 % pour un bénéfice compris entre 1 et 5 millions de dh, barème proportionnel. En fin de corrigé, nous montrons ce qui changerait avec le barème progressif. Le sujet présente deux incohérences, signalées au fil du texte.
 
 ## Comptabilité générale
 

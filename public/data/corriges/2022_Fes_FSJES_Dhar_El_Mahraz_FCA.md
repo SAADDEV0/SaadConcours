@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Deux points du sujet sont ambigus et nous signalons l'hypothèse retenue : les « frais de transport 600 dh dont 20 % de TVA » (lus comme 600 DH TTC) et le second mois du dossier III (« juillet » dans le texte, « juin » dans le tableau : cela ne change aucun calcul).
+> Deux points du sujet sont ambigus et nous signalons l'hypothèse retenue : les « frais de transport 600 dh dont 20 % de TVA » (lus comme 600 DH TTC) et le second mois du dossier III (« juillet » dans le texte, « juin » dans le tableau : cela ne change aucun calcul).
 
 ## Méthode
 

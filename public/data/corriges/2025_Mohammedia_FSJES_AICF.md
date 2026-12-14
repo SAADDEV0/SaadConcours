@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours (non officiel) — aucun corrigé officiel de la FSJES Mohammedia n'a été retrouvé pour ce concours.
-
 1. **d.** Toutes les réponses ci-dessus (traitements et salaires, profits fonciers, revenus professionnels et revenus agricoles selon régime sont bien des catégories de l'IR marocain).
 2. **b.** Principe des droits constatés (rattachement d'une charge/produit dès la réception/émission du document, indépendamment du paiement).
 3. **b.** Soumises à retenue à la source, sous conditions des conventions de non-double imposition (taux réduit ou exonération selon la convention applicable).

@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Mohammedia, avec calculs détaillés pour l'exercice chiffré.
-
 **I.1 — Le marché russe est-il rentable ?**
 
 Coût logistique total par conteneur (10 tonnes = 10 000 kg), en agrégeant les postes exprimés en DH, USD (×8) et roubles (×0,15) :

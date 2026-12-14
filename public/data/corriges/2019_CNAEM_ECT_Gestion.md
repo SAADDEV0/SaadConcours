@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle du CNAEM. Les calculs sont posés et vérifiés ; les numéros de comptes sont ceux du CGNC. Deux incohérences du sujet sont signalées là où elles comptent (taux d'encadrement de 2016 et détail du résultat d'exploitation de 2016).
+> Les calculs sont posés et vérifiés ; les numéros de comptes sont ceux du CGNC. Deux incohérences du sujet sont signalées là où elles comptent (taux d'encadrement de 2016 et détail du résultat d'exploitation de 2016).
 
 ## Dossier 1 : analyse stratégique
 

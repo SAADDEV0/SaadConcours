@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Tanger, avec calculs détaillés.
-
 ## Partie 1 — QCM
 
 1-b (Port Tanger Med, hub portuaire stratégique du Maroc sur le détroit de Gibraltar) ; 2-d (DDP impose au vendeur la livraison à destination, droits et taxes acquittés — le maximum d'obligations) ; 3-b (transport multimodal = au moins deux modes différents, sous un seul contrat de transport) ; 4-b (le connaissement est à la fois titre représentatif, preuve du contrat et accusé de réception) ; 5-b (port sec = plateforme logistique intérieure reliée à un port maritime) ; 6-b (la containerisation a standardisé et accéléré la manutention, réduisant les coûts et facilitant l'intermodalité) ; 7-b (assurance "tous risques" couvre la perte/avarie des marchandises transportées) ; 8-b (la Supply Chain intègre l'ensemble des flux physiques et informationnels, de l'approvisionnement à la distribution).

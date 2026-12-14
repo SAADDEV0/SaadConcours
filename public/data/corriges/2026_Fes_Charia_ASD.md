@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté de Charia de Fès. Barème : +1 par bonne réponse, 0 pour une erreur ou une absence de réponse : répondez à toutes les questions. Plusieurs questions n'ont pas de réponse unique telle qu'imprimée (15, 16, 21, 28, 33, 36 et 39) : le corrigé donne la réponse retenue et explique le problème.
+> Barème : +1 par bonne réponse, 0 pour une erreur ou une absence de réponse : répondez à toutes les questions. Plusieurs questions n'ont pas de réponse unique telle qu'imprimée (15, 16, 21, 28, 33, 36 et 39) : le corrigé donne la réponse retenue et explique le problème.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية. النصوص المعتمدة : دستور 2011، وظهير الالتزامات والعقود، ومدونة الأسرة (القانون رقم 70.03)، وقانون المسطرة المدنية، والقانون رقم 38.15 المتعلق بالتنظيم القضائي، والقانون رقم 42.10 المتعلق بقضاء القرب.
+> النصوص المعتمدة : دستور 2011، وظهير الالتزامات والعقود، ومدونة الأسرة (القانون رقم 70.03)، وقانون المسطرة المدنية، والقانون رقم 38.15 المتعلق بالتنظيم القضائي، والقانون رقم 42.10 المتعلق بقضاء القرب.
 
 ## أولا : العلوم الشرعية (الأسئلة 1 إلى 6)
 

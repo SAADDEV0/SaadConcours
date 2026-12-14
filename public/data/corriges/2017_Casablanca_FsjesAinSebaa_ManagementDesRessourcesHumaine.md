@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Ain Sebaâ, avec calculs détaillés.
-
 **Corrigé du QCM (40 questions) — réponse correcte et brève justification :**
 
 **1.** a — La masse salariale correspond à la somme des salaires bruts versés à l'ensemble du personnel.

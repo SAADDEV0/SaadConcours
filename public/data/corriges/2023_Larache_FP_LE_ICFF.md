@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté Polydisciplinaire de Larache (Université Abdelmalek Essaâdi). Les coches visibles sur le scan sont celles d'un candidat : plusieurs sont fausses (Q 11, Q 16, Q 20…) et n'ont pas été reprises. Vérifie avant de t'y fier.
+> Les coches visibles sur le scan sont celles d'un candidat : plusieurs sont fausses (Q 11, Q 16, Q 20…) et n'ont pas été reprises.
 >
 > **Une seule réponse juste par question**, 50 questions en **60 minutes** : un peu plus d'une minute par question. Le sujet ne comporte aucun calcul, tout se joue sur la précision des définitions.
 

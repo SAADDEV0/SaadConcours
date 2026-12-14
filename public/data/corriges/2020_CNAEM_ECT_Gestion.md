@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle du CNAEM. Les calculs sont posés et vérifiés ; les comptes sont ceux du PCGE (annexe 15). Les hypothèses retenues sont signalées. La partie B de l'annexe 18 (la feuille de calcul) manque dans la version disponible du sujet : la question 4.5 est traitée sur une disposition supposée, indiquée.
+> Les calculs sont posés et vérifiés ; les comptes sont ceux du PCGE (annexe 15). Les hypothèses retenues sont signalées. La partie B de l'annexe 18 (la feuille de calcul) manque dans la version disponible du sujet : la question 4.5 est traitée sur une disposition supposée, indiquée.
 
 ## Dossier 1 : environnement et choix stratégiques
 

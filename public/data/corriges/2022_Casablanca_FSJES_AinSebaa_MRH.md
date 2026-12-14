@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Sebaâ. Les taux et plafonds sont ceux en vigueur à la rentrée 2022, date de l'épreuve. Les cases cochées sur les photos sont celles d'un candidat : plusieurs sont fausses (Q11, Q40, Q49, Q50…) et n'ont pas été suivies.
+> Les taux et plafonds sont ceux en vigueur à la rentrée 2022, date de l'épreuve. Les cases cochées sur les photos sont celles d'un candidat : plusieurs sont fausses (Q11, Q40, Q49, Q50…) et n'ont pas été suivies.
 
 ## Méthode
 

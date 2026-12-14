@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Ce sujet est connu par une copie manuscrite, sans scan officiel : le rattachement à Aïn Chock est déduit de l'intitulé du master et de la faculté citée. Deux plans détaillés, un seul thème à traiter.
+> Ce sujet est connu par une copie manuscrite, sans scan officiel : le rattachement à Aïn Chock est déduit de l'intitulé du master et de la faculté citée. Deux plans détaillés, un seul thème à traiter.
 
 ## Thème I : les procédures d'enlèvement des marchandises au port
 

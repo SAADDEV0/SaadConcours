@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Tanger. Le scan d'origine est de faible résolution : l'intitulé est lisible, les mentions d'en-tête le sont moins. Plan détaillé d'une dissertation.
+> Le scan d'origine est de faible résolution : l'intitulé est lisible, les mentions d'en-tête le sont moins. Plan détaillé d'une dissertation.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل.
+> تصميم مفصل.
 
 ## المقدمة
 

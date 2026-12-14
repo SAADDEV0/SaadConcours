@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Sebaâ. Les règles fiscales sont celles du CGI en vigueur pour les exercices 2024 et 2025 visés par le sujet. Les coches au stylo d'un ancien candidat, visibles en marge de la page 2 de la photo, ne sont pas des réponses : elles ont été effacées du scan et n'ont pas été prises en compte.
+> Les règles fiscales sont celles du CGI en vigueur pour les exercices 2024 et 2025 visés par le sujet. Les coches au stylo d'un ancien candidat, visibles en marge de la page 2 de la photo, ne sont pas des réponses : elles ont été effacées du scan et n'ont pas été prises en compte.
 
 ## Stratégie : barème négatif
 

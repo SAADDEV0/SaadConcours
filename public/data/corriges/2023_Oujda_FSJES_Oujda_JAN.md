@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES d'Oujda. Le sujet se traite en arabe ou en français : voici un plan détaillé en arabe, avec les articles à citer.
+> Le sujet se traite en arabe ou en français : voici un plan détaillé en arabe, avec les articles à citer.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل مع العناصر الواجب الاستشهاد بها.
+> تصميم مفصل مع العناصر الواجب الاستشهاد بها.
 
 ## المقدمة
 

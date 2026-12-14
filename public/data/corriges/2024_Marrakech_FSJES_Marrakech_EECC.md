@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la faculté organisatrice. Les calculs de la partie 3 ont été refaits et vérifiés : le producteur dépense bien tout son budget de 600 à l'équilibre.
+> Les calculs de la partie 3 ont été refaits et vérifiés : le producteur dépense bien tout son budget de 600 à l'équilibre.
 
 ## Partie 1 : Connaissances en sciences économiques (6 points)
 

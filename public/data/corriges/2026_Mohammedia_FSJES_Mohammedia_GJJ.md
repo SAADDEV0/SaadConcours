@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Mohammedia. Sujet de dissertation : voici une problématique et un plan détaillé avec les textes à mobiliser (Constitution de 2011, loi n° 28.08 sur la profession d'avocat). La copie doit être rédigée en paragraphes complets.
+> Sujet de dissertation : voici une problématique et un plan détaillé avec les textes à mobiliser (Constitution de 2011, loi n° 28.08 sur la profession d'avocat). La copie doit être rédigée en paragraphes complets.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل مع النصوص الواجب توظيفها، ويجب تحرير الموضوع في فقرات كاملة.
+> تصميم مفصل مع النصوص الواجب توظيفها، ويجب تحرير الموضوع في فقرات كاملة.
 
 ## تحليل الموضوع
 

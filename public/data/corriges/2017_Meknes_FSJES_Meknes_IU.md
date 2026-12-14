@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Meknès. L'énoncé est transcrit depuis une photo de 232 pixels de large, que nous ne publions pas ; l'intitulé reste lisible. Plan détaillé.
+> L'énoncé est transcrit depuis une photo de 232 pixels de large, que nous ne publions pas ; l'intitulé reste lisible. Plan détaillé.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل.
+> تصميم مفصل.
 
 ## المقدمة
 

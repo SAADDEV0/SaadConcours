@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES d'Aïn Sebaâ. Voici une démarche de résolution du cas pratique, avec les textes à mobiliser ; les noms sont ceux, fictifs, du sujet.
+> Voici une démarche de résolution du cas pratique, avec les textes à mobiliser ; les noms sont ceux, fictifs, du sujet.
 
 ## 1. Qualification des faits et problème juridique
 

@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agdal, avec calculs détaillés.
-
 **Mathématiques**
 
 **Exercice 1 :** A = [[1,1,1],[1,2,4],[1,3,m]]. Développement du déterminant : det(A) = 1(2m-12) - 1(m-4) + 1(3-2) = 2m-12-m+4+1 = **m-7**. La matrice est donc inversible si et seulement si **m ≠ 7**. Dans ce cas, l'inverse s'obtient par la méthode de Gauss-Jordan ou la comatrice (calcul non détaillé ici, fonction de m).

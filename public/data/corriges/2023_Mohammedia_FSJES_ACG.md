@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours (non officiel) — aucun corrigé officiel de la FSJES Mohammedia n'a été retrouvé pour ce concours.
-
 ## Exercice 1 — Titres AMINE
 
 **18/08/2015 — Cession de 100 titres X à 300 DH :**

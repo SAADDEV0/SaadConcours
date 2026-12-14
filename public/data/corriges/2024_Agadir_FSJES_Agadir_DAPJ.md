@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES d'Agadir. Le sujet demande une dissertation juridique rédigée en arabe : voici un plan détaillé, avec les textes à citer, et non une copie rédigée.
+> Le sujet demande une dissertation juridique rédigée en arabe : voici un plan détaillé, avec les textes à citer, et non une copie rédigée.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل للموضوع مع النصوص الواجب الاستشهاد بها.
+> تصميم مفصل للموضوع مع النصوص الواجب الاستشهاد بها.
 
 ## المقدمة
 

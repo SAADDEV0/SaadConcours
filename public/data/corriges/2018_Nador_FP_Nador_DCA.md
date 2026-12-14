@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté polydisciplinaire de Nador. La question 1 est transcrite telle qu'on la lit sur la photo, où une ligne est peu nette (« مقاطعة تمت لهذه المباراة »). Celui-ci garde quelques annotations manuscrites d'un candidat sous la question 12.
+> La question 1 est transcrite telle qu'on la lit sur la photo, où une ligne est peu nette (« مقاطعة تمت لهذه المباراة »). Celui-ci garde quelques annotations manuscrites d'un candidat sous la question 12.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : أجوبة مركزة مع الفصول القانونية.
+> أجوبة مركزة مع الفصول القانونية.
 
 **السؤال 1.** المسؤولية عقدية لقيام عقد نقل بين (أ) والسائق، والتزام الناقل التزام بنتيجة في الآجال (مدونة التجارة، المادة 443 وما بعدها). وشرط التعويض ضرر محقق مباشر (الفصل 264 من ق.ل.ع). وبما أن المباراة لم تجر أصلا، فلم يفوت التأخر فرصة حقيقية، فينتفي ضرر تفويت الفرصة، ولا يبقى إلا ضرر مادي ثابت إن وجد، كمصاريف الرحلة غير المستفاد منها.
 

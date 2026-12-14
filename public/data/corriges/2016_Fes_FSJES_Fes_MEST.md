@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Le sujet impose deux exigences : **définir les trois termes soulignés** et **répondre aux trois questions** posées. Un plan qui suit ces questions est le plus lisible pour le correcteur.
+> Le sujet impose deux exigences : **définir les trois termes soulignés** et **répondre aux trois questions** posées. Un plan qui suit ces questions est le plus lisible pour le correcteur.
 
 ## Introduction
 

@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté Polydisciplinaire de Larache. Quand deux propositions sont défendables, la réponse retenue et l'autre lecture sont indiquées.
+> Quand deux propositions sont défendables, la réponse retenue et l'autre lecture sont indiquées.
 
 ## Stratégie
 

@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agdal. Deux plans détaillés : vous ne traitez qu'un sujet. La durée n'est pas indiquée sur le sujet ; sur une épreuve de 2 heures, gardez 20 minutes pour le plan au brouillon et 10 minutes pour la relecture. Le jury d'un master Monnaie Finance Banque attend des notions d'économie monétaire exactes et des références à Bank Al-Maghrib.
+> Deux plans détaillés : vous ne traitez qu'un sujet. La durée n'est pas indiquée sur le sujet ; sur une épreuve de 2 heures, gardez 20 minutes pour le plan au brouillon et 10 minutes pour la relecture. Le jury d'un master Monnaie Finance Banque attend des notions d'économie monétaire exactes et des références à Bank Al-Maghrib.
 
 ## Comment choisir
 

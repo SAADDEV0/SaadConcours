@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Mohammedia. Le candidat traite un seul sujet : voici un plan détaillé pour chacun, écrit à la date de l'épreuve (octobre 2014).
+> Le candidat traite un seul sujet : voici un plan détaillé pour chacun, écrit à la date de l'épreuve (octobre 2014).
 
 ## Sujet 1 : l'Afrique, enjeu des grandes puissances
 

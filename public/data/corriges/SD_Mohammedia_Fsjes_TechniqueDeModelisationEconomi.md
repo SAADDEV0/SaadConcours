@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Mohammedia, avec calculs détaillés.
-
 **Exercice 1**
 
 1) L'estimateur des MCO de la pente est :

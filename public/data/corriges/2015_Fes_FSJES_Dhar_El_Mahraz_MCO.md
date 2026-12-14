@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Convention de signe : un écart **positif** sur une charge est **défavorable** (D), un écart négatif est favorable (F) ; pour la marge, c'est l'inverse.
+> Convention de signe : un écart **positif** sur une charge est **défavorable** (D), un écart négatif est favorable (F) ; pour la marge, c'est l'inverse.
 
 ## Méthode
 

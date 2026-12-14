@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Marrakech. Deux plans détaillés, un par sujet ; le candidat n'en traite qu'un. La charte des services publics (loi 54-19) est postérieure à l'épreuve : la citer comme prolongement.
+> Deux plans détaillés, un par sujet ; le candidat n'en traite qu'un. La charte des services publics (loi 54-19) est postérieure à l'épreuve : la citer comme prolongement.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميمان مفصلان، ويختار المترشح موضوعا واحدا.
+> تصميمان مفصلان، ويختار المترشح موضوعا واحدا.
 
 ## الموضوع الأول : المبادئ العامة للمرافق العمومية
 

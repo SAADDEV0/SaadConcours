@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES d'El Jadida. Seul le sujet 2 du test écrit a été publié. Ce corrigé propose une problématique, un plan détaillé et les références à citer ; la copie doit être rédigée en paragraphes complets.
+> Seul le sujet 2 du test écrit a été publié. Ce corrigé propose une problématique, un plan détaillé et les références à citer ; la copie doit être rédigée en paragraphes complets.
 
 ## Analyse du sujet
 

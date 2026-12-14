@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES d'El Kelâa des Sraghna. Le candidat ne traite qu'une des deux questions : voici un plan détaillé pour chacune, avec les textes à citer.
+> Le candidat ne traite qu'une des deux questions : voici un plan détaillé pour chacune, avec les textes à citer.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل لكل سؤال، ويكفي المترشح أن يعالج سؤالا واحدا.
+> تصميم مفصل لكل سؤال، ويكفي المترشح أن يعالج سؤالا واحدا.
 
 ## السؤال الأول : سلطة المحافظ العقاري في مسطرة التحفيظ
 

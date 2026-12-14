@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Souissi : plan détaillé de dissertation. La formulation « acquis et limites » impose un plan en deux parties, **bilan positif / bilan négatif**, suivi d'une conclusion qui tranche.
+> Plan détaillé de dissertation. La formulation « acquis et limites » impose un plan en deux parties, **bilan positif / bilan négatif**, suivi d'une conclusion qui tranche.
 
 ## Introduction
 - **Accroche** : Marrakech, 15 avril 1994 : la signature de l'Acte final du cycle d'Uruguay donne naissance à l'**Organisation mondiale du commerce (OMC)**, entrée en fonction le 1er janvier 1995 — un symbole fort pour le Maroc, pays hôte.

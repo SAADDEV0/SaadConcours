@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Les règles fiscales appliquées sont celles en vigueur pour l'exercice 2017 (session de septembre 2017) : barème proportionnel de l'IS, cotisation minimale à 0,5 % (donnée par le sujet), limite de 10 000 DH TTC par jour et par fournisseur pour les charges payées en espèces. Chaque hypothèse est signalée : c'est ce que le jury attend quand il écrit « précisez vos hypothèses sur la copie ».
+> Les règles fiscales appliquées sont celles en vigueur pour l'exercice 2017 (session de septembre 2017) : barème proportionnel de l'IS, cotisation minimale à 0,5 % (donnée par le sujet), limite de 10 000 DH TTC par jour et par fournisseur pour les charges payées en espèces. Chaque hypothèse est signalée : c'est ce que le jury attend quand il écrit « précisez vos hypothèses sur la copie ».
 
 ## I/ Comptabilité générale
 

@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Meknès. Le sujet porte un écart de traduction : « الأمن القانوني » (sécurité juridique) en arabe, « sécurité judiciaire » en français. Une bonne copie le relève et traite les deux notions, liées mais distinctes.
+> Le sujet porte un écart de traduction : « الأمن القانوني » (sécurité juridique) en arabe, « sécurité judiciaire » en français. Une bonne copie le relève et traite les deux notions, liées mais distinctes.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل، مع الانتباه إلى الفرق بين الصيغتين العربية والفرنسية.
+> تصميم مفصل، مع الانتباه إلى الفرق بين الصيغتين العربية والفرنسية.
 
 ## المقدمة
 

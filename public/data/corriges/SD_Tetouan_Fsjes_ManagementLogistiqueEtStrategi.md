@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Tétouan, avec calculs détaillés.
-
 **Sujet 1 — La stratégie logistique nationale du Maroc**
 
 *Sa spécificité :* Il s'agit d'une stratégie transversale (elle irrigue tous les secteurs économiques : industrie, agriculture, commerce, distribution) et intégrée, articulée autour du développement de plateformes logistiques multi-flux (Zones Logistiques Multi-Flux — ZLMF) réparties sur le territoire national, en cohérence avec les grandes stratégies sectorielles (Plan Maroc Vert, Plan d'accélération industrielle, Vision touristique). Elle repose sur un partenariat public-privé fort et sur la mobilisation d'un foncier dédié à grande échelle.

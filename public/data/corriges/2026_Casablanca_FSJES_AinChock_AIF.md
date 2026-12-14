@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Le sujet ne nomme pas la faculté : il est rattaché à la FSJES Aïn Chock, qui organise le Master AIF dont la session 2025 figure déjà sur le site. Règles fiscales : CGI en vigueur en 2026.
+> Le sujet ne nomme pas la faculté : il est rattaché à la FSJES Aïn Chock, qui organise le Master AIF dont la session 2025 figure déjà sur le site. Règles fiscales : CGI en vigueur en 2026.
 
 ## Méthode
 

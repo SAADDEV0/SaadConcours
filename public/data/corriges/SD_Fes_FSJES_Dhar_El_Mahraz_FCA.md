@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Le tableau des immobilisations du sujet n° 2 n'est cohérent qu'avec **trois années d'amortissement déjà comptabilisées** au 31/12/N-1 (alors qu'une création au 1/1/N-4 en donnerait quatre) : c'est la seule lecture qui donne des taux et des valeurs ronds (machine 10 %, véhicule 25 %, micro-ordinateur acquis pour 86 000 DH). Nous la retenons et le signalons sur la copie.
+> Le tableau des immobilisations du sujet n° 2 n'est cohérent qu'avec **trois années d'amortissement déjà comptabilisées** au 31/12/N-1 (alors qu'une création au 1/1/N-4 en donnerait quatre) : c'est la seule lecture qui donne des taux et des valeurs ronds (machine 10 %, véhicule 25 %, micro-ordinateur acquis pour 86 000 DH). Nous la retenons et le signalons sur la copie.
 
 ## Méthode
 

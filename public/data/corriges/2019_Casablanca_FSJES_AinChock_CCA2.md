@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Le sujet impose la loi de finances 2019 :
+> Le sujet impose la loi de finances 2019 :
 > - IS : barème progressif 10 % jusqu'à 300 000 dh, 17,5 % de 300 001 à 1 000 000, 31 % au-delà (sommes à déduire 22 500 et 157 500) ;
 > - IS des exportateurs : 17,5 % au-delà de 300 000 ;
 > - cotisation minimale : 0,75 % ;

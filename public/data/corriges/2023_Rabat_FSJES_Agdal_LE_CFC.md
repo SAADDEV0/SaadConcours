@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agdal (Université Mohammed V de Rabat). Aucune grille officielle n'a été publiée. **Session :** la page 1 (avec l'en-tête et l'année) manque ; le sujet est daté de l'année universitaire 2023-2024 d'après la version publiée en ligne. Les annotations manuscrites en arabe visibles page 3 viennent d'un candidat.
+> **Session :** la page 1 (avec l'en-tête et l'année) manque ; le sujet est daté de l'année universitaire 2023-2024 d'après la version publiée en ligne. Les annotations manuscrites en arabe visibles page 3 viennent d'un candidat.
 >
 > **Format** : QCM de 60 questions sur 7 pages. Les questions 1 à 7 ne sont pas disponibles. Le sujet couvre la statistique inférentielle et l'économétrie (Q 8 à 17), le numérique (Q 18-19), la microéconomie et les cycles (Q 20 à 30), puis l'analyse financière et la comptabilité (Q 31 à 60). Plusieurs questions d'économie sont traduites de manuels anglo-saxons (programme du CFA) : lisez-les avec la logique d'origine.
 

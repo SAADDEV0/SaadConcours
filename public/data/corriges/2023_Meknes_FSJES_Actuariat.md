@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Meknès. Il est rédigé à partir du programme standard de probabilités, statistiques et économétrie — aucune grille de correction officielle disponible.
-
 **Sujet d'ordre général**
 
 La transformation digitale améliore la performance des entreprises marocaines à plusieurs niveaux : optimisation des processus internes (ERP, automatisation), meilleure connaissance du marché et des clients grâce à la donnée, réduction des coûts de transaction et de coordination, accès facilité aux marchés internationaux via le commerce électronique, et gain de réactivité face à la concurrence. Ses limites au Maroc tiennent au retard d'équipement et de compétences numériques de nombreuses PME, à la fracture territoriale d'accès aux infrastructures numériques, et à la nécessaire adaptation du cadre réglementaire (cybersécurité, protection des données).

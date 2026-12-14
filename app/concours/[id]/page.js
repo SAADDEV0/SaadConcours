@@ -393,7 +393,7 @@ export default async function ConcoursDetailPage(props) {
               </summary>
               <div className="corrige-disclaimer">
                 <Icon name="alert" size={18} />
-                <span>Corrigé proposé par SaadConcours, pas une correction officielle de la faculté — vérifie les calculs avant de t&apos;y fier pour réviser.</span>
+                <span>Corrigé rédigé par SaadConcours. Ce n&apos;est pas la correction officielle de la faculté.</span>
               </div>
               <div className="enonce-content" {...sens} dangerouslySetInnerHTML={{ __html: corrigeHtml }} />
               {/* Un lien mailto : aucun appel au Worker. Chaque signalement

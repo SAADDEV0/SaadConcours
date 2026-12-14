@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de l'ENCG Kénitra. Le barème n'est pas indiqué ; sur 1 h 30, comptez environ 35 minutes pour le cas et 55 minutes pour la dissertation. Les montants sont en milliers de dirhams (unité non précisée par le sujet). Calculs refaits.
+> Le barème n'est pas indiqué ; sur 1 h 30, comptez environ 35 minutes pour le cas et 55 minutes pour la dissertation. Les montants sont en milliers de dirhams (unité non précisée par le sujet). Calculs refaits.
 
 ## 1- Cas d'application
 

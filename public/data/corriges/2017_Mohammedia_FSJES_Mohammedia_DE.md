@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Mohammedia. Sujet écrit à la main : les lettres entre crochets de la version française sont restituées, le bord de la feuille étant coupé. La signature en bas de page n'est pas reprise. Plan détaillé.
+> Sujet écrit à la main : les lettres entre crochets de la version française sont restituées, le bord de la feuille étant coupé. La signature en bas de page n'est pas reprise. Plan détaillé.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل ومقترحات يمكن الدفاع عنها.
+> تصميم مفصل ومقترحات يمكن الدفاع عنها.
 
 ## المقدمة
 

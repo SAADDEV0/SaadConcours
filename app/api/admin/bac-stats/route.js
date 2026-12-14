@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { getTopPaths } from "@/lib/analytics";
-import { BAC_NIVEAUX, BAC_GROUPES, bacMatieres, bacMatiereHref, bacChapitreHref, parseBacPath } from "@/lib/bacProgramme";
+import { BAC_NIVEAUX, BAC_GROUPES, bacMatieresToutes, bacMatiereHref, bacChapitreHref, parseBacPath } from "@/lib/bacProgramme";
 import { getBacMatiereEffectif, getBacEditsIndex, bacContenuId } from "@/lib/bacContenuEffectif";
 
 export const dynamic = "force-dynamic";
@@ -41,10 +41,10 @@ export async function GET() {
     const editsIndex = await getBacEditsIndex();
     const contenus = {};
     for (const n of BAC_NIVEAUX) {
-      for (const m of bacMatieres(n.code)) contenus[`${n.code}/${m.slug}`] = await getBacMatiereEffectif(n.code, m.slug);
+      for (const m of bacMatieresToutes(n.code)) contenus[`${n.code}/${m.slug}`] = await getBacMatiereEffectif(n.code, m.slug);
     }
     const niveaux = BAC_NIVEAUX.map((n) => {
-      const matieres = bacMatieres(n.code).map((m) => {
+      const matieres = bacMatieresToutes(n.code).map((m) => {
         const contenu = contenus[`${n.code}/${m.slug}`];
         const km = `${n.code}/${m.slug}`;
         const chapitres = m.chapitres.map((c) => {

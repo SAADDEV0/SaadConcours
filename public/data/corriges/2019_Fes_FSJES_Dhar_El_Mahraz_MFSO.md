@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Les résultats nets obtenus par l'état des soldes de gestion (−40 880 en 2018, −234 670 en 2017) correspondent exactement au tableau d'évolution du sujet, ce qui confirme la lecture des chiffres.
+> Les résultats nets obtenus par l'état des soldes de gestion (−40 880 en 2018, −234 670 en 2017) correspondent exactement au tableau d'évolution du sujet, ce qui confirme la lecture des chiffres.
 
 ## Méthode
 

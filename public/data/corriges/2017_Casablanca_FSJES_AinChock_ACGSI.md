@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Barème : +1 pour une bonne réponse, −1 pour une mauvaise, 0 pour une abstention. Quand une question est mal posée, nous le signalons : l'abstention y est souvent la meilleure stratégie. Six de ces questions reviennent, à l'identique ou presque, dans les concours ACGSI 2022 et 2023 (liste en fin de corrigé).
+> Barème : +1 pour une bonne réponse, −1 pour une mauvaise, 0 pour une abstention. Quand une question est mal posée, nous le signalons : l'abstention y est souvent la meilleure stratégie. Six de ces questions reviennent, à l'identique ou presque, dans les concours ACGSI 2022 et 2023 (liste en fin de corrigé).
 
 ## I — Comptabilité
 

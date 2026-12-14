@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Les montants du dossier I ne précisent pas « HT » ou « TTC » : nous les lisons comme des montants **TTC** (ce qui est la norme pour des encaissements et des règlements) et nous indiquons le résultat de l'autre lecture.
+> Les montants du dossier I ne précisent pas « HT » ou « TTC » : nous les lisons comme des montants **TTC** (ce qui est la norme pour des encaissements et des règlements) et nous indiquons le résultat de l'autre lecture.
 
 ## Méthode
 

@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Voici un plan détaillé de dissertation ; il est écrit à la date de l'épreuve (2023), le projet de loi ayant évolué depuis.
+> Voici un plan détaillé de dissertation ; il est écrit à la date de l'épreuve (2023), le projet de loi ayant évolué depuis.
 
 ## Introduction
 

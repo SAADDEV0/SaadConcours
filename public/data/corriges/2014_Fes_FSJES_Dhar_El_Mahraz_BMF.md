@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Le sujet écrit $\sum X_i^2 = 98{,}3$ « kg » : l'unité est en réalité le kg². Les questions de cours sont corrigées sous forme de plan, et l'exercice est entièrement calculé.
+> Le sujet écrit $\sum X_i^2 = 98{,}3$ « kg » : l'unité est en réalité le kg². Les questions de cours sont corrigées sous forme de plan, et l'exercice est entièrement calculé.
 
 ## Méthode
 

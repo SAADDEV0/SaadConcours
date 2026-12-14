@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJP Aït Melloul (Université Ibn Zohr). Une seule réponse par question, comme l'indique le sujet. Aux questions 5, 9, 11 et 12, la formulation des propositions laisse place à deux lectures : la réponse retenue est expliquée.
+> Une seule réponse par question, comme l'indique le sujet. Aux questions 5, 9, 11 et 12, la formulation des propositions laisse place à deux lectures : la réponse retenue est expliquée.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية. النصوص المعتمدة : القانون رقم 15.95 المتعلق بمدونة التجارة (والكتاب الخامس كما غيره القانون رقم 73.17)، والقانون رقم 17.95 المتعلق بشركات المساهمة، والقانون رقم 5.96 المتعلق بباقي الشركات التجارية، والقانون رقم 104.12 المتعلق بحرية الأسعار والمنافسة، والقانون رقم 95.17 المتعلق بالتحكيم والوساطة الاتفاقية.
+> النصوص المعتمدة : القانون رقم 15.95 المتعلق بمدونة التجارة (والكتاب الخامس كما غيره القانون رقم 73.17)، والقانون رقم 17.95 المتعلق بشركات المساهمة، والقانون رقم 5.96 المتعلق بباقي الشركات التجارية، والقانون رقم 104.12 المتعلق بحرية الأسعار والمنافسة، والقانون رقم 95.17 المتعلق بالتحكيم والوساطة الاتفاقية.
 
 ## أولا : المدخل للقانون والقانون التجاري (الأسئلة 1 إلى 9)
 

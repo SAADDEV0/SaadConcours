@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Tétouan (Université Abdelmalek Essaâdi). Aucune grille officielle n'a été publiée. Chaque calcul a été refait.
+> Chaque calcul a été refait.
 >
 > **Une ou plusieurs réponses par question** (« choisir la ou les bonnes réponses ») : 40 QCM de comptabilité générale, d'analyse financière et de comptabilité analytique, puis un test d'anglais des affaires. Le sujet est très proche du programme du DEUG : il récompense la rigueur sur les écritures de constitution de société et sur les amortissements.
 

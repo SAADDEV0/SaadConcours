@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté d'Économie et de Gestion de Marrakech (Université Cadi Ayyad). Le sujet ne donne pas de barème : comptez environ 1 h 20 pour la dissertation (question 1) et 30 minutes pour les définitions (question 2), en gardant 10 minutes de relecture. Le texte appelle une réponse argumentée, appuyée sur des exemples marocains, et non une récitation de généralités sur l'IA.
+> Le sujet ne donne pas de barème : comptez environ 1 h 20 pour la dissertation (question 1) et 30 minutes pour les définitions (question 2), en gardant 10 minutes de relecture. Le texte appelle une réponse argumentée, appuyée sur des exemples marocains, et non une récitation de généralités sur l'IA.
 
 # Question 1 — Faire des start-ups marocaines un levier stratégique
 

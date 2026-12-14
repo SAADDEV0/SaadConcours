@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de l'ENCG Tanger, avec calculs détaillés.
-
 **Sujet 1 — La logistique, outil de compétitivité de l'entreprise marocaine ?**
 
 *Introduction :* Rappeler la définition de la logistique (ensemble des activités de planification, d'organisation et de contrôle des flux physiques et d'information, de l'approvisionnement jusqu'à la livraison au client final) et poser la problématique : dans un contexte de mondialisation et de concurrence accrue, la logistique est-elle devenue un véritable levier de compétitivité pour l'entreprise marocaine ?

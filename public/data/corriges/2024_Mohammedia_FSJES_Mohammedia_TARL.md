@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Mohammedia. Le sujet impose d'écrire le plan sur la première page de la copie : voici ce plan, détaillé, avec les exemples marocains à mobiliser, en lien avec la spécialité du master (modes alternatifs de règlement des litiges).
+> Le sujet impose d'écrire le plan sur la première page de la copie : voici ce plan, détaillé, avec les exemples marocains à mobiliser, en lien avec la spécialité du master (modes alternatifs de règlement des litiges).
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل يكتب في الصفحة الأولى كما يطلب الموضوع، مع الأمثلة المغربية الواجب توظيفها.
+> تصميم مفصل يكتب في الصفحة الأولى كما يطلب الموضوع، مع الأمثلة المغربية الواجب توظيفها.
 
 ## المقدمة
 

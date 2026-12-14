@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Meknès (Université Moulay Ismaïl). Aucune grille officielle n'a été publiée. Les ratures visibles sur le scan (Q 10 et Q 12) viennent d'un candidat.
+> Les ratures visibles sur le scan (Q 10 et Q 12) viennent d'un candidat.
 >
 > **Une case à noircir par question** (la Q 9, au pluriel, admet deux réponses) : 20 questions en 1 h 30. Le sujet porte surtout sur l'**économie générale** (comptabilité nationale, chômage, Keynes, concurrence, politique monétaire), avec quelques questions d'audit et de comptabilité.
 

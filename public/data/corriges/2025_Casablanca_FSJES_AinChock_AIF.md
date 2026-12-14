@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Le sujet n'indique ni la faculté ni l'année : la faculté (FSJES Aïn Chock) est celle qu'a indiquée la personne qui a fourni le sujet, et la session 2025/2026 est celle du questionnaire C du même concours. Règles fiscales du CGI applicables aux faits décrits.
+> Le sujet n'indique ni la faculté ni l'année : la faculté (FSJES Aïn Chock) est celle qu'a indiquée la personne qui a fourni le sujet, et la session 2025/2026 est celle du questionnaire C du même concours. Règles fiscales du CGI applicables aux faits décrits.
 
 ## Méthode
 

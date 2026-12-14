@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Les numéros de comptes sont ceux du Code général de normalisation comptable (CGNC). Un corrigé partiel publié en ligne aboutit au même partage des parts sociales (2 150 et 2 850).
+> Les numéros de comptes sont ceux du Code général de normalisation comptable (CGNC). Un corrigé partiel publié en ligne aboutit au même partage des parts sociales (2 150 et 2 850).
 
 ## Méthode
 

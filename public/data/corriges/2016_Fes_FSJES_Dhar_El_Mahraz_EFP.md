@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. La question 2 de l'exercice est ambiguë : nous la lisons comme « la proportion de consommateurs influencés atteint 35 % », seule lecture qui donne une taille minimale, et nous le signalons.
+> La question 2 de l'exercice est ambiguë : nous la lisons comme « la proportion de consommateurs influencés atteint 35 % », seule lecture qui donne une taille minimale, et nous le signalons.
 
 ## Méthode
 

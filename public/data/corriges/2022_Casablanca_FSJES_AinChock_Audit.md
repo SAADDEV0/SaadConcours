@@ -1,8 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Ain Chock.
-
 ## Q.C.M. — Corrigé indicatif
 
-> Corrigé rédigé à partir de l'énoncé transcrit — pas de correction officielle publiée trouvée. Cette épreuve partage plusieurs questions avec le concours « FSJES Ain Chock — Audit 2023 » également disponible sur ce site, avec quelques montants différents. Les questions Q1, Q11, Q17, Q19 et Q20 (fiscalité) sont commentées en détail.
+> Cette épreuve partage plusieurs questions avec le concours « FSJES Ain Chock — Audit 2023 » également disponible sur ce site, avec quelques montants différents. Les questions Q1, Q11, Q17, Q19 et Q20 (fiscalité) sont commentées en détail.
 
 ### Épreuve 1 — Techniques comptables
 

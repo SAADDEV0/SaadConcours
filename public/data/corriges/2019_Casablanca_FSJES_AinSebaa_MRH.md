@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Ain Sebaâ. Il est rédigé à partir du programme standard des modules concernés (GRH, culture générale, langue française) et d'un raisonnement vérifié — aucune grille de correction officielle disponible pour ce sujet.
-
 ### Sous test 1 : Spécialité
 
 1. **c** — La marque employeur sert à la fois à fidéliser les collaborateurs (« clients internes », dans le vocabulaire RH moderne) et à attirer de nouveaux talents.

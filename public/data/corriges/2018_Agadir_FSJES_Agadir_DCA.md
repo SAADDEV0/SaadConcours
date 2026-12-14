@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES d'Agadir. Le sujet demande une comparaison : évitez deux exposés séparés, comparez critère par critère.
+> Le sujet demande une comparaison : évitez deux exposés séparés, comparez critère par critère.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل قائم على المقارنة.
+> تصميم مفصل قائم على المقارنة.
 
 ## المقدمة
 

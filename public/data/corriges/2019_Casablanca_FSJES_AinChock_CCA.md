@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. L'épreuve a eu lieu à la rentrée 2019. Nous appliquons donc les règles de la loi de finances 2019 :
+> L'épreuve a eu lieu à la rentrée 2019. Nous appliquons donc les règles de la loi de finances 2019 :
 > - IS : barème progressif 10 % / 17,5 % / 31 % (sommes à déduire 0 ; 22 500 ; 157 500) ;
 > - IS des exportateurs : 10 % jusqu'à 300 000 dh, 17,5 % au-delà ;
 > - cotisation minimale : 0,75 % ;

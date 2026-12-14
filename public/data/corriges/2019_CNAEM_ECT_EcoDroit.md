@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle du CNAEM. Il propose une problématique et un plan pour les deux exercices d'économie, puis une solution argumentée pour chaque cas de droit, avec les textes marocains en vigueur en mai 2019 (Code du travail, loi 17-97 sur la propriété industrielle, loi 104-12 sur la liberté des prix et de la concurrence).
+> Il propose une problématique et un plan pour les deux exercices d'économie, puis une solution argumentée pour chaque cas de droit, avec les textes marocains en vigueur en mai 2019 (Code du travail, loi 17-97 sur la propriété industrielle, loi 104-12 sur la liberté des prix et de la concurrence).
 
 ## ÉPREUVE D'ÉCONOMIE
 

@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FEG Kénitra. Les comptes suivent le CGNC. Le sujet contient trois incohérences, signalées là où elles servent : les cumuls d'amortissement de la balance (sous-dossier 3), la ligne vide des valeurs nettes des immobilisations cédées et le total des produits non courants (dossier 2). À chaque fois, la lecture retenue est indiquée.
+> Les comptes suivent le CGNC. Le sujet contient trois incohérences, signalées là où elles servent : les cumuls d'amortissement de la balance (sous-dossier 3), la ligne vide des valeurs nettes des immobilisations cédées et le total des produits non courants (dossier 2). À chaque fois, la lecture retenue est indiquée.
 
 ## Dossier 1 — Comptabilité générale (12 points)
 

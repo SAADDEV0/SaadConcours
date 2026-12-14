@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Ain Sebaâ. Il est rédigé à partir du programme standard des modules (mathématiques financières, analyse, statistique, probabilités, échantillonnage, recherche opérationnelle) et d'un calcul vérifié — aucune grille de correction officielle disponible pour ce sujet.
-
 **Q1. D** — Escompte = $14000\times0{,}12\times90/360=420$ ; valeur nette = $14000-420=\mathbf{13580}$ Dh.
 
 **Q2. C** — $PV=14025{,}52/1{,}07^5=14025{,}52/1{,}402552=\mathbf{10\,000}$ Dh.

@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Souissi. Les chiffres sont des ordres de grandeur publiés par le ministère du Tourisme et l'Observatoire du tourisme ; à l'écrit, des valeurs arrondies suffisent. Sur 2 heures : 75 minutes pour la dissertation (70 lignes), 45 minutes pour le cas (30 lignes).
+> Les chiffres sont des ordres de grandeur publiés par le ministère du Tourisme et l'Observatoire du tourisme ; à l'écrit, des valeurs arrondies suffisent. Sur 2 heures : 75 minutes pour la dissertation (70 lignes), 45 minutes pour le cas (30 lignes).
 
 ## 1/ Dissertation : diagnostic, résilience et perspectives du tourisme marocain
 

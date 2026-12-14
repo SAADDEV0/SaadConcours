@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de l'ENCG Kénitra, avec calculs détaillés.
-
 **Dossier 1 — Le marketing sensoriel**
 
 *Définition :* Le marketing sensoriel est l'ensemble des techniques marketing qui visent à stimuler un ou plusieurs des cinq sens du consommateur (vue, ouïe, odorat, toucher, goût) pour renforcer l'expérience de marque, favoriser la mémorisation du message et créer un lien émotionnel et affectif avec le consommateur, au-delà des seuls attributs fonctionnels du produit. Dans le cas du dossier, l'imprimé (support tactile, visuel, parfois olfactif) est présenté comme un vecteur multisensoriel plus efficace que les supports purement numériques ou audiovisuels, l'étude Millward Brown citée montrant que la stimulation de plusieurs sens augmente l'efficacité du message de 30 %.

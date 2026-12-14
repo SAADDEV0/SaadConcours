@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agdal. Plan de dissertation détaillé ; chiffres publiés par le HCP et Bank Al-Maghrib, à citer comme ordres de grandeur.
+> Plan de dissertation détaillé ; chiffres publiés par le HCP et Bank Al-Maghrib, à citer comme ordres de grandeur.
 
 ## Introduction
 - **Accroche** : en février 2023, l'inflation a atteint 10,1 % sur un an au Maroc, un niveau inédit depuis plus de trente ans.

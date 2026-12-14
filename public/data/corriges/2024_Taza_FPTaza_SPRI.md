@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté polydisciplinaire de Taza. Le candidat traite un seul des deux sujets : voici un plan détaillé pour chacun, rédigé en arabe comme la copie attendue.
+> Le candidat traite un seul des deux sujets : voici un plan détaillé pour chacun, rédigé en arabe comme la copie attendue.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل مع العناصر الواجب الاستشهاد بها.
+> تصميم مفصل مع العناصر الواجب الاستشهاد بها.
 
 ## الموضوع الأول : أثر الحربين الروسية الأوكرانية وعلى غزة في النظام الدولي
 

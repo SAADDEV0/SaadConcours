@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle du CNAEM. Tous les calculs ont été refaits. **Erreur d'énoncé signalée** : la troisième ligne de $A^k$ donnée à la question 2.4.2 (dans la version du sujet publiée en ligne) est fausse ; la bonne expression est établie ci-dessous, et elle ne change pas les limites de la 3ème partie.
+> Tous les calculs ont été refaits. **Erreur d'énoncé signalée** : la troisième ligne de $A^k$ donnée à la question 2.4.2 (dans la version du sujet publiée en ligne) est fausse ; la bonne expression est établie ci-dessous, et elle ne change pas les limites de la 3ème partie.
 
 ## Exercice 1 — Loi exponentielle
 

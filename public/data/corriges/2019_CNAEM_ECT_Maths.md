@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle du CNAEM. Chaque résultat a été recalculé ; les programmes sont écrits en Scilab, comme le demande le sujet.
+> Chaque résultat a été recalculé ; les programmes sont écrits en Scilab, comme le demande le sujet.
 
 ## EXERCICE 1
 

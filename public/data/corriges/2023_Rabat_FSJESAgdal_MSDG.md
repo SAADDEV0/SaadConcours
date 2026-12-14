@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agdal. Calculs refaits pour Q 23, Q 24 et Q 31. Plusieurs questions du sujet ont deux propositions proches ou identiques (Q 21, Q 31, Q 36, Q 47) : elles sont commentées. Les questions 1 à 20 suivent le vocabulaire du CGNC (plan comptable marocain).
+> Calculs refaits pour Q 23, Q 24 et Q 31. Plusieurs questions du sujet ont deux propositions proches ou identiques (Q 21, Q 31, Q 36, Q 47) : elles sont commentées. Les questions 1 à 20 suivent le vocabulaire du CGNC (plan comptable marocain).
 
 ## Analyse financière selon le CGNC (Q 1 à Q 20)
 

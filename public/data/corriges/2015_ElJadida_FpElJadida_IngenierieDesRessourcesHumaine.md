@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FP El Jadida, avec calculs détaillés.
-
 **Partie 1 — QCM**
 
 **1. c) 121 dhs** — Valeur future à intérêts composés : VF = 100 x (1,10)² = 100 x 1,21 = **121 dhs**.

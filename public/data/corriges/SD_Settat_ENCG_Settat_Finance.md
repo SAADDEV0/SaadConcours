@@ -1,8 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de l'ENCG Settat.
-
 ## Corrigé indicatif
 
-> Corrigé rédigé à partir de l'énoncé transcrit — pas de correction officielle publiée trouvée. Le QCM (partie III) est incomplet dans la source disponible (seules 2 questions visibles, la suite manque) — voir note dédiée.
+> Le QCM (partie III) est incomplet dans la source disponible (seules 2 questions visibles, la suite manque) — voir note dédiée.
 
 ### I. Entreprise EMBALEX (en milliers de dh)
 

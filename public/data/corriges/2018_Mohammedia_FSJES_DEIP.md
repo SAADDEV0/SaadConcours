@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Mohammedia. Il est rédigé à partir du programme standard du module (analyse économique, économie du développement et management public) et d'un raisonnement structuré — aucune grille de correction officielle disponible pour ce sujet.
-
 **1.a. Les deux limites de la relance budgétaire**
 
 - *Limite interne (inflation)* : l'injection de pouvoir d'achat sans hausse équivalente de l'offre domestique fait pression sur les prix (économie proche du plein emploi de ses capacités) → inflation par la demande.

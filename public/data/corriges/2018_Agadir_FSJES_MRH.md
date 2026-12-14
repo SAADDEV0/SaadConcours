@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Agadir (Ibn Zohr). Il est rédigé à partir du programme standard des modules concernés (théorie des organisations, GRH, stratégie d'entreprise, droit social) — aucune grille de correction officielle disponible pour ce sujet ; ce QCM autorise plusieurs réponses par question.
-
 **Q1. A, B, C, D** — Les quatre propositions correspondent effectivement à des principes reconnus de Fayol (unité de commandement, discipline, hiérarchie/voie hiérarchique, esprit de corps).
 
 **Q2. A, C** — Le fordisme ajoute à l'OST la hausse des salaires (five-dollar day, pour stimuler la consommation) et la standardisation (chaîne, pièces interchangeables) ; la polyvalence est à l'opposé de la logique fordiste de spécialisation des tâches.

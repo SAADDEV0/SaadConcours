@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Mohammedia, avec calculs pour la partie chiffrée.
-
 **I. Questions générales**
 1. Économie de la logistique : discipline qui étudie l'organisation optimale des flux physiques et d'information (approvisionnement, production, distribution) afin de minimiser les coûts globaux tout en respectant le niveau de service attendu.
 2. Économie classique vs économie numérique : l'économie classique repose sur la rareté des biens physiques, des coûts marginaux croissants et des circuits de distribution physiques ; l'économie numérique se caractérise par des coûts marginaux quasi nuls de duplication de l'information, des effets de réseau, une désintermédiation partielle et une redéfinition des chaînes logistiques (e-commerce, traçabilité en temps réel).

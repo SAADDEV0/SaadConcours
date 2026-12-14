@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté Polydisciplinaire de Tétouan. **Les deux sujets sont obligatoires en 1h30** : compter environ 40 minutes par sujet, avec des plans courts et argumentés.
+> **Les deux sujets sont obligatoires en 1h30** : compter environ 40 minutes par sujet, avec des plans courts et argumentés.
 
 # Sujet 1 — Les systèmes d'information, source d'avantage concurrentiel ?
 

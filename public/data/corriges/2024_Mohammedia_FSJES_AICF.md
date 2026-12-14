@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours (non officiel) — aucun corrigé officiel de la FSJES Mohammedia n'a été retrouvé pour ce concours.
-
 ## Sujet de synthèse — Impact de l'Intelligence Artificielle sur la compétitivité et la performance de l'entreprise marocaine
 
 **Plan suggéré :**

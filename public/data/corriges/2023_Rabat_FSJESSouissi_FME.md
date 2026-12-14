@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Souissi. La publication donne deux sujets sans préciser s'ils étaient au choix : un plan détaillé est proposé pour chacun.
+> La publication donne deux sujets sans préciser s'ils étaient au choix : un plan détaillé est proposé pour chacun.
 
 ## Sujet 1 : De l'économie d'endettement à une économie de marché et de fonds propres
 

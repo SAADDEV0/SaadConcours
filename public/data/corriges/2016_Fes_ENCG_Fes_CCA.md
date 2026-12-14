@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de l'ENCG Fès. Les barèmes d'IR et les règles de charges de famille sont ceux en vigueur en 2016, date du concours. Deux points de l'énoncé 2 sont imprécis : le « journal du client » est lu comme le journal de CHAUSS, qui tient les opérations décrites, et l'opération 5 porte sur une traite déjà endossée (nous suivons le traitement habituel du renouvellement d'effet).
+> Les barèmes d'IR et les règles de charges de famille sont ceux en vigueur en 2016, date du concours. Deux points de l'énoncé 2 sont imprécis : le « journal du client » est lu comme le journal de CHAUSS, qui tient les opérations décrites, et l'opération 5 porte sur une traite déjà endossée (nous suivons le traitement habituel du renouvellement d'effet).
 
 ## Méthode
 

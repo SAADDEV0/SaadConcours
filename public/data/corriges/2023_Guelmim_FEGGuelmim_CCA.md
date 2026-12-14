@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FEG Guelmim. Écritures selon le CGNC, règles fiscales du CGI de l'année concernée (2022 pour la paie, 2023 pour l'IS). Tous les calculs ont été refaits. Sur 2 heures : 45 minutes pour la synthèse, 75 minutes pour les huit exercices.
+> Écritures selon le CGNC, règles fiscales du CGI de l'année concernée (2022 pour la paie, 2023 pour l'IS). Tous les calculs ont été refaits. Sur 2 heures : 45 minutes pour la synthèse, 75 minutes pour les huit exercices.
 
 ## Partie 1 : Synthèse — l'IA et les métiers du chiffre
 

@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours à partir de l'énoncé diffusé par la source. Il n'émane pas de la FSJES Aïn Sebaâ et n'a pas fait l'objet d'une relecture par un enseignant : sers-t'en comme trame de révision, pas comme barème officiel.
-
 ## Exercice 1 — Définitions (avec exemples)
 
 **1. L'assortiment**

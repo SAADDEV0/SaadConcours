@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle du CNAEM. Il propose une problématique et un plan pour les deux exercices d'économie, puis une solution argumentée pour chaque dossier de droit, avec les textes marocains en vigueur en juillet 2020 (Dahir des obligations et contrats, Code du travail, décret-loi 2-20-292 sur l'état d'urgence sanitaire).
+> Il propose une problématique et un plan pour les deux exercices d'économie, puis une solution argumentée pour chaque dossier de droit, avec les textes marocains en vigueur en juillet 2020 (Dahir des obligations et contrats, Code du travail, décret-loi 2-20-292 sur l'état d'urgence sanitaire).
 
 ## ÉPREUVE D'ÉCONOMIE
 

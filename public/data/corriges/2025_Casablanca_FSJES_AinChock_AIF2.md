@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Le sujet n'indique pas la faculté : elle est déduite de l'intitulé du master et du questionnaire B de la même session. Les règles fiscales sont celles du CGI. Sur les photos, un candidat a entouré des lettres (Q14, Q15) : ces marques ne sont pas des réponses officielles et n'ont pas été reprises.
+> Le sujet n'indique pas la faculté : elle est déduite de l'intitulé du master et du questionnaire B de la même session. Les règles fiscales sont celles du CGI. Sur les photos, un candidat a entouré des lettres (Q14, Q15) : ces marques ne sont pas des réponses officielles et n'ont pas été reprises.
 
 ## Méthode
 

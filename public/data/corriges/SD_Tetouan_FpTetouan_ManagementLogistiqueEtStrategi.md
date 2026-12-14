@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FP Tétouan, avec plans de réponse détaillés.
-
 **Sujet 1 — Analyse de la citation**
 
 La citation met en avant trois idées essentielles à développer :

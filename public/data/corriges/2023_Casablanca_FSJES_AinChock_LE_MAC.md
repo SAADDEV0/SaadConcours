@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock (Université Hassan II de Casablanca). Aucune grille officielle n'a été publiée. **Session :** le sujet ne porte pas d'année ; il est daté de l'année universitaire 2023-2024 d'après la version publiée en ligne. Les coches et ratures visibles sur le scan sont celles d'un candidat : plusieurs sont fausses (Q 1, Q 29…) et elles n'ont pas été reprises.
+> **Session :** le sujet ne porte pas d'année ; il est daté de l'année universitaire 2023-2024 d'après la version publiée en ligne. Les coches et ratures visibles sur le scan sont celles d'un candidat : plusieurs sont fausses (Q 1, Q 29…) et elles n'ont pas été reprises.
 >
 > **Une ou plusieurs réponses correctes par question.** Le sujet publié compte 33 questions sur deux pages : deux études de cas (management et marketing, puis compréhension d'un texte sur la transition écologique), suivies de questions de mathématiques, de statistique et de marketing.
 

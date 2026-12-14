@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Marrakech. Les calculs de la partie 2-B ont été vérifiés (les effectifs du tableau totalisent exactement 1 000 individus, ce qui confirme la lecture du scan). **Point d'attention : la question B-1 comporte un piège** — avec les données de l'énoncé, le rattrapage est impossible.
+> Les calculs de la partie 2-B ont été vérifiés (les effectifs du tableau totalisent exactement 1 000 individus, ce qui confirme la lecture du scan). **Point d'attention : la question B-1 comporte un piège** — avec les données de l'énoncé, le rattrapage est impossible.
 
 # PARTIE 1 — Capacité d'analyse et de synthèse
 

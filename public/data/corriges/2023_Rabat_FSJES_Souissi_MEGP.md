@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Souissi. Plan de dissertation détaillé ; la durée n'est pas indiquée dans la publication.
+> Plan de dissertation détaillé ; la durée n'est pas indiquée dans la publication.
 
 ## Introduction
 - **Accroche** : le chômage des jeunes diplômés reste élevé au Maroc, et l'État encourage la création d'entreprise comme une voie d'insertion.

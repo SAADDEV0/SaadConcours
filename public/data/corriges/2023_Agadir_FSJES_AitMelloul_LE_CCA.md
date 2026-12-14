@@ -1,4 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aït Melloul (Université Ibn Zohr). Aucune grille officielle n'a été publiée : les réponses ci-dessous s'appuient sur le CGNC, la loi 9-88, les lois 17-95 (SA) et 5-96 (SARL) et les cours de S1-S4. Vérifie avant de t'y fier.
 >
 > **Plusieurs réponses peuvent être justes** pour une même question : une grille n'est juste que si elle coche exactement les bonnes lettres. Barème : 0,5 point par question (20 points au total).
 

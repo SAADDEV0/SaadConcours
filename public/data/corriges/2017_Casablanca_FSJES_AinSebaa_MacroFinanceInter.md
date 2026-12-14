@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours : il n'émane pas de la FSJES Aïn Sebâa et n'a pas été relu par un enseignant. L'énoncé précise que **plusieurs réponses peuvent être correctes** par question. Refais les calculs et vérifie les chiffres conjoncturels, qui datent de 2017.
+> L'énoncé précise que **plusieurs réponses peuvent être correctes** par question. Refais les calculs et vérifie les chiffres conjoncturels, qui datent de 2017.
 
 ## Conjoncture marocaine (Q1 à Q3)
 

@@ -1,8 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FEG Béni Mellal.
-
 ## Q.C.M. — Corrigé indicatif
 
-> Corrigé rédigé à partir de l'énoncé transcrit — pas de correction officielle publiée trouvée. Les questions 13, 14, 17 et 18 n'ont, après calcul détaillé, **aucune réponse correspondant exactement parmi les propositions** (voir détail) : l'énoncé contient sans doute une erreur de chiffre à ces questions.
+> Les questions 13, 14, 17 et 18 n'ont, après calcul détaillé, **aucune réponse correspondant exactement parmi les propositions** (voir détail) : l'énoncé contient sans doute une erreur de chiffre à ces questions.
 
 ### Audit (Q1–10)
 

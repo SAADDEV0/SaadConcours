@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Meknès (Université Moulay Ismaïl). Aucune grille officielle n'a été publiée. Les pastilles vertes et les coches visibles sur la photo sont celles d'un candidat ; certaines sont fausses (Q 7 notamment) et elles n'ont pas été reprises.
+> Les pastilles vertes et les coches visibles sur la photo sont celles d'un candidat ; certaines sont fausses (Q 7 notamment) et elles n'ont pas été reprises.
 >
 > **Une seule case à noircir par question** : 20 questions de cours en 1 h 30, sans calcul. Le sujet porte presque entièrement sur le **marketing fondamental** du DEUG (segmentation, ciblage, positionnement, cycle de vie, gamme, distribution, communication), avec deux questions de management (Maslow, structure divisionnelle).
 

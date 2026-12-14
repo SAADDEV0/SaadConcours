@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté Polydisciplinaire Béni Mellal (Sultan Moulay Slimane).
-
 **Question I — Communication**
 
 1. Expressions idiomatiques : « Jeter l'argent par la fenêtre » = dépenser sans compter, gaspiller ; « Ne pas être dans son assiette » = ne pas se sentir bien ; « Manger de la vache enragée » = vivre une période de grandes difficultés/privations ; « Piquer du nez » = s'endormir/somnoler malgré soi ; « En avoir pour son argent » = obtenir une contrepartie satisfaisante à sa dépense ; « N'y voir que du feu » = ne rien remarquer, être totalement dupé.

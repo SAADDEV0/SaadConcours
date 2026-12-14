@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Mohammedia. Deux plans détaillés ; un seul sujet est à traiter.
+> Deux plans détaillés ; un seul sujet est à traiter.
 
 ## Sujet 1 : le rôle des acteurs internationaux dans la gestion des crises politiques
 

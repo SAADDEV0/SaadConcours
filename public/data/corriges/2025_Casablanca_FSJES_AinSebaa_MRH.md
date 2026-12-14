@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Sebaâ. Le sujet ne nomme pas la faculté : il est rattaché à la FSJES Aïn Sebaâ parce que ses questions 41 à 50 reprennent mot pour mot celles des tests MRH de cette faculté en 2018 et en 2023. Les cases entourées sur les photos sont celles d'un candidat : plusieurs sont fausses (Q16, Q20, Q42, Q43…) et n'ont pas été suivies.
+> Le sujet ne nomme pas la faculté : il est rattaché à la FSJES Aïn Sebaâ parce que ses questions 41 à 50 reprennent mot pour mot celles des tests MRH de cette faculté en 2018 et en 2023. Les cases entourées sur les photos sont celles d'un candidat : plusieurs sont fausses (Q16, Q20, Q42, Q43…) et n'ont pas été suivies.
 
 ## Méthode
 

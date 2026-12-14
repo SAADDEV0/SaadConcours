@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Ain Chock, avec calculs détaillés.
-
 **Question 1**
 
 iv) Les modèles économétriques quantifient les relations entre variables économiques et permettent de simuler l'effet de politiques (aide à la décision), ex. micro : effet d'une hausse de prix sur la demande d'un bien pour une entreprise ; macro : effet d'une politique budgétaire sur la croissance nationale.

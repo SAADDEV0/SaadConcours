@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la Faculté Polydisciplinaire Béni Mellal (Sultan Moulay Slimane), avec calculs détaillés.
-
 **Q1. c)** — Un comité de pilotage doit rassembler les responsables des différentes activités concernées par le projet, afin de coordonner les décisions à un niveau représentatif, sous la conduite d'un seul pilote.
 
 **Q2. b) et d)** — La méthode Pareto est également connue sous le nom de « loi des 80-20 » (ou, selon la présentation retenue, loi 20-80) : 20 % des causes/éléments expliquent 80 % des effets/résultats.

@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Meknès. Il est rédigé à partir du programme standard du module (mathématiques financières, statistique inférentielle et économétrie) et d'un calcul vérifié — aucune grille de correction officielle disponible pour ce sujet.
-
 ### 1er Exercice
 
 **a)** Trois types de risques d'entreprise couvrables par assurance : les **risques de dommages aux biens** (incendie, dégât des eaux, bris de matériel), les **risques de responsabilité civile** (dommages causés à des tiers), et les **risques liés aux personnes** (accidents du travail, santé, prévoyance).

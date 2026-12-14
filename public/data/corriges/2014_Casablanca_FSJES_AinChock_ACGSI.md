@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Aïn Chock. Les règles fiscales sont celles de 2014 :
+> Les règles fiscales sont celles de 2014 :
 > - taux d'IS de 30 % et CM de 0,5 %, donnés par le sujet ;
 > - charges de 10 000 DH et plus payées en espèces : non déductibles à hauteur de 50 % (règle en vigueur jusqu'à la LF 2016) ;
 > - excédent de CM imputable sur l'IS des trois exercices suivants (règle supprimée depuis).

@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Salé. Le barème n'est pas indiqué ; sur 2 heures, comptez environ 1 heure pour la dissertation et 1 heure pour le cas. Pour l'exercice 1, un seul sujet est à traiter : deux plans sont proposés ci-dessous.
+> Le barème n'est pas indiqué ; sur 2 heures, comptez environ 1 heure pour la dissertation et 1 heure pour le cas. Pour l'exercice 1, un seul sujet est à traiter : deux plans sont proposés ci-dessous.
 
 ## Exercice 1 : dissertation (un sujet au choix)
 

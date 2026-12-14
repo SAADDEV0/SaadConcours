@@ -567,7 +567,7 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
       h: 6,
     });
     y += 8;
-    await addWrappedLine(`Corrigé proposé par SaadConcours, pas une correction officielle de la faculté — vérifie les calculs avant de t'y fier.`, {
+    await addWrappedLine(`Corrigé rédigé par SaadConcours. Ce n'est pas la correction officielle de la faculté.`, {
       size: 8.5 * fontScale,
       color: [120, 124, 135],
       gapAfter: 4,
@@ -581,7 +581,7 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
     doc.setTextColor(...branding.textColor);
     doc.text("Corrigé", marginX, y);
     y += 6;
-    await addWrappedLine(`Corrigé proposé par SaadConcours, pas une correction officielle de la faculté — vérifie les calculs avant de t'y fier.`, {
+    await addWrappedLine(`Corrigé rédigé par SaadConcours. Ce n'est pas la correction officielle de la faculté.`, {
       size: 8.5 * fontScale,
       color: [180, 120, 20],
       gapAfter: 3,

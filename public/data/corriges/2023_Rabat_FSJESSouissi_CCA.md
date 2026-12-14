@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Souissi. Un seul sujet est à traiter, en 4 pages au plus : trois plans détaillés sont proposés ci-dessous. Sur 1 h 30, comptez 15 minutes pour le plan au brouillon et 75 minutes pour la rédaction.
+> Un seul sujet est à traiter, en 4 pages au plus : trois plans détaillés sont proposés ci-dessous. Sur 1 h 30, comptez 15 minutes pour le plan au brouillon et 75 minutes pour la rédaction.
 
 ## Sujet 1 : Intelligence artificielle et avenir des métiers comptables et financiers au Maroc
 

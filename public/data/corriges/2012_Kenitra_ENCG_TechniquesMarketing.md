@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de l'ENCG Kénitra.
-
 **1. Choix de positionnement pour Ambre Solaire**
 
 L'option la plus cohérente avec les tendances du marché décrites dans le cas (montée des préoccupations sanitaires liées aux UV, innovation technique du Mexoryl SX) est l'**option (b) : cultiver une nouvelle image, axée sur le soin, la santé et la protection**, tout en conservant un lien avec l'héritage historique de la marque (plaisir, bronzage). L'option (c), qui allie plaisir et protection, est également défendable comme position de transition permettant de ne pas rompre brutalement avec l'image historique tout en intégrant l'argument scientifique — c'est souvent la réponse la plus complète si l'énoncé demande une justification argumentée plutôt qu'un choix unique.

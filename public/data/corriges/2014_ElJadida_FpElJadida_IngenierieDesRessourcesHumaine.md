@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FP El Jadida, avec calculs détaillés.
-
 **Partie 1 — QCM**
 
 **1.1) c) 1,065** — Une hausse de 6,5 % correspond à un coefficient multiplicateur de 1 + 0,065 = 1,065.

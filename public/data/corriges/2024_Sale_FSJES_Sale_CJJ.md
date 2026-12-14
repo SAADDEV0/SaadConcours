@@ -1,6 +1,5 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Salé. Plan détaillé en arabe pour le premier sujet, exemple de réponse en français pour la question de langue. Les faits postérieurs à l'épreuve (septembre 2024) sont signalés comme tels : le candidat ne pouvait pas les connaître.
+> Plan détaillé en arabe pour le premier sujet, exemple de réponse en français pour la question de langue. Les faits postérieurs à l'épreuve (septembre 2024) sont signalés comme tels : le candidat ne pouvait pas les connaître.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية.
 
 ## الموضوع الأول : دلالات إحالة مقترحات مراجعة مدونة الأسرة على المجلس العلمي الأعلى
 

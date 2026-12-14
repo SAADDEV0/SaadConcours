@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Souissi. Les points visibles devant certaines propositions de la page 1 viennent d'un candidat (Q 6 et Q 8 y sont fausses) : ils n'ont pas été repris. Deux questions (115 et 119) sont incomplètes sur les photos diffusées. Vérifie avant de t'y fier.
+> Les points visibles devant certaines propositions de la page 1 viennent d'un candidat (Q 6 et Q 8 y sont fausses) : ils n'ont pas été repris. Deux questions (115 et 119) sont incomplètes sur les photos diffusées.
 >
 > **122 questions en 90 minutes, soit environ 44 secondes par question.** Une seule bonne réponse par question. La vitesse compte autant que les connaissances : réponds d'abord à tout ce qui est évident.
 

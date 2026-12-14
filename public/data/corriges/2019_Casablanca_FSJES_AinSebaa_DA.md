@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES d'Aïn Sebaâ. Le candidat traite un seul sujet : voici un plan détaillé de chacun.
+> Le candidat traite un seul sujet : voici un plan détaillé de chacun.
 
 ## Sujet 1 : « la forme est la sœur jumelle de la liberté »
 

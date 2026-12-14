@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Fès. Les écritures suivent le plan comptable marocain (CGNC) ; le dossier II applique les taux que donne le sujet (IS 20 %, CM 0,25 %).
+> Les écritures suivent le plan comptable marocain (CGNC) ; le dossier II applique les taux que donne le sujet (IS 20 %, CM 0,25 %).
 
 ## Méthode
 

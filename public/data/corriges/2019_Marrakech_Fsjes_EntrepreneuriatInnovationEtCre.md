@@ -1,5 +1,3 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Marrakech, avec calculs détaillés.
-
 **Question n°1 — Définitions (6 points, 1,5 point par terme)**
 
 **1. Entrepreneuriat** : processus par lequel un individu (l'entrepreneur), seul ou en équipe, identifie une opportunité d'affaires, mobilise et organise des ressources (financières, humaines, matérielles) pour créer, développer ou reprendre une activité économique génératrice de valeur, en acceptant une part de risque et d'incertitude.

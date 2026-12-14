@@ -1,6 +1,6 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES de Salé. Deux épreuves : un plan détaillé en arabe pour la culture juridique, puis un plan en français pour l'épreuve de langue.
+> Deux épreuves : un plan détaillé en arabe pour la culture juridique, puis un plan en français pour l'épreuve de langue.
 >
-> تصحيح مقترح من SaadConcours وليس تصحيحا رسميا للكلية : تصميم مفصل مع العناصر الواجب الاستشهاد بها.
+> تصميم مفصل مع العناصر الواجب الاستشهاد بها.
 
 ## الثقافة القانونية العامة : سلطة القاضي المغربي في العمل بالعرف
 

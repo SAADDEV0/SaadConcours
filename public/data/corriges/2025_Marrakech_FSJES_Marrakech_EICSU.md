@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours, pas une correction officielle de la FSJES Marrakech. Le sujet ne comporte aucun calcul : la question 1 attend une analyse structurée (plan détaillé ci-dessous, à rédiger sur la copie), la question 2 une définition personnelle mais argumentée. Le jury insiste sur des réponses « succinctes et non génériques » : chaque idée doit être reliée au contexte marocain du texte.
+> Le sujet ne comporte aucun calcul : la question 1 attend une analyse structurée (plan détaillé ci-dessous, à rédiger sur la copie), la question 2 une définition personnelle mais argumentée. Le jury insiste sur des réponses « succinctes et non génériques » : chaque idée doit être reliée au contexte marocain du texte.
 
 # Question 1 — Financement et éducation entrepreneuriale, deux leviers du démarrage des start-up marocaines
 
