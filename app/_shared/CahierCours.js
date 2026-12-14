@@ -22,6 +22,43 @@ export function CahierLien({ cahier, label }) {
   );
 }
 
+// Carte sous les boutons d'un sujet de Master (page /concours/<id>) : la
+// simple ligne CahierLien passait pour du texte (retour de Saad du
+// 2026-12-14 : « le cahier n'est pas bien clair »). Couverture, titre, ce que
+// contient le cahier, prix et « Voir le cahier », le tout un seul lien vers la
+// fiche. Teintée, sans animation : visible sans gêner la lecture du sujet.
+export function CahierCarte({ cahier }) {
+  if (!cahier) return null;
+  const href = `/boutique/${encodeURIComponent(cahier.id)}`;
+  const cover = produitImage(cahier.couverture);
+  const contenu = String(cahier.sousTitre || "").split(",")[0].trim();
+  return (
+    <a className="sp-cahier-carte" href={href}>
+      {cover && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={cover} alt="" width={52} height={70} loading="lazy" decoding="async" />
+      )}
+      <span className="sp-cahier-carte-txt">
+        <span className="sp-cahier-carte-kicker">
+          <Icon name="book-open" size={14} />
+          Cahier de préparation
+        </span>
+        <strong>{cahier.matiere ? `Réussir le concours du ${cahier.matiere}` : cahier.titre}</strong>
+        <em>
+          {contenu}
+          {cahier.pages ? ` · ${cahier.pages} pages` : ""}
+        </em>
+      </span>
+      <span className="sp-cahier-carte-cta">
+        <b>{formatPrix(cahier.prix, cahier.devise)}</b>
+        <span>
+          Voir le cahier <Icon name="arrow-right" size={16} />
+        </span>
+      </span>
+    </a>
+  );
+}
+
 // Annonce en tête de la colonne latérale (au-dessus du sommaire, demande de
 // Saad du 2026-12-03), sticky sur ordinateur : couverture, titre, prix et
 // « Voir le cahier », le tout un seul lien vers la fiche. Pas de bouton

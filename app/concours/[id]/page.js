@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import { marked } from "marked";
 import { getAllBoutique, getPublicConcours, getCorrigeFile, getCorrigeIdsLocal, getSettings } from "@/lib/store";
 import { cahierDuConcours } from "@/lib/boutique";
-import { CahierLien, CahierSide } from "../../_shared/CahierCours";
+import { CahierCarte, CahierSide } from "../../_shared/CahierCours";
 import { chromeHtml, footerHtml, partnerZoneHtml, pub } from "../../_shared/chrome";
 import CommunauteCta from "../../_shared/CommunauteCta";
 import { ARABE_RE, concoursCardHtml } from "../../_shared/concoursCard";
@@ -194,8 +194,8 @@ export default async function ConcoursDetailPage(props) {
   if (!c) notFound();
 
   const settings = await getSettings().catch(() => null);
-  // Cahier de préparation du concours (Master CCA…) : une ligne sous le titre et
-  // la carte de la colonne, comme sur les pages de chapitre. Rien de plus (discret).
+  // Cahier de préparation du concours (Master CCA…) : une carte sous les boutons
+  // (CahierCarte) et celle de la colonne. Rien de plus (discret, sans animation).
   const cahier = isMaster(c) ? cahierDuConcours(await getAllBoutique().catch(() => []), c) : null;
 
   const arabe = c.langue === "ar";
@@ -325,7 +325,7 @@ export default async function ConcoursDetailPage(props) {
             <DownloadPdfButton concours={fullConcours} className="sp-btn primary" label="Télécharger le PDF" />
             <ShareButton concours={shareInfo} />
           </div>
-          <CahierLien cahier={cahier} label={cahier?.matiere ? `Cahier de préparation au concours du ${cahier.matiere}` : undefined} />
+          <CahierCarte cahier={cahier} />
         </div>
 
         {/* Barre collante : sections du sujet et PDF, toujours à portée de
