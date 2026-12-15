@@ -363,14 +363,6 @@ export default function GenerateurClient({ modules }) {
             </button>
           </div>
 
-          <div className="corrige-disclaimer">
-            <Icon name="alert" size={18} />
-            <span>
-              Questions tirées de vrais concours. Corrections rédigées par SaadConcours : ce ne sont pas les corrections
-              officielles des facultés.
-            </span>
-          </div>
-
           {blocs.qcm.length > 0 && (
             <>
               <h3 className="gen-partie">Partie 1 — QCM</h3>

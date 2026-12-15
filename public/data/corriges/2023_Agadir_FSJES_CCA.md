@@ -1,4 +1,4 @@
-## Q.C.M. — Corrigé indicatif (60 questions, une ou plusieurs réponses possibles)
+## Q.C.M. — Corrigé (60 questions, une ou plusieurs réponses possibles)
 
 > Les questions 11, 13 et 28 comportent des propositions qui ne correspondent pas clairement aux définitions théoriques attendues (deux caractéristiques demandées, une seule identifiable, ou définitions inversées) — signalées explicitement.
 

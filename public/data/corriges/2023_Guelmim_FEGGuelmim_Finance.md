@@ -1,4 +1,4 @@
-## Corrigé indicatif
+## Corrigé
 
 > Épreuve de dissertation/questions de cours : ce corrigé propose une trame de réponse structurée, pas une réponse unique figée.
 

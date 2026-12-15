@@ -234,7 +234,7 @@ export default async function ConcoursDetailPage(props) {
     url,
     inLanguage: arabe ? "ar" : "fr",
     isAccessibleForFree: true,
-    learningResourceType: corrigeHtml ? ["Sujet d'examen", "Corrigé indicatif"] : ["Sujet d'examen"],
+    learningResourceType: corrigeHtml ? ["Sujet d'examen", "Corrigé"] : ["Sujet d'examen"],
     educationalLevel: niveau.educationalLevel,
     ...(c.modules?.length ? { assesses: c.modules } : {}),
     keywords: [...new Set([masterLabel, c.master_fr, c.filiere, c.etablissement, c.ville, String(c.annee)].filter(Boolean))].join(", "),
@@ -391,10 +391,6 @@ export default async function ConcoursDetailPage(props) {
                 </span>
                 <span className="sp-reveal-sub">Essaie d&apos;abord de traiter le sujet en conditions réelles.</span>
               </summary>
-              <div className="corrige-disclaimer">
-                <Icon name="alert" size={18} />
-                <span>Corrigé rédigé par SaadConcours. Ce n&apos;est pas la correction officielle de la faculté.</span>
-              </div>
               <div className="enonce-content" {...sens} dangerouslySetInnerHTML={{ __html: corrigeHtml }} />
               {/* Un lien mailto : aucun appel au Worker. Chaque signalement
                  corrigé pose date_maj, qui apparaît sur /a-propos. */}

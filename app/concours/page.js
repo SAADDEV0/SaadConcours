@@ -53,7 +53,7 @@ export default async function ConcoursPage() {
           collectionJsonLd({
             name: "Sujets de concours d'accès aux Masters au Maroc",
             description:
-              "Sujets de concours réellement tombés aux Masters économie-gestion des universités marocaines (FSJES, ENCG), avec énoncés complets et corrigés indicatifs.",
+              "Sujets de concours réellement tombés aux Masters économie-gestion des universités marocaines (FSJES, ENCG), avec énoncés complets et corrigés détaillés.",
             path: "/concours",
             items: concours.map((c) => ({
               name: `${c.master_reel || c.filiere || "Concours"} — ${c.etablissement} ${c.annee}`,

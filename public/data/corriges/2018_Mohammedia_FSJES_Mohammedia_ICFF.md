@@ -29,7 +29,7 @@
 
 ## Exercice 3 — Sujet de synthèse : impact économique du boycott de marques
 
-> Corrigé indicatif — sujet de réflexion argumentée, sans grille de notation officielle publiée.
+> Corrigé — sujet de réflexion argumentée.
 
 **Plan suggéré :**
 1. **Effets directs sur les entreprises visées** : chute du chiffre d'affaires et des parts de marché, pression sur l'emploi et les sous-traitants locaux, gel ou révision des plans d'investissement, risque de restructuration voire de fermeture de sites.

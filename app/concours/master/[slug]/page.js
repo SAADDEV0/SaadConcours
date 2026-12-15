@@ -91,7 +91,7 @@ export default async function MasterHubPage(props) {
           ]),
           collectionJsonLd({
             name: `Sujets du concours ${hub.nom} au Maroc`,
-            description: `${k.total} sujets réels du concours d'accès au ${hub.nom} (${hub.long.toLowerCase()}), avec corrigés indicatifs.`,
+            description: `${k.total} sujets réels du concours d'accès au ${hub.nom} (${hub.long.toLowerCase()}), avec corrigés détaillés.`,
             path,
             items: hub.sujets.map((c) => ({
               name: `${c.master_fr || c.master_reel || c.filiere} — ${c.etablissement} ${c.annee}`,
@@ -118,7 +118,7 @@ export default async function MasterHubPage(props) {
               <strong>{pluriel(k.total, "sujet réel", "sujets réels")}</strong> du concours d&apos;accès au master{" "}
               {hub.long.toLowerCase()}, {periode(k)}, dans {pluriel(k.etablissements.length, "établissement")} et{" "}
               {pluriel(k.villes.length, "ville")} ({liste(k.villes.map(([v]) => v), 5)}).{" "}
-              {nbCorriges === k.total ? "Tous ont" : `${nbCorriges} ont`} un corrigé indicatif.
+              {nbCorriges === k.total ? "Tous ont" : `${nbCorriges} ont`} un corrigé détaillé.
               {k.difficulte ? ` Difficulté moyenne : ${String(k.difficulte).replace(".", ",")}/5.` : ""}
             </p>
             <div className="bac-hero-stats">

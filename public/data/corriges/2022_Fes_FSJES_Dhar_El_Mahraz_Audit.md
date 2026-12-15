@@ -1,4 +1,4 @@
-## Corrigé indicatif
+## Corrigé
 
 > Le détail chiffré de l'exercice de comptabilité analytique (Dossier N°2) n'a pas pu être retranscrit depuis la source (seule sa description figure dans l'énoncé) — voir note dédiée.
 

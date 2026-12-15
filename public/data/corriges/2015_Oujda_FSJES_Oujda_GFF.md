@@ -92,7 +92,7 @@ CM (127 500) > IS (105 000) → **impôt dû en 2012 = 127 500 DH** (la cotisati
 
 ## Culture générale
 
-> Corrigé indicatif — dissertation courte (45 min), à choisir parmi les trois citations proposées.
+> Corrigé — dissertation courte (45 min), à choisir parmi les trois citations proposées.
 
 **Structure suggérée (quel que soit le sujet choisi) :**
 1. **Amorce et reformulation** de la citation en problématique managériale.

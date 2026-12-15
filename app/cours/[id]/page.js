@@ -376,7 +376,7 @@ export default async function CoursModulePage(props) {
               <ConcoursLies
                 id="concours"
                 titre={`Sujets de concours avec une épreuve de ${c.module}`}
-                intro={`${sujets.length} sujet${sujets.length > 1 ? "s" : ""} réel${sujets.length > 1 ? "s" : ""} de concours d'accès au master ou à la licence d'excellence comportent une épreuve de ${c.module}. Chaque fiche donne l'énoncé complet et, pour la quasi-totalité, un corrigé indicatif : de quoi vérifier que ce module est acquis au niveau attendu le jour du concours.`}
+                intro={`${sujets.length} sujet${sujets.length > 1 ? "s" : ""} réel${sujets.length > 1 ? "s" : ""} de concours d'accès au master ou à la licence d'excellence comportent une épreuve de ${c.module}. Chaque fiche donne l'énoncé complet et, pour la quasi-totalité, un corrigé détaillé : de quoi vérifier que ce module est acquis au niveau attendu le jour du concours.`}
                 sujets={sujets}
               />
 

@@ -1,4 +1,4 @@
-## Q.C.M. — Corrigé indicatif
+## Q.C.M. — Corrigé
 
 > Cette épreuve partage plusieurs questions avec le concours « FSJES Ain Chock — Audit 2023 » également disponible sur ce site, avec quelques montants différents. Les questions Q1, Q11, Q17, Q19 et Q20 (fiscalité) sont commentées en détail.
 

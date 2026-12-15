@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours : plan détaillé et arguments mobilisables, pas un modèle à recopier. Il n'émane pas de la FSJES Aïn Sebâa. Le sujet impose un **plan sommaire en première page** avant tout développement : cette consigne est notée, ne la saute pas.
+> Plan détaillé et arguments mobilisables, pas un modèle à recopier. Le sujet impose un **plan sommaire en première page** avant tout développement : cette consigne est notée, ne la saute pas.
 
 # La Régionalisation avancée au Maroc : bilan et perspectives
 

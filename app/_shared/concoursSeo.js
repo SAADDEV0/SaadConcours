@@ -168,7 +168,7 @@ function formes(c, hasCorrige, precision = "") {
 
 function description(c, hasCorrige, f, precision = "") {
   const [offre, offreCourte] = hasCorrige
-    ? ["énoncé complet, corrigé indicatif et PDF gratuit", "énoncé, corrigé et PDF gratuits"]
+    ? ["énoncé complet, corrigé détaillé et PDF gratuit", "énoncé, corrigé et PDF gratuits"]
     : ["énoncé complet et PDF gratuit", "énoncé et PDF gratuits"];
   const p = precision ? ` (${precision})` : "";
   // Le nom du master d'abord (ou son sigle) : on raccourcit la phrase avant de

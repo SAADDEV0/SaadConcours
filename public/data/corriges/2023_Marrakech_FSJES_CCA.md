@@ -1,4 +1,4 @@
-## Corrigé indicatif — Cas MIC Consulting (coûts variables / coûts complets)
+## Corrigé — Cas MIC Consulting (coûts variables / coûts complets)
 
 > Calculs multi-étapes (répartition des matières, des sous-produits, puis des produits finis) : vérifie les totaux avec ta propre calculatrice, de petits écarts d'arrondi sont possibles à chaque étape de répartition.
 

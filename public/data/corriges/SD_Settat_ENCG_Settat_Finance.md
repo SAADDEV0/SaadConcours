@@ -1,4 +1,4 @@
-## Corrigé indicatif
+## Corrigé
 
 > Le QCM (partie III) est incomplet dans la source disponible (seules 2 questions visibles, la suite manque) — voir note dédiée.
 

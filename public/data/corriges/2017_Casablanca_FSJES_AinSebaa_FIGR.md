@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours à partir des scans : il n'émane pas de la FSJES Aïn Sebâa et n'a pas été relu par un enseignant. **Chaque mauvaise réponse coûte −0,5 pt** et le sujet prévoit explicitement une **case E « toutes les propositions sont fausses »** — plusieurs questions ci-dessous tombent effectivement dans ce cas. Refais chaque calcul.
+> **Chaque mauvaise réponse coûte −0,5 pt** et le sujet prévoit explicitement une **case E « toutes les propositions sont fausses »** — plusieurs questions ci-dessous tombent effectivement dans ce cas.
 >
 > Le scan de l'épreuve de mathématiques est flou par endroits : les questions dont la lecture est incertaine sont signalées.
 

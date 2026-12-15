@@ -1,4 +1,4 @@
-## Corrigé indicatif
+## Corrigé
 
 > Cette épreuve de spécialité (Master FACG) est la même que celle du concours « FSJES Meknès — Master Audit 2023 » également disponible sur ce site (sujet commun à plusieurs filières lors de cette session du 19/09/2023) — le corrigé ci-dessous est donc identique sur le fond. Pas de correction officielle publiée trouvée.
 

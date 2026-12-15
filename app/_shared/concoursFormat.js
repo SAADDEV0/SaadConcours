@@ -272,7 +272,7 @@ export function markQcmOptions(html) {
 
 // Sujet de droit rédigé en arabe (champ `langue: "ar"`) : la fiche pose
 // dir="rtl" lang="ar" sur l'énoncé et le corrigé. Un bloc qui n'a aucune
-// lettre arabe — le bandeau « Corrigé indicatif… », une citation en
+// lettre arabe — une note en français, une citation en
 // français — repasse en écriture latine, sinon son point final saute en tête
 // de ligne. Seul le texte propre au bloc compte (jusqu'à sa fin ou à une
 // liste imbriquée), la lettre d'un choix de QCM (« A) ») exclue.

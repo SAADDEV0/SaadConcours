@@ -1,4 +1,4 @@
-## Corrigé indicatif
+## Corrigé
 
 ### Cas N°1 — Augmentation de capital et droit de souscription
 

@@ -17,7 +17,7 @@ const PATH = "/concours/licence-excellence";
 export const metadata = {
   title: "Concours Licence d'Excellence — Sujets réels",
   description:
-    "Sujets réels des concours d'accès aux licences d'excellence en économie et gestion (FSJES, FP, EST) : QCM et épreuves écrites avec corrigés indicatifs.",
+    "Sujets réels des concours d'accès aux licences d'excellence en économie et gestion (FSJES, FP, EST) : QCM et épreuves écrites avec corrigés détaillés.",
   alternates: { canonical: PATH },
   // Un openGraph posé ici remplace celui de la racine, image comprise.
   openGraph: { title: "Concours Licence d'Excellence Maroc — Sujets avec corrigés", url: PATH, images: ["/opengraph-image"] },
@@ -55,9 +55,9 @@ function buildFaq({ total, nbQcm, etabs, qcmRange }) {
       answer: `Sur les ${total} sujets réunis ici, ${nbQcm} prennent la forme d'un QCM (${qcmRange}, en 1 h à 2 h selon les facultés), souvent avec plusieurs réponses justes possibles et parfois une partie en anglais. Les autres sont des sujets de réflexion rédigés. Le programme est celui du DEUG (S1 à S4), complété par de la culture générale et du calcul mental selon les filières.`,
     },
     {
-      question: "Les corrigés sont-ils officiels ?",
+      question: "Comment les corrigés sont-ils rédigés ?",
       answer:
-        "Non. Aucune faculté ne publie de grille de réponses : les corrigés de SaadConcours sont indicatifs, justifiés question par question, et signalent les questions ambiguës ou défectueuses. Les coches visibles sur certains scans viennent de candidats, pas du jury.",
+        "Les corrigés de SaadConcours sont justifiés question par question, et signalent les questions ambiguës ou défectueuses. Les coches visibles sur certains scans viennent de candidats, pas du jury.",
     },
     {
       question: "Quelles facultés sont couvertes ?",
@@ -96,7 +96,7 @@ export default async function LicenceExcellencePage() {
           collectionJsonLd({
             name: "Sujets de concours d'accès aux licences d'excellence au Maroc",
             description:
-              "Sujets réels des concours d'accès aux licences d'excellence en économie et gestion des universités marocaines, avec énoncés complets et corrigés indicatifs.",
+              "Sujets réels des concours d'accès aux licences d'excellence en économie et gestion des universités marocaines, avec énoncés complets et corrigés détaillés.",
             path: PATH,
             items: concours.map((c) => ({
               name: `${c.master_reel || c.filiere || "Concours"} — ${c.etablissement} ${c.annee}`,
@@ -185,7 +185,7 @@ export default async function LicenceExcellencePage() {
             <p>
               {concours.length} sujets de concours d'accès aux licences d'excellence en économie et gestion (comptabilité
               et audit, finance et fiscalité, marketing digital, commerce international, entrepreneuriat…), tombés dans les
-              facultés marocaines. Énoncés complets, scans du sujet quand ils existent, corrigés indicatifs question par
+              facultés marocaines. Énoncés complets, scans du sujet quand ils existent, corrigés détaillés question par
               question et export PDF gratuit, sans inscription.
             </p>
           </section>

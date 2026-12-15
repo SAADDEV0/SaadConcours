@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours : plans détaillés pour les deux sujets, pas un modèle à recopier. Il n'émane pas de la FSJES Aïn Sebâa. **La consigne méthodologique est notée** : définition des concepts clés en introduction, analyse de la relation **entre les trois concepts**, conclusion avec avis personnel. Un seul sujet est à traiter.
+> Plans détaillés pour les deux sujets, pas un modèle à recopier. **La consigne méthodologique est notée** : définition des concepts clés en introduction, analyse de la relation **entre les trois concepts**, conclusion avec avis personnel. Un seul sujet est à traiter.
 
 ## Ce que la consigne impose
 

@@ -17,7 +17,7 @@
   "difficulte": "3/5",
   "notions_cles": "Résumé en 2-4 phrases : format de l'épreuve, durée, thèmes et notions testées.",
   "enonce_md": "…énoncé transcrit…",
-  "corrige_md": "…corrigé (sans bandeau « non officiel »)…",
+  "corrige_md": "…corrigé (sans bandeau)…",
   "source": "- fsjesmaster.com — <titre de la page> : <url>",
   "images": ["images/Rabat/2024_Rabat_FSJES_Agdal_GFCF/2024_Rabat_FSJES_Agdal_GFCF_p1.webp"],
   "categorie": "FCA",
@@ -63,11 +63,11 @@ Règles des champs :
 - Tableaux du sujet → tableaux Markdown. Pas de réponse dans l'énoncé.
 
 ### Format de `corrige_md`
-- **Pas de bandeau « corrigé indicatif / pas une correction officielle »** dans `corrige_md` :
-  la page du concours et le PDF en affichent déjà un, une seule fois
-  (« Corrigé rédigé par SaadConcours. Ce n'est pas la correction officielle de la faculté. »).
-  Le doublon, avec « vérifie les calculs avant de t'y fier », a été retiré des 432 corrigés
-  le 14 déc. 2026 (8e refus AdSense) : un corrigé ne doute pas de lui-même. Une note en tête
+- **Aucun bandeau « corrigé indicatif / pas une correction officielle / vérifie les calculs »**,
+  nulle part : ni dans `corrige_md`, ni sur la page du concours, ni dans le PDF. Le doublon a été
+  retiré le 14 déc. 2026 (8e refus AdSense), puis la dernière ligne « Ce n'est pas la correction
+  officielle de la faculté » le 15 déc. 2026 (demande de Saad) : un corrigé ne doute pas de lui-même.
+  Jamais non plus « vérifie avec ton professeur » ou « refais le calcul » dans une réponse. Une note en tête
   (`> …`) ne sert que pour une information utile : durée, sujet au choix, annotations d'un
   candidat sur le scan non reprises, faculté déduite.
 - QCM : pour chaque question, la bonne lettre en gras + justification courte (calcul ou règle).

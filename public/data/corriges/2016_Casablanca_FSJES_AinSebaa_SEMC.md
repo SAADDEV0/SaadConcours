@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours : plans détaillés pour les deux sujets, pas un modèle à recopier. Il n'émane pas de la FSJES Aïn Sebâa. **Attention à la contrainte de format : deux pages maximum et un seul sujet traité**, avec le numéro du sujet choisi indiqué sur la copie. Une copie qui traite les deux sujets est pénalisée.
+> Plans détaillés pour les deux sujets, pas un modèle à recopier. **Attention à la contrainte de format : deux pages maximum et un seul sujet traité**, avec le numéro du sujet choisi indiqué sur la copie. Une copie qui traite les deux sujets est pénalisée.
 
 ## Conseil de choix
 

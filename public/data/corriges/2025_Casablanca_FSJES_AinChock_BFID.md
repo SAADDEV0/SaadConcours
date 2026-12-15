@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours : plans détaillés pour les trois sujets, pas un modèle à recopier. Il n'émane pas de la FSJES Aïn Chock. **Un seul sujet est à traiter.** Les chiffres cités sont des ordres de grandeur à actualiser avec les dernières publications de Bank Al-Maghrib (rapport annuel sur la supervision bancaire) avant le jour J.
+> Plans détaillés pour les trois sujets, pas un modèle à recopier. **Un seul sujet est à traiter.** Les chiffres cités sont des ordres de grandeur à actualiser avec les dernières publications de Bank Al-Maghrib (rapport annuel sur la supervision bancaire) avant le jour J.
 
 ## Méthode commune aux trois sujets
 

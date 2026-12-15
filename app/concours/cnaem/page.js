@@ -79,9 +79,9 @@ function buildFaq({ total, anneeMin, anneeMax, options }) {
       answer: `${total} sujets des sessions ${anneeMin} à ${anneeMax}, ${options}, transcrits en entier, avec annexes et tableaux. On commence par les trois épreuves propres à l'option ECT ; les épreuves de l'option ECS suivront.`,
     },
     {
-      question: "Les corrigés sont-ils officiels ?",
+      question: "Comment les corrigés sont-ils rédigés ?",
       answer:
-        "Non. Le CNAEM ne publie pas de corrigé. Ceux de SaadConcours sont indicatifs : calculs posés et vérifiés, plans détaillés pour la note de synthèse et la réflexion argumentée, articles de loi cités pour le cas de droit. Les règles de droit marocain sont celles en vigueur à la date du sujet : quand un texte a changé depuis, le corrigé le signale.",
+        "Les corrigés de SaadConcours donnent les calculs posés et vérifiés, des plans détaillés pour la note de synthèse et la réflexion argumentée, et les articles de loi cités pour le cas de droit. Les règles de droit marocain sont celles en vigueur à la date du sujet : quand un texte a changé depuis, le corrigé le signale.",
     },
   ];
 }
@@ -115,7 +115,7 @@ export default async function CnaemPage() {
           collectionJsonLd({
             name: "Sujets du concours CNAEM (classes prépa ECT et ECS)",
             description:
-              "Sujets réels du Concours national d'accès aux écoles de management (CNAEM), options ECT et ECS, avec énoncés complets et corrigés indicatifs.",
+              "Sujets réels du Concours national d'accès aux écoles de management (CNAEM), options ECT et ECS, avec énoncés complets et corrigés détaillés.",
             path: PATH,
             items: concours.map((c) => ({
               name: `CNAEM ${c.annee} ${optionCnaem(c).court} — ${c.epreuve || c.master_reel}`,
@@ -210,7 +210,7 @@ export default async function CnaemPage() {
             <h2>Préparer le CNAEM avec des sujets réels</h2>
             <p>
               {concours.length} sujets du CNAEM ({optionsTexte}), des sessions {anneeMin} à {anneeMax} : énoncés complets
-              avec leurs annexes, corrigés indicatifs dossier par dossier et export PDF gratuit, sans inscription.
+              avec leurs annexes, corrigés détaillés dossier par dossier et export PDF gratuit, sans inscription.
               {coursEct.length > 0 && (
                 <>
                   {" "}Pour apprendre les notions qu&apos;ils demandent, les{" "}

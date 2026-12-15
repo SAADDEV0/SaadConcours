@@ -1,4 +1,4 @@
-## Q.C.M. — Corrigé indicatif
+## Q.C.M. — Corrigé
 
 > Les questions 13, 14, 17 et 18 n'ont, après calcul détaillé, **aucune réponse correspondant exactement parmi les propositions** (voir détail) : l'énoncé contient sans doute une erreur de chiffre à ces questions.
 

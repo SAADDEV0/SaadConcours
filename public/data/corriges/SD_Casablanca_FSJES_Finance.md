@@ -1,4 +1,4 @@
-## Corrigé indicatif
+## Corrigé
 
 > Barème IS retenu (le document ne précise pas l'année exacte de la session) : tranches 10 % (≤300 000), 20 % (300 001–1 000 000), 31 % (>1 000 000) ; taux de cotisation minimale 0,25 %.
 

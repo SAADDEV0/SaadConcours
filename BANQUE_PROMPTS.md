@@ -129,7 +129,9 @@ Un nombre dans la commande (« 10 concours », « 3 articles ») = quantité à 
 - Vérifier chaque calcul d'un corrigé (refaire les calculs avec Node si besoin).
 - **Ne jamais écrire que quelque chose est fait par l'IA** sur le site public : ni « rédigé par IA »,
   ni « avec l'aide d'une intelligence artificielle », ni « relecture humaine recommandée / non
-  garantie » (décision du 2026-10-10). Un corrigé est « proposé par SaadConcours », non officiel.
+  garantie » (décision du 2026-10-10). Jamais non plus « corrigé non officiel », « corrigé indicatif »,
+  « vérifie / refais les calculs » ni « confirme avec ton professeur » (décision du 2026-12-15 :
+  plus aucun bandeau de ce type, ni sur la page, ni dans le PDF, ni dans le corrigé).
   **Un corrigé tranche** (décision du 2026-12-12) : jamais « à vérifier », « à replacer selon la
   date », « réponse probable », « incertain ». Chercher la réponse (cours, texte de loi, calcul),
   la donner et l'expliquer. Si la question est mal posée, si aucune proposition n'est juste ou si

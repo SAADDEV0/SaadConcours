@@ -29,7 +29,7 @@ async function donnees() {
 export async function generateMetadata() {
   const concours = await donnees();
   const description =
-    "Sujets réels des concours d'accès aux Masters de droit des FSJES : dissertations, cas pratiques et QCM, en français et en arabe, avec corrigés indicatifs.";
+    "Sujets réels des concours d'accès aux Masters de droit des FSJES : dissertations, cas pratiques et QCM, en français et en arabe, avec corrigés détaillés.";
   return {
     title: "Concours Master Droit FSJES — Sujets réels",
     description,
@@ -84,9 +84,9 @@ function buildFaq({ total, nbQcm, nbArabe, etabs, modules, qcmRange }) {
       answer: `Celles de la licence de droit, surtout les matières de la spécialité visée. Les plus présentes dans ces sujets : ${modules.map(([m]) => m.toLowerCase()).join(", ")}. Les cours de Droit du site couvrent le programme du S1 au S4, en français et en arabe.`,
     },
     {
-      question: "Les corrigés sont-ils officiels ?",
+      question: "Comment les corrigés sont-ils rédigés ?",
       answer:
-        "Non. Aucune faculté ne publie de corrigé pour ses épreuves de master : ceux de SaadConcours sont indicatifs. Pour une dissertation ou un commentaire, ils donnent un plan détaillé avec les textes à citer ; pour un QCM, la réponse et sa justification, question par question.",
+        "Pour une dissertation ou un commentaire, le corrigé SaadConcours donne un plan détaillé avec les textes à citer ; pour un QCM, la réponse et sa justification, question par question.",
     },
     {
       question: "Quelles facultés sont couvertes ?",
@@ -119,7 +119,7 @@ export default async function ConcoursDroitPage() {
           collectionJsonLd({
             name: "Sujets de concours d'accès aux Masters de droit au Maroc",
             description:
-              "Sujets réels des concours d'accès aux Masters de droit des facultés marocaines (FSJES), en français et en arabe, avec énoncés complets et corrigés indicatifs.",
+              "Sujets réels des concours d'accès aux Masters de droit des facultés marocaines (FSJES), en français et en arabe, avec énoncés complets et corrigés détaillés.",
             path: PATH,
             items: concours.map((c) => ({
               name: `${c.master_reel || c.filiere || "Concours"} — ${c.etablissement} ${c.annee}`,
@@ -215,7 +215,7 @@ export default async function ConcoursDroitPage() {
               {concours.length} sujets de concours d&apos;accès aux Masters de droit tombés dans {etabs.length} facultés
               marocaines, de {Math.min(...concours.map((c) => Number(c.annee) || 9999))} à{" "}
               {Math.max(...concours.map((c) => Number(c.annee) || 0))}. Chaque fiche donne l&apos;énoncé transcrit, le scan du sujet
-              quand il existe, un corrigé indicatif (plan détaillé avec les articles de loi à citer, ou réponse justifiée pour
+              quand il existe, un corrigé détaillé (plan détaillé avec les articles de loi à citer, ou réponse justifiée pour
               chaque question de QCM) et un export PDF gratuit, sans inscription. Pour réviser, chaque fiche renvoie aux cours de
               Droit du site qui couvrent ses matières.
             </p>

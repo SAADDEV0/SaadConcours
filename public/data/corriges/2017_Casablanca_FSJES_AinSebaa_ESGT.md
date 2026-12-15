@@ -1,4 +1,4 @@
-> Corrigé indicatif rédigé par SaadConcours : plan détaillé et arguments mobilisables, pas un modèle à recopier. Il n'émane pas de la FSJES Aïn Sebâa. **Le plan est obligatoire** et l'énoncé demande d'« analyser **et** discuter » : une copie qui se contente de décrire la région sans en discuter les limites sera pénalisée.
+> Plan détaillé et arguments mobilisables, pas un modèle à recopier. **Le plan est obligatoire** et l'énoncé demande d'« analyser **et** discuter » : une copie qui se contente de décrire la région sans en discuter les limites sera pénalisée.
 
 # La Région actuelle peut-elle contribuer au développement économique et social du Maroc ?
 

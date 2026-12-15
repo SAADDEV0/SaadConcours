@@ -1,4 +1,4 @@
-## Q.C.M. — Corrigé indicatif (81 questions, une seule réponse par question)
+## Q.C.M. — Corrigé (81 questions, une seule réponse par question)
 
 > Cette épreuve est la version 2022 du même test que « FSJES Agdal GFCF 2023 » disponible sur ce site (structure identique, questions largement similaires). Quelques questions (46, 48, 62, 72, 74, 81) comportent une ambiguïté signalée explicitement.
 

@@ -1,4 +1,4 @@
-## Corrigé indicatif — Dissertation
+## Corrigé — Dissertation
 
 > Épreuve de dissertation (1h) : il n'existe pas de « bonne réponse » unique. Ce corrigé propose une trame structurée reprenant les idées attendues, à adapter/enrichir avec tes propres exemples. Pas de correction officielle publiée trouvée pour cette session.
 

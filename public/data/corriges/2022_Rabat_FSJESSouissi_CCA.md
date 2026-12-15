@@ -1,4 +1,4 @@
-## Corrigé indicatif
+## Corrigé
 
 > Épreuve très dense (4 dossiers, 7 cas) : certains points comportent des hypothèses de convention (arrondi, prorata, traitement du différé d'intérêt) explicitement signalées — vérifie ces points avant de t'en servir pour réviser. Le taux/durée d'amortissement du matériel de transport et de bureau (Cas 2) n'étant pas donné dans l'énoncé transcrit, ce point précis reste non chiffrable.
 

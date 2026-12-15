@@ -290,7 +290,7 @@ export default async function CoursChapitrePage(props) {
 
               <ConcoursLies
                 titre="S'entraîner sur des sujets réels"
-                intro={`Des sujets réels de concours (master, licence d'excellence) avec une épreuve de ${c.module} : énoncé complet et corrigé indicatif.`}
+                intro={`Des sujets réels de concours (master, licence d'excellence) avec une épreuve de ${c.module} : énoncé complet et corrigé détaillé.`}
                 sujets={sujets}
                 lienTous={
                   nbSujets > sujets.length

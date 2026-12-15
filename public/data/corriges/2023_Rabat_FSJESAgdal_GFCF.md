@@ -1,4 +1,4 @@
-## Q.C.M. — Corrigé indicatif (80 questions, une seule réponse par question)
+## Q.C.M. — Corrigé (80 questions, une seule réponse par question)
 
 > Quelques questions de culture générale/actualité (27, 28, 30, 61, 62, 64, 69) sont datées ou sujettes à évolution ; quelques questions théoriques (49, 51, 52, 80) sont ambiguës ou semblent comporter une erreur d'énoncé — signalées explicitement.
 

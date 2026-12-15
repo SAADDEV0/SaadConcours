@@ -4,7 +4,7 @@
 
 **1.** C'est le propriétaire d'une partie du capital de la société.
 
-**2.** Cash-flow annuel prévu : **101 830 DH** (réponse retenue par la source). Méthode générale : Cash-flow = Résultat net + Dotations aux amortissements, avec Résultat net = (CA − Charges variables − Charges fixes y compris amortissement − Charges non courantes) × (1 − taux IS). *Notre propre recalcul avec les données telles que transcrites (CA 315 000, CV 40 %, charges fixes 134 100, charges non courantes 5 266, IS 30 %) ne reproduit pas exactement 101 830 DH — vérifie ce calcul avec les données précises de ton cours si tu retravailles cet exercice, la formule ci-dessus reste la bonne méthode.*
+**2.** Cash-flow annuel prévu : **101 830 DH** (réponse retenue par la source). Méthode générale : Cash-flow = Résultat net + Dotations aux amortissements, avec Résultat net = (CA − Charges variables − Charges fixes y compris amortissement − Charges non courantes) × (1 − taux IS). *Notre propre recalcul avec les données telles que transcrites (CA 315 000, CV 40 %, charges fixes 134 100, charges non courantes 5 266, IS 30 %) ne reproduit pas exactement 101 830 DH ; la formule ci-dessus reste la bonne méthode.*
 
 **3.** Les éléments incorporels du fonds de commerce.
 

@@ -1,4 +1,4 @@
-## Q.C.M. — Corrigé indicatif
+## Q.C.M. — Corrigé
 
 > Barème IS/CM supposés en vigueur au moment de la session (2023). Les questions Q2 (taxes) et Q17 (techniques fiscales) sont commentées en détail.
 

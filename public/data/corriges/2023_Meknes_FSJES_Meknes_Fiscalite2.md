@@ -1,4 +1,4 @@
-## Corrigé indicatif
+## Corrigé
 
 > Le bilan de l'exercice N (exercice 3) n'a pas pu être retranscrit depuis la source consultée : seuls les calculs sur N-1 peuvent être fournis.
 

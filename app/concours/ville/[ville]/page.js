@@ -44,7 +44,7 @@ export async function generateMetadata(props) {
     `Concours ${hub.ville} : sujets et corrigés`,
   ]);
   const description = clampDescription(
-    `${k.total} sujets réels des concours de master à ${hub.ville}, ${periode(k)}, dans ${pluriel(k.etablissements.length, "établissement")} : énoncés, corrigés indicatifs et cours à réviser.`
+    `${k.total} sujets réels des concours de master à ${hub.ville}, ${periode(k)}, dans ${pluriel(k.etablissements.length, "établissement")} : énoncés, corrigés détaillés et cours à réviser.`
   );
   return {
     title,
@@ -93,7 +93,7 @@ export default async function VilleHubPage(props) {
           ]),
           collectionJsonLd({
             name: `Sujets de concours de master à ${hub.ville}`,
-            description: `${k.total} sujets réels des concours de master et de licence d'excellence à ${hub.ville}, avec corrigés indicatifs.`,
+            description: `${k.total} sujets réels des concours de master et de licence d'excellence à ${hub.ville}, avec corrigés détaillés.`,
             path,
             items: hub.sujets.map((c) => ({
               name: `${c.master_fr || c.master_reel || c.filiere} — ${c.etablissement} ${c.annee}`,
@@ -118,7 +118,7 @@ export default async function VilleHubPage(props) {
               La base compte <strong>{niveaux.length ? liste(niveaux) : pluriel(k.total, "sujet")}</strong> passés à {hub.ville}{" "}
               {periode(k)}, dans {pluriel(k.etablissements.length, "établissement")} :{" "}
               {liste(k.etablissements.map(([e, n]) => `${e} : ${n}`), 5)}. {nbCorriges === k.total ? "Tous ont" : `${nbCorriges} ont`} un
-              corrigé indicatif.
+              corrigé détaillé.
               {k.difficulte ? ` Difficulté moyenne des épreuves : ${String(k.difficulte).replace(".", ",")}/5.` : ""}
             </p>
             <div className="bac-hero-stats">

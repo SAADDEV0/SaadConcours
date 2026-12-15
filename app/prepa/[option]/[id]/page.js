@@ -218,7 +218,7 @@ export default async function PrepaModulePage(props) {
               <ConcoursLies
                 id="concours"
                 titre={`Sujets du CNAEM ${o.court} pour ce cours`}
-                intro={`${sujets.length} sujet${sujets.length > 1 ? "s" : ""} réel${sujets.length > 1 ? "s" : ""} du CNAEM option ${o.court} comporte${sujets.length > 1 ? "nt" : ""} une partie traitée dans ce cours. Chaque fiche donne l'énoncé complet et un corrigé indicatif.`}
+                intro={`${sujets.length} sujet${sujets.length > 1 ? "s" : ""} réel${sujets.length > 1 ? "s" : ""} du CNAEM option ${o.court} comporte${sujets.length > 1 ? "nt" : ""} une partie traitée dans ce cours. Chaque fiche donne l'énoncé complet et un corrigé détaillé.`}
                 sujets={sujets}
               />
 

@@ -36,7 +36,7 @@ const FAQ = [
   },
   {
     q: "Les corrigés sur SaadConcours sont-ils fiables ?",
-    a: "Chaque corrigé est rédigé par SaadConcours : les calculs sont refaits et recoupés avec les chiffres de l'énoncé, et les réponses s'appuient sur les textes marocains en vigueur (CGNC, CGI, codes). Ce ne sont pas les corrections officielles des facultés, qui ne les publient pas. Si tu repères une erreur, le lien « Signale-la » sous chaque corrigé nous l'envoie : la fiche est corrigée et sa date de mise à jour s'affiche.",
+    a: "Chaque corrigé est rédigé par SaadConcours : les calculs sont refaits et recoupés avec les chiffres de l'énoncé, et les réponses s'appuient sur les textes marocains en vigueur (CGNC, CGI, codes). Si tu repères une erreur, le lien « Signale-la » sous chaque corrigé nous l'envoie : la fiche est corrigée et sa date de mise à jour s'affiche.",
   },
   {
     q: "SaadConcours est-il vraiment gratuit ?",

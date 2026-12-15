@@ -1,4 +1,4 @@
-## Q.C.M. — Corrigé indicatif
+## Q.C.M. — Corrigé
 
 > QCM à réponses multiples (plusieurs lettres correctes possibles par question).
 

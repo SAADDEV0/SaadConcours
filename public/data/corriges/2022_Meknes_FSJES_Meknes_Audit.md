@@ -1,4 +1,4 @@
-## Corrigé indicatif
+## Corrigé
 
 > Certains points de l'exercice comptable ne peuvent pas être chiffrés faute de données complètes dans l'énoncé (voir note au point 5).
 
