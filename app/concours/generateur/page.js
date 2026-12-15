@@ -9,9 +9,8 @@ import GenerateurClient from "./GenerateurClient";
 // scripts/banque-questions.mjs, public/data/banque/). Tout se passe dans le
 // navigateur : page prérendue, servie depuis les assets, sans Worker.
 //
-// Phase de test (2026-12-15) : deux modules (analyse financière, comptabilité
-// des sociétés), page non indexée et absente des menus tant qu'elle n'est pas
-// validée.
+// Phase de test (2026-12-15) : tous les modules de la banque, page non indexée
+// et absente des menus tant qu'elle n'est pas validée.
 export const dynamic = "force-static";
 export const revalidate = false;
 
@@ -35,14 +34,16 @@ function lireIndex() {
 
 export default function GenerateurPage() {
   const index = lireIndex();
-  const modules = index.modules.filter((m) => m.total > 0);
-  const total = modules.reduce((n, m) => n + m.total, 0);
+  // Tous les modules sont listés ; ceux qui n'ont pas encore assez de questions
+  // sont montrés « bientôt » (actif: false) sans pouvoir être choisis.
+  const modules = index.modules;
+  const total = index.questions || 0;
   const sujets = index.sujets || 0;
 
   return (
     <>
       <MathScripts />
-      <div dangerouslySetInnerHTML={{ __html: chromeHtml({ active: "concours" }) }} />
+      <div dangerouslySetInnerHTML={{ __html: chromeHtml({ active: "concours-generateur" }) }} />
 
       <div className="bac-space">
         <div className="bac-wrap">
@@ -53,18 +54,21 @@ export default function GenerateurPage() {
           <section className="bac-hero">
             <h1>Générateur de concours</h1>
             <p>
-              Choisis tes modules : la page tire au hasard des questions des vrais concours de Master et en fait un sujet
-              d&apos;entraînement, avec la correction de chaque question.
+              Choisis tes modules : la page tire au hasard des questions des vrais concours (Master, Licence
+              d&apos;excellence, CNAEM) et en fait un sujet d&apos;entraînement, avec la correction de chaque question.
             </p>
             <div className="bac-hero-stats">
               <span className="bac-stat">
-                <strong>{total}</strong> questions
+                <strong>{total.toLocaleString("fr-FR")}</strong> questions
               </span>
               {sujets > 0 && (
                 <span className="bac-stat">
                   tirées de <strong>{sujets}</strong> sujets réels
                 </span>
               )}
+              <span className="bac-stat">
+                <strong>{modules.filter((m) => m.actif).length}</strong> modules
+              </span>
             </div>
           </section>
 

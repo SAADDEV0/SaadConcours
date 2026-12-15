@@ -223,9 +223,10 @@ const PDF_TEXT_REPLACEMENTS = {
   "κ": "kappa", "λ": "lambda", "Λ": "Lambda", "μ": "mu", "ν": "nu", "ξ": "xi",
   "π": "pi", "Π": "Pi", "ρ": "rho", "σ": "sigma", "Σ": "Sigma", "τ": "tau",
   "υ": "upsilon", "φ": "phi", "Φ": "Phi", "χ": "chi", "ψ": "psi", "ω": "omega", "Ω": "Omega",
-  // Sub/superscripts (¹²³ and ° are already CP1252 and pass through).
-  "₀": "_0", "₁": "_1", "₂": "_2", "₃": "_3", "₄": "_4", "₅": "_5", "₆": "_6",
-  "₇": "_7", "₈": "_8", "₉": "_9", "ₙ": "_n", "ₜ": "_t", "ᵢ": "_i", "ⱼ": "_j", "ₖ": "_k",
+  // Sub/superscripts (¹²³ and ° are already CP1252 and pass through). An
+  // indice becomes a plain digit (C₁ → C1, Mₙ → Mn) : « C_1 » read like code.
+  "₀": "0", "₁": "1", "₂": "2", "₃": "3", "₄": "4", "₅": "5", "₆": "6",
+  "₇": "7", "₈": "8", "₉": "9", "ₙ": "n", "ₜ": "t", "ᵢ": "i", "ⱼ": "j", "ₖ": "k",
   "⁰": "^0", "⁴": "^4", "⁵": "^5", "⁶": "^6", "⁷": "^7", "⁸": "^8", "⁹": "^9",
   "ᵉ": "e", "ᵗ": "t", "ⁿ": "n",
   // Boxes and marks used as bullets in the quiz/cours content.

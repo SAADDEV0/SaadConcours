@@ -31,7 +31,7 @@ const MODULES = [
   {
     slug: "analyse-financiere",
     label: "Analyse financière",
-    publie: true,
+    groupe: "Comptabilité et finance",
     // Un sujet ne fournit des questions à ce module que si ses modules (fiche) en relèvent.
     famille: /analyse financ|finance d'entreprise|gestion financ|diagnostic financ|comptabilite et analyse|analyse financiere et comptable/,
     titres: [/analyse financi/, /diagnostic financier/, /bilan fonctionnel/, /equilibre financier/],
@@ -53,7 +53,7 @@ const MODULES = [
   {
     slug: "comptabilite-des-societes",
     label: "Comptabilité des sociétés",
-    publie: true,
+    groupe: "Comptabilité et finance",
     famille: /comptabilite des societes|comptabilite approfondie|droit des societes|comptabilite generale|travaux d'inventaire|comptabilite et analyse|analyse financiere et comptable/,
     titres: [/comptabilite des societes/, /operations sur (le )?capital/, /affectation (du|des) (resultat|benefice)/, /repartition (du|des) benefice/],
     mots: [
@@ -72,62 +72,206 @@ const MODULES = [
       "capital appele non verse", "associes, capital", "actionnaires, capital", "4461", "4465", "1119", "3462", "1111", "1117",
     ],
   },
-  // Modules qui départagent seulement (pas encore dans le générateur).
   {
-    slug: "droit-des-societes", publie: false,
-    titres: [/droit des societes/, /droit commercial/, /droit des affaires/],
-    mots: ["gerant", "mandat", "revocation", "assemblee generale", "conseil d'administration", "statuts",
-      "responsabilite des associes", "societe en nom collectif", "snc", "societe de capitaux", "societe de personnes",
-      "capital minimum", "nombre d'actionnaires", "nombre d'associes", "loi 17-95", "loi 5-96", "registre du commerce",
-      "commissaire aux comptes", "personnalite morale", "apport en industrie", "directoire", "conseil de surveillance"],
-  },
-  {
-    slug: "finance-entreprise", publie: false,
-    titres: [/finance d'entreprise/, /marches financiers/, /finance de marche/, /politique financiere/],
-    mots: ["cmpc", "cout du capital", "cout moyen pondere", "medaf", "beta", "politique de dividende",
-      "modigliani", "gordon", "cout des fonds propres", "portefeuille", "bourse", "opcvm", "action", "obligation",
-      "coupon", "rendement", "risque systematique", "marche financier", "taux sans risque", "structure financiere"],
-  },
-  {
-    slug: "comptabilite-analytique", publie: false,
-    titres: [/comptabilite analytique/, /calcul des couts/],
-    mots: ["cout de revient", "cout de production", "cout d'achat", "centre auxiliaire", "centres auxiliaires",
-      "unite d'oeuvre", "repartition primaire", "repartition secondaire", "charges indirectes",
-      "cout variable", "marge sur cout variable", "seuil de rentabilite", "imputation rationnelle",
-      "cout marginal", "cout complet", "couts complets", "cout partiel", "en-cours", "point mort"],
-  },
-  {
-    slug: "controle-de-gestion", publie: false,
-    titres: [/controle de gestion/, /gestion budgetaire/],
-    mots: ["budget", "ecart sur", "ecarts sur", "ecart de", "tableau de bord", "cout standard",
-      "cout preetabli", "controle budgetaire", "centre de responsabilite", "prix de cession interne"],
-  },
-  {
-    slug: "fiscalite", publie: false,
-    titres: [/fiscalit/, /\bimpots?\b/],
-    mots: ["tva", "impot sur les societes", "is ", "ir ", "impot sur le revenu", "cotisation minimale",
-      "cgi", "deductible", "deductibilite", "reintegration", "reintegrations", "resultat fiscal",
-      "taxe", "retenue a la source", "prorata", "credit de tva", "acomptes provisionnels", "irpp"],
-  },
-  {
-    slug: "mathematiques-financieres", publie: false,
-    titres: [/mathematiques financ/, /choix d'?investissement/],
-    mots: ["interet compose", "interets composes", "taux actuariel", "valeur actuelle", "valeur acquise",
-      "annuite", "annuites", "escompte", "van", "tri", "delai de recuperation", "indice de profitabilite",
-      "capitalisation", "actualisation", "emprunt indivis", "amortissement constant", "taux equivalent"],
-  },
-  {
-    slug: "comptabilite-generale", publie: false,
+    slug: "comptabilite-generale", label: "Comptabilité générale", groupe: "Comptabilité et finance",
+    famille: /comptabilite generale|operations courantes|travaux d'inventaire|comptabilite approfondie|comptabilite et |(^|\| )comptabilite( \||$)/,
     titres: [/comptabilite generale/, /travaux d'inventaire/, /gestion comptable/],
     mots: ["journal", "ecriture", "ecritures", "debit", "credit", "balance", "plan comptable", "cgnc",
       "dotation", "amortissement", "provision", "inventaire", "regularisation", "charges constatees d'avance",
       "produits constates d'avance", "cession", "immobilisation", "stock", "effets de commerce", "facture"],
   },
   {
-    slug: "audit", publie: false,
-    titres: [/\baudit\b/],
+    slug: "comptabilite-analytique", label: "Comptabilité analytique", groupe: "Comptabilité et finance",
+    famille: /comptabilite analytique|comptabilite de gestion|calcul des couts|controle de gestion/,
+    titres: [/comptabilite analytique/, /calcul des couts/, /comptabilite de gestion/],
+    mots: ["cout de revient", "cout de production", "cout d'achat", "centre auxiliaire", "centres auxiliaires",
+      "unite d'oeuvre", "repartition primaire", "repartition secondaire", "charges indirectes",
+      "cout variable", "marge sur cout variable", "seuil de rentabilite", "imputation rationnelle",
+      "cout marginal", "cout complet", "couts complets", "cout partiel", "en-cours", "point mort"],
+  },
+  {
+    slug: "controle-de-gestion", label: "Contrôle de gestion", groupe: "Comptabilité et finance",
+    famille: /controle de gestion|gestion budgetaire|comptabilite analytique/,
+    titres: [/controle de gestion/, /gestion budgetaire/],
+    mots: ["budget", "budgets", "ecart sur", "ecarts sur", "ecart de", "tableau de bord", "cout standard",
+      "cout preetabli", "controle budgetaire", "centre de responsabilite", "prix de cession interne", "balanced scorecard",
+      "indicateur de performance", "kpi", "budget des ventes", "budget de tresorerie", "abc", "methode abc"],
+  },
+  {
+    slug: "fiscalite", label: "Fiscalité", groupe: "Comptabilité et finance",
+    famille: /fiscal|tva|impot/,
+    titres: [/fiscalit/, /\bimpots?\b/, /\btva\b/],
+    mots: ["tva", "impot sur les societes", "is ", "ir ", "impot sur le revenu", "cotisation minimale",
+      "cgi", "deductible", "deductibilite", "reintegration", "reintegrations", "resultat fiscal",
+      "taxe", "retenue a la source", "prorata", "credit de tva", "acomptes provisionnels", "irpp", "base imposable",
+      "taux d'imposition", "exoneration", "revenu net imposable", "abattement"],
+  },
+  {
+    slug: "finance-entreprise", label: "Finance d'entreprise", groupe: "Comptabilité et finance",
+    famille: /finance d'entreprise|choix d'?invest|evaluation de projets|marches? (financ|monetaire)|gestion de portefeuille|plan de financement|gestion de tresorerie|gestion financ|finance de marche|financement|analyse financ/,
+    titres: [/finance d'entreprise/, /marches financiers/, /finance de marche/, /politique financiere/, /choix d'?investissement/, /plan de financement/],
+    mots: ["cmpc", "cout du capital", "cout moyen pondere", "medaf", "beta", "politique de dividende",
+      "modigliani", "gordon", "cout des fonds propres", "portefeuille", "bourse", "opcvm", "obligation",
+      "coupon", "rendement", "risque systematique", "marche financier", "taux sans risque", "structure financiere",
+      "plan de financement", "choix d'investissement", "flux nets de tresorerie", "cash-flow", "cash flow", "credit-bail"],
+  },
+  {
+    slug: "mathematiques-financieres", label: "Mathématiques financières", groupe: "Comptabilité et finance",
+    famille: /mathematiques financ|actuari|choix d'?invest|evaluation de projets|finance d'entreprise|gestion financ/,
+    titres: [/mathematiques financ/],
+    mots: ["interet compose", "interets composes", "interet simple", "interets simples", "taux actuariel", "valeur actuelle", "valeur acquise",
+      "annuite", "annuites", "escompte", "van", "tri", "delai de recuperation", "indice de profitabilite",
+      "capitalisation", "actualisation", "emprunt indivis", "amortissement constant", "taux equivalent", "taux proportionnel"],
+  },
+  {
+    slug: "audit", label: "Audit", groupe: "Comptabilité et finance",
+    famille: /audit|controle interne/,
+    titres: [/\baudit\b/, /controle interne/],
     mots: ["audit", "commissaire aux comptes", "controle interne", "auditeur", "procedures d'audit",
-      "certification", "assertion", "risque d'audit", "seuil de signification", "normes isa"],
+      "certification", "assertion", "risque d'audit", "seuil de signification", "normes isa", "coso", "piste d'audit"],
+  },
+  {
+    slug: "marketing", label: "Marketing", groupe: "Gestion et management",
+    famille: /marketing|etudes? de marche|consommateur|commercia|distribution|vente|e-commerce|marque/,
+    titres: [/marketing/, /etudes? de marche/, /comportement du consommateur/, /techniques commerciales/],
+    mots: ["marketing", "mix marketing", "marketing mix", "4p", "segmentation", "ciblage", "positionnement", "cible",
+      "consommateur", "consommateurs", "comportement du consommateur", "etude de marche", "part de marche", "marque",
+      "notoriete", "fidelisation", "prix psychologique", "canal de distribution", "force de vente", "promotion des ventes",
+      "publicite", "communication commerciale", "cycle de vie du produit", "gamme", "merchandising", "crm",
+      "marketing digital", "influenceur", "panel", "prospect", "prospection", "satisfaction client", "image de marque"],
+  },
+  {
+    slug: "management", label: "Management et stratégie", groupe: "Gestion et management",
+    famille: /management|organisation|strateg|entrepreneuriat|leadership|projet|innovation|gouvernance|rse/,
+    titres: [/management/, /theories? des organisations/, /strategi/, /entrepreneuriat/],
+    mots: ["taylor", "fayol", "mayo", "maslow", "herzberg", "mintzberg", "weber", "bureaucratie",
+      "organisation scientifique du travail", "ost", "relations humaines", "structure fonctionnelle", "structure divisionnelle",
+      "structure matricielle", "organigramme", "leadership", "leader", "prise de decision", "planification",
+      "diagnostic strategique", "swot", "pestel", "porter", "cinq forces", "avantage concurrentiel", "strategie",
+      "domination par les couts", "differenciation", "diversification", "integration verticale", "croissance externe",
+      "croissance interne", "alliance strategique", "management", "manager", "culture d'entreprise", "parties prenantes",
+      "entrepreneur", "entrepreneuriat", "start-up", "business plan", "chaine de valeur", "matrice bcg", "bcg", "mckinsey", "ansoff"],
+  },
+  {
+    slug: "grh", label: "Ressources humaines", groupe: "Gestion et management",
+    famille: /ressources humaines|grh|gpec|sirh|droit du travail|droit social|(^|\| )rh/,
+    titres: [/ressources humaines/, /\bgrh\b/, /gpec/],
+    mots: ["ressources humaines", "grh", "recrutement", "formation du personnel", "plan de formation", "remuneration", "salaire",
+      "gpec", "competences", "evaluation du personnel", "entretien annuel", "turnover", "absenteisme", "climat social",
+      "motivation", "contrat de travail", "cdi", "cdd", "licenciement", "code du travail", "bilan social",
+      "fiche de poste", "gestion des carrieres", "marque employeur", "onboarding", "sirh", "masse salariale"],
+  },
+  {
+    slug: "logistique", label: "Logistique et supply chain", groupe: "Gestion et management",
+    famille: /logistique|supply chain|transport|stocks|portuaire|achats/,
+    titres: [/logistique/, /supply chain/, /gestion des stocks/, /transport/],
+    mots: ["logistique", "supply chain", "chaine logistique", "stock de securite", "stock moyen", "wilson",
+      "quantite economique", "point de commande", "rupture de stock", "cout de passation", "cout de possession",
+      "juste a temps", "kanban", "entrepot", "entreposage", "transport", "transporteur", "fret", "conteneur",
+      "lead time", "delai de livraison", "approvisionnement", "fournisseur", "flux tendus", "erp", "wms", "logistique inverse"],
+  },
+  {
+    slug: "microeconomie", label: "Microéconomie", groupe: "Économie",
+    famille: /micro-?economie|economie publique|theorie de la production|economie industrielle|economie manageriale|analyse economique|economie generale|sciences economiques|(^|\| )economie( \||$)/,
+    titres: [/micro-?economie/],
+    mots: ["utilite", "utilite marginale", "courbe d'indifference", "taux marginal de substitution", "tms", "contrainte budgetaire",
+      "elasticite", "elasticite-prix", "equilibre du marche", "surplus", "monopole", "oligopole", "concurrence parfaite",
+      "concurrence monopolistique", "recette marginale", "fonction de production", "productivite marginale",
+      "rendements d'echelle", "isoquante", "cobb-douglas", "bien inferieur", "bien normal", "giffen",
+      "effet de substitution", "effet revenu", "prix d'equilibre", "externalite", "bien public", "optimum de pareto",
+      "duopole", "cournot", "stackelberg", "maximisation du profit", "lagrangien", "fonction d'utilite"],
+  },
+  {
+    slug: "macroeconomie", label: "Macroéconomie", groupe: "Économie",
+    famille: /macro-?economie|economie generale|analyse economique|politique economique|croissance|economie (marocaine|du maroc)|comptabilite nationale|culture economique|sciences economiques|(^|\| )economie( \||$)/,
+    titres: [/macro-?economie/, /politique economique/],
+    mots: ["pib", "produit interieur brut", "croissance economique", "inflation", "chomage", "multiplicateur",
+      "keynes", "keynesien", "keynesienne", "propension marginale a consommer", "propension a epargner", "is-lm", "is lm",
+      "politique budgetaire", "demande globale", "offre globale", "courbe de phillips", "deficit budgetaire",
+      "dette publique", "taux de chomage", "solow", "fonction de consommation", "revenu national", "cycle economique",
+      "stagflation", "deflation", "croissance potentielle", "relance", "depenses publiques"],
+  },
+  {
+    slug: "economie-monetaire", label: "Économie monétaire et bancaire", groupe: "Économie",
+    famille: /monetaire|bancaire|monnaie|politique de change|systeme financier|finance participative|finance islamique|economie et finance/,
+    titres: [/monetaire/, /monnaie/, /bancaire/, /finance participative/],
+    mots: ["monnaie", "masse monetaire", "m1", "m2", "m3", "creation monetaire", "banque centrale", "bank al-maghrib",
+      "bank al maghrib", "taux directeur", "politique monetaire", "reserves obligatoires", "refinancement", "open market",
+      "multiplicateur de credit", "base monetaire", "regime de change", "flottement", "devaluation", "liquidite bancaire",
+      "banques participatives", "murabaha", "ijara", "moucharaka", "sukuk", "finance participative",
+      "intermediation", "desintermediation", "systeme bancaire"],
+  },
+  {
+    slug: "economie-internationale", label: "Économie internationale", groupe: "Économie",
+    famille: /internationa|incoterms|change|mondialisation|douane/,
+    titres: [/economie internationale/, /commerce international/, /relations economiques internationales/],
+    mots: ["commerce international", "avantage comparatif", "avantages comparatifs", "ricardo", "heckscher-ohlin",
+      "libre-echange", "libre echange", "protectionnisme", "droits de douane", "omc", "gatt", "balance des paiements",
+      "balance commerciale", "taux de couverture", "termes de l'echange", "mondialisation", "firmes multinationales",
+      "ide", "investissements directs etrangers", "zone de libre-echange", "union douaniere", "incoterms", "incoterm",
+      "fob", "cif", "exw", "credit documentaire", "taux de change", "dumping"],
+  },
+  {
+    slug: "statistiques", label: "Statistiques et probabilités", groupe: "Méthodes quantitatives",
+    famille: /statisti|probabilit|echantillonnage|econometrie|series chronologiques|demographie/,
+    titres: [/statisti/, /probabilit/, /econometrie/, /echantillonnage/],
+    mots: ["moyenne", "mediane", "variance", "ecart-type", "ecart type", "quartile", "coefficient de variation",
+      "frequence", "effectif", "histogramme", "probabilite", "loi normale", "loi binomiale", "loi de poisson",
+      "esperance", "variable aleatoire", "intervalle de confiance", "echantillon", "estimateur", "test d'hypothese",
+      "khi-deux", "khi deux", "correlation", "coefficient de correlation", "regression", "moindres carres", "covariance",
+      "serie chronologique", "laspeyres", "paasche", "student", "mco"],
+  },
+  {
+    slug: "mathematiques", label: "Mathématiques", groupe: "Méthodes quantitatives",
+    famille: /mathematiques(?! financ)|algebre|analyse mathematique|recherche operationnelle|programmation lineaire/,
+    titres: [/mathematiques(?! financ)/, /algebre/, /recherche operationnelle/, /programmation lineaire/, /analyse mathematique/],
+    mots: ["matrice", "determinant", "matrice inverse", "systeme d'equations", "valeurs propres", "vecteur", "vecteurs",
+      "derivee", "derivee partielle", "derivees partielles", "integrale", "primitive", "limite", "extremum",
+      "convexe", "concave", "logarithme", "exponentielle", "programmation lineaire", "simplexe", "fonction objectif",
+      "hessienne", "lagrange", "rang"],
+  },
+  {
+    slug: "droit-des-societes", label: "Droit des sociétés et des affaires", groupe: "Droit",
+    famille: /droit des societes|droit commercial|droit des affaires|effets de commerce|fonds de commerce|entreprises en difficulte|droit bancaire|droit de la concurrence/,
+    titres: [/droit des societes/, /droit commercial/, /droit des affaires/],
+    mots: ["gerant", "revocation", "assemblee generale", "conseil d'administration", "statuts",
+      "responsabilite des associes", "societe en nom collectif", "snc", "societe de capitaux", "societe de personnes",
+      "capital minimum", "nombre d'actionnaires", "nombre d'associes", "loi 17-95", "loi 5-96", "registre du commerce",
+      "commissaire aux comptes", "personnalite morale", "apport en industrie", "directoire", "conseil de surveillance",
+      "commercant", "acte de commerce", "actes de commerce", "fonds de commerce", "lettre de change", "cheque", "billet a ordre",
+      "redressement judiciaire", "liquidation judiciaire", "code de commerce"],
+  },
+  {
+    slug: "droit-civil", label: "Droit civil et procédure", groupe: "Droit",
+    famille: /obligations et contrats|droit civil|droit des contrats|etude du droit|droits reels|successions|droit foncier|immatriculation|procedure civile|droit de la famille|culture juridique|suretes|arbitrage|reglement des litiges/,
+    titres: [/droit civil/, /obligations et contrats/, /procedure civile/, /droit des contrats/],
+    mots: ["contrat", "consentement", "vice du consentement", "dol", "lesion", "capacite juridique", "nullite",
+      "responsabilite civile", "responsabilite delictuelle", "responsabilite contractuelle", "prescription", "doc",
+      "dahir des obligations et contrats", "code de la famille", "moudawana", "propriete", "usufruit", "servitude",
+      "hypotheque", "immatriculation fonciere", "titre foncier", "conservation fonciere", "succession", "heritier",
+      "tribunal de premiere instance", "cour d'appel", "cour de cassation", "jugement", "action en justice", "code de procedure civile",
+      "force majeure", "creancier", "debiteur", "arbitrage", "mediation"],
+  },
+  {
+    slug: "droit-public", label: "Droit public et science politique", groupe: "Droit",
+    famille: /droit administratif|droit constitutionnel|science politique|organisation administrative|collectivites|finances publiques|relations internationales|contentieux administratif|justice administrative|libertes publiques|droit public|organisation judiciaire|geopolitique|politiques publiques|action publique|management public|idees politiques/,
+    titres: [/droit administratif/, /droit constitutionnel/, /science politique/, /finances publiques/, /relations internationales/],
+    mots: ["constitution", "parlement", "chambre des representants", "chambre des conseillers", "chef du gouvernement",
+      "separation des pouvoirs", "cour constitutionnelle", "loi organique", "decentralisation", "deconcentration",
+      "collectivites territoriales", "regionalisation avancee", "service public", "acte administratif",
+      "recours pour exces de pouvoir", "tribunal administratif", "contrat administratif", "marche public",
+      "loi de finances", "finances publiques", "democratie", "etat de droit", "partis politiques", "elections",
+      "souverainete", "libertes publiques", "droits de l'homme", "pouvoir executif", "pouvoir legislatif"],
+  },
+  {
+    slug: "culture-generale", label: "Culture générale", groupe: "Culture générale",
+    famille: /culture|actualite/,
+    titres: [/culture generale/, /culture economique/, /actualite/],
+    mots: ["nouveau modele de developpement", "nmd", "plan maroc vert", "generation green", "ocp", "covid", "pandemie",
+      "fmi", "banque mondiale", "union europeenne", "haut-commissariat au plan", "hcp", "cop22", "cop 22",
+      "energies renouvelables", "coupe du monde", "transformation digitale", "intelligence artificielle",
+      "developpement durable", "objectifs de developpement durable", "odd", "rse", "responsabilite sociale",
+      "economie sociale et solidaire", "transition energetique", "rechauffement climatique"],
   },
 ];
 
@@ -252,7 +396,7 @@ function splitTrailing(q) {
 // Réponse d'un QCM dans le corrigé : « **Q12 — B.** », « 1. **b.** », « **3.** … »,
 // « - **Q24** : … → d », « ### Q4 », ligne de tableau « | 12 | B | … | » et
 // grille « | 6 | d | 27 | a | 48 | d* | ».
-const CQ_RE = /^\s*(?:#{2,4}\s+|[-*]\s+)?(?:\*\*)?\s*(?:question\s*|q\s*)?(\d{1,3})\s*(?:\*\*)?\s*(?:[.)—–:-]|\s(?=\*\*[a-hA-H]))/i;
+const CQ_RE = /^\s*(?:#{2,4}\s+|[-*]\s+)?(?:\*\*)?\s*(?:question\s*|q\s*)?(\d{1,3})\s*(?:\*\*)?\s*(?:[.)—–:-]|\s(?=\*\*[a-hA-H])|\((?=[^)\n]{1,30}\)\s*:))/i;
 const CQ_TABLE_RE = /^\s*\|(.*)\|\s*$/;
 const LETTRES_RE = /^[a-hA-H](?:\s*(?:\+|,|et|&)\s*[a-hA-H])*$/;
 const cell = (c) => c.replace(/[*_]/g, "").trim();
@@ -367,7 +511,8 @@ function modulesParTitre(...titres) {
     const n = norm(t);
     if (!n) continue;
     const mods = MODULES.filter((mod) => mod.titres.some((re) => re.test(n))).map((m) => m.slug);
-    const autre = AUTRE_TITRE.test(n.replace(/droit des societes/g, ""));
+    // « Autre matière » : un titre qui ne désigne aucun module du générateur (anglais…).
+    const autre = !mods.length && AUTRE_TITRE.test(n);
     if (mods.length || autre) return { mods, autre };
   }
   return null;
@@ -414,7 +559,7 @@ function moduleDe({ titres, texte, contexte = "", eligibles, multi = false }) {
 
 function eligiblesDe(c) {
   const n = norm((c.modules || []).join(" | "));
-  return new Set(MODULES.filter((m) => !m.publie || m.famille.test(n)).map((m) => m.slug));
+  return new Set(MODULES.filter((m) => m.famille.test(n)).map((m) => m.slug));
 }
 
 // ------------------------------------------------------------- contexte ---
@@ -462,6 +607,97 @@ function depend(body) {
 
 // Un exercice qui reprend le précédent.
 const SUITE_RE = /reprenons|m[êe]mes? (donn[ée]es|entreprise|soci[ée]t[ée])|(cas|exercice|dossier) pr[ée]c[ée]dent|suite (du|de l'|de la) (cas|exercice|dossier)/i;
+
+// ------------------------------------------------------- exercice en 3 ---
+// Un exercice se présente en trois blocs : ses données, le travail à faire (une
+// tâche par ligne numérotée) et, si le corrigé suit la même numérotation, la
+// correction de chaque tâche.
+
+const TAF_RE = /^\s*[*_]*\s*(travail\s+(?:à|a)\s+faire|travail\s+demand[ée]|t\s*\.?\s*a\s*\.?\s*f\s*\.?|questions?)\s*[*_]*\s*:?\s*[*_]*\s*/i;
+// Une tâche : « 1. », « **2.** », « 3) », « 3.1. », « a. », « b) », « - », « • ».
+const TACHE_RE = /^\s*(?:\*\*)?\s*(\d{1,2}(?:\.\d{1,2})?|[a-e])\s*[.)]\s*(?:\*\*)?\s+(?=\S)|^\s*[-•]\s+(?=\S)/i;
+const IMPERATIF_RE = /^\s*(?:\*\*)?\s*(pr[ée]senter|calculer|d[ée]terminer|enregistrer|passer|analyser|[ée]tablir|faites|[ée]valuer|comptabiliser|proc[ée]der|d[ée]duire|interpr[ée]ter|commenter|dresser)\b/i;
+
+function taches(lines) {
+  const items = [];
+  for (const l of lines) {
+    const m = l.match(TACHE_RE);
+    if (m) items.push({ label: m[1] ? m[1].toLowerCase() : String(items.length + 1), lines: [l.replace(TACHE_RE, "")] });
+    else if (items.length) items[items.length - 1].lines.push(l);
+    else if (l.trim()) items.push({ label: "", lines: [l] });
+  }
+  // Un texte d'introduction avant la première tâche numérotée se rattache à elle.
+  if (items.length > 1 && items[0].label === "") {
+    const [intro, first] = items.splice(0, 2);
+    items.unshift({ ...first, lines: [...intro.lines, "", ...first.lines] });
+  }
+  return items.map((t) => ({ label: t.label, md: clean(t.lines) })).filter((t) => t.md);
+}
+
+// Corrigé découpé selon les numéros des tâches (« ### 1. … », « **2. … » , « ### a) … »).
+function corrigeParTache(corrige, labels) {
+  if (labels.length < 2 || labels.some((l) => !l)) return null;
+  const lines = corrige.split("\n");
+  const pos = [];
+  let from = 0;
+  for (const l of labels) {
+    const esc = l.replace(/\./g, "\\.");
+    const re = new RegExp(`^\\s*(?:#{2,4}\\s*|[-*]\\s+)?(?:\\*\\*)?\\s*(?:question\\s*|q\\s*)?${esc}\\s*[.)—–:-]`, "i");
+    const i = lines.findIndex((x, k) => k >= from && re.test(x));
+    if (i < 0) return null;
+    pos.push(i);
+    from = i + 1;
+  }
+  const intro = clean(lines.slice(0, pos[0]));
+  const parts = pos.map((p, k) => clean(lines.slice(p, k + 1 < pos.length ? pos[k + 1] : lines.length)));
+  return { intro, parts };
+}
+
+function exerciceEnTrois(enonce, corrige) {
+  const lines = enonce.split("\n");
+  if (SEC_RE.test(lines[0] || "") && (lines[0] || "").length < 90) lines.shift(); // titre (« ### Dossier 2 »)
+  let donnees = lines;
+  let travail = [];
+  const i = lines.findIndex((l) => TAF_RE.test(l));
+  if (i >= 0) {
+    donnees = lines.slice(0, i);
+    const reste = [lines[i].replace(TAF_RE, ""), ...lines.slice(i + 1)];
+    const nb = reste.findIndex((l) => /^\s*\**\s*n\.?\s*b\b/i.test(l));
+    travail = taches(nb >= 0 ? reste.slice(0, nb) : reste);
+  } else {
+    // Liste finale de tâches (« a. … b. … c. … ») ou dernière consigne à l'impératif.
+    const k = lines.findIndex((l, j) => TACHE_RE.test(l) && !/^\s*[-•]/.test(l) && lines.slice(j).filter((x) => TACHE_RE.test(x) && !/^\s*[-•]/.test(x)).length >= 2);
+    if (k >= 0) {
+      donnees = lines.slice(0, k);
+      travail = taches(lines.slice(k));
+    } else {
+      const j = lines.map((l, n) => [l, n]).filter(([l]) => IMPERATIF_RE.test(l)).pop()?.[1];
+      if (j != null) {
+        donnees = lines.slice(0, j);
+        travail = taches(lines.slice(j).map((l) => l.replace(/^\s*[-•]\s+/, "")));
+        if (travail.length > 1) travail = [{ label: "", md: clean(lines.slice(j)) }];
+      }
+    }
+  }
+  if (!travail.length) return { donnees: clean(lines), travail: [], corriges: null };
+  const parts = corrigeParTache(corrige, travail.map((t) => t.label));
+  return { donnees: clean(donnees), travail, corriges: parts };
+}
+
+// Un « exercice » qui n'en est pas un : réflexion sans chiffres, liste de QCM.
+function pasUnExercice(enonce, contexte = "") {
+  if (enonce.length + contexte.length > 6000) return "trop long pour un sujet généré";
+  const chiffres = (`${contexte}\n${enonce}`.match(/\d[\d  .,]{2,}\d/g) || []).length;
+  if (!/^\s*\|/m.test(`${contexte}\n${enonce}`) && chiffres < 3) return "réflexion sans calcul";
+  if ((enonce.match(/^\s*\**\s*question\s*n?°?\s*\d+/gim) || []).length >= 3) return "liste de QCM";
+  return null;
+}
+
+// Points d'un exercice : « Dossier I (4 points) », « Exercice 3 (08/20) ».
+function pointsDe(titre) {
+  const m = titre.match(/\(\s*(\d+(?:[.,]\d+)?)\s*(?:points?|pts?|\/\s*20)\b/i);
+  return m ? Number(m[1].replace(",", ".")) : null;
+}
 
 // Données générales d'un sujet (bilan, CPC… avant les questions), sans l'en-tête administratif.
 function donneesGenerales(intro) {
@@ -620,7 +856,12 @@ function decouper(c) {
       if (!avant) { rapport.rejets.push(`${court} : suite d'un cas absent`); continue; }
       contexte = [contexte, avant.enonce].filter(Boolean).join("\n\n");
     }
+    const refus = pasUnExercice(enonceEx, contexte);
+    if (refus) { rapport.rejets.push(`${court} : ${refus}`); continue; }
     const modules = moduleDe({ titres: [p.sec.titre, p.parent?.sec?.titre], texte: `${enonceEx}\n${cands[0]}`, contexte, eligibles, multi: true });
+    const trois = exerciceEnTrois(enonceEx, cands[0]);
+    const labels = trois.travail.map((t) => t.label).filter(Boolean);
+    if (new Set(labels).size < labels.length) { rapport.rejets.push(`${court} : plusieurs exercices en un`); continue; }
     rapport.exOk++;
     units.push({
       id: `${c.id}~${long.replace("/", "~")}`,
@@ -631,6 +872,12 @@ function decouper(c) {
       contexte: contexte || null,
       enonce: enonceEx,
       corrige: cands[0],
+      points: pointsDe(`${p.sec.titre}\n${enonceEx.split("\n")[0]}\n${cands[0].split("\n")[0]}`),
+      donnees: trois.donnees,
+      travail: trois.travail,
+      // Correction tâche par tâche quand le corrigé suit la numérotation, sinon null.
+      corrigeIntro: trois.corriges?.intro || null,
+      corriges: trois.corriges?.parts || null,
       ...sujetPublic(c),
     });
   }
@@ -650,22 +897,48 @@ for (const c of publics) {
   if (rapport.qcm || rapport.ex) rapports.push(rapport);
 }
 
+// Une même question revient dans plusieurs sujets (épreuve commune à plusieurs
+// masters, question classique) : on la garde une fois, la plus récente, et on note
+// combien de concours l'ont posée.
+function cleDe(u) {
+  const t = norm(u.enonce.replace(/^\s*(?:#{1,4}\s*)?\**\s*(?:question\s*|q\s*)?(?:n°\s*)?\d{1,3}\s*\**\s*[.):–—-]?\s*/i, ""));
+  return `${u.type}|${t.replace(/[^a-z0-9]+/g, "").slice(0, 400)}`;
+}
+const parCle = new Map();
+for (const u of toutes) {
+  const k = cleDe(u);
+  const g = parCle.get(k);
+  if (!g) parCle.set(k, { u, concours: new Set([u.concours]), modules: new Set(u.modules) });
+  else {
+    g.concours.add(u.concours);
+    u.modules.forEach((m) => g.modules.add(m));
+    if (String(u.annee) > String(g.u.annee) || (!g.u.reponses && u.reponses)) g.u = u;
+  }
+}
+const uniques = [...parCle.values()].map((g) => ({ ...g.u, modules: [...g.modules], frequence: g.concours.size }));
+console.log(`Doublons retirés : ${toutes.length - uniques.length} (sur ${toutes.length})`);
+
 const outDir = new URL("public/data/banque/", ROOT);
 fs.mkdirSync(outDir, { recursive: true });
 const index = { maj: new Date().toISOString().slice(0, 10), modules: [] };
-for (const mod of MODULES.filter((m) => m.publie)) {
-  const qs = toutes.filter((u) => u.modules.includes(mod.slug)).map(({ modules, ...u }) => u);
+// Tous les modules sont listés ; un module trop maigre est montré « bientôt » sans être tirable.
+const MIN_QUESTIONS = 10;
+for (const mod of MODULES) {
+  const qs = uniques.filter((u) => u.modules.includes(mod.slug)).map(({ modules, ...u }) => u);
   fs.writeFileSync(new URL(`${mod.slug}.json`, outDir), JSON.stringify(qs));
   index.modules.push({
     slug: mod.slug,
     label: mod.label,
+    groupe: mod.groupe,
+    actif: qs.length >= MIN_QUESTIONS,
     total: qs.length,
     qcm: qs.filter((u) => u.type === "qcm").length,
     exercice: qs.filter((u) => u.type === "exercice").length,
     sujets: new Set(qs.map((u) => u.concours)).size,
   });
 }
-index.sujets = new Set(toutes.filter((u) => u.modules.some((m) => index.modules.some((x) => x.slug === m))).map((u) => u.concours)).size;
+index.questions = uniques.filter((u) => u.modules.some((m) => index.modules.some((x) => x.actif && x.slug === m))).length;
+index.sujets = new Set(uniques.filter((u) => u.modules.some((m) => index.modules.some((x) => x.actif && x.slug === m))).map((u) => u.concours)).size;
 fs.writeFileSync(new URL("index.json", outDir), JSON.stringify(index, null, 2) + "\n");
 
 // Rapport (pour relire le découpage).

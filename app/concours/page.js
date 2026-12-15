@@ -1,5 +1,6 @@
 import { getPublicConcours, getCorrigeIdsLocal, getSettings } from "@/lib/store";
 import AdSlot from "../_shared/AdSlot";
+import { Icon } from "../_shared/icons";
 import { chromeHtml, footerHtml } from "../_shared/chrome";
 import { breadcrumbJsonLd, collectionJsonLd } from "../_shared/listingSchema";
 import JsonLd from "../_shared/JsonLd";
@@ -84,6 +85,24 @@ export default async function ConcoursPage() {
               </span>
             </div>
           </section>
+
+          {/* Générateur de concours : sujet d'entraînement tiré des vrais concours. */}
+          <a className="gen-promo" href="/concours/generateur">
+            <span className="gen-promo-icon" aria-hidden="true">
+              <Icon name="dice" size={26} />
+            </span>
+            <span className="gen-promo-text">
+              <strong>Générateur de concours</strong>
+              <span>
+                Choisis tes modules et obtiens un sujet d&apos;entraînement tiré des vrais concours, avec correction, note
+                sur 20 et chrono.
+              </span>
+            </span>
+            <span className="sp-btn primary gen-promo-btn">
+              Générer un concours
+              <Icon name="arrow-right" size={17} />
+            </span>
+          </a>
 
           <ConcoursListing
             concours={concours}

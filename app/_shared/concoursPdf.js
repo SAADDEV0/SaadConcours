@@ -144,14 +144,18 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
   const maxWidth = pageW - marginX * 2;
   const { top: topY, bottom: bottomLimit } = contentBounds(branding, pageH);
   let y = topY;
+  // `c.entete` (facultatif) remplace les libellés tirés du concours : le
+  // générateur de concours s'en sert (sujet de plusieurs facultés, nom du candidat).
+  const entete = c.entete || null;
+  const pageTitle = entete?.page || `${c.etablissement} — ${c.annee}`;
 
   // Title cover page, drawn on the document's first page before the énoncé
   // (see pdfCover.js) — the main content then starts fresh on page 2.
   if (
     maybeDrawCoverPage(doc, branding, {
       eyebrow: "Concours",
-      title: `${c.etablissement} — ${c.annee}`,
-      subtitle: [`${c.master_reel || c.filiere || ""}${c.ville ? " · " + c.ville : ""}`.trim()],
+      title: pageTitle,
+      subtitle: entete ? [entete.titre] : [`${c.master_reel || c.filiere || ""}${c.ville ? " · " + c.ville : ""}`.trim()],
       date: coverDateString(),
     })
   ) {
@@ -409,15 +413,20 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
     y = drawCahierCard(doc, branding, {
       y: y - 4,
       rtl: ar,
-      eyebrow: ar ? "مباراة ولوج الماستر" : niveauLabels(c).eyebrow,
-      title: c.master_reel || c.filiere || `${c.etablissement} — ${c.annee}`,
-      cells: ar
+      eyebrow: entete?.eyebrow || (ar ? "مباراة ولوج الماستر" : niveauLabels(c).eyebrow),
+      title: entete?.titre || c.master_reel || c.filiere || `${c.etablissement} — ${c.annee}`,
+      cells: entete?.cellules
+        ? entete.cellules
+        : ar
         ? [["المؤسسة", c.etablissement], ["المدينة", c.ville], ["الدورة", c.annee], ["الصعوبة", c.difficulte]]
         : [["Établissement", c.etablissement], ["Ville", c.ville], ["Session", c.annee], ["Difficulté", c.difficulte]],
     });
   } else {
-    await addWrappedLine(`${c.etablissement} — ${c.annee}`, { bold: true, size: 15 * fontScale, gapAfter: 2 });
-    await addWrappedLine([c.master_reel || c.filiere, c.ville, c.difficulte && `Difficulté : ${c.difficulte}`].filter(Boolean).join(" · "), {
+    await addWrappedLine(entete?.titre || `${c.etablissement} — ${c.annee}`, { bold: true, size: 15 * fontScale, gapAfter: 2 });
+    const infos = entete?.cellules
+      ? entete.cellules.filter(([, v]) => v).map(([k, v]) => `${k} : ${v}`)
+      : [c.master_reel || c.filiere, c.ville, c.difficulte && `Difficulté : ${c.difficulte}`];
+    await addWrappedLine(infos.filter(Boolean).join(" · "), {
       size: baseFontSize,
       color: [90, 90, 100],
       gapAfter: 3,
@@ -611,9 +620,9 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
 
   if (cahier) {
     const ar = c.langue === "ar";
-    addCahierFurniture(doc, branding, { crumb: ar ? "مباراة الماستر" : niveauLabels(c).crumb, title: `${c.etablissement} — ${c.annee}`, rtl: ar });
+    addCahierFurniture(doc, branding, { crumb: entete?.crumb || (ar ? "مباراة الماستر" : niveauLabels(c).crumb), title: pageTitle, rtl: ar });
   } else {
-    addPageFurniture(doc, branding, { title: `${c.etablissement} — ${c.annee}` });
+    addPageFurniture(doc, branding, { title: pageTitle });
   }
   return doc;
 }
