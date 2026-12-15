@@ -38,7 +38,7 @@
         "scripts/nettoyer-photo.mjs",
         "scripts/scrape_fsjesmaster.py",
         "scripts/upload-images-to-r2.sh",
-        "scripts/verify-r2-images.sh"
+        "scripts/verify-r2-images.sh", "scripts/banque-questions.mjs"
       ],
       "admin": [
         "/admin/concours",

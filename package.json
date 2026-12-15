@@ -3,7 +3,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/build-app-data.mjs",
+    "prebuild": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/build-app-data.mjs && node scripts/banque-questions.mjs",
+    "banque": "node scripts/banque-questions.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint app lib",
