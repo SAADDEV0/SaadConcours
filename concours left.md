@@ -15,31 +15,31 @@ Règles de tenue :
   (étape 3 d) reste obligatoire au moment de l'ajout.
 - Nouvelle recherche (« cherche d'autres concours ») : ajouter les trouvailles ici, dans la bonne section.
 
-**Reste : 169 sujets** (57 de 2018 à 2024, 73 de 2014 à 2017, 28 avant 2014, 11 sans année)
+**Reste : 163 sujets** (53 de 2018 à 2024, 71 de 2014 à 2017, 28 avant 2014, 11 sans année)
 + 4 pages à rouvrir + 27 PDF economie-gestion à vérifier.
 
 ---
 
 ## ✅ Déjà ajoutés depuis la liste
 
-(aucun pour l'instant)
+- [x] 2022-2023 · Management de la Propriété Intellectuelle, Innovation et Transfert Technologique (MPIITT) · FEG Béni Mellal · 3 pages · https://www.wadifa-info.com/fr/modele-concours/2932/modele-de-concours-d-acces-au-master-management-de-la-propriete-intellectuelle-innovatio → `2022_BeniMellal_FEG_MPIITT` (2026-12-16)
+- [x] 2022-2023 · Master spécialisé 2eR2c · FEG Béni Mellal · 3 pages · https://www.wadifa-info.com/fr/modele-concours/2933/modele-de-concours-d-acces-au-master-master-specialise-2er2c-faculte-d-economie-et-de-ge → `2022_BeniMellal_FEG_2eR2c` (2026-12-16)
+- [x] 2021-2022 · Finance, Fiscalité & Comptabilité (FFC) · FSJES Tanger · 4 pages · https://www.wadifa-info.com/fr/modele-concours/2914/modele-de-concours-d-acces-au-master-finance-fiscalite-comptabilite-ffc-fsjes-tanger-uni → `2021_Tanger_FSJES_Tanger_FFC` (2026-12-16)
+- [x] 2014-2015 · Management Logistique · FSJES Casablanca · 1 page · https://www.wadifa-info.com/fr/modele-concours/4633/modele-du-test-ecrit-d-inscription-au-master-management-logistique-fsjes-universite-hassan → `2014_Casablanca_FSJES_AinChock_ManagementLogistique` (2026-12-16)
+- [x] 2014-2015 · Stratégie & Management des Ressources Humaines · FSJES Marrakech · 1 page · https://www.wadifa-info.com/fr/modele-concours/4628/modele-du-test-ecrit-d-acces-au-master-strategie-management-des-ressources-humaines-fsjes → `2014_Marrakech_FSJES_SMRH` (2026-12-16)
 
 ---
 
 ## 1. Sessions 2018 → 2024 (à faire en premier)
 
-- [ ] 2024-2025 · Management de l'Information en Intelligence Économique et Logistique (MIIEL) · FSJES Agdal (Rabat) · 7 pages · https://www.wadifa-info.com/fr/modele-concours/3962/modele-de-concours-d-acces-au-master-specialise-management-de-l-information-en-intellige
 - [ ] 2024-2025 · Sciences de Gestion (MSDG) · FSJES Agdal (Rabat) · 8 scans · https://www.fsjesmaster.com/2024/09/master-msdg-2024-fsjes-agdal.html
 - [ ] 2024-2025 · Finance Banque et Assurance (FBA) · FSJES Meknès · 2 scans · https://www.fsjesmaster.com/2024/09/master-finance-banque-assurance-2024-fsjes-meknes.html
-- [ ] 2022-2023 · Management de la Propriété Intellectuelle, Innovation et Transfert Technologique (MPIITT) · FEG Béni Mellal · 3 pages · https://www.wadifa-info.com/fr/modele-concours/2932/modele-de-concours-d-acces-au-master-management-de-la-propriete-intellectuelle-innovatio
-- [ ] 2022-2023 · Master spécialisé 2eR2c · FEG Béni Mellal · 3 pages · https://www.wadifa-info.com/fr/modele-concours/2933/modele-de-concours-d-acces-au-master-master-specialise-2er2c-faculte-d-economie-et-de-ge
 - [ ] 2022-2023 · Sciences Économiques · FSJES Agdal (Rabat) · 1 scan · https://www.fsjesmaster.com/2022/10/exemple-master-sciences-.html
 - [ ] 2022-2023 · Comptabilité Contrôle Audit (CCA) · FSJES El Jadida · 1 scan · https://www.fsjesmaster.com/2023/08/cca-fsjes-eljadida-2022.html
 - [ ] 2022-2023 · Economie de l'énergie et de la Finance · FSJES Marrakech · 1 scan · https://www.fsjesmaster.com/2023/09/master-economie-de-lenergie-et-de-la-finance-2022-fsjes-marrakech.html
 - [ ] 2021-2022 · Finance Islamique · FSJES Agdal (Rabat) · texte (QCM) · https://www.fsjesmaster.com/2021/10/concours-master-finance-islamique-2021-fsjes-agdal.html
 - [ ] 2021-2022 · Sciences de Gestion · FSJES Agdal (Rabat) · 15 scans · https://www.fsjesmaster.com/2021/10/cocnours-sciences-de-gestion-2021-fsjes-agdal.html
 - [ ] 2021-2022 · Economie Finance Et Emergence Economique · FSJES Oujda · 1 scan · https://www.fsjesmaster.com/2021/11/master-efee-2021-fsjes-oujda.html
-- [ ] 2021-2022 · Finance, Fiscalité & Comptabilité (FFC) · FSJES Tanger · 4 pages · https://www.wadifa-info.com/fr/modele-concours/2914/modele-de-concours-d-acces-au-master-finance-fiscalite-comptabilite-ffc-fsjes-tanger-uni
 - [ ] 2020-2021 · Finances Audit et Contrôle de Gestion (FACG) · ENCG Kénitra · 1 scan · https://www.fsjesmaster.com/2022/10/master-facg-2020-encg-kenitra.html
 - [ ] 2020-2021 · Gestion Financière et Comptable · ENCG Kénitra · 1 scan · https://www.fsjesmaster.com/2021/07/master-gestion-financiere-et-comptable-2020-encg-kenitra.html
 - [ ] 2020-2021 · Finance Islamique · FSJES Agdal (Rabat) · 16 scans · https://www.fsjesmaster.com/2021/09/master-finance-islamique-2020.html
@@ -150,11 +150,9 @@ Règles de tenue :
 - [ ] 2014-2015 · Economie Appliquée · FSJES Agadir · 5 scans · https://www.fsjesmaster.com/2020/06/exemple-concours-master-economie-appliquee-2014-2015-fsjes-agadir.html
 - [ ] 2014-2015 · Finance Islamique · FSJES Agdal (Rabat) · 3 scans · https://www.fsjesmaster.com/2017/06/finance-islamique-2014-2015-fsjes-agdal.html
 - [ ] 2014-2015 · Sciences Economiques · FSJES Agdal (Rabat) · 1 scan · https://www.fsjesmaster.com/2017/06/concours-master-sciences-economiques-2014-2015.html
-- [ ] 2014-2015 · Management Logistique · FSJES Casablanca · 1 page · https://www.wadifa-info.com/fr/modele-concours/4633/modele-du-test-ecrit-d-inscription-au-master-management-logistique-fsjes-universite-hassan
 - [ ] 2014-2015 · Banque Assurance (BA) · FSJES Kénitra · 1 scan · https://www.fsjesmaster.com/2022/10/master-banque-assurance-2014.html
 - [ ] 2014-2015 · Management des Ressources Humaines (MRH) · FSJES Marrakech · 1 scan · https://www.fsjesmaster.com/2017/02/mrh-marrakech.html
 - [ ] 2014-2015 · Management et Stratégie des Organisations · FSJES Marrakech · 1 scan · https://www.fsjesmaster.com/2017/01/master-management-et-strategie-des-organisations.html
-- [ ] 2014-2015 · Stratégie & Management des Ressources Humaines · FSJES Marrakech · 1 page · https://www.wadifa-info.com/fr/modele-concours/4628/modele-du-test-ecrit-d-acces-au-master-strategie-management-des-ressources-humaines-fsjes
 - [ ] 2014-2015 · Contrôle de Gestion et Ingénierie Financière (CGIF) · ENSET Mohammedia · 6 scans · https://www.fsjesmaster.com/2019/03/cgif-2014-2015.html
 - [ ] 2014-2015 · Management des Ressources Humaines · FSJES Mohammedia · 1 scan · https://www.fsjesmaster.com/2017/06/mrh-mohammedia.html
 - [ ] 2014-2015 · Ingénierie de la Décision · FSJES Settat · 1 scan · https://www.fsjesmaster.com/2023/07/master-ingenierie-de-la-decision-2014.html
@@ -259,6 +257,7 @@ intégré ; certains peuvent déjà être en base sous une autre source.
 
 ## ❌ Écartés (ne pas reprendre)
 
+- MIIEL FSJES Agdal « 2024-2025 » (wadifa 3962) : même scan que `2023_Rabat_FSJESAgdal_MIIEL`, déjà en base (2026-12-16).
 - MPO FEG Guelmim 2024, AEI Aïn Chock 2024, FME Souissi 2024, Marketing Aïn Chock 2020, Banque Assurance
   Kénitra 2016, Évaluation des politiques publiques et Développement durable des territoires Meknès 2018 :
   pages fsjesmaster sans sujet (bannière seule).

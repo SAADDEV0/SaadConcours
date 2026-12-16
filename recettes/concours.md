@@ -193,6 +193,12 @@ Règles des champs :
    compteur « Reste ». Ne faire les étapes 1-2 (recherche web) que si la réserve n'a plus assez de
    sujets pour le filtre, ou sur « cherche d'autres concours » : les trouvailles vont alors **dans
    `concours left.md`** (section de la bonne période), puis on présente la liste.
+   **fsjesmaster bloqué** : si ses pages renvoient la page Google « trafic exceptionnel » (curl comme
+   Chrome, cas du 2026-12-16), ne pas chercher à la contourner. Prendre les lignes suivantes d'une autre
+   source (wadifa-info.com : scans en `/content/modeles/<n°>/page_01.jpg`, bandeau vert du bas à rogner
+   avant `filigrane-scans.mjs`), laisser les lignes fsjesmaster non cochées et le dire dans le compte rendu.
+   Le titre wadifa peut se tromper d'année : comparer le scan aux fiches de la même faculté (le « MIIEL
+   2024-2025 » était le scan de `2023_Rabat_FSJESAgdal_MIIEL`).
 1. **Inventaire** : charger `concours.json`, lister les `source` (URLs) et les couples
    (établissement, master, année) déjà présents.
 2. **Collecte** : sources par ordre de préférence : `fsjesmaster.com`, puis `economie-gestion.com`,
