@@ -1,22 +1,37 @@
-// Banque de questions de l'examen blanc Licence (/cours/examen-blanc).
+// Banques de questions des examens blancs, une par espace de cours :
+//   - Licence FSJES   /cours/examen-blanc        public/data/banque-licence/
+//   - Droit (fr + ar) /droit/examen-blanc        public/data/banque-droit/
+//   - Prépa ECT / ECS /prepa/<option>/examen-blanc  public/data/banque-prepa-<option>/
+// (2026-12-17 : Droit et Prépa ajoutés, « pour chaque module le générateur »).
+// Les espaces restent séparés : une banque par espace, et par option pour la
+// prépa (les cours ECT et ECS ne se mélangent pas).
 //
-// Reprend, chapitre par chapitre, ce que les cours FSJES publient déjà
-// gratuitement (lib/fsjesChapitres.js) :
+// Reprend, chapitre par chapitre, ce que les cours publient déjà
+// gratuitement (lib/fsjesChapitres.js, même découpage pour les trois espaces) :
 //   - qcm      : les QCM du chapitre (lib/fsjesContenu, { q, choix, bonne, explication }) ;
 //   - exercice : chaque « ### Exercice N » du chapitre avec son corrigé
 //                (<details>…</details>). Un exercice sans corrigé est écarté.
 // Jamais d'exercice des cahiers : ils restent exclusifs à la boutique.
 //
-// Sorties :
-//   public/data/banque-licence/index.json       modules, chapitres, comptes
-//   public/data/banque-licence/<module>.json    questions d'un module
+// Sorties, dans chaque dossier :
+//   index.json       modules, chapitres, comptes
+//   <module>.json    questions d'un module
 // Usage : node scripts/banque-licence.mjs
 import fs from "node:fs";
 import { fsjesModule, examenSlug } from "../lib/fsjesChapitres.js";
+import { droitModule, droitModuleHref, isDroitPublie } from "../lib/droit.js";
+import { PREPA_OPTIONS, prepaModule, prepaModuleHref, prepaSlug, isPrepaPublie } from "../lib/prepa.js";
 import { cahierDuCours } from "../lib/boutique.js";
 
 const ROOT = new URL("..", import.meta.url);
 const read = (p) => JSON.parse(fs.readFileSync(new URL(p, ROOT), "utf8"));
+const lireListe = (p) => {
+  try {
+    return read(p);
+  } catch {
+    return [];
+  }
+};
 const cours = read("public/data/cours.json");
 const boutique = (() => {
   try {
@@ -27,10 +42,9 @@ const boutique = (() => {
   }
 })();
 
-// Tous les modules publiés de cours.json (2026-12-17, après le test sur
-// Compta générale 1 et Microéconomie 1). Un module sans QCM ni exercice corrigé
-// n'entre pas dans la banque.
-const MODULES = cours.filter((c) => c.available !== false).map((c) => c.id);
+// Licence : tous les modules publiés de cours.json (2026-12-17, après le test
+// sur Compta générale 1 et Microéconomie 1). Un module sans QCM ni exercice
+// corrigé n'entre pas dans la banque.
 
 // Matières de calcul : l'examen type y met surtout des exercices ; les autres,
 // surtout des QCM. Par catégorie, plus les modules d'économie et de fiscalité
@@ -42,8 +56,8 @@ const CALCUL_PLUS = new Set([
 ]);
 const CALCUL_MOINS = new Set(["audit_cours"]);
 const estCalcul = (c) => !CALCUL_MOINS.has(c.id) && (CALCUL_CATEGORIES.has(c.category) || CALCUL_PLUS.has(c.id));
-
-const OUT = new URL("public/data/banque-licence/", ROOT);
+// Prépa : les cours de mathématiques et de gestion chiffrée (adresse du cours, sans l'option).
+const PREPA_CALCUL = /^(analyse|algebre|probabilites|mathematiques|statistiques|comptabilite|finance)/;
 
 // « ### Exercice 3 — Titre\n\nénoncé\n\n<details><summary>…</summary>\n\ncorrigé\n\n</details> »
 function exercices(md) {
@@ -66,70 +80,121 @@ function exercices(md) {
 // interdit de mélanger les propositions de la question.
 const RENVOI = /^(toutes les (réponses|propositions)|aucune (des|de ces) (réponses|propositions)|les (deux|trois) (réponses|premières)|(les )?réponses? [a-d]\)? et [a-d]\b|[a-d]\)? et [a-d]\)?$|ni [a-d]\)? ni)/i;
 
-fs.mkdirSync(OUT, { recursive: true });
-const index = { modules: [], questions: 0 };
+// Une banque : `fiches` = [{ cours, slug, mod (découpé), extra }] ; `extra`
+// complète l'entrée du module dans index.json (semestre, href, calcul…).
+function construire(dossier, fiches) {
+  const OUT = new URL(`public/data/${dossier}/`, ROOT);
+  // Espace sans cours publié (option ECS…) : pas de banque.
+  if (!fiches.length) return fs.rmSync(OUT, { recursive: true, force: true });
+  fs.mkdirSync(OUT, { recursive: true });
+  const index = { modules: [], questions: 0 };
+  // Un module retiré ne laisse pas son ancien fichier de questions.
+  for (const f of fs.readdirSync(OUT)) if (f.endsWith(".json")) fs.rmSync(new URL(f, OUT));
 
-for (const id of MODULES) {
-  const c = cours.find((x) => x.id === id);
-  if (!c) {
-    console.warn(`banque-licence : cours introuvable ${id}`);
-    continue;
-  }
-  const mod = fsjesModule(c);
-  const slug = examenSlug(id);
-  const questions = [];
-  const chapitres = [];
-  for (const ch of mod.chapitres) {
-    let nq = 0;
-    let ne = 0;
-    ch.qcm.forEach((q, i) => {
-      if (!q?.q || !Array.isArray(q.choix) || q.choix.length < 2) return;
-      if (!(q.bonne >= 0 && q.bonne < q.choix.length)) return;
-      // Propositions mélangées au tirage (la bonne réponse des cours est souvent la b).
-      questions.push({
-        id: `${slug}-c${ch.numero}-q${i + 1}`,
-        type: "qcm",
-        chap: ch.numero,
-        q: q.q.trim(),
-        choix: q.choix.map((x) => String(x).replace(/\n+/g, " ").trim()),
-        bonne: q.bonne,
-        explication: q.explication || "",
-        fixe: q.choix.some((x) => RENVOI.test(String(x))) || undefined,
+  for (const { cours: c, slug, mod, extra } of fiches) {
+    const questions = [];
+    const chapitres = [];
+    for (const ch of mod.chapitres) {
+      let nq = 0;
+      let ne = 0;
+      ch.qcm.forEach((q, i) => {
+        if (!q?.q || !Array.isArray(q.choix) || q.choix.length < 2) return;
+        if (!(q.bonne >= 0 && q.bonne < q.choix.length)) return;
+        // Propositions mélangées au tirage (la bonne réponse des cours est souvent la b).
+        questions.push({
+          id: `${slug}-c${ch.numero}-q${i + 1}`,
+          type: "qcm",
+          chap: ch.numero,
+          q: q.q.trim(),
+          choix: q.choix.map((x) => String(x).replace(/\n+/g, " ").trim()),
+          bonne: q.bonne,
+          explication: q.explication || "",
+          fixe: q.choix.some((x) => RENVOI.test(String(x))) || undefined,
+        });
+        nq++;
       });
-      nq++;
+      exercices(ch.exercices).forEach((e, i) => {
+        questions.push({ id: `${slug}-c${ch.numero}-e${i + 1}`, type: "exercice", chap: ch.numero, ...e });
+        ne++;
+      });
+      // Lien du chapitre : href du module + « / » + slug (fsjesChapitreHref et ses pareils).
+      if (nq || ne) chapitres.push({ n: ch.numero, titre: ch.titre, slug: ch.slug, qcm: nq, ex: ne });
+    }
+    if (!questions.length) {
+      console.warn(`${dossier} : ${c.id} sans QCM ni exercice corrigé, écarté`);
+      continue;
+    }
+    const cahier = cahierDuCours(boutique, c.id);
+    fs.writeFileSync(new URL(`${slug}.json`, OUT), JSON.stringify(questions));
+    index.modules.push({
+      slug,
+      cours: c.id,
+      label: c.module,
+      semestre: "",
+      parcours: "",
+      categorie: "",
+      calcul: false,
+      ...extra,
+      qcm: questions.filter((q) => q.type === "qcm").length,
+      ex: questions.filter((q) => q.type === "exercice").length,
+      chapitres,
+      cahier: cahier ? { titre: cahier.titre, href: `/boutique/${cahier.id}`, prix: Number(cahier.prix) || 0 } : null,
     });
-    exercices(ch.exercices).forEach((e, i) => {
-      questions.push({ id: `${slug}-c${ch.numero}-e${i + 1}`, type: "exercice", chap: ch.numero, ...e });
-      ne++;
-    });
-    // Lien du chapitre : href du module + « / » + slug (lib/fsjesChapitres.js, fsjesChapitreHref).
-    if (nq || ne) chapitres.push({ n: ch.numero, titre: ch.titre, slug: ch.slug, qcm: nq, ex: ne });
+    index.questions += questions.length;
   }
-  if (!questions.length) {
-    console.warn(`banque-licence : ${id} sans QCM ni exercice corrigé, écarté`);
-    continue;
-  }
-  const cahier = cahierDuCours(boutique, id);
-  fs.writeFileSync(new URL(`${slug}.json`, OUT), JSON.stringify(questions));
-  index.modules.push({
-    slug,
-    cours: id,
-    label: c.module,
-    semestre: c.semestre || "",
-    // "" : tronc commun (le module sert aux deux parcours).
-    parcours: c.parcours || "",
-    categorie: c.category || "",
-    href: `/cours/${encodeURIComponent(id)}`,
-    calcul: estCalcul(c),
-    qcm: questions.filter((q) => q.type === "qcm").length,
-    ex: questions.filter((q) => q.type === "exercice").length,
-    chapitres,
-    cahier: cahier ? { titre: cahier.titre, href: `/boutique/${cahier.id}`, prix: Number(cahier.prix) || 0 } : null,
-  });
-  index.questions += questions.length;
+
+  index.modules.sort((a, b) => a.semestre.localeCompare(b.semestre) || a.label.localeCompare(b.label, "fr"));
+  fs.writeFileSync(new URL("index.json", OUT), JSON.stringify(index));
+  const somme = (k) => index.modules.reduce((n, m) => n + m[k], 0);
+  console.log(`${dossier} : ${index.modules.length} modules, ${somme("qcm")} QCM et ${somme("ex")} exercices corrigés`);
 }
 
-index.modules.sort((a, b) => a.semestre.localeCompare(b.semestre) || a.label.localeCompare(b.label, "fr"));
-fs.writeFileSync(new URL("index.json", OUT), JSON.stringify(index));
-const somme = (k) => index.modules.reduce((n, m) => n + m[k], 0);
-console.log(`banque-licence : ${index.modules.length} modules, ${somme("qcm")} QCM et ${somme("ex")} exercices corrigés`);
+// Licence FSJES.
+construire(
+  "banque-licence",
+  cours
+    .filter((c) => c.available !== false)
+    .map((c) => ({
+      cours: c,
+      slug: examenSlug(c.id),
+      mod: fsjesModule(c),
+      extra: {
+        semestre: c.semestre || "",
+        // "" : tronc commun (le module sert aux deux parcours).
+        parcours: c.parcours || "",
+        categorie: c.category || "",
+        href: `/cours/${encodeURIComponent(c.id)}`,
+        calcul: estCalcul(c),
+      },
+    }))
+);
+
+// Droit : modules publiés (isDroitPublie écarte les fiches qui renvoient à un
+// cours FSJES, déjà dans la banque Licence). Français et arabe dans la même banque.
+construire(
+  "banque-droit",
+  lireListe("public/data/droit.json")
+    .filter(isDroitPublie)
+    .map((c) => ({
+      cours: c,
+      slug: c.id,
+      mod: droitModule(c),
+      extra: { semestre: c.semestre || "", langue: c.langue === "ar" ? "ar" : "fr", href: droitModuleHref(c) },
+    }))
+);
+
+// Prépa : une banque par option.
+const prepa = lireListe("public/data/prepa.json").filter(isPrepaPublie);
+for (const o of PREPA_OPTIONS) {
+  construire(
+    `banque-prepa-${o.code}`,
+    prepa
+      .filter((c) => c.option === o.code)
+      .map((c) => ({
+        cours: c,
+        slug: prepaSlug(c),
+        mod: prepaModule(c),
+        extra: { href: prepaModuleHref(c), calcul: PREPA_CALCUL.test(prepaSlug(c)) },
+      }))
+  );
+}

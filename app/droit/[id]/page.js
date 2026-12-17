@@ -10,7 +10,7 @@ import CoursDetailClient from "../../cours/[id]/CoursDetailClient";
 import AdSlot from "../../_shared/AdSlot";
 import { fitTitle, clampDescription } from "../../_shared/seoText";
 import { droitLangueInfo, droitRangLabel } from "../../../lib/droitTaxonomy";
-import { droitModule, droitModuleHref, droitChapitreHref, droitOuvert, isDroitPublie, droitEquivalent } from "../../../lib/droit";
+import { droitModule, droitModuleHref, droitChapitreHref, droitExamenHref, droitOuvert, isDroitPublie, droitEquivalent } from "../../../lib/droit";
 import { Icon } from "../../_shared/icons";
 import ChaineWhatsapp from "../../_shared/ChaineWhatsapp";
 import CahierCours, { CahierSide } from "../../_shared/CahierCours";
@@ -293,6 +293,17 @@ export default async function DroitModulePage(props) {
                     </ol>
                   </div>
                 ))}
+                {/* Dernière étape du module : l'examen blanc (app/droit/examen-blanc). */}
+                <a className="exb-lien-module" href={droitExamenHref(c)}>
+                  <span className="exb-lien-ic" aria-hidden="true">
+                    <Icon name="dice" size={18} />
+                  </span>
+                  <span className="exb-lien-body">
+                    <strong>Examen blanc du module</strong>
+                    <span>QCM et exercices tirés au hasard des {chapitres.length} chapitres, avec ta note sur&nbsp;20</span>
+                  </span>
+                  <Icon name="arrow-right" size={17} />
+                </a>
               </section>
 
               <CahierCours cahier={cahier} module={c.module} />

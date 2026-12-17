@@ -7,7 +7,10 @@ import { Icon } from "../../_shared/icons";
 import { buildConcoursPdf } from "../../_shared/concoursPdf";
 import { coursCategoryInfo } from "../../../lib/coursTaxonomy";
 
-// Examen blanc Licence (voir page.js). Même principe que le générateur de
+// Examen blanc des cours (voir page.js), partagé par les espaces Licence
+// (/cours/examen-blanc), Droit (/droit/examen-blanc) et Prépa
+// (/prepa/<option>/examen-blanc) : chaque page passe `espace` (ESPACES plus bas),
+// qui dit sa banque (scripts/banque-licence.mjs) et ses filtres. Même principe que le générateur de
 // concours : tirage à graine, l'URL (?m=…&ch=…&s=…) redonne le même examen
 // (?m=… seul présélectionne le module). Trois étapes : le module (semestre,
 // parcours, recherche), le programme (tout le module ou des chapitres), l'épreuve.
@@ -15,12 +18,46 @@ import { coursCategoryInfo } from "../../../lib/coursTaxonomy";
 // erreur renvoie au chapitre du cours à revoir.
 
 const SEMESTRES = ["S1", "S2", "S3", "S4", "S5", "S6"];
-const PARCOURS = [
-  { v: "tous", label: "Tous" },
-  { v: "economie", label: "Économie" },
-  { v: "gestion", label: "Gestion" },
-];
-const GROUPES = { "": "Tronc commun", economie: "Parcours Économie", gestion: "Parcours Gestion" };
+// Un espace : sa banque (public/data/<banque>/), son titre, ses semestres
+// (aucun : une seule liste) et son second filtre (`cle` = champ du module dans
+// index.json, `groupes` = titres des groupes, dans l'ordre). `stockage` : clés
+// du navigateur (sc_<stockage>_sem…), celles de la Licence gardées telles quelles.
+const ESPACES = {
+  licence: {
+    banque: "banque-licence",
+    titre: "Examen blanc Licence",
+    semestres: SEMESTRES,
+    stockage: "exb",
+    filtre: {
+      cle: "parcours",
+      label: "Parcours",
+      options: [
+        { v: "tous", label: "Tous" },
+        { v: "economie", label: "Économie" },
+        { v: "gestion", label: "Gestion" },
+      ],
+      groupes: { "": "Tronc commun", economie: "Parcours Économie", gestion: "Parcours Gestion" },
+    },
+  },
+  droit: {
+    banque: "banque-droit",
+    titre: "Examen blanc Droit",
+    semestres: SEMESTRES,
+    stockage: "exb_droit",
+    filtre: {
+      cle: "langue",
+      label: "Langue",
+      options: [
+        { v: "tous", label: "Les deux" },
+        { v: "fr", label: "Français" },
+        { v: "ar", label: "العربية" },
+      ],
+      groupes: { fr: "En français", ar: "بالعربية" },
+    },
+  },
+  "prepa-ect": { banque: "banque-prepa-ect", titre: "Examen blanc Prépa ECT", niveau: "Prépa ECT", semestres: [], stockage: "exb_ect", filtre: null },
+  "prepa-ecs": { banque: "banque-prepa-ecs", titre: "Examen blanc Prépa ECS", niveau: "Prépa ECS", semestres: [], stockage: "exb_ecs", filtre: null },
+};
 const FORMATS = [
   { v: "type", label: "Examen type", icone: "file-pen", aide: "Comme le jour de l'examen" },
   { v: "qcm", label: "QCM", icone: "check-circle", aide: "Questions de cours" },
@@ -150,8 +187,15 @@ function Etape({ n, titre, aide, children, id }) {
   );
 }
 
-export default function ExamenClient({ modules }) {
-  const [sem, setSem] = useState("S1");
+export default function ExamenClient({ modules, espace = "licence" }) {
+  const cfg = ESPACES[espace] || ESPACES.licence;
+  const semestres = cfg.semestres;
+  const filtre = cfg.filtre;
+  // Semestre du module, ou le niveau pour un espace sans semestres (prépa).
+  const etiquette = (m) => m?.semestre || cfg.niveau || "";
+  // Cours en arabe (Droit) : énoncés et corrections de droite à gauche.
+  const dirDe = (m) => (m?.langue === "ar" ? "rtl" : undefined);
+  const [sem, setSem] = useState(semestres[0] || "");
   const [parc, setParc] = useState("tous");
   const [recherche, setRecherche] = useState("");
   const [modSlug, setModSlug] = useState("");
@@ -204,11 +248,11 @@ export default function ExamenClient({ modules }) {
   const changerSem = (s) => {
     setSem(s);
     setRecherche("");
-    memoriser("sc_exb_sem", s);
+    memoriser(`sc_${cfg.stockage}_sem`, s);
   };
   const changerParc = (p) => {
     setParc(p);
-    memoriser("sc_exb_parc", p);
+    memoriser(`sc_${cfg.stockage}_parc`, p);
   };
   // `partiel` : chapitres déjà cochés (lien « examen blanc des chapitres 1 à N » d'un cours).
   const choisirModule = (slug, { defiler = "nearest", partiel = [] } = {}) => {
@@ -238,7 +282,7 @@ export default function ExamenClient({ modules }) {
     setChargement(true);
     try {
       if (!banques.current[reglages.mod]) {
-        const r = await fetch(`/data/banque-licence/${reglages.mod}.json`);
+        const r = await fetch(`/data/${cfg.banque}/${reglages.mod}.json`);
         if (!r.ok) throw new Error(String(r.status));
         banques.current[reglages.mod] = await r.json();
       }
@@ -287,10 +331,10 @@ export default function ExamenClient({ modules }) {
       // Arrivée depuis un cours : le module est choisi, on montre directement le programme.
       if (r) return choisirModule(r.mod, { defiler: "start", partiel: r.chaps });
       try {
-        const s = localStorage.getItem("sc_exb_sem");
-        const p = localStorage.getItem("sc_exb_parc");
-        if (SEMESTRES.includes(s)) setSem(s);
-        if (PARCOURS.some((x) => x.v === p)) setParc(p);
+        const s = localStorage.getItem(`sc_${cfg.stockage}_sem`);
+        const p = localStorage.getItem(`sc_${cfg.stockage}_parc`);
+        if (semestres.includes(s)) setSem(s);
+        if (filtre?.options.some((x) => x.v === p)) setParc(p);
       } catch {
         /* stockage refusé */
       }
@@ -311,17 +355,22 @@ export default function ExamenClient({ modules }) {
     for (const m of modules) (g[m.semestre] ||= []).push(m);
     return g;
   }, [modules]);
-  const aParcours = (parSemestre[sem] || []).some((m) => m.parcours);
+  // Second filtre (parcours de la Licence, langue du Droit) : seulement s'il départage des modules.
+  const cle = filtre?.cle;
+  const aParcours = Boolean(cle) && (parSemestre[sem] || []).some((m) => m[cle]);
   const groupes = useMemo(() => {
     const q = sansAccents(recherche.trim());
     if (q) {
       const trouves = modules.filter((m) => sansAccents(m.label).includes(q));
-      return SEMESTRES.map((s) => [`Semestre ${s.slice(1)}`, trouves.filter((m) => m.semestre === s)]).filter(([, l]) => l.length);
+      if (!semestres.length) return [["", trouves]].filter(([, l]) => l.length);
+      return semestres.map((s) => [`Semestre ${s.slice(1)}`, trouves.filter((m) => m.semestre === s)]).filter(([, l]) => l.length);
     }
-    const liste = (parSemestre[sem] || []).filter((m) => parc === "tous" || !m.parcours || m.parcours === parc);
-    if (!liste.some((m) => m.parcours)) return [["", liste]];
-    return ["", "economie", "gestion"].map((p) => [GROUPES[p], liste.filter((m) => m.parcours === p)]).filter(([, l]) => l.length);
-  }, [modules, parSemestre, sem, parc, recherche]);
+    const liste = (parSemestre[sem] || []).filter((m) => !cle || parc === "tous" || !m[cle] || m[cle] === parc);
+    if (!cle || !liste.some((m) => m[cle])) return [["", liste]];
+    return Object.entries(filtre.groupes)
+      .map(([v, titre]) => [titre, liste.filter((m) => (m[cle] || "") === v)])
+      .filter(([, l]) => l.length);
+  }, [modules, parSemestre, sem, parc, recherche, semestres, cle, filtre]);
 
   const modSujet = sujet ? modules.find((m) => m.slug === sujet.reglages.mod) : null;
   const chapDe = (c) => {
@@ -525,13 +574,13 @@ export default function ExamenClient({ modules }) {
         enonce_md: enonce,
         corrige_md: corrige || null,
         entete: {
-          eyebrow: `Examen blanc · ${modSujet.semestre} · SaadConcours`,
-          crumb: "Examen blanc Licence",
+          eyebrow: `Examen blanc · ${etiquette(modSujet)} · SaadConcours`,
+          crumb: cfg.titre,
           titre: `Examen blanc — ${modSujet.label}`,
           page: `${nm} — Examen blanc ${modSujet.label}`,
           cellules: [
             ["Étudiant", nm],
-            ["Module", `${modSujet.label} (${modSujet.semestre})`],
+            ["Module", `${modSujet.label} (${etiquette(modSujet)})`],
             ["Programme", listeChaps(sujet.reglages.chaps, modSujet)],
             ["Épreuve", compoSujet],
             ["Durée", `${sujet.compo.minutes} min`],
@@ -554,18 +603,20 @@ export default function ExamenClient({ modules }) {
   return (
     <>
       <div className="exb-form">
-        <Etape n={1} id="exb-e1" titre="Ton module" aide="Choisis ton semestre, puis le module de l'examen.">
+        <Etape n={1} id="exb-e1" titre="Ton module" aide={semestres.length ? "Choisis ton semestre, puis le module de l'examen." : "Choisis le module de l'examen."}>
           <div className="exb-filtres">
-            <div className="sp-seg" role="group" aria-label="Semestre">
-              {SEMESTRES.map((s) => (
-                <button key={s} type="button" className={`sp-seg-btn${sem === s && !recherche ? " active" : ""}`} aria-pressed={sem === s && !recherche} onClick={() => changerSem(s)}>
-                  {s}
-                </button>
-              ))}
-            </div>
+            {semestres.length > 0 && (
+              <div className="sp-seg" role="group" aria-label="Semestre">
+                {semestres.map((s) => (
+                  <button key={s} type="button" className={`sp-seg-btn${sem === s && !recherche ? " active" : ""}`} aria-pressed={sem === s && !recherche} onClick={() => changerSem(s)}>
+                    {s}
+                  </button>
+                ))}
+              </div>
+            )}
             {aParcours && !recherche && (
-              <div className="sp-seg exb-seg-parc" role="group" aria-label="Parcours">
-                {PARCOURS.map((p) => (
+              <div className="sp-seg exb-seg-parc" role="group" aria-label={filtre.label}>
+                {filtre.options.map((p) => (
                   <button key={p.v} type="button" className={`sp-seg-btn${parc === p.v ? " active" : ""}`} aria-pressed={parc === p.v} onClick={() => changerParc(p.v)}>
                     {p.label}
                   </button>
@@ -581,7 +632,11 @@ export default function ExamenClient({ modules }) {
           {groupes.length ? (
             groupes.map(([titre, liste]) => (
               <div key={titre || "tous"} className="exb-groupe">
-                {titre && <h3 className="exb-groupe-titre">{titre}</h3>}
+                {titre && (
+                  <h3 className="exb-groupe-titre" dir="auto">
+                    {titre}
+                  </h3>
+                )}
                 <ul className="exb-mods">
                   {liste.map((m) => {
                     const on = m.slug === modSlug;
@@ -590,7 +645,9 @@ export default function ExamenClient({ modules }) {
                         <button type="button" className={`exb-mod${on ? " on" : ""}`} aria-pressed={on} onClick={() => choisirModule(m.slug)} style={{ "--h": teinte(m) }}>
                           <span className="exb-mod-dot" aria-hidden="true" />
                           <span className="exb-mod-body">
-                            <span className="exb-mod-nom">{m.label}</span>
+                            <span className="exb-mod-nom" dir="auto">
+                              {m.label}
+                            </span>
                             <span className="exb-mod-meta">
                               {pluriel(m.chapitres.length, "chapitre")} · {m.qcm + m.ex} questions
                             </span>
@@ -613,7 +670,7 @@ export default function ExamenClient({ modules }) {
         <div ref={etape2} className="exb-suite">
           {mod ? (
             <>
-              <Etape n={2} id="exb-e2" titre="Le programme" aide={`${mod.label} · ${mod.semestre}`}>
+              <Etape n={2} id="exb-e2" titre="Le programme" aide={`${mod.label} · ${etiquette(mod)}`}>
                 <div className="sp-seg exb-seg-large" role="group" aria-label="Programme de l'examen">
                   <button type="button" className={`sp-seg-btn${modeChap === "tout" ? " active" : ""}`} aria-pressed={modeChap === "tout"} onClick={() => changerModeChap("tout")}>
                     Tout le module <span className="exb-seg-sous">final</span>
@@ -647,7 +704,9 @@ export default function ExamenClient({ modules }) {
                                 {on && <Icon name="check" size={12} />}
                               </span>
                               <span className="exb-chap-n">{c.n}</span>
-                              <span className="exb-chap-titre">{c.titre}</span>
+                              <span className="exb-chap-titre" dir="auto">
+                                {c.titre}
+                              </span>
                             </button>
                           </li>
                         );
@@ -748,7 +807,7 @@ export default function ExamenClient({ modules }) {
             <div>
               <h2>{sujet.reglages.revision ? "Mes erreurs à refaire" : `Examen blanc — ${modSujet.label}`}</h2>
               <p>
-                {modSujet.semestre} · {listeChaps(sujet.reglages.chaps, modSujet)} · {compoSujet}
+                {etiquette(modSujet)} · {listeChaps(sujet.reglages.chaps, modSujet)} · {compoSujet}
               </p>
             </div>
             <div className="gen-head-actions">
@@ -809,15 +868,15 @@ export default function ExamenClient({ modules }) {
                       <span className="gen-q-num">Question {q.n}</span>
                       {ch && (
                         <a className="gen-q-src" href={ch.href} target="_blank" rel="noopener">
-                          Chapitre {ch.n} · {ch.titre}
+                          Chapitre {ch.n} · <span dir="auto">{ch.titre}</span>
                         </a>
                       )}
                     </header>
-                    <div className="enonce-content" dangerouslySetInnerHTML={{ __html: q.enonceHtml }} />
+                    <div className="enonce-content" dir={dirDe(modSujet)} dangerouslySetInnerHTML={{ __html: q.enonceHtml }} />
                     {fini && (
                       <details className="gen-corrige" open>
                         <summary>Correction</summary>
-                        <div className="enonce-content" dangerouslySetInnerHTML={{ __html: q.corrigeHtml }} />
+                        <div className="enonce-content" dir={dirDe(modSujet)} dangerouslySetInnerHTML={{ __html: q.corrigeHtml }} />
                       </details>
                     )}
                   </article>
@@ -845,16 +904,16 @@ export default function ExamenClient({ modules }) {
                       </div>
                       {ch && (
                         <a className="gen-q-src" href={ch.href} target="_blank" rel="noopener">
-                          Chapitre {ch.n} · {ch.titre}
+                          Chapitre {ch.n} · <span dir="auto">{ch.titre}</span>
                         </a>
                       )}
                     </header>
                     <section className="gen-ex-bloc gen-ex-data">
-                      <div className="enonce-content" dangerouslySetInnerHTML={{ __html: q.enonceHtml }} />
+                      <div className="enonce-content" dir={dirDe(modSujet)} dangerouslySetInnerHTML={{ __html: q.enonceHtml }} />
                     </section>
                     <details className="gen-corrige gen-ex-corr" open={fini || undefined}>
                       <summary>{fini ? "Correction" : "Voir la correction"}</summary>
-                      <div className="enonce-content" dangerouslySetInnerHTML={{ __html: q.corrigeHtml }} />
+                      <div className="enonce-content" dir={dirDe(modSujet)} dangerouslySetInnerHTML={{ __html: q.corrigeHtml }} />
                     </details>
                     {fini && (
                       <div className="exb-auto" role="group" aria-label={`Ta note pour l'exercice ${q.n}`}>
@@ -914,7 +973,9 @@ export default function ExamenClient({ modules }) {
                               <li key={c.chap}>
                                 <a href={ch?.href} target="_blank" rel="noopener">
                                   <span className="exb-revoir-n">Ch. {c.chap}</span>
-                                  <span className="exb-revoir-titre">{ch?.titre || `Chapitre ${c.chap}`}</span>
+                                  <span className="exb-revoir-titre" dir="auto">
+                                    {ch?.titre || `Chapitre ${c.chap}`}
+                                  </span>
                                   <span className="exb-revoir-taux">{Math.round(c.taux * 100)} %</span>
                                   <Icon name="arrow-right" size={14} />
                                 </a>

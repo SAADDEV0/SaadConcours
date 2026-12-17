@@ -13,7 +13,7 @@ import ChaineWhatsapp from "../../../_shared/ChaineWhatsapp";
 import { fitTitle, clampDescription } from "../../../_shared/seoText";
 import { Icon } from "../../../_shared/icons";
 import { concoursDuModule } from "../../../../lib/concoursParModule";
-import { prepaOption, prepaModule, prepaModuleHref, prepaChapitreHref, prepaOptionHref, prepaOptionOuverte, prepaSlug, isPrepaPublie } from "../../../../lib/prepa";
+import { prepaOption, prepaModule, prepaModuleHref, prepaChapitreHref, prepaExamenHref, prepaOptionHref, prepaOptionOuverte, prepaSlug, isPrepaPublie } from "../../../../lib/prepa";
 
 const SITE_URL = "https://www.saadconcours.space";
 const RESSOURCES = [
@@ -197,6 +197,17 @@ export default async function PrepaModulePage(props) {
                     ))}
                   </ol>
                 </div>
+                {/* Dernière étape du module : l'examen blanc (app/prepa/[option]/examen-blanc). */}
+                <a className="exb-lien-module" href={prepaExamenHref(c)}>
+                  <span className="exb-lien-ic" aria-hidden="true">
+                    <Icon name="dice" size={18} />
+                  </span>
+                  <span className="exb-lien-body">
+                    <strong>Examen blanc du cours</strong>
+                    <span>QCM et exercices tirés au hasard des {chapitres.length} chapitres, avec ta note sur&nbsp;20</span>
+                  </span>
+                  <Icon name="arrow-right" size={17} />
+                </a>
               </section>
 
               <AdSlot settings={settings} placement="cours_module" />

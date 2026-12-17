@@ -17,7 +17,7 @@ import { fitTitle, clampDescription } from "../../../../_shared/seoText";
 import { Icon } from "../../../../_shared/icons";
 import { slugifyTitre } from "../../../../../lib/fsjesChapitres";
 import { concoursDuModule, concoursDuChapitre } from "../../../../../lib/concoursParModule";
-import { prepaOption, prepaModule, prepaModuleHref, prepaChapitreHref, prepaOptionHref, prepaOptionOuverte, prepaSlug, prepaModuleIcon, isPrepaPublie } from "../../../../../lib/prepa";
+import { prepaOption, prepaModule, prepaModuleHref, prepaChapitreHref, prepaExamenHref, prepaOptionHref, prepaOptionOuverte, prepaSlug, prepaModuleIcon, isPrepaPublie } from "../../../../../lib/prepa";
 
 const SITE_URL = "https://www.saadconcours.space";
 
@@ -228,7 +228,25 @@ export default async function PrepaChapitrePage(props) {
                   const valeur = ch[x.code];
                   let corps;
                   if (x.code === "qcm") {
-                    corps = <BacQcm questions={valeur} lang="fr" />;
+                    // Après le QCM du chapitre : l'examen blanc du début du module jusqu'ici (partiel).
+                    const jusquIci = chapitres.slice(0, i + 1).map((x) => x.numero);
+                    corps = (
+                      <>
+                        <BacQcm questions={valeur} lang="fr" />
+                        <a className="exb-lien-qcm" href={prepaExamenHref(c, jusquIci)}>
+                          <span className="exb-lien-ic" aria-hidden="true">
+                            <Icon name="dice" size={18} />
+                          </span>
+                          <span className="exb-lien-body">
+                            <strong>
+                              Examen blanc {jusquIci.length > 1 ? `des chapitres ${jusquIci[0]} à\u00a0${ch.numero}` : `du chapitre\u00a0${ch.numero}`}
+                            </strong>
+                            <span>QCM et exercices tirés au hasard, comme un partiel, avec ta note sur&nbsp;20</span>
+                          </span>
+                          <Icon name="arrow-right" size={17} />
+                        </a>
+                      </>
+                    );
                   } else if (x.code === "cours" && coursRendu) {
                     corps = (
                       <>

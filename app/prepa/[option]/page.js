@@ -6,7 +6,7 @@ import JsonLd from "../../_shared/JsonLd";
 import ChaineWhatsapp from "../../_shared/ChaineWhatsapp";
 import { fitTitle, clampDescription } from "../../_shared/seoText";
 import { Icon } from "../../_shared/icons";
-import { PREPA_OPTIONS, prepaOption, prepaModule, prepaModuleHref, prepaOptionHref, prepaOptionOuverte, isPrepaPublie, prepaModuleIcon } from "../../../lib/prepa";
+import { PREPA_OPTIONS, prepaOption, prepaModule, prepaModuleHref, prepaOptionHref, prepaExamenPage, prepaOptionOuverte, isPrepaPublie, prepaModuleIcon } from "../../../lib/prepa";
 
 const SITE_URL = "https://www.saadconcours.space";
 // Couleur de pastille de chaque carte, dans l'ordre des cours.
@@ -106,6 +106,22 @@ export default async function PrepaOptionPage(props) {
           </div>
 
           <main className="bac-main">
+            {/* Examen blanc de l'option (app/prepa/[option]/examen-blanc), comme celui de la Licence sur /cours. */}
+            {cartes.some((x) => x.nbQcm || x.nbExercices) && (
+              <a className="gen-promo" href={prepaExamenPage(o.code)}>
+                <span className="gen-promo-icon" aria-hidden="true">
+                  <Icon name="dice" size={26} />
+                </span>
+                <span className="gen-promo-text">
+                  <strong>Examen blanc Prépa {o.court}</strong>
+                  <span>Choisis ton cours et tes chapitres : QCM et exercices corrigés tirés au hasard, avec ta note sur 20.</span>
+                </span>
+                <span className="sp-btn primary gen-promo-btn">
+                  Faire un examen blanc
+                  <Icon name="arrow-right" size={17} />
+                </span>
+              </a>
+            )}
             <section className="bac-semestre">
               <h2 className="bac-semestre-title">
                 <span className="bac-semestre-code">{o.court}</span>

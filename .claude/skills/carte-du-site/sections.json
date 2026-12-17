@@ -38,7 +38,9 @@
         "scripts/nettoyer-photo.mjs",
         "scripts/scrape_fsjesmaster.py",
         "scripts/upload-images-to-r2.sh",
-        "scripts/verify-r2-images.sh", "scripts/banque-questions.mjs", "app/_shared/genCommun.js"
+        "scripts/verify-r2-images.sh",
+        "scripts/banque-questions.mjs",
+        "app/_shared/genCommun.js"
       ],
       "admin": [
         "/admin/concours",
@@ -191,6 +193,10 @@
         {
           "to": "boutique",
           "why": "law cahiers (FR and AR)"
+        },
+        {
+          "to": "cours-fsjes",
+          "why": "/droit/examen-blanc reuses the Licence exam generator (app/cours/examen-blanc/ExamenClient.js, espace 'droit') on public/data/banque-droit built by scripts/banque-licence.mjs"
         }
       ],
       "rules": [
@@ -268,6 +274,10 @@
         {
           "to": "concours",
           "why": "CNAEM subjects are concours entries (niveau 'cnaem'), listed at /concours/cnaem"
+        },
+        {
+          "to": "cours-fsjes",
+          "why": "/prepa/<option>/examen-blanc reuses the Licence exam generator (ExamenClient.js, espace 'prepa-<option>') on public/data/banque-prepa-<option> built by scripts/banque-licence.mjs"
         }
       ],
       "rules": [

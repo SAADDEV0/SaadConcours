@@ -205,6 +205,23 @@ export default async function DroitPage() {
           </section>
 
           {modules.length > 0 && (
+            /* Examen blanc Droit (app/droit/examen-blanc), comme celui de la Licence sur /cours. */
+            <a className="gen-promo" href="/droit/examen-blanc">
+              <span className="gen-promo-icon" aria-hidden="true">
+                <Icon name="dice" size={26} />
+              </span>
+              <span className="gen-promo-text">
+                <strong>Examen blanc Droit</strong>
+                <span>Choisis ton module, en français ou en arabe, et ton programme (partiel ou final) : QCM et exercices corrigés tirés au hasard, avec ta note sur 20.</span>
+              </span>
+              <span className="sp-btn primary gen-promo-btn">
+                Faire un examen blanc
+                <Icon name="arrow-right" size={17} />
+              </span>
+            </a>
+          )}
+
+          {modules.length > 0 && (
             <div className="sp-listing sp-listing-wide" id="coursFilters">
               <div className="sp-list-tools">
                 <form className="sp-search" role="search">
