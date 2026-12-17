@@ -1,29 +1,30 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { renderMathWhenReady } from "../../_shared/mathMarkdown";
-import {
-  rng,
-  melanger,
-  rendu,
-  marquerTableaux,
-  nomFichier,
-  virgule,
-  mmss,
-} from "../../_shared/genCommun";
+import { rng, melanger, rendu, marquerTableaux, nomFichier, virgule, mmss } from "../../_shared/genCommun";
 import { Icon } from "../../_shared/icons";
 import { buildConcoursPdf } from "../../_shared/concoursPdf";
+import { coursCategoryInfo } from "../../../lib/coursTaxonomy";
 
 // Examen blanc Licence (voir page.js). Même principe que le générateur de
-// concours : tirage à graine, l'URL (?m=…&ch=…&s=…) redonne le même examen.
-// Différences : un seul module, choix des chapitres (partiel ou final), les
-// exercices sont notés par l'étudiant lui-même après la correction, et chaque
+// concours : tirage à graine, l'URL (?m=…&ch=…&s=…) redonne le même examen
+// (?m=… seul présélectionne le module). Trois étapes : le module (semestre,
+// parcours, recherche), le programme (tout le module ou des chapitres), l'épreuve.
+// Les exercices sont notés par l'étudiant après la correction, et chaque
 // erreur renvoie au chapitre du cours à revoir.
 
+const SEMESTRES = ["S1", "S2", "S3", "S4", "S5", "S6"];
+const PARCOURS = [
+  { v: "tous", label: "Tous" },
+  { v: "economie", label: "Économie" },
+  { v: "gestion", label: "Gestion" },
+];
+const GROUPES = { "": "Tronc commun", economie: "Parcours Économie", gestion: "Parcours Gestion" };
 const FORMATS = [
-  { v: "type", label: "Examen type (QCM + exercices)" },
-  { v: "qcm", label: "QCM seulement" },
-  { v: "exercice", label: "Exercices seulement" },
+  { v: "type", label: "Examen type", icone: "file-pen", aide: "Comme le jour de l'examen" },
+  { v: "qcm", label: "QCM", icone: "check-circle", aide: "Questions de cours" },
+  { v: "exercice", label: "Exercices", icone: "pen", aide: "Cas pratiques corrigés" },
 ];
 const NB_QCM = [10, 20, 30, 40];
 const NB_EX = [1, 2, 3];
@@ -40,24 +41,28 @@ const AUTO = [
   { v: 0, label: "Raté" },
 ];
 const LETTRES = "abcdefgh";
+const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? "s" : ""}`;
+const sansAccents = (s) =>
+  s
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .toLowerCase();
 
-// Composition et barème sur 20. Matière de calcul (compta, finance, quanti) :
-// les exercices pèsent le plus, comme à l'examen ; matière de cours : surtout des QCM.
+// Composition et barème sur 20. Matière de calcul (scripts/banque-licence.mjs,
+// champ calcul) : les exercices pèsent le plus, comme à l'examen ; sinon surtout des QCM.
 function composition(format, n, mod) {
-  if (format === "qcm")
-    return {
-      qcm: n,
-      ex: 0,
-      ptsQcm: 20,
-      ptsEx: 0,
-      minutes: Math.round(n * 1.5),
-    };
-  if (format === "exercice")
-    return { qcm: 0, ex: n, ptsQcm: 0, ptsEx: 20, minutes: n * 30 };
-  return mod?.calcul
-    ? { qcm: 10, ex: 2, ptsQcm: 6, ptsEx: 14, minutes: 90 }
-    : { qcm: 20, ex: 1, ptsQcm: 12, ptsEx: 8, minutes: 90 };
+  if (format === "qcm") return { qcm: n, ex: 0, ptsQcm: 20, ptsEx: 0, minutes: Math.round(n * 1.5) };
+  if (format === "exercice") return { qcm: 0, ex: n, ptsQcm: 0, ptsEx: 20, minutes: n * 30 };
+  return mod?.calcul ? { qcm: 10, ex: 2, ptsQcm: 6, ptsEx: 14, minutes: 90 } : { qcm: 20, ex: 1, ptsQcm: 12, ptsEx: 8, minutes: 90 };
 }
+
+const compoTexte = (c, { points = true } = {}) =>
+  [
+    c.qcm && `${c.qcm} QCM${points && c.ptsEx ? ` (${c.ptsQcm} pts)` : ""}`,
+    c.ex && `${pluriel(c.ex, "exercice")}${points && c.ptsQcm ? ` (${c.ptsEx} pts)` : ""}`,
+  ]
+    .filter(Boolean)
+    .join(" + ");
 
 // Tirage : les chapitres à tour de rôle (ordre mélangé), pour couvrir tout le
 // programme choisi ; les propositions de chaque QCM sont mélangées (dans les
@@ -71,9 +76,7 @@ function tirer(questions, { chaps, qcm, ex, seed }) {
       if (q.type !== type || !garder.has(q.chap)) continue;
       parChap.set(q.chap, [...(parChap.get(q.chap) || []), q]);
     }
-    const pools = melanger([...parChap.keys()], rand).map((c) =>
-      melanger(parChap.get(c), rand),
-    );
+    const pools = melanger([...parChap.keys()], rand).map((c) => melanger(parChap.get(c), rand));
     const out = [];
     while (out.length < n && pools.some((p) => p.length)) {
       for (const p of pools) if (p.length && out.length < n) out.push(p.pop());
@@ -94,12 +97,14 @@ function tirer(questions, { chaps, qcm, ex, seed }) {
   return { qcm: qcms, ex: piocher("exercice", ex) };
 }
 
+// Lien partagé (?m=…&s=…) : l'examen à refaire. ?m=… seul : module présélectionné.
 function lireUrl(modules) {
   if (typeof window === "undefined") return null;
   const p = new URLSearchParams(window.location.search);
-  const s = Number(p.get("s"));
   const mod = modules.find((m) => m.slug === p.get("m"));
-  if (!s || !mod) return null;
+  if (!mod) return null;
+  const s = Number(p.get("s"));
+  if (!s) return { mod: mod.slug };
   const tous = mod.chapitres.map((c) => c.n);
   const ch = (p.get("ch") || "")
     .split(",")
@@ -107,18 +112,12 @@ function lireUrl(modules) {
     .filter((n) => tous.includes(n));
   const format = FORMATS.some((f) => f.v === p.get("f")) ? p.get("f") : "type";
   const n = Number(p.get("n"));
+  const nOk = format === "exercice" ? (NB_EX.includes(n) ? n : 2) : NB_QCM.includes(n) ? n : 20;
   return {
     mod: mod.slug,
     chaps: ch.length ? ch : tous,
     format,
-    n:
-      format === "exercice"
-        ? NB_EX.includes(n)
-          ? n
-          : 2
-        : NB_QCM.includes(n)
-          ? n
-          : 20,
+    n: nOk,
     bareme: BAREMES.some((b) => b.v === p.get("b")) ? p.get("b") : "0",
     chrono: p.get("c") === "1",
     seed: s,
@@ -126,16 +125,38 @@ function lireUrl(modules) {
 }
 
 const listeChaps = (chaps, mod) =>
-  chaps.length === mod.chapitres.length
-    ? "tout le module"
-    : `chapitre${chaps.length > 1 ? "s" : ""} ${[...chaps].sort((a, b) => a - b).join(", ")}`;
+  chaps.length === mod.chapitres.length ? "tout le module" : `${chaps.length > 1 ? "chapitres" : "chapitre"} ${[...chaps].sort((a, b) => a - b).join(", ")}`;
+
+// Teinte douce de la matière (lib/coursTaxonomy.js) pour le point de couleur d'une carte.
+const teinte = (m) => coursCategoryInfo(m.categorie)?.hue ?? 220;
+
+function Etape({ n, titre, aide, children, id }) {
+  return (
+    <section className="exb-etape" aria-labelledby={id}>
+      <header className="exb-etape-head">
+        <span className="exb-etape-n" aria-hidden="true">
+          {n}
+        </span>
+        <div>
+          <h2 id={id} className="exb-etape-titre">
+            {titre}
+          </h2>
+          {aide && <p className="exb-etape-aide">{aide}</p>}
+        </div>
+      </header>
+      {children}
+    </section>
+  );
+}
 
 export default function ExamenClient({ modules }) {
-  const [modSlug, setModSlug] = useState(modules[0]?.slug || "");
+  const [sem, setSem] = useState("S1");
+  const [parc, setParc] = useState("tous");
+  const [recherche, setRecherche] = useState("");
+  const [modSlug, setModSlug] = useState("");
   const mod = modules.find((m) => m.slug === modSlug);
-  const [chaps, setChaps] = useState(() =>
-    modules[0] ? modules[0].chapitres.map((c) => c.n) : [],
-  );
+  const [modeChap, setModeChap] = useState("tout"); // "tout" | "choix"
+  const [chaps, setChaps] = useState([]);
   const [format, setFormat] = useState("type");
   const [n, setN] = useState(20);
   const [bareme, setBareme] = useState("0");
@@ -151,9 +172,7 @@ export default function ExamenClient({ modules }) {
   const [pdfOuvert, setPdfOuvert] = useState(false);
   const [nom, setNom] = useState(() => {
     try {
-      return typeof window === "undefined"
-        ? ""
-        : localStorage.getItem("sc_gen_nom") || "";
+      return typeof window === "undefined" ? "" : localStorage.getItem("sc_gen_nom") || "";
     } catch {
       return "";
     }
@@ -163,20 +182,43 @@ export default function ExamenClient({ modules }) {
   const nomRef = useRef(null);
   const banques = useRef({});
   const zone = useRef(null);
+  const etape2 = useRef(null);
   // La liste des modules ne change pas (page statique) : lue par generer() sans en dépendre.
   const modulesRef = useRef(modules);
 
-  const choisirModule = (slug) => {
-    const m = modules.find((x) => x.slug === slug);
-    setModSlug(slug);
-    setChaps(m.chapitres.map((c) => c.n));
+  const memoriser = (cle, val) => {
+    try {
+      localStorage.setItem(cle, val);
+    } catch {
+      /* stockage refusé : le choix vaut pour cette visite */
+    }
   };
-  const basculerChap = (c) =>
-    setChaps((l) =>
-      l.includes(c)
-        ? l.filter((x) => x !== c)
-        : [...l, c].sort((a, b) => a - b),
-    );
+  const changerSem = (s) => {
+    setSem(s);
+    setRecherche("");
+    memoriser("sc_exb_sem", s);
+  };
+  const changerParc = (p) => {
+    setParc(p);
+    memoriser("sc_exb_parc", p);
+  };
+  const choisirModule = (slug, { defiler = true } = {}) => {
+    const m = modulesRef.current.find((x) => x.slug === slug);
+    if (!m) return;
+    setModSlug(slug);
+    setSem(m.semestre);
+    setChaps(m.chapitres.map((c) => c.n));
+    setModeChap("tout");
+    setErreur("");
+    if (defiler) requestAnimationFrame(() => etape2.current?.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+  };
+  const basculerChap = (c) => setChaps((l) => (l.includes(c) ? l.filter((x) => x !== c) : [...l, c].sort((a, b) => a - b)));
+  // Partiel : on part d'une liste vide, l'étudiant coche les chapitres de son partiel.
+  const changerModeChap = (v) => {
+    if (v === modeChap || !mod) return;
+    setModeChap(v);
+    setChaps(v === "tout" ? mod.chapitres.map((c) => c.n) : []);
+  };
 
   // Pas de useCallback : le compilateur React ne garde pas la mémoïsation ici
   // (trop de setters) ; generer() n'est appelée qu'au clic et au premier rendu.
@@ -191,99 +233,95 @@ export default function ExamenClient({ modules }) {
       }
       const m = modulesRef.current.find((x) => x.slug === reglages.mod);
       setModSlug(reglages.mod);
+      setSem(m.semestre);
       setChaps(reglages.chaps);
+      setModeChap(reglages.chaps.length === m.chapitres.length ? "tout" : "choix");
       setFormat(reglages.format);
       setN(reglages.n);
       setBareme(reglages.bareme);
       setChrono(reglages.chrono);
       const compo = composition(reglages.format, reglages.n, m);
-      const res = tirer(banques.current[reglages.mod], {
-        chaps: reglages.chaps,
-        qcm: compo.qcm,
-        ex: compo.ex,
-        seed: reglages.seed,
-      });
+      const res = tirer(banques.current[reglages.mod], { chaps: reglages.chaps, qcm: compo.qcm, ex: compo.ex, seed: reglages.seed });
       if (!res.qcm.length && !res.ex.length) {
-        setErreur(
-          "Aucune question pour ces chapitres : coche d'autres chapitres ou un autre type d'épreuve.",
-        );
+        setErreur("Aucune question pour ces chapitres : coche d'autres chapitres ou un autre type d'épreuve.");
         setSujet(null);
       } else {
         setSujet({ ...res, reglages, compo, debut: Date.now() });
         setChoix({});
         setAuto({});
         setFini(false);
-        const p = new URLSearchParams({
-          m: reglages.mod,
-          ch:
-            reglages.chaps.length === m.chapitres.length
-              ? ""
-              : reglages.chaps.join(","),
-          f: reglages.format,
-          n: String(reglages.n),
-          b: reglages.bareme,
-          c: reglages.chrono ? "1" : "0",
-          s: String(reglages.seed),
-        });
-        if (!p.get("ch")) p.delete("ch");
+        const p = new URLSearchParams({ m: reglages.mod });
+        if (reglages.chaps.length !== m.chapitres.length) p.set("ch", reglages.chaps.join(","));
+        p.set("f", reglages.format);
+        p.set("n", String(reglages.n));
+        p.set("b", reglages.bareme);
+        p.set("c", reglages.chrono ? "1" : "0");
+        p.set("s", String(reglages.seed));
         window.history.replaceState(null, "", `?${p}`);
-        requestAnimationFrame(() =>
-          zone.current?.scrollIntoView({ behavior: "smooth", block: "start" }),
-        );
+        requestAnimationFrame(() => zone.current?.scrollIntoView({ behavior: "smooth", block: "start" }));
       }
     } catch {
-      setErreur(
-        "Impossible de charger les questions. Vérifie ta connexion et réessaie.",
-      );
+      setErreur("Impossible de charger les questions. Vérifie ta connexion et réessaie.");
     } finally {
       setChargement(false);
     }
   };
 
-  // Lien partagé : on régénère le même examen, une seule fois au chargement.
+  // Au chargement : lien partagé (même examen) ou module présélectionné, sinon
+  // le semestre et le parcours de la dernière visite.
   useEffect(() => {
     const r = lireUrl(modulesRef.current);
-    if (r) Promise.resolve().then(() => generer(r));
+    Promise.resolve().then(() => {
+      if (r?.seed) return generer(r);
+      if (r) return choisirModule(r.mod, { defiler: false });
+      try {
+        const s = localStorage.getItem("sc_exb_sem");
+        const p = localStorage.getItem("sc_exb_parc");
+        if (SEMESTRES.includes(s)) setSem(s);
+        if (PARCOURS.some((x) => x.v === p)) setParc(p);
+      } catch {
+        /* stockage refusé */
+      }
+    });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const lancer = () => {
-    if (!mod) return setErreur("Choisis un module.");
+    if (!mod) return setErreur("Choisis d'abord ton module.");
     if (!chaps.length) return setErreur("Coche au moins un chapitre.");
-    generer({
-      mod: mod.slug,
-      chaps,
-      format,
-      n,
-      bareme,
-      chrono,
-      seed: Math.floor(Math.random() * 2 ** 31) + 1,
-    });
+    generer({ mod: mod.slug, chaps, format, n, bareme, chrono, seed: Math.floor(Math.random() * 2 ** 31) + 1 });
   };
 
-  const modSujet = sujet
-    ? modules.find((m) => m.slug === sujet.reglages.mod)
-    : null;
-  const chapDe = useCallback(
-    (c) => modSujet?.chapitres.find((x) => x.n === c),
-    [modSujet],
-  );
+  // Modules affichés : ceux du semestre (et du parcours), rangés en groupes ;
+  // une recherche porte sur tous les semestres.
+  const parSemestre = useMemo(() => {
+    const g = {};
+    for (const m of modules) (g[m.semestre] ||= []).push(m);
+    return g;
+  }, [modules]);
+  const aParcours = (parSemestre[sem] || []).some((m) => m.parcours);
+  const groupes = useMemo(() => {
+    const q = sansAccents(recherche.trim());
+    if (q) {
+      const trouves = modules.filter((m) => sansAccents(m.label).includes(q));
+      return SEMESTRES.map((s) => [`Semestre ${s.slice(1)}`, trouves.filter((m) => m.semestre === s)]).filter(([, l]) => l.length);
+    }
+    const liste = (parSemestre[sem] || []).filter((m) => parc === "tous" || !m.parcours || m.parcours === parc);
+    if (!liste.some((m) => m.parcours)) return [["", liste]];
+    return ["", "economie", "gestion"].map((p) => [GROUPES[p], liste.filter((m) => m.parcours === p)]).filter(([, l]) => l.length);
+  }, [modules, parSemestre, sem, parc, recherche]);
+
+  const modSujet = sujet ? modules.find((m) => m.slug === sujet.reglages.mod) : null;
+  const chapDe = (c) => {
+    const ch = modSujet?.chapitres.find((x) => x.n === c);
+    return ch ? { ...ch, href: `${modSujet.href}/${ch.slug}` } : null;
+  };
 
   const blocs = useMemo(() => {
     if (!sujet) return null;
     return {
-      qcm: sujet.qcm.map((q, i) => ({
-        ...q,
-        n: i + 1,
-        enonceHtml: rendu(q.enonce, { qcm: true }),
-        corrigeHtml: rendu(q.corrige),
-      })),
-      ex: sujet.ex.map((q, i) => ({
-        ...q,
-        n: i + 1,
-        enonceHtml: rendu(q.enonce),
-        corrigeHtml: rendu(q.corrige),
-      })),
+      qcm: sujet.qcm.map((q, i) => ({ ...q, n: i + 1, enonceHtml: rendu(q.enonce, { qcm: true }), corrigeHtml: rendu(q.corrige) })),
+      ex: sujet.ex.map((q, i) => ({ ...q, n: i + 1, enonceHtml: rendu(q.enonce), corrigeHtml: rendu(q.corrige) })),
     };
   }, [sujet]);
 
@@ -302,11 +340,7 @@ export default function ExamenClient({ modules }) {
     const li = e.target.closest("li.qcm-opt");
     const carte = e.target.closest("[data-qid]");
     if (!li || !carte) return;
-    const lettre = li
-      .querySelector(".qcm-letter")
-      ?.textContent.trim()
-      .charAt(0)
-      .toLowerCase();
+    const lettre = li.querySelector(".qcm-letter")?.textContent.trim().charAt(0).toLowerCase();
     if (!lettre) return;
     const id = carte.dataset.qid;
     setChoix((c) => ({ ...c, [id]: c[id] === lettre ? "" : lettre }));
@@ -318,17 +352,10 @@ export default function ExamenClient({ modules }) {
       const q = blocs.qcm.find((x) => x.id === carte.dataset.qid);
       const coche = choix[carte.dataset.qid];
       for (const li of carte.querySelectorAll("li.qcm-opt")) {
-        const l = li
-          .querySelector(".qcm-letter")
-          ?.textContent.trim()
-          .charAt(0)
-          .toLowerCase();
+        const l = li.querySelector(".qcm-letter")?.textContent.trim().charAt(0).toLowerCase();
         li.classList.toggle("is-picked", coche === l);
         li.classList.toggle("is-good", fini && !!q?.reponses.includes(l));
-        li.classList.toggle(
-          "is-bad",
-          fini && coche === l && !q?.reponses.includes(l),
-        );
+        li.classList.toggle("is-bad", fini && coche === l && !q?.reponses.includes(l));
       }
     }
   }, [choix, fini, blocs]);
@@ -374,40 +401,27 @@ export default function ExamenClient({ modules }) {
     }
     const nq = blocs.qcm.length;
     const ne = blocs.ex.length;
-    const noteQcm = nq
-      ? (Math.max(0, justes - penalite * fausses) / nq) * ptsQcm
-      : 0;
+    const noteQcm = nq ? (Math.max(0, justes - penalite * fausses) / nq) * ptsQcm : 0;
     const noteEx = ne ? (exPoints / ne) * ptsEx : 0;
     return {
       justes,
       fausses,
       vides,
-      penalite,
       noteQcm,
       noteEx,
       nonNotes,
       sur20: noteQcm + noteEx,
       rates,
-      chapitres: [...parChap.entries()]
-        .map(([chap, c]) => ({ chap, ...c, taux: c.points / c.total }))
-        .sort((a, b) => a.taux - b.taux || a.chap - b.chap),
+      chapitres: [...parChap.entries()].map(([chap, c]) => ({ chap, ...c, taux: c.points / c.total })).sort((a, b) => a.taux - b.taux || a.chap - b.chap),
     };
   }, [blocs, choix, auto, sujet]);
 
   const terminer = () => {
     setFini(true);
-    requestAnimationFrame(() =>
-      (
-        zone.current?.querySelector(".exb-auto") ||
-        zone.current?.querySelector(".gen-score")
-      )?.scrollIntoView({ behavior: "smooth", block: "center" }),
-    );
+    requestAnimationFrame(() => (zone.current?.querySelector(".exb-auto") || zone.current?.querySelector(".gen-score"))?.scrollIntoView({ behavior: "smooth", block: "center" }));
   };
 
-  const fin =
-    sujet?.reglages.chrono && !sujet.reglages.revision
-      ? sujet.debut + sujet.compo.minutes * 60000
-      : 0;
+  const fin = sujet?.reglages.chrono && !sujet.reglages.revision ? sujet.debut + sujet.compo.minutes * 60000 : 0;
   useEffect(() => {
     if (!fin || fini) return;
     const t = setInterval(() => {
@@ -426,27 +440,19 @@ export default function ExamenClient({ modules }) {
   const refaire = () => {
     const qcm = score.rates.filter((q) => q.type === "qcm");
     const ex = score.rates.filter((q) => q.type === "exercice");
+    const deux = qcm.length && ex.length;
     const compo = {
       ...sujet.compo,
       qcm: qcm.length,
       ex: ex.length,
-      ptsQcm:
-        qcm.length && ex.length ? sujet.compo.ptsQcm : qcm.length ? 20 : 0,
-      ptsEx: qcm.length && ex.length ? sujet.compo.ptsEx : ex.length ? 20 : 0,
+      ptsQcm: deux ? sujet.compo.ptsQcm : qcm.length ? 20 : 0,
+      ptsEx: deux ? sujet.compo.ptsEx : ex.length ? 20 : 0,
     };
-    setSujet({
-      qcm,
-      ex,
-      compo,
-      reglages: { ...sujet.reglages, revision: true },
-      debut: Date.now(),
-    });
+    setSujet({ qcm, ex, compo, reglages: { ...sujet.reglages, revision: true }, debut: Date.now() });
     setChoix({});
     setAuto({});
     setFini(false);
-    requestAnimationFrame(() =>
-      zone.current?.scrollIntoView({ behavior: "smooth", block: "start" }),
-    );
+    requestAnimationFrame(() => zone.current?.scrollIntoView({ behavior: "smooth", block: "start" }));
   };
 
   const partager = async () => {
@@ -465,16 +471,7 @@ export default function ExamenClient({ modules }) {
     requestAnimationFrame(() => nomRef.current?.focus());
   };
 
-  const compoTexte = blocs
-    ? [
-        blocs.qcm.length &&
-          `${blocs.qcm.length} QCM${sujet.compo.ptsEx ? ` (${sujet.compo.ptsQcm} pts)` : ""}`,
-        blocs.ex.length &&
-          `${blocs.ex.length} exercice${blocs.ex.length > 1 ? "s" : ""}${sujet.compo.ptsQcm ? ` (${sujet.compo.ptsEx} pts)` : ""}`,
-      ]
-        .filter(Boolean)
-        .join(" + ")
-    : "";
+  const compoSujet = blocs ? compoTexte({ ...sujet.compo, qcm: blocs.qcm.length, ex: blocs.ex.length }) : "";
 
   // L'examen en Markdown pour le PDF (même moteur que les PDF des concours).
   const sujetMarkdown = () => {
@@ -487,13 +484,7 @@ export default function ExamenClient({ modules }) {
       co.push(titre, "");
       for (const q of blocs.qcm) {
         en.push(`### Question ${q.n}`, "", q.enonce, "");
-        co.push(
-          `### Question ${q.n}`,
-          "",
-          q.corrige,
-          `*À revoir : chapitre ${q.chap} — ${chapDe(q.chap)?.titre || ""}*`,
-          "",
-        );
+        co.push(`### Question ${q.n}`, "", q.corrige, `*À revoir : chapitre ${q.chap} — ${chapDe(q.chap)?.titre || ""}*`, "");
       }
     }
     if (blocs.ex.length) {
@@ -513,11 +504,7 @@ export default function ExamenClient({ modules }) {
     e.preventDefault();
     const nm = nom.trim();
     if (!nm) return nomRef.current?.focus();
-    try {
-      localStorage.setItem("sc_gen_nom", nm);
-    } catch {
-      /* stockage refusé : le nom servira quand même pour ce PDF */
-    }
+    memoriser("sc_gen_nom", nm);
     setPdfEtat("en-cours");
     try {
       const { enonce, corrige } = sujetMarkdown();
@@ -534,7 +521,7 @@ export default function ExamenClient({ modules }) {
             ["Étudiant", nm],
             ["Module", `${modSujet.label} (${modSujet.semestre})`],
             ["Programme", listeChaps(sujet.reglages.chaps, modSujet)],
-            ["Épreuve", compoTexte],
+            ["Épreuve", compoSujet],
             ["Durée", `${sujet.compo.minutes} min`],
             ["Date", new Date().toLocaleDateString("fr-FR")],
           ],
@@ -548,232 +535,212 @@ export default function ExamenClient({ modules }) {
     }
   };
 
-  const semestres = useMemo(() => {
-    const g = new Map();
-    for (const m of modules)
-      g.set(m.semestre || "Autres", [
-        ...(g.get(m.semestre || "Autres") || []),
-        m,
-      ]);
-    return [...g.entries()];
-  }, [modules]);
-
   const compoForm = composition(format, n, mod);
   const nbRepondues = Object.values(choix).filter(Boolean).length;
-  const examenFini = fini && blocs;
+  const nbQuestionsChoisies = mod ? mod.chapitres.filter((c) => chaps.includes(c.n)).reduce((t, c) => ({ qcm: t.qcm + c.qcm, ex: t.ex + c.ex }), { qcm: 0, ex: 0 }) : null;
 
   return (
     <>
-      <section
-        className="gen-form cd-card"
-        aria-label="Réglages de l'examen blanc"
-      >
-        <div className="gen-field">
-          <span className="gen-label">Module</span>
-          <div className="gen-mods-grid">
-            {semestres.map(([sem, liste]) => (
-              <section
-                key={sem}
-                className="gen-gcard is-open"
-                aria-label={`Semestre ${sem}`}
-              >
-                <header className="gen-gcard-head">
-                  <span className="gen-gicon">
-                    <Icon name="book" size={17} />
-                  </span>
-                  <span className="gen-gname">
-                    Semestre {sem.replace(/^S/, "")}
-                  </span>
-                </header>
-                <ul className="gen-mlist">
+      <div className="exb-form">
+        <Etape n={1} id="exb-e1" titre="Ton module" aide="Choisis ton semestre, puis le module de l'examen.">
+          <div className="exb-filtres">
+            <div className="sp-seg" role="group" aria-label="Semestre">
+              {SEMESTRES.map((s) => (
+                <button key={s} type="button" className={`sp-seg-btn${sem === s && !recherche ? " active" : ""}`} aria-pressed={sem === s && !recherche} onClick={() => changerSem(s)}>
+                  {s}
+                </button>
+              ))}
+            </div>
+            {aParcours && !recherche && (
+              <div className="sp-seg exb-seg-parc" role="group" aria-label="Parcours">
+                {PARCOURS.map((p) => (
+                  <button key={p.v} type="button" className={`sp-seg-btn${parc === p.v ? " active" : ""}`} aria-pressed={parc === p.v} onClick={() => changerParc(p.v)}>
+                    {p.label}
+                  </button>
+                ))}
+              </div>
+            )}
+            <label className="exb-recherche">
+              <Icon name="search" size={16} />
+              <input type="search" value={recherche} onChange={(e) => setRecherche(e.target.value)} placeholder="Chercher un module" aria-label="Chercher un module" />
+            </label>
+          </div>
+
+          {groupes.length ? (
+            groupes.map(([titre, liste]) => (
+              <div key={titre || "tous"} className="exb-groupe">
+                {titre && <h3 className="exb-groupe-titre">{titre}</h3>}
+                <ul className="exb-mods">
                   {liste.map((m) => {
                     const on = m.slug === modSlug;
                     return (
                       <li key={m.slug}>
-                        <button
-                          type="button"
-                          className={`gen-mrow exb-radio${on ? " on" : ""}`}
-                          aria-pressed={on}
-                          onClick={() => choisirModule(m.slug)}
-                        >
-                          <span className="gen-mbox" aria-hidden="true">
-                            {on && <Icon name="check" size={13} />}
+                        <button type="button" className={`exb-mod${on ? " on" : ""}`} aria-pressed={on} onClick={() => choisirModule(m.slug)} style={{ "--h": teinte(m) }}>
+                          <span className="exb-mod-dot" aria-hidden="true" />
+                          <span className="exb-mod-body">
+                            <span className="exb-mod-nom">{m.label}</span>
+                            <span className="exb-mod-meta">
+                              {pluriel(m.chapitres.length, "chapitre")} · {m.qcm + m.ex} questions
+                            </span>
                           </span>
-                          <span className="gen-mname">{m.label}</span>
-                          <span className="gen-mcount">{m.qcm + m.ex}</span>
+                          <span className="exb-mod-check" aria-hidden="true">
+                            {on && <Icon name="check" size={14} />}
+                          </span>
                         </button>
                       </li>
                     );
                   })}
                 </ul>
-              </section>
-            ))}
-          </div>
-        </div>
-
-        {mod && (
-          <div className="gen-field">
-            <div className="gen-mods-head">
-              <span className="gen-label">
-                Chapitres de l&apos;examen ·{" "}
-                {chaps.length === mod.chapitres.length
-                  ? "final (tout le module)"
-                  : chaps.length
-                    ? `partiel (${chaps.length} sur ${mod.chapitres.length})`
-                    : "aucun"}
-              </span>
-              <button
-                type="button"
-                className="gen-lien"
-                onClick={() =>
-                  setChaps(
-                    chaps.length === mod.chapitres.length
-                      ? []
-                      : mod.chapitres.map((c) => c.n),
-                  )
-                }
-              >
-                {chaps.length === mod.chapitres.length
-                  ? "Tout décocher"
-                  : "Tout le module"}
-              </button>
-            </div>
-            <ul className="gen-mlist exb-chaps">
-              {mod.chapitres.map((c) => {
-                const on = chaps.includes(c.n);
-                return (
-                  <li key={c.n}>
-                    <button
-                      type="button"
-                      className={`gen-mrow${on ? " on" : ""}`}
-                      aria-pressed={on}
-                      onClick={() => basculerChap(c.n)}
-                    >
-                      <span className="gen-mbox" aria-hidden="true">
-                        {on && <Icon name="check" size={13} />}
-                      </span>
-                      <span className="gen-mname">
-                        <span className="exb-chn">Ch. {c.n}</span> {c.titre}
-                      </span>
-                      <span className="gen-mcount">
-                        {c.qcm} QCM · {c.ex} ex.
-                      </span>
-                    </button>
-                  </li>
-                );
-              })}
-            </ul>
-          </div>
-        )}
-
-        <div className="gen-row">
-          <label className="gen-field">
-            <span className="gen-label">Épreuve</span>
-            <select
-              value={format}
-              onChange={(e) => {
-                const f = e.target.value;
-                setFormat(f);
-                setN(f === "exercice" ? 2 : 20);
-              }}
-            >
-              {FORMATS.map((f) => (
-                <option key={f.v} value={f.v}>
-                  {f.label}
-                </option>
-              ))}
-            </select>
-          </label>
-          {format !== "type" && (
-            <label className="gen-field">
-              <span className="gen-label">Longueur</span>
-              <select value={n} onChange={(e) => setN(Number(e.target.value))}>
-                {(format === "exercice" ? NB_EX : NB_QCM).map((x) => (
-                  <option key={x} value={x}>
-                    {format === "exercice"
-                      ? `${x} exercice${x > 1 ? "s" : ""}`
-                      : `${x} questions`}
-                  </option>
-                ))}
-              </select>
-            </label>
+              </div>
+            ))
+          ) : (
+            <p className="exb-vide">Aucun module ne correspond à « {recherche} ».</p>
           )}
-          {format !== "exercice" && (
-            <label className="gen-field">
-              <span className="gen-label">Barème des QCM</span>
-              <select
-                value={bareme}
-                onChange={(e) => setBareme(e.target.value)}
-              >
-                {BAREMES.map((b) => (
-                  <option key={b.v} value={b.v}>
-                    {b.label}
-                  </option>
-                ))}
-              </select>
-            </label>
-          )}
-          <label className="gen-field">
-            <span className="gen-label">Chrono</span>
-            <select
-              value={chrono ? "1" : "0"}
-              onChange={(e) => setChrono(e.target.value === "1")}
-            >
-              <option value="0">Sans chrono</option>
-              <option value="1">Temps limité ({compoForm.minutes} min)</option>
-            </select>
-          </label>
-        </div>
-        <p className="exb-compo">
-          <Icon name="clipboard" size={16} />
-          {[
-            compoForm.qcm &&
-              `${compoForm.qcm} QCM${compoForm.ptsEx ? ` sur ${compoForm.ptsQcm} points` : ""}`,
-            compoForm.ex &&
-              `${compoForm.ex} exercice${compoForm.ex > 1 ? "s" : ""}${compoForm.ptsQcm ? ` sur ${compoForm.ptsEx} points` : ""}`,
-          ]
-            .filter(Boolean)
-            .join(" + ")}{" "}
-          · note sur 20 · {compoForm.minutes} min conseillées
-        </p>
+        </Etape>
 
-        <button
-          type="button"
-          className="sp-btn primary gen-go"
-          onClick={lancer}
-          disabled={chargement}
-        >
-          <Icon name="dice" size={18} />
-          {chargement
-            ? "Tirage…"
-            : sujet
-              ? "Générer un autre examen"
-              : "Générer l'examen blanc"}
-        </button>
-        {erreur && <p className="gen-erreur">{erreur}</p>}
-      </section>
+        <div ref={etape2}>
+          {mod ? (
+            <>
+              <Etape n={2} id="exb-e2" titre="Le programme" aide={`${mod.label} · ${mod.semestre}`}>
+                <div className="sp-seg exb-seg-large" role="group" aria-label="Programme de l'examen">
+                  <button type="button" className={`sp-seg-btn${modeChap === "tout" ? " active" : ""}`} aria-pressed={modeChap === "tout"} onClick={() => changerModeChap("tout")}>
+                    Tout le module <span className="exb-seg-sous">final</span>
+                  </button>
+                  <button type="button" className={`sp-seg-btn${modeChap === "choix" ? " active" : ""}`} aria-pressed={modeChap === "choix"} onClick={() => changerModeChap("choix")}>
+                    Choisir les chapitres <span className="exb-seg-sous">partiel</span>
+                  </button>
+                </div>
+                {modeChap === "tout" ? (
+                  <p className="exb-resume">
+                    Les {mod.chapitres.length} chapitres du module : {mod.qcm} QCM et {mod.ex} exercices corrigés.
+                  </p>
+                ) : (
+                  <>
+                    <div className="exb-chaps-head">
+                      <span>
+                        {chaps.length} sur {mod.chapitres.length} chapitres
+                        {nbQuestionsChoisies && chaps.length > 0 && ` · ${nbQuestionsChoisies.qcm} QCM, ${nbQuestionsChoisies.ex} exercices`}
+                      </span>
+                      <button type="button" className="gen-lien" onClick={() => setChaps(chaps.length ? [] : mod.chapitres.map((c) => c.n))}>
+                        {chaps.length ? "Tout décocher" : "Tout cocher"}
+                      </button>
+                    </div>
+                    <ul className="exb-chaps">
+                      {mod.chapitres.map((c) => {
+                        const on = chaps.includes(c.n);
+                        return (
+                          <li key={c.n}>
+                            <button type="button" className={`exb-chap${on ? " on" : ""}`} aria-pressed={on} onClick={() => basculerChap(c.n)}>
+                              <span className="exb-box" aria-hidden="true">
+                                {on && <Icon name="check" size={12} />}
+                              </span>
+                              <span className="exb-chap-n">{c.n}</span>
+                              <span className="exb-chap-titre">{c.titre}</span>
+                            </button>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </>
+                )}
+              </Etape>
+
+              <Etape n={3} id="exb-e3" titre="L'épreuve" aide="Note sur 20, correction détaillée à la fin.">
+                <div className="exb-formats" role="radiogroup" aria-label="Type d'épreuve">
+                  {FORMATS.map((f) => {
+                    const on = format === f.v;
+                    const c = composition(f.v, f.v === "exercice" ? (format === "exercice" ? n : 2) : format === "qcm" ? n : 20, mod);
+                    return (
+                      <button
+                        key={f.v}
+                        type="button"
+                        role="radio"
+                        aria-checked={on}
+                        className={`exb-format${on ? " on" : ""}`}
+                        onClick={() => {
+                          if (format === f.v) return;
+                          setFormat(f.v);
+                          setN(f.v === "exercice" ? 2 : 20);
+                        }}
+                      >
+                        <span className="exb-format-ic">
+                          <Icon name={f.icone} size={18} />
+                        </span>
+                        <span className="exb-format-nom">{f.label}</span>
+                        <span className="exb-format-aide">{f.aide}</span>
+                        <span className="exb-format-compo">
+                          {f.v === "type" ? `${compoTexte(c)} · 1\u00a0h\u00a030` : f.v === "qcm" ? "10 à 40 questions" : "1 à 3 exercices"}
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
+
+                <div className="exb-options">
+                  {format !== "type" && (
+                    <label className="exb-option">
+                      <span>Longueur</span>
+                      <select value={n} onChange={(e) => setN(Number(e.target.value))}>
+                        {(format === "exercice" ? NB_EX : NB_QCM).map((x) => (
+                          <option key={x} value={x}>
+                            {format === "exercice" ? pluriel(x, "exercice") : `${x} questions`}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                  )}
+                  {format !== "exercice" && (
+                    <label className="exb-option">
+                      <span>Barème des QCM</span>
+                      <select value={bareme} onChange={(e) => setBareme(e.target.value)}>
+                        {BAREMES.map((b) => (
+                          <option key={b.v} value={b.v}>
+                            {b.label}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                  )}
+                  <label className="gen-check exb-chrono">
+                    <input type="checkbox" checked={chrono} onChange={(e) => setChrono(e.target.checked)} />
+                    Chrono : {compoForm.minutes} min
+                  </label>
+                </div>
+
+                <div className="exb-go">
+                  <p className="exb-go-resume">
+                    <strong>{compoTexte(compoForm)}</strong>
+                    <span>
+                      {mod.label} · {modeChap === "tout" ? "tout le module" : chaps.length ? listeChaps(chaps, mod) : "aucun chapitre coché"} · note sur 20
+                    </span>
+                  </p>
+                  <button type="button" className="sp-btn primary" onClick={lancer} disabled={chargement}>
+                    <Icon name="dice" size={18} />
+                    {chargement ? "Tirage…" : sujet ? "Générer un autre examen" : "Générer l'examen blanc"}
+                  </button>
+                </div>
+                {erreur && <p className="gen-erreur">{erreur}</p>}
+              </Etape>
+            </>
+          ) : (
+            <p className="exb-attente">
+              <Icon name="book" size={16} /> Choisis un module : le programme et l&apos;épreuve s&apos;afficheront ici.
+            </p>
+          )}
+        </div>
+      </div>
 
       {blocs && (
-        <div className="sp-detail gen-sujet" ref={zone} onClick={cocher}>
+        <div className="sp-detail gen-sujet exb-sujet" ref={zone} onClick={cocher}>
           <div className="gen-head">
             <div>
-              <h2>
-                {sujet.reglages.revision
-                  ? "Mes erreurs à refaire"
-                  : `Examen blanc — ${modSujet.label}`}
-              </h2>
+              <h2>{sujet.reglages.revision ? "Mes erreurs à refaire" : `Examen blanc — ${modSujet.label}`}</h2>
               <p>
-                {modSujet.semestre} ·{" "}
-                {listeChaps(sujet.reglages.chaps, modSujet)} · {compoTexte}
+                {modSujet.semestre} · {listeChaps(sujet.reglages.chaps, modSujet)} · {compoSujet}
               </p>
             </div>
             <div className="gen-head-actions">
-              <button
-                type="button"
-                className={`sp-btn${pdfOuvert ? " primary" : ""}`}
-                onClick={ouvrirPdf}
-                aria-expanded={pdfOuvert}
-              >
+              <button type="button" className={`sp-btn${pdfOuvert ? " primary" : ""}`} onClick={ouvrirPdf} aria-expanded={pdfOuvert}>
                 <Icon name="download" size={17} />
                 Télécharger en PDF
               </button>
@@ -790,106 +757,55 @@ export default function ExamenClient({ modules }) {
             <form className="gen-pdf cd-card" onSubmit={telecharger}>
               <label className="gen-field">
                 <span className="gen-label">Ton nom</span>
-                <input
-                  ref={nomRef}
-                  type="text"
-                  value={nom}
-                  onChange={(e) => setNom(e.target.value)}
-                  placeholder="Ex. : Salma Bennani"
-                  maxLength={60}
-                  autoComplete="name"
-                  required
-                />
+                <input ref={nomRef} type="text" value={nom} onChange={(e) => setNom(e.target.value)} placeholder="Ex. : Salma Bennani" maxLength={60} autoComplete="name" required />
               </label>
               <p className="gen-pdf-aide">
-                Ton nom est écrit en haut de l&apos;examen et sur chaque page.
-                Le fichier s&apos;appellera :{" "}
-                <strong>
-                  {nomFichier(nom.trim() || "Ton nom", "Examen blanc")}
-                </strong>
+                Ton nom est écrit en haut de l&apos;examen et sur chaque page. Le fichier s&apos;appellera : <strong>{nomFichier(nom.trim() || "Ton nom", "Examen blanc")}</strong>
               </p>
               <label className="gen-check">
-                <input
-                  type="checkbox"
-                  checked={avecCorr}
-                  onChange={(e) => setAvecCorr(e.target.checked)}
-                />
+                <input type="checkbox" checked={avecCorr} onChange={(e) => setAvecCorr(e.target.checked)} />
                 Ajouter les corrections à la fin du PDF
               </label>
               <div className="gen-pdf-btns">
-                <button
-                  type="submit"
-                  className="sp-btn primary"
-                  disabled={pdfEtat === "en-cours"}
-                >
+                <button type="submit" className="sp-btn primary" disabled={pdfEtat === "en-cours"}>
                   <Icon name="download" size={17} />
-                  {pdfEtat === "en-cours"
-                    ? "Préparation du PDF…"
-                    : "Télécharger le PDF"}
+                  {pdfEtat === "en-cours" ? "Préparation du PDF…" : "Télécharger le PDF"}
                 </button>
-                <button
-                  type="button"
-                  className="sp-btn"
-                  onClick={() => setPdfOuvert(false)}
-                >
+                <button type="button" className="sp-btn" onClick={() => setPdfOuvert(false)}>
                   Annuler
                 </button>
               </div>
-              {pdfEtat === "erreur" && (
-                <p className="gen-erreur">
-                  Le PDF n&apos;a pas pu être créé. Vérifie ta connexion et
-                  réessaie.
-                </p>
-              )}
+              {pdfEtat === "erreur" && <p className="gen-erreur">Le PDF n&apos;a pas pu être créé. Vérifie ta connexion et réessaie.</p>}
             </form>
           )}
 
           {blocs.qcm.length > 0 && (
             <>
               <h3 className="gen-partie">
-                {blocs.ex.length ? "Partie 1 — " : ""}QCM
-                {sujet.compo.ptsEx ? ` (${sujet.compo.ptsQcm} points)` : ""}
+                {blocs.ex.length ? "Partie 1 — " : ""}QCM{sujet.compo.ptsEx ? ` (${sujet.compo.ptsQcm} points)` : ""}
               </h3>
               <p className="gen-consigne">
-                Une seule bonne réponse par question : clique dessus, puis
-                termine pour voir ta note.
-                {Number(sujet.reglages.bareme) > 0 &&
-                  ` Une réponse fausse retire ${virgule(Number(sujet.reglages.bareme))} point, sans réponse : 0.`}
-                {fin > 0 &&
-                  ` Temps : ${sujet.compo.minutes} min pour tout l'examen.`}
+                Une seule bonne réponse par question : clique dessus, puis termine pour voir ta note.
+                {Number(sujet.reglages.bareme) > 0 && ` Une réponse fausse retire ${virgule(Number(sujet.reglages.bareme))} point, sans réponse : 0.`}
+                {fin > 0 && ` Temps : ${sujet.compo.minutes} min pour tout l'examen.`}
               </p>
               {blocs.qcm.map((q) => {
                 const ch = chapDe(q.chap);
                 return (
-                  <article
-                    key={q.id}
-                    className={`cd-card gen-q${fini ? " is-done" : ""}`}
-                    data-qid={q.id}
-                  >
+                  <article key={q.id} className={`cd-card gen-q${fini ? " is-done" : ""}`} data-qid={q.id}>
                     <header className="gen-q-head">
                       <span className="gen-q-num">Question {q.n}</span>
                       {ch && (
-                        <a
-                          className="gen-q-src"
-                          href={ch.href}
-                          target="_blank"
-                          rel="noopener"
-                        >
+                        <a className="gen-q-src" href={ch.href} target="_blank" rel="noopener">
                           Chapitre {ch.n} · {ch.titre}
                         </a>
                       )}
                     </header>
-                    <div
-                      className="enonce-content"
-                      dangerouslySetInnerHTML={{ __html: q.enonceHtml }}
-                    />
+                    <div className="enonce-content" dangerouslySetInnerHTML={{ __html: q.enonceHtml }} />
                     {fini && (
                       <details className="gen-corrige" open>
                         <summary>Correction</summary>
-                        <div
-                          className="enonce-content"
-                          dangerouslySetInnerHTML={{ __html: q.corrigeHtml }}
-                        />
+                        <div className="enonce-content" dangerouslySetInnerHTML={{ __html: q.corrigeHtml }} />
                       </details>
                     )}
                   </article>
@@ -901,13 +817,9 @@ export default function ExamenClient({ modules }) {
           {blocs.ex.length > 0 && (
             <>
               <h3 className="gen-partie">
-                {blocs.qcm.length ? "Partie 2 — " : ""}Exercices
-                {sujet.compo.ptsQcm ? ` (${sujet.compo.ptsEx} points)` : ""}
+                {blocs.qcm.length ? "Partie 2 — " : ""}Exercices{sujet.compo.ptsQcm ? ` (${sujet.compo.ptsEx} points)` : ""}
               </h3>
-              <p className="gen-consigne">
-                Réponds sur ta feuille. Quand tu as terminé, ouvre la correction
-                et note-toi honnêtement : ta note sur 20 en tient compte.
-              </p>
+              <p className="gen-consigne">Réponds sur ta feuille. Quand tu as terminé, ouvre la correction et note-toi honnêtement : ta note sur 20 en tient compte.</p>
               {blocs.ex.map((q) => {
                 const ch = chapDe(q.chap);
                 const a = auto[q.id];
@@ -916,65 +828,28 @@ export default function ExamenClient({ modules }) {
                     <header className="gen-ex-head">
                       <div className="gen-ex-top">
                         <span className="gen-ex-num">Exercice {q.n}</span>
-                        {q.titre && (
-                          <span className="gen-ex-mod">{q.titre}</span>
-                        )}
-                        {sujet.compo.ptsEx > 0 && (
-                          <span className="gen-pill">
-                            {virgule(sujet.compo.ptsEx / blocs.ex.length)}{" "}
-                            points
-                          </span>
-                        )}
+                        {q.titre && <span className="gen-ex-mod">{q.titre}</span>}
+                        {sujet.compo.ptsEx > 0 && <span className="gen-pill">{virgule(sujet.compo.ptsEx / blocs.ex.length)} points</span>}
                       </div>
                       {ch && (
-                        <a
-                          className="gen-q-src"
-                          href={ch.href}
-                          target="_blank"
-                          rel="noopener"
-                        >
+                        <a className="gen-q-src" href={ch.href} target="_blank" rel="noopener">
                           Chapitre {ch.n} · {ch.titre}
                         </a>
                       )}
                     </header>
                     <section className="gen-ex-bloc gen-ex-data">
-                      <div
-                        className="enonce-content"
-                        dangerouslySetInnerHTML={{ __html: q.enonceHtml }}
-                      />
+                      <div className="enonce-content" dangerouslySetInnerHTML={{ __html: q.enonceHtml }} />
                     </section>
-                    <details
-                      className="gen-corrige gen-ex-corr"
-                      open={fini || undefined}
-                    >
-                      <summary>
-                        {fini ? "Correction" : "Voir la correction"}
-                      </summary>
-                      <div
-                        className="enonce-content"
-                        dangerouslySetInnerHTML={{ __html: q.corrigeHtml }}
-                      />
+                    <details className="gen-corrige gen-ex-corr" open={fini || undefined}>
+                      <summary>{fini ? "Correction" : "Voir la correction"}</summary>
+                      <div className="enonce-content" dangerouslySetInnerHTML={{ __html: q.corrigeHtml }} />
                     </details>
                     {fini && (
-                      <div
-                        className="exb-auto"
-                        role="group"
-                        aria-label={`Ta note pour l'exercice ${q.n}`}
-                      >
-                        <span className="exb-auto-q">
-                          Compare avec la correction : tu as réussi…
-                        </span>
+                      <div className="exb-auto" role="group" aria-label={`Ta note pour l'exercice ${q.n}`}>
+                        <span className="exb-auto-q">Compare avec la correction : tu as réussi…</span>
                         <div className="exb-auto-btns">
                           {AUTO.map((o) => (
-                            <button
-                              key={o.v}
-                              type="button"
-                              className={`sp-btn${a === o.v ? " primary" : ""}`}
-                              aria-pressed={a === o.v}
-                              onClick={() =>
-                                setAuto((s) => ({ ...s, [q.id]: o.v }))
-                              }
-                            >
+                            <button key={o.v} type="button" className={`sp-btn${a === o.v ? " primary" : ""}`} aria-pressed={a === o.v} onClick={() => setAuto((s) => ({ ...s, [q.id]: o.v }))}>
                               {o.label}
                             </button>
                           ))}
@@ -987,7 +862,7 @@ export default function ExamenClient({ modules }) {
             </>
           )}
 
-          {examenFini && (
+          {fini && (
             <div className="gen-score cd-card">
               <div className="gen-note">
                 <strong>{virgule(score.sur20)}</strong>
@@ -996,93 +871,77 @@ export default function ExamenClient({ modules }) {
               <div className="gen-note-detail">
                 {blocs.qcm.length > 0 && (
                   <p>
-                    QCM : <b>{virgule(score.noteQcm)}</b> / {sujet.compo.ptsQcm}{" "}
-                    — <b>{score.justes}</b> juste{score.justes > 1 ? "s" : ""} ·{" "}
-                    <b>{score.fausses}</b> fausse{score.fausses > 1 ? "s" : ""}{" "}
-                    · <b>{score.vides}</b> sans réponse
+                    QCM : <b>{virgule(score.noteQcm)}</b> / {sujet.compo.ptsQcm} — <b>{score.justes}</b> juste{score.justes > 1 ? "s" : ""} · <b>{score.fausses}</b> fausse
+                    {score.fausses > 1 ? "s" : ""} · <b>{score.vides}</b> sans réponse
                   </p>
                 )}
                 {blocs.ex.length > 0 && (
                   <p>
-                    Exercices : <b>{virgule(score.noteEx)}</b> /{" "}
-                    {sujet.compo.ptsEx}
+                    Exercices : <b>{virgule(score.noteEx)}</b> / {sujet.compo.ptsEx}
                   </p>
                 )}
                 {score.nonNotes > 0 && (
                   <p className="gen-note-aide">
-                    Note provisoire : {score.nonNotes} exercice
-                    {score.nonNotes > 1 ? "s" : ""} pas encore noté
-                    {score.nonNotes > 1 ? "s" : ""}. Compare avec la correction
-                    et choisis ta note sous chaque exercice.
+                    Note provisoire : {pluriel(score.nonNotes, "exercice")} pas encore noté{score.nonNotes > 1 ? "s" : ""}. Compare avec la correction et choisis ta note sous chaque
+                    exercice.
                   </p>
                 )}
-                {fin > 0 && restant <= 0 && (
-                  <p className="gen-note-aide">
-                    Temps écoulé : l&apos;examen s&apos;est terminé tout seul.
-                  </p>
-                )}
+                {fin > 0 && restant <= 0 && <p className="gen-note-aide">Temps écoulé : l&apos;examen s&apos;est terminé tout seul.</p>}
               </div>
               {score.chapitres.length > 0 && (
-                <ul className="gen-mod-score">
-                  {score.chapitres.map((c) => {
-                    const ch = chapDe(c.chap);
-                    const faible = c.taux < 0.6;
-                    return (
-                      <li key={c.chap} className={faible ? "is-faible" : ""}>
-                        <span className="gen-mod-label">
-                          {ch ? (
-                            <a href={ch.href} target="_blank" rel="noopener">
-                              Ch. {c.chap} · {ch.titre}
-                            </a>
-                          ) : (
-                            `Chapitre ${c.chap}`
-                          )}
-                          {faible && <em>à revoir dans le cours</em>}
-                        </span>
-                        <span className="gen-mod-bar" aria-hidden="true">
-                          <span
-                            style={{ width: `${Math.round(c.taux * 100)}%` }}
-                          />
-                        </span>
-                        <span className="gen-mod-n">
-                          {Math.round(c.taux * 100)} %
-                        </span>
-                      </li>
-                    );
-                  })}
-                </ul>
+                <div className="exb-bilan">
+                  {score.chapitres.some((c) => c.taux < 0.6) ? (
+                    <>
+                      <p className="exb-bilan-titre">À revoir dans le cours</p>
+                      <ul className="exb-revoir">
+                        {score.chapitres
+                          .filter((c) => c.taux < 0.6)
+                          .map((c) => {
+                            const ch = chapDe(c.chap);
+                            return (
+                              <li key={c.chap}>
+                                <a href={ch?.href} target="_blank" rel="noopener">
+                                  <span className="exb-revoir-n">Ch. {c.chap}</span>
+                                  <span className="exb-revoir-titre">{ch?.titre || `Chapitre ${c.chap}`}</span>
+                                  <span className="exb-revoir-taux">{Math.round(c.taux * 100)} %</span>
+                                  <Icon name="arrow-right" size={14} />
+                                </a>
+                              </li>
+                            );
+                          })}
+                      </ul>
+                    </>
+                  ) : (
+                    <p className="exb-bilan-titre">Aucun chapitre en dessous de 60 % : bravo.</p>
+                  )}
+                  {score.chapitres.some((c) => c.taux >= 0.6) && (
+                    <p className="exb-bilan-ok">
+                      <Icon name="check" size={14} /> Réussis :{" "}
+                      {score.chapitres
+                        .filter((c) => c.taux >= 0.6)
+                        .sort((x, y) => x.chap - y.chap)
+                        .map((c) => `ch. ${c.chap}`)
+                        .join(", ")}
+                    </p>
+                  )}
+                </div>
               )}
               <div className="gen-score-btns">
                 {score.rates.length > 0 && (
-                  <button
-                    type="button"
-                    className="sp-btn primary"
-                    onClick={refaire}
-                  >
+                  <button type="button" className="sp-btn primary" onClick={refaire}>
                     <Icon name="refresh" size={18} />
                     Refaire mes erreurs ({score.rates.length})
                   </button>
                 )}
-                <button
-                  type="button"
-                  className={`sp-btn${score.rates.length ? "" : " primary"}`}
-                  onClick={lancer}
-                >
+                <button type="button" className={`sp-btn${score.rates.length ? "" : " primary"}`} onClick={lancer}>
                   <Icon name="dice" size={18} />
                   Nouvel examen blanc
                 </button>
               </div>
               {modSujet.cahier && (
                 <p className="exb-cahier">
-                  Pour t&apos;entraîner encore : le{" "}
-                  <a href={modSujet.cahier.href}>
-                    {modSujet.cahier.titre.replace(
-                      /^Cahier de préparation\s*[—–-]\s*/,
-                      "cahier de préparation ",
-                    )}
-                  </a>
-                  , avec des TD et des examens blancs corrigés
-                  {modSujet.cahier.prix ? ` (${modSujet.cahier.prix} DH)` : ""}.
+                  Pour t&apos;entraîner encore : le <a href={modSujet.cahier.href}>{modSujet.cahier.titre.replace(/^Cahier de préparation\s*[—–-]\s*/, "cahier de préparation ")}</a>, avec des TD et des examens blancs
+                  corrigés{modSujet.cahier.prix ? ` (${modSujet.cahier.prix} DH)` : ""}.
                 </p>
               )}
             </div>
@@ -1096,20 +955,12 @@ export default function ExamenClient({ modules }) {
                 </span>
               )}
               {fin > 0 && (
-                <span
-                  className={`gen-chrono${restant < 5 * 60000 ? " is-urgent" : ""}`}
-                  role="timer"
-                  aria-live="off"
-                >
+                <span className={`gen-chrono${restant < 5 * 60000 ? " is-urgent" : ""}`} role="timer" aria-live="off">
                   <Icon name="clock" size={16} />
                   {mmss(restant)}
                 </span>
               )}
-              <button
-                type="button"
-                className="sp-btn primary"
-                onClick={terminer}
-              >
+              <button type="button" className="sp-btn primary" onClick={terminer}>
                 <Icon name="check-circle" size={18} />
                 Terminer et voir ma note
               </button>

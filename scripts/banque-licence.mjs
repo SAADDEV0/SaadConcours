@@ -12,7 +12,7 @@
 //   public/data/banque-licence/<module>.json    questions d'un module
 // Usage : node scripts/banque-licence.mjs
 import fs from "node:fs";
-import { fsjesModule, fsjesChapitreHref } from "../lib/fsjesChapitres.js";
+import { fsjesModule } from "../lib/fsjesChapitres.js";
 import { cahierDuCours } from "../lib/boutique.js";
 
 const ROOT = new URL("..", import.meta.url);
@@ -27,11 +27,21 @@ const boutique = (() => {
   }
 })();
 
-// Modules du test (ajouter un id de cours.json pour ouvrir un module).
-const MODULES = ["comptagen1_cours", "micro_cours"];
+// Tous les modules publiés de cours.json (2026-12-17, après le test sur
+// Compta générale 1 et Microéconomie 1). Un module sans QCM ni exercice corrigé
+// n'entre pas dans la banque.
+const MODULES = cours.filter((c) => c.available !== false).map((c) => c.id);
 
-// Matières de calcul : l'examen type met des exercices ; les autres, surtout des QCM.
-const CALCUL = new Set(["compta", "finance", "quant"]);
+// Matières de calcul : l'examen type y met surtout des exercices ; les autres,
+// surtout des QCM. Par catégorie, plus les modules d'économie et de fiscalité
+// dont l'examen est fait de calculs ; l'audit, classé en compta, est un module de cours.
+const CALCUL_CATEGORIES = new Set(["compta", "finance", "quant"]);
+const CALCUL_PLUS = new Set([
+  "micro_cours", "micro2_cours", "microapprof_cours", "macro1_cours", "macro_cours", "macroapprof_cours",
+  "comptanat_cours", "fiscalite_cours", "fiscalite2_cours",
+]);
+const CALCUL_MOINS = new Set(["audit_cours"]);
+const estCalcul = (c) => !CALCUL_MOINS.has(c.id) && (CALCUL_CATEGORIES.has(c.category) || CALCUL_PLUS.has(c.id));
 
 const OUT = new URL("public/data/banque-licence/", ROOT);
 
@@ -96,7 +106,12 @@ for (const id of MODULES) {
       questions.push({ id: `${slug}-c${ch.numero}-e${i + 1}`, type: "exercice", chap: ch.numero, ...e });
       ne++;
     });
-    chapitres.push({ n: ch.numero, titre: ch.titre, href: fsjesChapitreHref(c, ch), qcm: nq, ex: ne });
+    // Lien du chapitre : href du module + « / » + slug (lib/fsjesChapitres.js, fsjesChapitreHref).
+    if (nq || ne) chapitres.push({ n: ch.numero, titre: ch.titre, slug: ch.slug, qcm: nq, ex: ne });
+  }
+  if (!questions.length) {
+    console.warn(`banque-licence : ${id} sans QCM ni exercice corrigé, écarté`);
+    continue;
   }
   const cahier = cahierDuCours(boutique, id);
   fs.writeFileSync(new URL(`${slug}.json`, OUT), JSON.stringify(questions));
@@ -105,8 +120,11 @@ for (const id of MODULES) {
     cours: id,
     label: c.module,
     semestre: c.semestre || "",
+    // "" : tronc commun (le module sert aux deux parcours).
+    parcours: c.parcours || "",
+    categorie: c.category || "",
     href: `/cours/${encodeURIComponent(id)}`,
-    calcul: CALCUL.has(c.category),
+    calcul: estCalcul(c),
     qcm: questions.filter((q) => q.type === "qcm").length,
     ex: questions.filter((q) => q.type === "exercice").length,
     chapitres,
@@ -117,7 +135,5 @@ for (const id of MODULES) {
 
 index.modules.sort((a, b) => a.semestre.localeCompare(b.semestre) || a.label.localeCompare(b.label, "fr"));
 fs.writeFileSync(new URL("index.json", OUT), JSON.stringify(index));
-console.log(
-  `banque-licence : ${index.modules.length} modules, ${index.questions} questions — ` +
-    index.modules.map((m) => `${m.label} (${m.qcm} QCM, ${m.ex} exercices)`).join(", "),
-);
+const somme = (k) => index.modules.reduce((n, m) => n + m[k], 0);
+console.log(`banque-licence : ${index.modules.length} modules, ${somme("qcm")} QCM et ${somme("ex")} exercices corrigés`);

@@ -9,8 +9,9 @@ import ExamenClient from "./ExamenClient";
 // construite par scripts/banque-licence.mjs, public/data/banque-licence/).
 // Tout se passe dans le navigateur : page prérendue, sans Worker.
 //
-// Phase de test (2026-12-17) : Comptabilité générale 1 et Microéconomie 1,
-// page non indexée et absente des menus tant qu'elle n'est pas validée.
+// 2026-12-17 : testée sur Comptabilité générale 1 et Microéconomie 1, puis
+// ouverte à tous les modules de cours.json. Page non indexée et absente des
+// menus tant qu'elle n'est pas validée.
 export const dynamic = "force-static";
 export const revalidate = false;
 
@@ -49,15 +50,15 @@ export default function ExamenBlancPage() {
           <section className="bac-hero">
             <h1>Examen blanc Licence</h1>
             <p>
-              Choisis ton module et les chapitres de ton examen (partiel ou final) : la page tire au hasard des QCM et des
-              exercices du cours et en fait un examen blanc, avec la correction et ta note sur 20.
+              Choisis ton module et le programme de ton examen (partiel ou final) : la page tire au hasard des QCM et des
+              exercices corrigés du cours, et te donne ta note sur 20 avec les chapitres à revoir.
             </p>
             <div className="bac-hero-stats">
               <span className="bac-stat">
-                <strong>{(questions || 0).toLocaleString("fr-FR")}</strong> questions corrigées
+                <strong>{modules.length}</strong> modules, du S1 au S6
               </span>
               <span className="bac-stat">
-                <strong>{modules.length}</strong> module{modules.length > 1 ? "s" : ""}
+                <strong>{(questions || 0).toLocaleString("fr-FR")}</strong> questions corrigées
               </span>
             </div>
           </section>
