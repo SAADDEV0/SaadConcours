@@ -1485,7 +1485,10 @@ div.home-link{cursor:default;}
 .sp-concours-lieu > .ic{flex-shrink:0; margin-top:1px; opacity:.75;}
 
 /* ---------- Générateur de concours (/concours/generateur, 2026-12-15) ---------- */
-.gen-form{display:flex; flex-direction:column; gap:18px; background:var(--bg-card); border-radius:var(--radius-lg); padding:22px 24px; margin-bottom:28px;}
+.gen-form{display:flex; flex-direction:column; gap:18px; background:var(--bg-card); border-radius:var(--radius-lg); padding:22px 24px; margin-bottom:28px; container-type:inline-size;}
+/* Pages outils (générateur, examens blancs) : le retour s'aligne sur le titre,
+   pas sur la colonne de lecture de 760px des fiches concours. */
+.bac-wrap > .cd-back:has(+ .bac-hero){max-width:none; margin:0 0 14px;}
 .gen-field{display:flex; flex-direction:column; gap:8px; min-width:0;}
 .gen-label{font-size:.8125rem; font-weight:600; letter-spacing:.02em; text-transform:uppercase; color:var(--text-faint);}
 .gen-mods-head{display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:6px 12px;}
@@ -1530,14 +1533,20 @@ div.home-link{cursor:default;}
 
 .gen-lien{padding:0; border:0; background:none; color:var(--accent); font:inherit; font-size:.8125rem; font-weight:600; cursor:pointer; text-decoration:underline; text-underline-offset:2px;}
 
-.gen-row{display:grid; grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); gap:14px;}
-.gen-row select{min-height:44px; padding:0 12px; border-radius:var(--radius-sm); border:1px solid var(--border); background:var(--bg); color:var(--text); font:inherit;}
+.gen-row{display:grid; grid-template-columns:repeat(5, minmax(0, 1fr)); gap:14px; padding-top:18px; border-top:1px solid var(--border);}
+/* Cinq réglages : une ligne sur grand écran, 3 + 2 en dessous, puis 2 par
+   ligne, et un seul sur téléphone (le texte des menus ne doit jamais être coupé). */
+@container (max-width:1000px){ .gen-row{grid-template-columns:repeat(3, minmax(0, 1fr));} }
+@container (max-width:600px){ .gen-row{grid-template-columns:repeat(2, minmax(0, 1fr));} }
+@container (max-width:360px){ .gen-row{grid-template-columns:1fr;} }
+.gen-row select{width:100%; min-height:44px; padding:0 34px 0 12px; border-radius:var(--radius-sm); border:1px solid var(--border); background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b8fa3' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 11px center / 16px; color:var(--text); font:inherit; font-size:.9375rem; font-weight:600; text-overflow:ellipsis; appearance:none; -webkit-appearance:none; cursor:pointer;}
+.gen-row select:hover{border-color:var(--border-strong);}
+.gen-row select:focus-visible{outline:2px solid var(--accent-fill); outline-offset:1px;}
 .gen-go{align-self:flex-start;}
 .gen-go:disabled{opacity:.65; cursor:wait;}
 .gen-erreur{margin:0; color:var(--red); font-weight:600;}
 @media (max-width:640px){
   .gen-form{padding:18px 16px;}
-  .gen-row{grid-template-columns:1fr;}
   .gen-go{align-self:stretch; justify-content:center;}
 }
 
@@ -1548,9 +1557,11 @@ div.home-link{cursor:default;}
 .gen-partie{margin:30px 0 6px; font-size:1.15rem;}
 .gen-consigne{margin:0 0 14px; color:var(--text-dim); font-size:.9375rem;}
 .gen-q{margin-bottom:16px;}
-.gen-q-head{display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:6px 14px; margin-bottom:10px;}
+.gen-q-head{display:flex; flex-direction:column; align-items:flex-start; gap:3px; margin-bottom:10px;}
 .gen-q-num{font-weight:700; font-size:1.05rem;}
-.gen-q-src{font-size:.8125rem; color:var(--text-faint); text-decoration:none;}
+.gen-q-src{font-size:.8125rem; line-height:1.45; color:var(--text-faint); text-decoration:none;}
+/* Réponses de QCM sur toute la largeur de la carte (pas la limite de 70ch). */
+.gen-q .enonce-content > ul:has(> li.qcm-opt){max-width:none;}
 .gen-q-src:hover{color:var(--accent); text-decoration:underline;}
 .gen-donnees{margin:6px 0 10px; padding:14px 18px; border-radius:var(--radius); background:var(--bg-inset, var(--bg-band)); border-left:3px solid var(--border-strong);}
 .gen-donnees > summary{cursor:pointer; list-style:none; display:flex; align-items:flex-start; gap:8px; font-weight:800; font-size:.8125rem; letter-spacing:.05em; text-transform:uppercase; color:var(--text-dim);}
@@ -1583,7 +1594,7 @@ div.home-link{cursor:default;}
 }
 .gen-ex-ctx{padding:12px 16px; margin-bottom:12px; border-radius:var(--radius); background:var(--bg-inset, var(--bg-band));}
 .gen-corrige{margin-top:12px; border-top:1px dashed var(--border); padding-top:10px;}
-.gen-corrige > summary{cursor:pointer; font-weight:600; color:var(--red); list-style:none; display:inline-flex; align-items:center; gap:6px;}
+.gen-corrige > summary{cursor:pointer; font-weight:600; color:var(--accent); list-style:none; display:inline-flex; align-items:center; gap:6px;}
 .gen-corrige > summary::-webkit-details-marker{display:none;}
 .gen-corrige > summary::before{content:"▸"; font-size:.8em;}
 .gen-corrige[open] > summary::before{content:"▾";}

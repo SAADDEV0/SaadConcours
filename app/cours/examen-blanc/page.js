@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { chromeHtml, footerHtml } from "../../_shared/chrome";
+import ChromeInit from "../../_shared/ChromeInit";
 import MathScripts from "../../_shared/MathScripts";
 import ExamenClient from "./ExamenClient";
 
@@ -39,6 +40,7 @@ export default function ExamenBlancPage() {
   return (
     <>
       <MathScripts />
+      <ChromeInit />
       <div dangerouslySetInnerHTML={{ __html: chromeHtml({ active: "cours" }) }} />
 
       <div className="bac-space">

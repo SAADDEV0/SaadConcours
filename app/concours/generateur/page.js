@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { chromeHtml, footerHtml } from "../../_shared/chrome";
+import ChromeInit from "../../_shared/ChromeInit";
 import MathScripts from "../../_shared/MathScripts";
 import GenerateurClient from "./GenerateurClient";
 
@@ -43,6 +44,7 @@ export default function GenerateurPage() {
   return (
     <>
       <MathScripts />
+      <ChromeInit />
       <div dangerouslySetInnerHTML={{ __html: chromeHtml({ active: "concours-generateur" }) }} />
 
       <div className="bac-space">
