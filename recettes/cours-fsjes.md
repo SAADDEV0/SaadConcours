@@ -416,6 +416,20 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   polycopiés, TD et examens des professeurs ([§1.9 0) point 0](controle-cours.md#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06)),
   puis réécriture complète bâtie sur ces documents, à la norme « cours détaillé ». Les titres des
   chapitres publiés restent (URL) ; un chapitre nouveau peut s'ajouter, aucun n'est supprimé.
+  `refaire les 3 cours plus visités` (2026-12-17) : les modules les plus cliqués dans Search Console
+  (28 jours, filtre `/cours/`), hors cours déjà refaits → `introgestion_cours`, `macro1_cours`,
+  `ecomaroc_cours`. Quand le cours a déjà une bonne base, on l'**enrichit** chapitre par chapitre plutôt
+  que de tout réécrire : sections nouvelles insérées avant `## N.k Méthode` (puis renumérotation),
+  exercices 4 à 6 et QCM ajoutés aux compléments, résumés refaits si moins de 8 puces. Chiffres
+  marocains récents : la note du HCP « Comptes nationaux des secteurs institutionnels » (décembre) donne
+  PIB, RNBD, épargne, FBCF et capacités de financement par secteur. Pièges : le serveur local garde
+  `cours.json` en mémoire (`lib/store.js`) → `touch lib/store.js` avant de relancer `controle-cours` ;
+  un chapitre dont le titre existe aussi dans un autre module reçoit un titre SEO « partagé » qui peut
+  dépasser 65 caractères → champ `moduleCourt` dans `cours.json` (ex. « Sciences de gestion »).
+  Plusieurs cours refaits dans la même tâche : un commit par cours, `cours.json` et
+  `lib/datesContenu.json` indexés cours par cours (version de l'index + l'entrée du cours, `git
+  hash-object -w` + `git update-index --cacheinfo`), puis `git commit` sans chemin ; ne pas committer
+  les lignes de `datesContenu.json` étrangères à la tâche (ex. pages Bac absentes du sparse-checkout).
 - Modifier : éditer `content` (respecter la convention), ou le fichier de compléments, puis
   contrôle [§1.9](controle-cours.md#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06)
   (`node scripts/controle-cours.mjs <id>`) : une réécriture est l'occasion de remettre les chiffres
