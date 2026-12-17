@@ -160,6 +160,13 @@ Règles des champs :
     `effacer` serrée autour de la marque, mesurée sur une grille posée sur la photo d'origine ;
   - scans wadifa-info.com : recadrer d'abord le bandeau vert du bas (« wadifa-info.com ») ; ensuite
     le script efface bien le fond (tissu, main qui tient la feuille).
+- Pièges vus le 2026-12-17 (articles fsjesmaster de 2024) : la marque noire « www.fsjesmaster.com » est
+  posée **en milieu ou en bas de page, sur les dernières lignes du sujet**, et la bande automatique ne la
+  voit pas (MSDG Agdal 2024, FBA Meknès 2024). La masquer sur la photo d'origine par un rectangle de la
+  couleur du papier, puis recomposer en Times les mots qu'elle cachait s'ils sont lisibles en partie
+  (MSDG p2 « D. Nulle », p5 « tampon ; », « initial ; »). Bandeau jaune fsjesmaster d'une seule colonne
+  (CCA El Jadida 2022) : le masquer, ne pas rogner toute la largeur, l'autre colonne continue dessous.
+  Toujours contrôler le bas de chaque page sur une planche d'aperçus avant d'écrire dans `public/`.
 
 - Filigranes que `nettoyer-scans.mjs` ne voit pas (précédent : 23 concours de Fès, 2026-10-05) :
   « masterfsjes.blogspot.com » **rose** avec un liseré sombre, « www.fsjesmaster.com » en lettres

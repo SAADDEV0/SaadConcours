@@ -1013,5 +1013,13 @@
         0.922
       ]
     ]
+  },
+  "2024_Meknes_FSJES_Meknes_FBA_p1.webp": {
+    "seuil": 210,
+    "bande": false
+  },
+  "2024_Meknes_FSJES_Meknes_FBA_p2.webp": {
+    "seuil": 210,
+    "bande": false
   }
 }

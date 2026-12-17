@@ -15,7 +15,7 @@ Règles de tenue :
   (étape 3 d) reste obligatoire au moment de l'ajout.
 - Nouvelle recherche (« cherche d'autres concours ») : ajouter les trouvailles ici, dans la bonne section.
 
-**Reste : 163 sujets** (53 de 2018 à 2024, 71 de 2014 à 2017, 28 avant 2014, 11 sans année)
+**Reste : 158 sujets** (48 de 2018 à 2024, 71 de 2014 à 2017, 28 avant 2014, 11 sans année)
 + 4 pages à rouvrir + 27 PDF economie-gestion à vérifier.
 
 ---
@@ -27,16 +27,16 @@ Règles de tenue :
 - [x] 2021-2022 · Finance, Fiscalité & Comptabilité (FFC) · FSJES Tanger · 4 pages · https://www.wadifa-info.com/fr/modele-concours/2914/modele-de-concours-d-acces-au-master-finance-fiscalite-comptabilite-ffc-fsjes-tanger-uni → `2021_Tanger_FSJES_Tanger_FFC` (2026-12-16)
 - [x] 2014-2015 · Management Logistique · FSJES Casablanca · 1 page · https://www.wadifa-info.com/fr/modele-concours/4633/modele-du-test-ecrit-d-inscription-au-master-management-logistique-fsjes-universite-hassan → `2014_Casablanca_FSJES_AinChock_ManagementLogistique` (2026-12-16)
 - [x] 2014-2015 · Stratégie & Management des Ressources Humaines · FSJES Marrakech · 1 page · https://www.wadifa-info.com/fr/modele-concours/4628/modele-du-test-ecrit-d-acces-au-master-strategie-management-des-ressources-humaines-fsjes → `2014_Marrakech_FSJES_SMRH` (2026-12-16)
+- [x] 2024-2025 · Sciences de Gestion (MSDG) · FSJES Agdal (Rabat) · 8 scans · https://www.fsjesmaster.com/2024/09/master-msdg-2024-fsjes-agdal.html → `2024_Rabat_FSJESAgdal_MSDG` (2026-12-17)
+- [x] 2024-2025 · Finance Banque et Assurance (FBA) · FSJES Meknès · 2 scans · https://www.fsjesmaster.com/2024/09/master-finance-banque-assurance-2024-fsjes-meknes.html → `2024_Meknes_FSJES_Meknes_FBA` (2026-12-17)
+- [x] 2022-2023 · Sciences Économiques · FSJES Agdal (Rabat) · 1 scan · https://www.fsjesmaster.com/2022/10/exemple-master-sciences-.html → `2022_Rabat_FSJESAgdal_SciencesEconomiques` (2026-12-17)
+- [x] 2022-2023 · Comptabilité Contrôle Audit (CCA) · FSJES El Jadida · 1 scan · https://www.fsjesmaster.com/2023/08/cca-fsjes-eljadida-2022.html → `2022_ElJadida_FSJES_ElJadida_CCA` (2026-12-17)
+- [x] 2022-2023 · Economie de l'énergie et de la Finance · FSJES Marrakech · 1 scan · https://www.fsjesmaster.com/2023/09/master-economie-de-lenergie-et-de-la-finance-2022-fsjes-marrakech.html → `2022_Marrakech_FSJES_EEF` (2026-12-17)
 
 ---
 
 ## 1. Sessions 2018 → 2024 (à faire en premier)
 
-- [ ] 2024-2025 · Sciences de Gestion (MSDG) · FSJES Agdal (Rabat) · 8 scans · https://www.fsjesmaster.com/2024/09/master-msdg-2024-fsjes-agdal.html
-- [ ] 2024-2025 · Finance Banque et Assurance (FBA) · FSJES Meknès · 2 scans · https://www.fsjesmaster.com/2024/09/master-finance-banque-assurance-2024-fsjes-meknes.html
-- [ ] 2022-2023 · Sciences Économiques · FSJES Agdal (Rabat) · 1 scan · https://www.fsjesmaster.com/2022/10/exemple-master-sciences-.html
-- [ ] 2022-2023 · Comptabilité Contrôle Audit (CCA) · FSJES El Jadida · 1 scan · https://www.fsjesmaster.com/2023/08/cca-fsjes-eljadida-2022.html
-- [ ] 2022-2023 · Economie de l'énergie et de la Finance · FSJES Marrakech · 1 scan · https://www.fsjesmaster.com/2023/09/master-economie-de-lenergie-et-de-la-finance-2022-fsjes-marrakech.html
 - [ ] 2021-2022 · Finance Islamique · FSJES Agdal (Rabat) · texte (QCM) · https://www.fsjesmaster.com/2021/10/concours-master-finance-islamique-2021-fsjes-agdal.html
 - [ ] 2021-2022 · Sciences de Gestion · FSJES Agdal (Rabat) · 15 scans · https://www.fsjesmaster.com/2021/10/cocnours-sciences-de-gestion-2021-fsjes-agdal.html
 - [ ] 2021-2022 · Economie Finance Et Emergence Economique · FSJES Oujda · 1 scan · https://www.fsjesmaster.com/2021/11/master-efee-2021-fsjes-oujda.html
