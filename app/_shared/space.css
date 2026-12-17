@@ -1796,6 +1796,21 @@ div.home-link{cursor:default;}
   .exb-sujet .gen-q{padding:16px 14px;}
 }
 
+/* Liens vers l'examen blanc dans les cours de Licence (app/cours/[id], [chapitre]) :
+   fin de la liste des chapitres et fin de l'onglet QCM (le sommaire latéral, collant et
+   souvent plus haut que l'écran, n'en a pas). Discrets :
+   bordure pointillée, l'accent seulement sur l'icône. */
+.exb-suite{scroll-margin-top:calc(var(--header-h, 64px) + 16px);}
+.exb-lien-module, .exb-lien-qcm{display:flex; align-items:center; gap:14px; padding:14px 16px; border:1px dashed var(--border-strong); border-radius:var(--radius); color:var(--text); text-decoration:none; transition:border-color .15s, background .15s;}
+.exb-lien-module{margin-top:10px;}
+.exb-lien-qcm{margin-top:16px;}
+.exb-lien-module:hover, .exb-lien-qcm:hover{border-color:var(--accent-fill); border-style:solid; background:color-mix(in srgb, var(--accent-fill) 5%, transparent);}
+.exb-lien-ic{flex:none; display:grid; place-items:center; width:36px; height:36px; border-radius:10px; background:color-mix(in srgb, var(--accent-fill) 14%, transparent); color:var(--accent);}
+.exb-lien-body{flex:1; min-width:0; display:flex; flex-direction:column; gap:2px;}
+.exb-lien-body strong{font-size:.9375rem; font-weight:700;}
+.exb-lien-body > span{font-size:.85rem; color:var(--text-dim); line-height:1.4;}
+.exb-lien-module > .ic, .exb-lien-qcm > .ic{flex:none; color:var(--text-faint);}
+
 /* Carte « Générateur de concours » sur /concours (app/concours/page.js). */
 .gen-promo{display:flex; align-items:center; gap:16px; margin:0 0 24px; padding:16px 18px; border:1px solid color-mix(in srgb, var(--accent-fill) 45%, var(--border)); border-radius:var(--radius); background:color-mix(in srgb, var(--accent-fill) 9%, var(--bg-card)); color:var(--text); text-decoration:none; transition:border-color .15s, transform .15s;}
 .gen-promo:hover{border-color:var(--accent-fill); transform:translateY(-1px);}

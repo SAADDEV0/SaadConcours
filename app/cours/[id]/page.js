@@ -14,7 +14,7 @@ import ChaineWhatsapp, { ICONE_WHATSAPP, lienChaine } from "../../_shared/Chaine
 import { fitTitle, clampDescription, DESCRIPTION_MAX } from "../../_shared/seoText";
 import { cahierDuCours, formatPrix } from "../../../lib/boutique";
 import { coursCategoryInfo, licenceParcoursLabel, licenceFiliereLabel, licenceSemestreLabel } from "../../../lib/coursTaxonomy";
-import { fsjesModule, fsjesChapitreHref } from "../../../lib/fsjesChapitres";
+import { fsjesModule, fsjesChapitreHref, fsjesExamenHref } from "../../../lib/fsjesChapitres";
 import { concoursDuModule } from "../../../lib/concoursParModule";
 import { Icon } from "../../_shared/icons";
 
@@ -353,6 +353,17 @@ export default async function CoursModulePage(props) {
                     </ol>
                   </div>
                 ))}
+                {/* Dernière étape du module : l'examen blanc (app/cours/examen-blanc). */}
+                <a className="exb-lien-module" href={fsjesExamenHref(c)}>
+                  <span className="exb-lien-ic" aria-hidden="true">
+                    <Icon name="dice" size={18} />
+                  </span>
+                  <span className="exb-lien-body">
+                    <strong>Examen blanc du module</strong>
+                    <span>QCM et exercices tirés au hasard des {chapitres.length} chapitres, avec ta note sur&nbsp;20</span>
+                  </span>
+                  <Icon name="arrow-right" size={17} />
+                </a>
               </section>
 
               <CahierCours cahier={cahier} module={c.module} />

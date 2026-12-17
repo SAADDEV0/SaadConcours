@@ -139,6 +139,21 @@ export default async function CoursPage() {
             </div>
           </section>
 
+          {/* Examen blanc Licence (app/cours/examen-blanc), comme le générateur sur /concours. */}
+          <a className="gen-promo" href="/cours/examen-blanc">
+            <span className="gen-promo-icon" aria-hidden="true">
+              <Icon name="dice" size={26} />
+            </span>
+            <span className="gen-promo-text">
+              <strong>Examen blanc Licence</strong>
+              <span>Choisis ton module et ton programme (partiel ou final) : QCM et exercices corrigés tirés au hasard, avec ta note sur 20.</span>
+            </span>
+            <span className="sp-btn primary gen-promo-btn">
+              Faire un examen blanc
+              <Icon name="arrow-right" size={17} />
+            </span>
+          </a>
+
           <div className="sp-listing sp-listing-wide" id="coursFilters">
             <div className="sp-list-tools">
               <form className="sp-search" role="search">

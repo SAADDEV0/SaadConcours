@@ -12,7 +12,7 @@
 //   public/data/banque-licence/<module>.json    questions d'un module
 // Usage : node scripts/banque-licence.mjs
 import fs from "node:fs";
-import { fsjesModule } from "../lib/fsjesChapitres.js";
+import { fsjesModule, examenSlug } from "../lib/fsjesChapitres.js";
 import { cahierDuCours } from "../lib/boutique.js";
 
 const ROOT = new URL("..", import.meta.url);
@@ -45,10 +45,6 @@ const estCalcul = (c) => !CALCUL_MOINS.has(c.id) && (CALCUL_CATEGORIES.has(c.cat
 
 const OUT = new URL("public/data/banque-licence/", ROOT);
 
-function slugModule(id) {
-  return id.replace(/_cours$/, "");
-}
-
 // « ### Exercice 3 — Titre\n\nénoncé\n\n<details><summary>…</summary>\n\ncorrigé\n\n</details> »
 function exercices(md) {
   const out = [];
@@ -80,7 +76,7 @@ for (const id of MODULES) {
     continue;
   }
   const mod = fsjesModule(c);
-  const slug = slugModule(id);
+  const slug = examenSlug(id);
   const questions = [];
   const chapitres = [];
   for (const ch of mod.chapitres) {

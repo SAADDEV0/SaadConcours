@@ -9,7 +9,7 @@ import MathScripts from "../../../_shared/MathScripts";
 import BacQcm from "../../../bac/BacQcm";
 import BacChapitreClient from "../../../bac/BacChapitreClient";
 import { coursCategoryInfo, licenceSemestreLabel } from "../../../../lib/coursTaxonomy";
-import { fsjesModule, fsjesModuleIcon, fsjesChapitreHref, slugifyTitre } from "../../../../lib/fsjesChapitres";
+import { fsjesModule, fsjesModuleIcon, fsjesChapitreHref, fsjesExamenHref, slugifyTitre } from "../../../../lib/fsjesChapitres";
 import { concoursDuModule, concoursDuChapitre } from "../../../../lib/concoursParModule";
 import { cahierDuCours } from "../../../../lib/boutique";
 import ConcoursLies from "../../../_shared/ConcoursLies";
@@ -252,7 +252,25 @@ export default async function CoursChapitrePage(props) {
                       </div>
                     );
                   } else if (o.code === "qcm") {
-                    corps = <BacQcm questions={valeur} lang="fr" />;
+                    // Après le QCM du chapitre : l'examen blanc du début du module jusqu'ici (partiel).
+                    const jusquIci = chapitres.slice(0, i + 1).map((x) => x.numero);
+                    corps = (
+                      <>
+                        <BacQcm questions={valeur} lang="fr" />
+                        <a className="exb-lien-qcm" href={fsjesExamenHref(c, jusquIci)}>
+                          <span className="exb-lien-ic" aria-hidden="true">
+                            <Icon name="dice" size={18} />
+                          </span>
+                          <span className="exb-lien-body">
+                            <strong>
+                              Examen blanc {jusquIci.length > 1 ? `des chapitres ${jusquIci[0]} à\u00a0${ch.numero}` : `du chapitre\u00a0${ch.numero}`}
+                            </strong>
+                            <span>QCM et exercices tirés au hasard, comme un partiel, avec ta note sur&nbsp;20</span>
+                          </span>
+                          <Icon name="arrow-right" size={17} />
+                        </a>
+                      </>
+                    );
                   } else if (o.code === "cours" && coursRendu) {
                     corps = (
                       <>

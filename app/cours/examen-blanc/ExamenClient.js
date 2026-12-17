@@ -103,13 +103,14 @@ function lireUrl(modules) {
   const p = new URLSearchParams(window.location.search);
   const mod = modules.find((m) => m.slug === p.get("m"));
   if (!mod) return null;
-  const s = Number(p.get("s"));
-  if (!s) return { mod: mod.slug };
   const tous = mod.chapitres.map((c) => c.n);
   const ch = (p.get("ch") || "")
     .split(",")
     .map(Number)
     .filter((n) => tous.includes(n));
+  const s = Number(p.get("s"));
+  // Sans graine : lien depuis un cours (module, et chapitres d'un partiel).
+  if (!s) return { mod: mod.slug, chaps: ch };
   const format = FORMATS.some((f) => f.v === p.get("f")) ? p.get("f") : "type";
   const n = Number(p.get("n"));
   const nOk = format === "exercice" ? (NB_EX.includes(n) ? n : 2) : NB_QCM.includes(n) ? n : 20;
@@ -185,6 +186,13 @@ export default function ExamenClient({ modules }) {
   const etape2 = useRef(null);
   // La liste des modules ne change pas (page statique) : lue par generer() sans en dépendre.
   const modulesRef = useRef(modules);
+  const [defilement, setDefilement] = useState(null); // { block } : aller à l'étape 2 après le rendu
+
+  useEffect(() => {
+    if (!defilement) return;
+    const t = setTimeout(() => etape2.current?.scrollIntoView({ behavior: "smooth", block: defilement.block }), 80);
+    return () => clearTimeout(t);
+  }, [defilement]);
 
   const memoriser = (cle, val) => {
     try {
@@ -202,15 +210,18 @@ export default function ExamenClient({ modules }) {
     setParc(p);
     memoriser("sc_exb_parc", p);
   };
-  const choisirModule = (slug, { defiler = true } = {}) => {
+  // `partiel` : chapitres déjà cochés (lien « examen blanc des chapitres 1 à N » d'un cours).
+  const choisirModule = (slug, { defiler = "nearest", partiel = [] } = {}) => {
     const m = modulesRef.current.find((x) => x.slug === slug);
     if (!m) return;
+    const tout = !partiel.length || partiel.length === m.chapitres.length;
     setModSlug(slug);
     setSem(m.semestre);
-    setChaps(m.chapitres.map((c) => c.n));
-    setModeChap("tout");
+    setChaps(tout ? m.chapitres.map((c) => c.n) : partiel);
+    setModeChap(tout ? "tout" : "choix");
     setErreur("");
-    if (defiler) requestAnimationFrame(() => etape2.current?.scrollIntoView({ behavior: "smooth", block: "nearest" }));
+    // Le défilement attend que l'étape 2 soit affichée (effet plus bas).
+    if (defiler) setDefilement({ block: defiler });
   };
   const basculerChap = (c) => setChaps((l) => (l.includes(c) ? l.filter((x) => x !== c) : [...l, c].sort((a, b) => a - b)));
   // Partiel : on part d'une liste vide, l'étudiant coche les chapitres de son partiel.
@@ -273,7 +284,8 @@ export default function ExamenClient({ modules }) {
     const r = lireUrl(modulesRef.current);
     Promise.resolve().then(() => {
       if (r?.seed) return generer(r);
-      if (r) return choisirModule(r.mod, { defiler: false });
+      // Arrivée depuis un cours : le module est choisi, on montre directement le programme.
+      if (r) return choisirModule(r.mod, { defiler: "start", partiel: r.chaps });
       try {
         const s = localStorage.getItem("sc_exb_sem");
         const p = localStorage.getItem("sc_exb_parc");
@@ -598,7 +610,7 @@ export default function ExamenClient({ modules }) {
           )}
         </Etape>
 
-        <div ref={etape2}>
+        <div ref={etape2} className="exb-suite">
           {mod ? (
             <>
               <Etape n={2} id="exb-e2" titre="Le programme" aide={`${mod.label} · ${mod.semestre}`}>
