@@ -38,7 +38,7 @@
         "scripts/nettoyer-photo.mjs",
         "scripts/scrape_fsjesmaster.py",
         "scripts/upload-images-to-r2.sh",
-        "scripts/verify-r2-images.sh", "scripts/banque-questions.mjs"
+        "scripts/verify-r2-images.sh", "scripts/banque-questions.mjs", "app/_shared/genCommun.js"
       ],
       "admin": [
         "/admin/concours",
@@ -111,6 +111,7 @@
         "lib/fsjesChapitres.js",
         "app/_shared/LicenceSwitch.js",
         "app/_shared/CahierCours.js",
+        "scripts/banque-licence.mjs",
         "scripts/controle-cours.mjs"
       ],
       "admin": [

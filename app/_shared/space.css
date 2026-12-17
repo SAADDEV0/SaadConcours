@@ -1691,6 +1691,26 @@ div.home-link{cursor:default;}
 .gen-score > strong{font-size:2rem; line-height:1; letter-spacing:-.02em;}
 .gen-score > span{flex:1 1 220px; color:var(--text-dim);}
 
+/* Examen blanc Licence (app/cours/examen-blanc) : choix des chapitres, épreuve, auto-correction des exercices. */
+.gen-mrow.exb-radio .gen-mbox{border-radius:999px;}
+.exb-chaps{padding:4px; border:1px solid var(--border); border-radius:var(--radius); background:var(--bg); columns:2 320px; column-gap:4px;}
+.exb-chaps li{break-inside:avoid;}
+.exb-chaps .gen-mrow{min-height:44px; padding:6px 10px; font-weight:500;}
+.exb-chn{font-weight:800; color:var(--accent-ink, var(--accent)); margin-right:4px;}
+.exb-compo{display:flex; align-items:center; gap:8px; margin:-4px 0 0; color:var(--text-dim); font-size:.9rem;}
+.exb-compo .ic{flex:none;}
+.exb-auto{margin-top:14px; padding:14px 16px; border-radius:var(--radius); border:1px solid var(--accent-fill); background:color-mix(in srgb, var(--accent-dim) 45%, transparent);}
+.exb-auto-q{display:block; margin-bottom:10px; font-weight:700; font-size:.9375rem;}
+.exb-auto-btns{display:flex; flex-wrap:wrap; gap:8px;}
+.gen-mod-label a{color:inherit; text-decoration:underline; text-decoration-color:var(--border-strong); text-underline-offset:3px;}
+.gen-mod-label a:hover{color:var(--accent);}
+.exb-cahier{flex:1 1 100%; margin:4px 0 0; padding-top:12px; border-top:1px dashed var(--border); font-size:.875rem; color:var(--text-dim);}
+.exb-cahier a{color:var(--accent); font-weight:600;}
+@media (max-width: 640px){
+  .exb-chaps{columns:1;}
+  .exb-auto-btns .sp-btn{flex:1 1 40%; justify-content:center;}
+}
+
 /* Carte « Générateur de concours » sur /concours (app/concours/page.js). */
 .gen-promo{display:flex; align-items:center; gap:16px; margin:0 0 24px; padding:16px 18px; border:1px solid color-mix(in srgb, var(--accent-fill) 45%, var(--border)); border-radius:var(--radius); background:color-mix(in srgb, var(--accent-fill) 9%, var(--bg-card)); color:var(--text); text-decoration:none; transition:border-color .15s, transform .15s;}
 .gen-promo:hover{border-color:var(--accent-fill); transform:translateY(-1px);}

@@ -53,6 +53,8 @@ public/app-data/
 # Banque du générateur de concours (scripts/banque-questions.mjs, « prebuild » ;
 # `npm run banque` pour la refaire en local).
 public/data/banque/
+# Banque de l'examen blanc Licence (scripts/banque-licence.mjs, même règle).
+public/data/banque-licence/
 
 # Table des routes /api du Worker d'entrée, régénérée par
 # scripts/build-worker-routes.mjs à chaque wrangler dev / deploy.
