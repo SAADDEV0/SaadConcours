@@ -131,10 +131,45 @@ const KATEX_DELIMITERS = [
 // Returns a promise so callers that need the math to actually be on the page
 // before proceeding (the PDF export snapshots this element) can await it —
 // existing fire-and-forget callers are unaffected since they just don't await.
+//
+// Connexion lente ou jsdelivr bloqué (vu le 17/12 sur la synthèse d'Économie
+// d'entreprise : formules restées en « $$\text{…} » brut) : on n'abandonne
+// plus au bout de 5 s. Après 6 s sans KaTeX, les mêmes scripts sont chargés
+// depuis cdnjs, et on attend jusqu'à 60 s en tout.
+const KATEX_FALLBACK = "https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9";
+let fallbackPromise = null;
+
+function loadScript(src) {
+  return new Promise((resolve) => {
+    const s = document.createElement("script");
+    s.src = src;
+    s.onload = s.onerror = () => resolve();
+    document.head.appendChild(s);
+  });
+}
+
+function loadKatexFallback() {
+  if (!fallbackPromise) {
+    fallbackPromise = (async () => {
+      if (!window.katex) await loadScript(`${KATEX_FALLBACK}/katex.min.js`);
+      if (!window.renderMathInElement) await loadScript(`${KATEX_FALLBACK}/contrib/auto-render.min.js`);
+    })();
+    // La feuille de style vient du même CDN que le script : la doubler aussi.
+    if (!document.getElementById("katex-css-fallback")) {
+      const link = document.createElement("link");
+      link.id = "katex-css-fallback";
+      link.rel = "stylesheet";
+      link.href = `${KATEX_FALLBACK}/katex.min.css`;
+      document.head.appendChild(link);
+    }
+  }
+  return fallbackPromise;
+}
+
 export function renderMathWhenReady(el) {
   if (!el) return Promise.resolve();
   return new Promise((resolve) => {
-    let attemptsLeft = 50; // ~5s at 100ms, generous for a CDN script on a slow connection
+    const start = Date.now();
     (function attempt() {
       if (window.renderMathInElement) {
         window.renderMathInElement(el, { delimiters: KATEX_DELIMITERS, throwOnError: false });
@@ -144,11 +179,13 @@ export function renderMathWhenReady(el) {
         resolve();
         return;
       }
-      if (attemptsLeft-- <= 0) {
+      const waited = Date.now() - start;
+      if (waited > 60000) {
         resolve();
         return;
       }
-      setTimeout(attempt, 100);
+      if (waited > 6000) loadKatexFallback();
+      setTimeout(attempt, waited < 5000 ? 100 : 300);
     })();
   });
 }
