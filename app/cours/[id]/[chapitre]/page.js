@@ -62,7 +62,8 @@ export async function generateStaticParams() {
 // Comme pour le Droit (2026-10-28) : un titre de chapitre trop long (« Les
 // opérations sur le fonds de commerce : vente, nantissement et
 // location-gérance ») garde sa tête, avant les deux-points, plutôt que de
-// dépasser 65 caractères.
+// dépasser 65 caractères. Un module au nom long dont un chapitre existe aussi
+// ailleurs peut porter un « moduleCourt » (cours.json) pour ce titre (2026-12-17).
 function titreSeo(c, ch, list = []) {
   const sem = c.semestre ? ` ${c.semestre}` : "";
   const partage = list.some((x) => x.available && x.id !== c.id && fsjesModule(x).chapitres.some((k) => k.titre === ch.titre));
@@ -76,6 +77,7 @@ function titreSeo(c, ch, list = []) {
     !partage && `${ch.titre} : cours et exercices corrigés`,
     `${ch.titre} — ${c.module}${sem}`,
     !partage && `${ch.titre} : cours et exercices`,
+    partage && c.moduleCourt && `${ch.titre} — ${c.moduleCourt}${sem}`,
     partage && `${ch.titre} — ${c.module}`,
     court && `${court} — ${c.module}${sem}`,
     court && `${court} : cours et exercices corrigés`,
