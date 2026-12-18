@@ -15,7 +15,7 @@ Règles de tenue :
   (étape 3 d) reste obligatoire au moment de l'ajout.
 - Nouvelle recherche (« cherche d'autres concours ») : ajouter les trouvailles ici, dans la bonne section.
 
-**Reste : 158 sujets** (48 de 2018 à 2024, 71 de 2014 à 2017, 28 avant 2014, 11 sans année)
+**Reste : 156 sujets** (46 de 2018 à 2024, 71 de 2014 à 2017, 28 avant 2014, 11 sans année)
 + 4 pages à rouvrir + 27 PDF economie-gestion à vérifier.
 
 ---
@@ -32,13 +32,13 @@ Règles de tenue :
 - [x] 2022-2023 · Sciences Économiques · FSJES Agdal (Rabat) · 1 scan · https://www.fsjesmaster.com/2022/10/exemple-master-sciences-.html → `2022_Rabat_FSJESAgdal_SciencesEconomiques` (2026-12-17)
 - [x] 2022-2023 · Comptabilité Contrôle Audit (CCA) · FSJES El Jadida · 1 scan · https://www.fsjesmaster.com/2023/08/cca-fsjes-eljadida-2022.html → `2022_ElJadida_FSJES_ElJadida_CCA` (2026-12-17)
 - [x] 2022-2023 · Economie de l'énergie et de la Finance · FSJES Marrakech · 1 scan · https://www.fsjesmaster.com/2023/09/master-economie-de-lenergie-et-de-la-finance-2022-fsjes-marrakech.html → `2022_Marrakech_FSJES_EEF` (2026-12-17)
+- [x] 2021-2022 · Finance Islamique · FSJES Agdal (Rabat) · texte (QCM) · https://www.fsjesmaster.com/2021/10/concours-master-finance-islamique-2021-fsjes-agdal.html → `2021_Rabat_FSJESAgdal_FinanceIslamique` (2026-12-18)
+- [x] 2021-2022 · Sciences de Gestion · FSJES Agdal (Rabat) · 25 captures · https://www.fsjesmaster.com/2021/10/cocnours-sciences-de-gestion-2021-fsjes-agdal.html → `2021_Rabat_FSJESAgdal_MSDG` (2026-12-18)
 
 ---
 
 ## 1. Sessions 2018 → 2024 (à faire en premier)
 
-- [ ] 2021-2022 · Finance Islamique · FSJES Agdal (Rabat) · texte (QCM) · https://www.fsjesmaster.com/2021/10/concours-master-finance-islamique-2021-fsjes-agdal.html
-- [ ] 2021-2022 · Sciences de Gestion · FSJES Agdal (Rabat) · 15 scans · https://www.fsjesmaster.com/2021/10/cocnours-sciences-de-gestion-2021-fsjes-agdal.html
 - [ ] 2021-2022 · Economie Finance Et Emergence Economique · FSJES Oujda · 1 scan · https://www.fsjesmaster.com/2021/11/master-efee-2021-fsjes-oujda.html
 - [ ] 2020-2021 · Finances Audit et Contrôle de Gestion (FACG) · ENCG Kénitra · 1 scan · https://www.fsjesmaster.com/2022/10/master-facg-2020-encg-kenitra.html
 - [ ] 2020-2021 · Gestion Financière et Comptable · ENCG Kénitra · 1 scan · https://www.fsjesmaster.com/2021/07/master-gestion-financiere-et-comptable-2020-encg-kenitra.html
