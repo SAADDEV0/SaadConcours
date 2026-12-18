@@ -1794,5 +1794,48 @@
     "vedette": true,
     "available": true,
     "dateAjout": "2026-12-14"
+  },
+  {
+    "id": "cahier-vie-politique-contemporaine-s1",
+    "titre": "Cahier de préparation — La vie politique contemporaine (S1)",
+    "sousTitre": "Le Maroc de 1956 aux élections de 2026 en français simple, 95 QCM corrigés, 26 cas corrigés et 5 examens blancs pour réussir l'examen du S1.",
+    "niveau": "licence",
+    "matiere": "La vie politique contemporaine",
+    "cours": "vie-politique-contemporaine-s1",
+    "description": "Ce cahier prépare l'examen de **La vie politique contemporaine**, un module du semestre 1 de la Licence de Droit (Droit privé) dans les FSJES. Il suit le cours période par période : la **construction de l'État indépendant** (1956-1965), l'**état d'exception** et le **consensus national** autour du Sahara (1965-1990), la **Koutla**, les révisions de 1992 et 1996 et l'**alternance consensuelle** (1990-1999), le **nouveau règne** et ses réformes (1999-2010), la **Constitution de 2011** et la décennie des gouvernements issus des urnes (2011-2021), puis les **enjeux actuels**, jusqu'aux législatives du 23 septembre 2026 et au gouvernement El Mansouri. Le cahier est écrit en **français simple** : des phrases courtes, chaque mot important expliqué avec sa traduction arabe.\n\nChaque chapitre suit le même plan : l'essentiel du cours avec les dates à retenir, les définitions à réciter, les textes et les auteurs à citer, un schéma, les pièges de l'examen, 10 QCM, 3 questions de cours avec une réponse modèle et le TD du chapitre (3 cas, du plus simple au niveau de l'examen). Chaque corrigé explique le pourquoi pas à pas et renvoie à la partie du cours gratuit à revoir. Les calculs du module sont écrits en entier : majorité absolue, part des sièges, évolution d'un parti d'une élection à l'autre, coalition qui atteint ou non la majorité, répartition des sièges au quotient et au plus fort reste.\n\nLes articles de la **Constitution de 2011** cités (Roi arbitre, nomination du Chef du gouvernement, investiture, statut de l'opposition, transhumance, pétitions, parité) ont été vérifiés sur le texte officiel. À la fin : la méthodologie de la définition, de la question de cours et de la dissertation, **cinq examens blancs** corrigés avec barème, dont une dissertation « De la Koutla de 1992 à la coalition de 2026 : les partis du mouvement national ont-ils perdu leur identité ? » avec copie modèle, et un **mémo de la veille** (dates, acteurs, chiffres des élections).\n\nLe cours complet reste gratuit sur le site : [La vie politique contemporaine (S1)](/droit/vie-politique-contemporaine-s1). Le cahier y ajoute l'entraînement et la méthode, dans un seul PDF à lire sur ton téléphone ou à imprimer.",
+    "sommaire": [
+      "Bienvenue, plan de révision en 14 jours ou en 7 jours",
+      "Partie 0 · Les 52 mots de la vie politique (français-arabe)",
+      "Chapitre 1 · La vie politique contemporaine : objet, acteurs et grilles de lecture",
+      "Chapitre 2 · La construction de l'État indépendant (1956-1965)",
+      "Chapitre 3 · De l'état d'exception au consensus national (1965-1990)",
+      "Chapitre 4 · L'alternance consensuelle et les révisions de 1992 et 1996",
+      "Chapitre 5 · Le nouveau règne : réformes et ouverture encadrée (1999-2010)",
+      "Chapitre 6 · 2011 et la décennie des gouvernements issus des urnes (2011-2021)",
+      "Chapitre 7 · Les enjeux actuels de la vie politique (2021-2026)",
+      "Partie 8 · La méthodologie des épreuves",
+      "Partie 9 · Cinq examens blancs corrigés",
+      "Partie 10 · Le mémo de la veille"
+    ],
+    "pointsForts": [
+      "Tout le module en français simple, de 1956 au gouvernement de 2026, chaque mot expliqué avec sa traduction arabe",
+      "Un TD de 3 cas corrigés après chaque chapitre, avec renvoi au cours gratuit",
+      "95 QCM corrigés et expliqués",
+      "21 questions de cours avec une réponse modèle",
+      "5 examens blancs corrigés avec barème, dont une dissertation avec copie modèle",
+      "Les dates, les acteurs et les résultats des élections à retenir, et la Constitution de 2011 vérifiée sur le texte officiel",
+      "Lexique de 52 mots en français-arabe et un mémo de la veille"
+    ],
+    "prix": 50,
+    "prixBarre": null,
+    "devise": "MAD",
+    "pages": 80,
+    "format": "PDF",
+    "couverture": "images/boutique/cahier-vie-politique-contemporaine-s1/couverture-v1.webp",
+    "apercu": "",
+    "badge": "Nouveau",
+    "vedette": true,
+    "available": true,
+    "dateAjout": "2026-12-18"
   }
 ]
