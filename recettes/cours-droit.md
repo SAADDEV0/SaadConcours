@@ -408,6 +408,20 @@ présenté comme règle marocaine.
   **loi organique 35-24** publiée au BO le 6 juillet 2026, en vigueur **24 mois** après (juillet 2028) ; filtrage par la Cour de
   cassation (15 jours), Cour constitutionnelle (90 jours). Quotient électoral sur les **inscrits** depuis 2021 (305 sièges
   locaux + 90 régionaux). Le cours arabe (`…-ar-s1`, 7 فصول) reste sous les minimums §1.9 : à refaire à part.
+- **« refaire le cours La vie politique contemporaine »** (2026-12-18) : module hors maquette nationale, **aucun
+  polycopié, TD ni examen de professeur en ligne** (FR et AR ; résultats français, algériens et irakiens écartés). Le cours
+  bâti le 2026-11-20 était solide mais sous les minimums §1.9 (1 130-1 450 mots, 3 exercices, 10 QCM) : **enrichi**
+  chapitre par chapitre (méthode K3 « bonne base »), sections insérées avant la Méthode, exercices 4-6 + 2 QCM + 1 puce de
+  résumé par chapitre. Sources de chercheurs marocains ou spécialistes du Maroc lues sur OpenEdition (navigateur intégré :
+  curl reçoit du HTML) : A. Saaf, « Changement et continuité dans le système politique marocain » (CJB, *Le Maroc au
+  présent*) → grilles de lecture (Waterbury, Leveau, Tozy, transition) ; R. Leveau, « Retour sur l'expérience électorale
+  fondatrice : 1960-1963 » (IREMAM, *Scènes et coulisses de l'élection au Maroc*) → communales du 29 mai 1960, référendum
+  sans constituante. Actualité 2026 revérifiée (le360, Telquel, Hespress) : PAM 97… participation 38,02 % ; coalition =
+  Istiqlal + USFP + PPS (« la Koutla monte sur le tracteur ») ; ministère de l'IA et de la transformation numérique. Piège
+  vérifié : répartition par parti de 1963 et de 1997 contradictoire selon les sources → seuls totaux cités (144 sièges,
+  325) ; Chambres de 1977 (264) et 1993 (333) : sièges directs / indirects **calculés** (2/3, 1/3). Le script
+  d'assemblage modifie le fichier de compléments en place : avant de le relancer, `git checkout` ce fichier (sinon tout est
+  ajouté deux fois).
 - Droit marocain : textes en vigueur (Constitution 2011, DOC, Code de commerce et réformes, Code
   pénal, procédure civile et pénale, lois organiques) ; vérifier chaque article cité.
 - **Fait au lancement** (2026-10-17) : `RESUME` + `SECTIONS` de l'accueil (un lien par semestre,
