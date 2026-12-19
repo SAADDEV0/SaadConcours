@@ -203,5 +203,14 @@
   "fabNetwork": null,
   "fabLink": "https://api.whatsapp.com/send/?phone=212713875327&text=Bonjour%2C+je+veux+le+cahier+de+pr%C3%A9paration+pour+%3A+&type=phone_number&app_absent=0",
   "fabLabel": "Cahier de préparation",
-  "fabColor": null
+  "fabColor": null,
+  "adsProvider": "ezoic",
+  "ezoicPilotModules": "maths_cours, comptagen1_cours",
+  "ezoicAnchorEnabled": true,
+  "ezoicCoursChapitreEnabled": true,
+  "ezoicCoursChapitrePlaceholder": "101",
+  "ezoicDroitChapitreEnabled": false,
+  "ezoicDroitChapitrePlaceholder": "",
+  "ezoicArticleBottomEnabled": false,
+  "ezoicArticleBottomPlaceholder": ""
 }

@@ -616,6 +616,8 @@ html.header-hidden header.site-header{transform:translateY(-100%);}
 }
 .ad-slot ins.adsbygoogle{margin:0 auto;}
 .ad-slot:has(ins[data-ad-status="unfilled"]){display:none;}
+/* Ezoic (EzoicSlot) : même repli quand Ezoic ne sert rien. */
+.ad-slot[data-ad-status="unfilled"]{display:none;}
 @media (min-width:861px){ .ad-slot{min-height:calc(var(--ad-reserve-d, 120px) + 22px);} }
 /* Colonne latérale : grand écran seulement, collante sous le header. */
 .ad-slot-vertical{display:none;}

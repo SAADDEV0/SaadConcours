@@ -5,6 +5,9 @@
 // changes, which means a deploy — so there is nothing for ISR to revalidate.
 import { chromeHtml, footerHtml } from "../_shared/chrome";
 import ChromeInit from "../_shared/ChromeInit";
+import EzoicPrivacy from "../_shared/EzoicPrivacy";
+import { adsProvider } from "../_shared/adPlacements";
+import { getSettings } from "@/lib/store";
 
 export const dynamic = "force-static";
 export const revalidate = false;
@@ -23,7 +26,9 @@ const H2 = { fontSize: "1.1rem", marginTop: 28 };
 // counters contained no personal identifier, while the admin panel was in
 // fact logging visitor IP addresses. A privacy page that doesn't match what
 // the code does is worse than none.
-export default function ConfidentialitePage() {
+export default async function ConfidentialitePage() {
+  // Section Ezoic seulement quand Ezoic est la régie (PLAN_EZOIC.md §4.6).
+  const ezoic = adsProvider(await getSettings().catch(() => null)) === "ezoic";
   return (
     <>
     <div dangerouslySetInnerHTML={{ __html: chromeHtml({ active: "" }) }} />
@@ -33,7 +38,7 @@ export default function ConfidentialitePage() {
         <a href="/">Accueil</a> <span>/</span> <span>Confidentialité</span>
       </nav>
       <h1 style={{ fontSize: "1.5rem" }}>Confidentialité</h1>
-      <p style={{ ...P, fontSize: ".85rem" }}>Dernière mise à jour : 26 septembre 2026</p>
+      <p style={{ ...P, fontSize: ".85rem" }}>Dernière mise à jour : 19 décembre 2026</p>
       <p style={P}>
         SaadConcours est un site indépendant, sans compte utilisateur, édité par Saad (voir les{" "}
         <a href="/mentions-legales">mentions légales</a>), responsable des données décrites ici. Voici, précisément, ce
@@ -110,6 +115,20 @@ export default function ConfidentialitePage() {
         .
       </p>
 
+      {ezoic && (
+        <>
+          <h2 id="ezoic" style={H2}>Annonces Ezoic</h2>
+          <p style={P}>
+            Certaines pages de cours et d&apos;articles affichent des annonces gérées par Ezoic Inc. et ses partenaires
+            publicitaires, dont Google. Ils peuvent déposer des cookies et lire des identifiants pour mesurer et
+            personnaliser les annonces ; un bandeau te demande ton consentement quand la loi l&apos;exige, et tu peux
+            le retirer à tout moment. La liste à jour des partenaires et de leurs cookies, fournie par Ezoic,
+            s&apos;affiche ci-dessous.
+          </p>
+          <EzoicPrivacy />
+        </>
+      )}
+
       <h2 style={H2}>Cookies / stockage local</h2>
       <p style={P}>
         Le site utilise le stockage local du navigateur (localStorage) pour retenir ton thème clair/sombre préféré
@@ -122,6 +141,16 @@ export default function ConfidentialitePage() {
       <p style={P}>
         Le site est hébergé par Cloudflare. Comme tout hébergeur, Cloudflare traite techniquement les requêtes
         entrantes, y compris les adresses IP, pour servir les pages et protéger le site contre les abus.
+      </p>
+
+      <h2 id="application" style={H2}>Application SaadConcours (Android et Windows)</h2>
+      <p style={P}>
+        L&apos;application embarque tout le contenu et fonctionne sans internet. Elle ne demande aucun compte et ne
+        collecte, ne mesure et n&apos;envoie <strong>aucune donnée</strong> : pas de statistiques, pas de publicité,
+        pas de Google Analytics. Tes favoris, ta progression, tes notes et tes résultats aux examens blancs restent
+        uniquement sur ton téléphone ou ton ordinateur ; désinstaller l&apos;application les efface. La seule
+        permission demandée est l&apos;accès à internet, utilisé seulement quand tu ouvres toi-même un lien externe
+        (WhatsApp pour commander un cahier, le site, un partage).
       </p>
 
       <h2 style={H2}>Contenu et corrigés</h2>

@@ -566,9 +566,9 @@
     },
     {
       "id": "monetisation",
-      "name": "Monétisation (AdSense, partners, WhatsApp)",
+      "name": "Monétisation (AdSense/Ezoic, partners, WhatsApp)",
       "espace": "tous",
-      "role": "AdSense slots, direct-sold partner banners, WhatsApp floating button and channel. Config in settings.json, baked into pages at build.",
+      "role": "Ad slots (one network at a time: adsProvider = adsense | ezoic | none), direct-sold partner banners, WhatsApp floating button and channel. Config in settings.json, baked into pages at build.",
       "routes": [],
       "data": [
         "public/data/settings.json",
@@ -580,6 +580,9 @@
         "app/_shared/partnerAds.js",
         "app/_shared/ChaineWhatsapp.js",
         "app/_shared/boutonFlottant.js",
+        "app/_shared/WebVitals.js",
+        "app/_shared/EzoicSlot.js",
+        "app/_shared/EzoicPrivacy.js",
         "ads/**"
       ],
       "admin": [
@@ -604,7 +607,8 @@
         }
       ],
       "rules": [
-        "AdSense 'low value content' guard: scripts/audit-contenu.mjs (§1.6)."
+        "AdSense 'low value content' guard: scripts/audit-contenu.mjs (§1.6).",
+        "Ad network plan + stop-loss + speed baseline: PLAN_EZOIC.md. WebVitals.js sends real-user LCP/INP/CLS to GA4: check it before and after any ad change."
       ]
     },
     {

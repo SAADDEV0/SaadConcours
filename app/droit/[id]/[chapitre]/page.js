@@ -324,7 +324,7 @@ export default async function DroitChapitrePage(props) {
 
               <CahierCours cahier={cahier} module={c.module} compact />
 
-              <AdSlot settings={settings} placement="cours_chapitre" />
+              <AdSlot settings={settings} placement="droit_chapitre" scope={c.id} />
 
               <nav className="bac-pager">
                 {prev ? (

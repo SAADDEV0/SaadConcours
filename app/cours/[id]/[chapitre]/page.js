@@ -306,7 +306,7 @@ export default async function CoursChapitrePage(props) {
 
               <CahierCours cahier={cahier} module={c.module} compact />
 
-              <AdSlot settings={settings} placement="cours_chapitre" />
+              <AdSlot settings={settings} placement="cours_chapitre" scope={c.id} />
 
               <ConcoursLies
                 titre="S'entraîner sur des sujets réels"

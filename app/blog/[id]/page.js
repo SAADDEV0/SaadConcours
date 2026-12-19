@@ -192,7 +192,7 @@ export default async function BlogDetailPage(props) {
 
         <ChaineWhatsapp settings={settings} />
 
-        <AdSlot settings={settings} placement="article_bottom" />
+        <AdSlot settings={settings} placement="article_bottom" scope="blog" />
 
         {/* Bannière partenaire « Dans le contenu » (vide sans annonceur). */}
         <div dangerouslySetInnerHTML={{ __html: partnerZoneHtml("inline") }} />

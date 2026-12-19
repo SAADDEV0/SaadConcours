@@ -1,4 +1,5 @@
-import { adConfig } from "./adPlacements";
+import { adConfig, ezoicConfig } from "./adPlacements";
+import EzoicSlot from "./EzoicSlot";
 
 // Bloc Google AdSense rendu au build (page statique). N'affiche rien tant que
 // l'emplacement n'est pas activé avec un ID de bloc dans la console : un
@@ -7,7 +8,12 @@ import { adConfig } from "./adPlacements";
 // La hauteur réservée (format de l'emplacement, voir adPlacements.js) évite
 // tout saut de mise en page quand l'annonce arrive ; si Google n'a rien à
 // servir (data-ad-status="unfilled"), le bloc se replie (globals.css).
-export default function AdSlot({ settings, placement, className = "" }) {
+//
+// Régie Ezoic (`adsProvider: "ezoic"`) : rend EzoicSlot à la place, seulement
+// si la page passe un `scope` (id du module, ou "blog") qui est dans le pilote.
+export default function AdSlot({ settings, placement, scope, className = "" }) {
+  const ez = ezoicConfig(settings, placement, scope);
+  if (ez) return <EzoicSlot ad={ez} className={className} />;
   const ad = adConfig(settings, placement);
   if (!ad) return null;
   return (

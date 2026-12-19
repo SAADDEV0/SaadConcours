@@ -8,9 +8,11 @@ import "./_shared/space.css";
 import Script from "next/script";
 import { Inter, Inter_Tight, Literata } from "next/font/google";
 import DuaToast from "./_shared/DuaToast";
+import WebVitals from "./_shared/WebVitals";
 import { fabHtml } from "./_shared/boutonFlottant";
 import { getSettings } from "@/lib/store";
 import { adsForPlacement, partnerAdsOptions, publicPartnerAdsConfig, reservationCss } from "./_shared/partnerAds";
+import { adsProvider } from "./_shared/adPlacements";
 
 // Police du site, téléchargée au build et servie par le site lui-même
 // (next/font) : pas de requête vers Google au chargement, pas de saut de
@@ -166,7 +168,11 @@ const SOCIAL_KEYS = ["facebook", "instagram", "whatsapp", "tiktok", "youtube", "
 
 export default async function RootLayout({ children }) {
   const settings = await getSettings().catch(() => null);
-  const adsEnabled = Boolean(settings?.adsEnabled && settings?.adsPublisherId);
+  // adsbygoogle.js seulement quand AdSense est la régie (adsProvider) : avec
+  // Ezoic ou « aucune pub », il ne se charge plus sur aucune page. Ezoic charge
+  // ses propres scripts depuis app/_shared/EzoicSlot.js, uniquement sur les
+  // pages qui ont un emplacement Ezoic (PLAN_EZOIC.md §4).
+  const adsEnabled = Boolean(adsProvider(settings) === "adsense" && settings?.adsEnabled && settings?.adsPublisherId);
   const gaEnabled = Boolean(settings?.gaEnabled && settings?.gaMeasurementId);
   // Réservation d'espace pour les bannières partenaires (voir reservationCss).
   // Haut, bas de page et zone « dans le contenu » : les colonnes latérales
@@ -278,6 +284,7 @@ export default async function RootLayout({ children }) {
           <div className="fab-slot" dangerouslySetInnerHTML={{ __html: boutonFlottant }} />
         )}
         <DuaToast />
+        {gaEnabled && <WebVitals />}
         {/* <EmailGateModal /> (app/_shared/EmailGateModal.js) retirée le
            2026-09-24 pour la demande AdSense : une modale qui recouvre la
            page à la 2e vue est un interstitiel intrusif, et elle promettait

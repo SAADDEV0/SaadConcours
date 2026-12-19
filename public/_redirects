@@ -12,6 +12,15 @@
 # (fin du fichier) : voir l'explication en tête de cette section.
 # À maintenir à la main (BANQUE_PROMPTS.md, recette C6).
 
+# ads.txt Ezoic (PLAN_EZOIC.md §4.5) — À DÉCOMMENTER le jour où adsProvider
+# passe à "ezoic", pas avant : tant qu'AdSense est la régie, public/ads.txt
+# (ligne Google pub-5993944156610700) doit rester servi. Avant de décommenter,
+# vérifier que https://srv.adstxtmanager.com/19390/saadconcours.space répond
+# 200 et contient bien pub-5993944156610700 (le 19 déc. 2026 : 404, site pas
+# encore connecté). Après déploiement : curl -I https://www.saadconcours.space/ads.txt
+# doit répondre 301 vers adstxtmanager.
+# /ads.txt https://srv.adstxtmanager.com/19390/saadconcours.space 301
+
 # Concours supprimés comme doublons (même épreuve publiée deux fois), le
 # 2026-09-26 : l'ancienne URL renvoie vers la fiche conservée.
 /concours/2023_Agadir_FSJES_ManagementStrategiqueLogistique2024 /concours/2023_Agadir_FSJES_ManagementStrategiqueLogistique 301

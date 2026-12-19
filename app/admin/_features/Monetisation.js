@@ -5,7 +5,7 @@ import Icon from "../_ui/Icon";
 import { Alert, Empty, ErrorState, Field, Hero, Seg, SectionTitle, Skeleton, Sparkline, Switch, Tabs, useTab } from "../_ui/kit";
 import { Drawer, useConfirm, useToast } from "../_ui/feedback";
 import { useSettingsForm, SETTINGS_PATH } from "../_lib/settings";
-import { AD_FORMATS, AD_PLACEMENTS, AD_SETTING_KEYS } from "@/app/_shared/adPlacements";
+import { AD_FORMATS, AD_PLACEMENTS, AD_PROVIDERS, AD_SETTING_KEYS, EZOIC_PLACEMENTS, adsProvider, ezoicPilotList } from "@/app/_shared/adPlacements";
 import { useJson } from "../_lib/content";
 import { assetUrl, mutateJson, bytesToBase64 } from "../_lib/repo";
 import { api } from "../_lib/api";
@@ -31,6 +31,7 @@ import {
 const TABS = [
   { key: "partenaires", label: "Bannières partenaires", icon: "megaphone" },
   { key: "adsense", label: "Google AdSense", icon: "coins" },
+  { key: "ezoic", label: "Ezoic", icon: "coins" },
 ];
 
 // Emplacements AdSense : app/_shared/adPlacements.js est la seule liste. Un
@@ -121,6 +122,94 @@ function AdSense() {
           <p className="ax-hint" style={{ marginTop: 10 }}>En couleur : emplacements allumés. La colonne latérale n&apos;existe que sur grand écran.</p>
         </section>
         <Alert tone="info">Le fichier ads.txt du site doit contenir le même identifiant éditeur, sinon Google limite la diffusion.</Alert>
+      </aside>
+    </div>
+  );
+}
+
+/* ------------------------------- Ezoic ------------------------------- */
+
+// Régie + pilote Ezoic (PLAN_EZOIC.md). La régie choisie ici s'applique au
+// prochain déploiement ; "Aucune pub" est l'interrupteur d'arrêt.
+function Ezoic() {
+  const s = useSettingsForm(AD_SETTING_KEYS);
+  const toast = useToast();
+  if (s.error) return <ErrorState error={s.error} onRetry={s.reload} />;
+  if (!s.form) return <Skeleton rows={5} />;
+  const provider = adsProvider(s.form);
+  const pilot = ezoicPilotList(s.form);
+  const pilotText = Array.isArray(s.form.ezoicPilotModules) ? s.form.ezoicPilotModules.join(", ") : s.form.ezoicPilotModules || "";
+  const badNum = EZOIC_PLACEMENTS.some((p) => {
+    const v = String(s.form[p.ezoic.placeholderKey] || "").trim();
+    return v && !/^\d+$/.test(v);
+  });
+  return (
+    <div className="ax-grid main-side">
+      <section className="ax-card">
+        <SectionTitle aside={`${EZOIC_PLACEMENTS.filter((p) => s.form[p.ezoic.enabledKey] && s.form[p.ezoic.placeholderKey]).length} / ${EZOIC_PLACEMENTS.length} actifs`}>
+          Emplacements Ezoic
+        </SectionTitle>
+        <p className="ax-sub">
+          Numéro = celui du placeholder créé chez Ezoic (EzoicAds › Placeholders). Même boîte et même hauteur réservée qu&apos;AdSense,
+          sous les onglets, jamais dedans. Pas d&apos;Ezoic sur l&apos;accueil, les listes, les concours, la boutique, la recherche,
+          l&apos;évaluation, le Bac ni la prépa.
+        </p>
+        {EZOIC_PLACEMENTS.map((p) => {
+          const on = Boolean(s.form[p.ezoic.enabledKey]);
+          return (
+            <div key={p.key} className={`ax-ad-slot${on ? " on" : ""}`}>
+              <div className="ax-ad-slot-head">
+                <Switch checked={on} onChange={(v) => s.set(p.ezoic.enabledKey, v)} label={`${p.page} — ${p.title}`} />
+                <span className="ax-pill">{AD_FORMATS[p.format].label}</span>
+              </div>
+              <p className="ax-hint">{p.desc}</p>
+              <input
+                className="ax-input sm ax-mono"
+                placeholder="Numéro du placeholder Ezoic, ex. 101"
+                value={s.form[p.ezoic.placeholderKey] || ""}
+                onChange={(e) => s.set(p.ezoic.placeholderKey, e.target.value.trim())}
+                disabled={!on}
+                inputMode="numeric"
+                aria-label={`Placeholder Ezoic — ${p.page}`}
+              />
+            </div>
+          );
+        })}
+      </section>
+      <aside className="ax-stack">
+        <section className="ax-card">
+          <SectionTitle>Régie publicitaire</SectionTitle>
+          <Seg ariaLabel="Régie" options={AD_PROVIDERS} value={provider} onChange={(v) => s.set("adsProvider", v)} />
+          <p className="ax-hint" style={{ marginTop: 10 }}>
+            Une seule régie à la fois. Avec Ezoic, adsbygoogle.js n&apos;est plus chargé. « Aucune pub » coupe tout (interrupteur d&apos;arrêt).
+            Prend effet au prochain déploiement.
+          </p>
+          <Field label="Modules du pilote" hint={'Ids séparés par des virgules (ex. maths_cours, comptagen1_cours), « blog » pour les articles, « * » pour tout.'}>
+            <textarea className="ax-input ax-mono" rows={3} value={pilotText} onChange={(e) => s.set("ezoicPilotModules", e.target.value)} />
+          </Field>
+          <p className="ax-hint">{pilot.length ? `${pilot.length} entrée(s) dans le pilote.` : "Pilote vide : aucune page ne reçoit Ezoic."}</p>
+          <Switch checked={s.form.ezoicAnchorEnabled !== false} onChange={(v) => s.set("ezoicAnchorEnabled", v)} label="Bannière collante du bas (anchor)" />
+          <button
+            type="button"
+            className="ax-btn primary block"
+            style={{ marginTop: 12 }}
+            disabled={!s.dirty || s.saving || badNum}
+            onClick={async () => {
+              try {
+                await s.save("Ezoic");
+                toast.success("Ezoic enregistré", "Actif sur le site après le prochain déploiement.");
+              } catch (err) {
+                toast.error("Échec", err.message);
+              }
+            }}
+          >
+            <Icon name="save" /> Enregistrer
+          </button>
+        </section>
+        <Alert tone="info">
+          Avant d&apos;allumer : /ads.txt doit rediriger vers le gestionnaire ads.txt d&apos;Ezoic (public/_redirects) et les numéros de
+          placeholder doivent exister chez Ezoic. Seuils d&apos;arrêt : PLAN_EZOIC.md §6.
+        </Alert>
       </aside>
     </div>
   );
@@ -897,7 +986,7 @@ export default function Monetisation() {
         Les bannières de tes partenaires (vendues en direct) et les blocs Google AdSense. La boutique de cahiers se gère dans Contenu › Boutique.
       </Hero>
       <Tabs tabs={TABS} value={tab} onChange={setTab} />
-      {tab === "partenaires" ? <Partners /> : <AdSense />}
+      {tab === "partenaires" ? <Partners /> : tab === "ezoic" ? <Ezoic /> : <AdSense />}
     </>
   );
 }

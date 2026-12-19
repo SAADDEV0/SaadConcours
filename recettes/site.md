@@ -55,7 +55,7 @@ keep Droit — la FSJES, c'est l'économie-gestion et le droit »). Pages, conso
 Une demande « ajoute un cours ENCG », « ajoute un concours TAFEM » ou « ajoute un sujet Taalim » : **ne pas
 recréer l'espace**, le signaler et demander. Un sujet de Master d'une ENCG suit C1/C2.
 
-### X3 — Emplacements publicitaires (AdSense)
+### X3 — Emplacements publicitaires (AdSense / Ezoic)
 Les emplacements sont listés dans `app/_shared/adPlacements.js` (clé, page, format, hauteur
 réservée, champs de settings). Une page pose `<AdSlot settings={settings} placement="…" />` ; la
 console (Monétisation › Google AdSense) construit son formulaire depuis la même liste.
@@ -64,6 +64,22 @@ console (Monétisation › Google AdSense) construit son formulaire depuis la m�
 - **Règles** : jamais au-dessus du H1 ; entre deux parties naturelles, jamais au milieu d'un QCM ;
   au plus 3 blocs par page (colonne latérale comprise) ; colonne latérale = grand écran seulement.
 - Un bloc réserve sa hauteur (pas de saut de page) et se replie si Google n'a rien à servir.
+- **Régie** (`adsProvider` : `adsense` par défaut, `ezoic`, `none` = interrupteur d'arrêt), console
+  Monétisation › Ezoic. Une seule régie à la fois ; avec Ezoic, `adsbygoogle.js` n'est plus chargé. Tout
+  changement de régie demande un déploiement. Plan, pilote et seuils d'arrêt : `PLAN_EZOIC.md`.
+- **Ezoic** : seuls les emplacements qui ont un bloc `ezoic` dans `AD_PLACEMENTS` (`cours_chapitre`,
+  `droit_chapitre`, `article_bottom`) et seulement sur les pages dont la page passe un `scope`
+  (`<AdSlot … scope={c.id} />`, `scope="blog"`) présent dans `ezoicPilotModules` (`*` = tout). Les scripts
+  Ezoic (consentement puis `sa.min.js`) se chargent depuis `app/_shared/EzoicSlot.js` seulement sur ces
+  pages, après l'hydratation. Vignettes, interstitiels, vidéo, rails latéraux coupés en code et chez Ezoic.
+  Tailles servies plafonnées à la hauteur réservée (`EZOIC_SIZES`) → CLS 0.
+- **Ajouter un emplacement Ezoic** : bloc `ezoic: { enabledKey, placeholderKey }` sur l'entrée, le
+  placeholder créé chez Ezoic (EzoicAds › Placeholders), `scope` dans la page. Jamais dans les onglets
+  Cours / Exercices / Résumé / QCM, jamais sur accueil, listes, concours, boutique, recherche, évaluation,
+  Bac, prépa ; au plus 3 annonces par page bannière collante comprise.
+- **Passer à Ezoic** : décommenter la ligne `/ads.txt` de `public/_redirects` (vérifier d'abord que le
+  fichier Ezoic répond 200 et contient `pub-5993944156610700`), puis régie = Ezoic, pilote, déployer,
+  vérifier `?ez_js_debugger=1` et les Web Vitals GA4 (`app/_shared/WebVitals.js`).
 
 ### X4 — Chaîne WhatsApp sur le site
 Lien de la chaîne : `whatsapp` dans `settings.json` (console : Réglages › Réseaux sociaux ›

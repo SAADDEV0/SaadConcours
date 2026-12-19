@@ -24,12 +24,38 @@
 //
 // `format` : horizontal (bannière responsive), rectangle (dans le contenu),
 // vertical (colonne latérale).
+//
+// Régie (`adsProvider` dans settings.json, console Monétisation › Ezoic) :
+// "adsense" (défaut), "ezoic" ou "none" (interrupteur d'arrêt). Une seule
+// régie à la fois. Avec Ezoic, seuls les emplacements qui ont un bloc `ezoic`
+// (chapitres de cours et de droit, fin d'article) peuvent afficher une
+// annonce, et seulement sur les modules listés dans `ezoicPilotModules`
+// ("*" = tous) : voir PLAN_EZOIC.md. Jamais sur l'accueil, les listes, les
+// fiches concours, la boutique, la recherche, l'évaluation, le Bac ou la prépa.
 
 export const AD_FORMATS = {
   horizontal: { label: "Bannière responsive", adFormat: "auto", reserve: { mobile: 280, desktop: 120 } },
   rectangle: { label: "Rectangle dans le contenu", adFormat: "auto", reserve: { mobile: 280, desktop: 280 } },
   vertical: { label: "Colonne latérale 300 × 600", adFormat: "vertical", reserve: { mobile: 0, desktop: 600 } },
 };
+
+// Tailles qu'Ezoic a le droit de servir par format : jamais plus haut que la
+// hauteur réservée (mobile 280 / ordinateur 120 ou 280), donc rien ne saute.
+export const EZOIC_SIZES = {
+  horizontal: { mobile: ["336x280", "300x250", "320x100", "320x50"], desktop: ["728x90", "970x90", "468x60"] },
+  rectangle: { mobile: ["336x280", "300x250"], desktop: ["336x280", "300x250", "728x90"] },
+};
+
+export const AD_PROVIDERS = [
+  { value: "adsense", label: "Google AdSense" },
+  { value: "ezoic", label: "Ezoic" },
+  { value: "none", label: "Aucune pub" },
+];
+
+export function adsProvider(settings) {
+  const v = settings?.adsProvider;
+  return v === "ezoic" || v === "none" ? v : "adsense";
+}
 
 export const AD_PLACEMENTS = [
   {
@@ -67,6 +93,17 @@ export const AD_PLACEMENTS = [
     format: "horizontal",
     enabledKey: "adsCoursChapitreEnabled",
     slotKey: "adsCoursChapitreSlot",
+    ezoic: { enabledKey: "ezoicCoursChapitreEnabled", placeholderKey: "ezoicCoursChapitrePlaceholder" },
+  },
+  {
+    key: "droit_chapitre",
+    page: "Chapitre de droit",
+    title: "Sous le chapitre",
+    desc: "Sous les onglets Cours / Exercices / Résumé / QCM d'un chapitre de droit, avant les sujets liés.",
+    format: "horizontal",
+    enabledKey: "adsDroitChapitreEnabled",
+    slotKey: "adsDroitChapitreSlot",
+    ezoic: { enabledKey: "ezoicDroitChapitreEnabled", placeholderKey: "ezoicDroitChapitrePlaceholder" },
   },
   {
     key: "cours_module",
@@ -103,6 +140,7 @@ export const AD_PLACEMENTS = [
     format: "rectangle",
     enabledKey: "adsArticleBottomEnabled",
     slotKey: "adsArticleBottomSlot",
+    ezoic: { enabledKey: "ezoicArticleBottomEnabled", placeholderKey: "ezoicArticleBottomPlaceholder" },
   },
 ];
 
@@ -113,11 +151,43 @@ export function adPlacement(key) {
 // Réglages AdSense d'un emplacement, ou null s'il ne doit rien afficher.
 export function adConfig(settings, key) {
   const p = adPlacement(key);
-  if (!p || !settings?.adsEnabled || !settings?.adsPublisherId) return null;
+  if (!p || adsProvider(settings) !== "adsense" || !settings?.adsEnabled || !settings?.adsPublisherId) return null;
   const slot = String(settings[p.slotKey] || "").trim();
   if (!settings[p.enabledKey] || !slot) return null;
   return { ...p, ...AD_FORMATS[p.format], publisherId: settings.adsPublisherId, slot };
 }
 
+// Modules qui reçoivent Ezoic : liste (tableau ou texte séparé par des
+// virgules) d'ids de module (`maths_cours`, `introduction-etude-droit-s1`…),
+// "blog" pour les articles, "*" pour tout ce qui est éligible.
+export function ezoicPilotList(settings) {
+  const v = settings?.ezoicPilotModules;
+  const list = Array.isArray(v) ? v : String(v || "").split(/[,\s]+/);
+  return list.map((x) => String(x).trim()).filter(Boolean);
+}
+
+// Réglages Ezoic d'un emplacement sur une page, ou null s'il ne doit rien
+// afficher. `scope` = id du module (chapitres) ou "blog" (articles) ; sans
+// scope (prépa, listes…), jamais d'Ezoic.
+export function ezoicConfig(settings, key, scope) {
+  const p = adPlacement(key);
+  if (!p?.ezoic || !scope || adsProvider(settings) !== "ezoic") return null;
+  if (!settings?.[p.ezoic.enabledKey]) return null;
+  const placeholder = Number.parseInt(String(settings?.[p.ezoic.placeholderKey] || "").trim(), 10);
+  if (!Number.isInteger(placeholder) || placeholder <= 0) return null;
+  const pilot = ezoicPilotList(settings);
+  if (!pilot.includes("*") && !pilot.includes(scope)) return null;
+  return { ...p, ...AD_FORMATS[p.format], placeholder, sizes: EZOIC_SIZES[p.format], anchor: settings?.ezoicAnchorEnabled !== false };
+}
+
+export const EZOIC_PLACEMENTS = AD_PLACEMENTS.filter((p) => p.ezoic);
+
 // Tous les champs de settings.json lus par les emplacements (console).
-export const AD_SETTING_KEYS = ["adsEnabled", "adsPublisherId", ...AD_PLACEMENTS.flatMap((p) => [p.enabledKey, p.slotKey])];
+export const AD_SETTING_KEYS = [
+  "adsProvider",
+  "adsEnabled",
+  "adsPublisherId",
+  "ezoicPilotModules",
+  "ezoicAnchorEnabled",
+  ...AD_PLACEMENTS.flatMap((p) => [p.enabledKey, p.slotKey, ...(p.ezoic ? [p.ezoic.enabledKey, p.ezoic.placeholderKey] : [])]),
+];
