@@ -1,6 +1,6 @@
 # Ezoic plan: at least 200 DH a month without losing speed or Google rankings
 
-Written 19 Dec 2026. Owner: Saad. Status: **Incubator application in progress** (steps 1–2 done 19 Dec; step 3 = deploy the JS integration). Phase 1 code ready behind the switch. Baseline started 19 Dec.
+Written 19 Dec 2026. Owner: Saad. Status: **Incubator review pending** (all 3 steps done 19 Dec, answer within 2 weeks by email). Pilot live on 2 modules, ads only after approval. Baseline started 19 Dec.
 
 ## 1. Goal and numbers
 
@@ -114,6 +114,7 @@ If it still pays under ~150 DH after 60 days, remove Ezoic: the speed and rankin
 | 2026-12-19 | Step 2 « Apply to Google Ad Manager » = Complete. Step 3 = JavaScript integration (Ezoic « Check connection » needs the scripts live). Placeholders page stays blank until connected | — |
 | 2026-12-19 | **Phase 1 code built, switch OFF** (`adsProvider` absent = AdSense, live site unchanged): `EzoicSlot.js` (loader only on pages with an Ezoic slot, after hydration; CMP → sa.min.js in order; interstitial/vignette/video/side rails off in code), `droit_chapitre` placement, `ezoicPilotModules`, console tab Monétisation › Ezoic, privacy section + embed (only when Ezoic), `/ads.txt` redirect prepared but commented (Ezoic's file is 404 until connected). Local test with Ezoic on for `maths_cours`: scripts on that page only, none on probas / home / concours, no adsbygoogle.js, 1 slot under the tabs, mobile reserve 302 px, **CLS 0**; Ezoic answers « Monetization not allowed for site » (expected before approval) | — |
 | 2026-12-19 | In-content slot (§4.4) **not built**: the chapter text lives inside the Cours tab, and the hard rule is never inside the tabs. Pilot = `cours_chapitre` + mobile anchor (2 ads/page) | — |
+| 2026-12-19 | **Deployed** `3c352a8`: adsProvider = ezoic, pilot `maths_cours, comptagen1_cours`, placeholder **101 provisional** (real number to set once Ezoic opens Placeholders). Live check: maths chapter has the slot + Ezoic scripts, no adsbygoogle.js; probas and home have no Ezoic; page still static (no x-opennext). Ezoic setup now « **Pending, no action required** »: Incubator review, up to 2 weeks, result by email | — |
 | 2026-12-19 | Real-user speed: `app/_shared/WebVitals.js` (Next's built-in `useReportWebVitals`, no new dependency) sends GA4 events `LCP` / `INP` / `CLS` (`value` in ms, CLS × 1000; `metric_rating`). Live after next deploy; read after 7 days | — |
 | 2026-12-19 | **Lab baseline, PageSpeed Insights mobile** (pagespeed.web.dev, before any Ezoic code). Pilot split proposed: test = maths, comptagen1; control = probas, micro | see table below |
 
