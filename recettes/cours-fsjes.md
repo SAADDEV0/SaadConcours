@@ -430,6 +430,20 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   `lib/datesContenu.json` indexés cours par cours (version de l'index + l'entrée du cours, `git
   hash-object -w` + `git update-index --cacheinfo`), puis `git commit` sans chemin ; ne pas committer
   les lignes de `datesContenu.json` étrangères à la tâche (ex. pages Bac absentes du sparse-checkout).
+  `refaire les 2 cours les plus visités (sans cours déjà refaits)` (2026-12-19) → `maths_cours` et `probas_cours`
+  (classement Search Console du 17 décembre : micro, introgestion, macro1, ecomaroc, introdroit et comptagen1 déjà
+  refaits). Chrome déconnecté et navigateur intégré sans compte Google : le classement a été relu dans le transcript
+  de la session du 17 (`~/.claude/projects/…/*.jsonl`, grep sur `saadconcours.space/cours/`) ; D1 (`wrangler d1
+  execute`) demande un `CLOUDFLARE_API_TOKEN`. Programme : `tcn_gestion.pdf` / `tcn_economie.pdf` se téléchargent
+  sur **www**.umi.ac.ma (sans `www`, pas de réponse). Mathématiques S1 = fonctions d'une variable (ln, exp, élasticité,
+  Taylor, optimisation), fonctions de deux variables, intégrales, suites, matrices : les chapitres « deux variables » et
+  « primitives et calcul intégral » vivent dans la Prépa ECT (sortis de `maths_cours` le 2026-11-21, 301 en place) →
+  pas réécrits (règle 1.6), mais liés **depuis les chapitres** 5 et 6 : le texte placé avant `# CHAPITRE 1` n'est
+  affiché nulle part sur le site. Sources lues : fdc.ma (Pr. Ait Cheikh, cours, TD corrigés et examen blanc de
+  probabilités ; Pr. Mourbat, séries ; Pr. Zahraoui), TD et notes « Mathématiques pour l'économie » de H. El Mahjour
+  (TC Gestion). Une section nouvelle par chapitre (avant `## N.k Méthode`), exercices 4 à 6, 3 QCM, résumés à 9-11
+  puces ; assemblage par script avec contrôle d'aller-retour du fichier de compléments (tableaux `choix` écrits
+  `["a", "b"]`, comme l'original, sinon tout le fichier apparaît modifié).
 - Modifier : éditer `content` (respecter la convention), ou le fichier de compléments, puis
   contrôle [§1.9](controle-cours.md#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06)
   (`node scripts/controle-cours.mjs <id>`) : une réécriture est l'occasion de remettre les chiffres
