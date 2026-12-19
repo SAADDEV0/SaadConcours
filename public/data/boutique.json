@@ -1837,5 +1837,49 @@
     "vedette": true,
     "available": true,
     "dateAjout": "2026-12-18"
+  },
+  {
+    "id": "cahier-marketing-operationnel-s5",
+    "titre": "Cahier de préparation — Marketing Opérationnel (S5)",
+    "sousTitre": "Plan d'action, prix, distribution, plan média, promotion, force de vente et digital en français simple, 73 QCM corrigés, 39 exercices corrigés et 5 examens blancs pour réussir l'examen du S5.",
+    "niveau": "licence",
+    "matiere": "Marketing Opérationnel",
+    "cours": "marketingop_cours",
+    "description": "Ce cahier prépare l'examen de **Marketing Opérationnel**, un module du semestre 5 de la Licence Économie et Gestion (parcours Gestion, filière Marketing et actions commerciales) dans les FSJES. Il suit le cours chapitre par chapitre : le **plan d'action** et son budget, la gestion du **produit** et de la marque, les décisions de **prix**, la **distribution** et le merchandising, le **plan média**, la **promotion des ventes** et la fidélisation, la **force de vente**, puis le **marketing digital** et le commerce en ligne. Le cahier est écrit en **français simple** : des phrases courtes, chaque mot important expliqué avec sa traduction arabe.\n\nChaque chapitre suit le même plan : l'essentiel du cours avec des exemples marocains, les définitions à réciter, les formules à retenir, un schéma, les pièges de l'examen, 6 QCM, 2 questions de cours avec une réponse modèle et le TD du chapitre (4 exercices, du calcul direct au cas de niveau examen). Chaque corrigé pose la formule, fait le calcul en entier, finit par une **décision** chiffrée et renvoie à la partie du cours gratuit à revoir. On y calcule tout ce que demandent les examens : contribution et volume minimal, part de voix, ROI d'une action, écarts sur prix, marché et part de marché, cannibalisation, modèle de Parfitt-Collins, élasticité et volume d'équilibre, prix d'acceptabilité, marges en cascade, DN et DV, CPM utile, GRP et couverture, méthode des scores, coût d'une promotion, valeur client, effectif et coût d'une visite d'un vendeur, CAC, ROAS et enchère au clic.\n\nLe cadre marocain est présent partout : loi 104-12 sur la liberté des prix et la concurrence, loi 31-08 sur la protection du consommateur, loi 77-03 et HACA pour la publicité audiovisuelle, loi 09-08 et CNDP pour la prospection, paiement à la livraison dans le commerce en ligne. À la fin : la méthodologie de l'épreuve, **cinq examens blancs** corrigés avec barème, dont un sujet au format de la faculté, et un **mémo de la veille** avec toutes les formules.\n\nLe cours complet reste gratuit sur le site : [Marketing Opérationnel (S5)](/cours/marketingop_cours). Le cahier y ajoute l'entraînement et la méthode, dans un seul PDF à lire sur ton téléphone ou à imprimer.",
+    "sommaire": [
+      "Bienvenue, plan de révision en 14 jours ou en 7 jours",
+      "Partie 0 · Les 51 mots du marketing opérationnel (français-arabe)",
+      "Chapitre 1 · Le marketing opérationnel : du plan d'action au tableau de bord",
+      "Chapitre 2 · La gestion opérationnelle du produit et de la marque",
+      "Chapitre 3 · Les décisions de prix opérationnelles",
+      "Chapitre 4 · La distribution, le trade marketing et le merchandising",
+      "Chapitre 5 · La communication publicitaire et le plan média",
+      "Chapitre 6 · La promotion des ventes, le marketing direct et la fidélisation",
+      "Chapitre 7 · La force de vente : dimensionner, rémunérer, piloter",
+      "Chapitre 8 · Le marketing digital et le commerce en ligne",
+      "Partie 9 · La méthodologie des épreuves",
+      "Partie 10 · Cinq examens blancs corrigés",
+      "Partie 11 · Le mémo de la veille"
+    ],
+    "pointsForts": [
+      "Tout le module en français simple, avec des exemples marocains, chaque mot expliqué avec sa traduction arabe",
+      "Un TD de 4 exercices corrigés après chaque chapitre, du calcul direct au cas d'examen, avec renvoi au cours gratuit",
+      "73 QCM corrigés et expliqués",
+      "16 questions de cours avec une réponse modèle",
+      "5 examens blancs corrigés avec barème, dont un sujet au format de la faculté",
+      "Chaque calcul écrit en entier et conclu par une décision : rentable ou non, et à quelles conditions",
+      "Lexique de 51 mots en français-arabe et un mémo de la veille avec toutes les formules"
+    ],
+    "prix": 50,
+    "prixBarre": null,
+    "devise": "MAD",
+    "pages": 98,
+    "format": "PDF",
+    "couverture": "images/boutique/cahier-marketing-operationnel-s5/couverture-v1.webp",
+    "apercu": "",
+    "badge": "Nouveau",
+    "vedette": true,
+    "available": true,
+    "dateAjout": "2026-12-19"
   }
 ]
