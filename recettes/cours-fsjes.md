@@ -444,6 +444,18 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   (TC Gestion). Une section nouvelle par chapitre (avant `## N.k Méthode`), exercices 4 à 6, 3 QCM, résumés à 9-11
   puces ; assemblage par script avec contrôle d'aller-retour du fichier de compléments (tableaux `choix` écrits
   `["a", "b"]`, comme l'original, sinon tout le fichier apparaît modifié).
+  `refais le cours le plus visité (pas les cours déjà refaits)` (2026-12-20) → `managementorg_cours` (classement du
+  17 décembre : il ne reste ensuite que `choixinvest_cours` dans le top 10 ; au-delà, relire Search Console).
+  Programme : maquette `tcn_gestion.pdf` (S3, « Management des organisations »). Sources : examens blancs corrigés de
+  Management II (fdc.ma, Pr Temnati et Pr Debbagh) ; les PDF de la Pr Benhida arrivent tronqués par `curl`.
+  Sections nouvelles choisies **absentes des autres cours de management** (`managementfond`, `introgestion`,
+  `managementstrat` ont déjà les rôles de Mintzberg, Katz, PDCA, biais, SWOT) : grep sur `cours.json` et
+  `lib/fsjesContenu/` avant de choisir. Pièges d'assemblage : (1) `String.replace(x, chaîne)` interprète `$2`, `$$`,
+  `$&` du LaTeX → toujours `replace(x, () => chaîne)` ; (2) le fichier de compléments est en CRLF dans la copie de
+  travail → normaliser en LF, réécrire en CRLF ; (3) un `### Exercice` collé à `</details>` sans ligne vide est avalé
+  par le bloc HTML (exercice non compté) ; (4) le module a un cahier payant (`docs/cahier-<module>/contenu/*.mjs`) :
+  comparer les cas (titres, villes, auteurs) et réécrire tout exercice trop proche (règle « cahier exclusif »).
+  `npm run dates:contenu` retire les pages Bac absentes du sparse-checkout : n'indexer que les lignes du module.
 - Modifier : éditer `content` (respecter la convention), ou le fichier de compléments, puis
   contrôle [§1.9](controle-cours.md#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06)
   (`node scripts/controle-cours.mjs <id>`) : une réécriture est l'occasion de remettre les chiffres
