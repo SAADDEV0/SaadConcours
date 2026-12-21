@@ -464,6 +464,12 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   par le bloc HTML (exercice non compté) ; (4) le module a un cahier payant (`docs/cahier-<module>/contenu/*.mjs`) :
   comparer les cas (titres, villes, auteurs) et réécrire tout exercice trop proche (règle « cahier exclusif »).
   `npm run dates:contenu` retire les pages Bac absentes du sparse-checkout : n'indexer que les lignes du module.
+  `refais Introduction aux Sciences Économiques` (2026-12-21) → `introeco_cours`, enrichi chapitre par chapitre. Maquette :
+  `https://www.umi.ac.ma/wp-content/uploads/2026/03/tcn_economie.pdf` (avec `www`). Supports lisibles : Khouilid (Aïn Chock,
+  mastercours.ma), Abdellaoui (FSJES Fès) et « Introduction à l'économie » (mcours.net), TD de l'EST Laâyoune. Les courants
+  restent dans `histpensee` : un seul tableau ici. Bonnes réponses des QCM réparties entre A, B, C et D. **Deux sessions
+  peuvent modifier `cours.json` en même temps** : ne remplacer que le `content` du module dans le fichier actuel (jamais
+  réécrire depuis HEAD) et n'indexer que ses lignes (`git hash-object -w` + `git update-index --cacheinfo`).
   `refais le cours le plus visité (tu ne refais pas les cours déjà refaits)` (2026-12-21) → `choixinvest_cours` (dernier
   du top 10 du 17 décembre : **le top 10 est épuisé**, la prochaine demande doit relire Search Console, 28 jours, filtre
   `/cours/`, et écarter les cours dont le dernier commit est « cours refait »). Programme : descriptif de la licence de la
