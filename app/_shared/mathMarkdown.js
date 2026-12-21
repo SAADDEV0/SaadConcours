@@ -166,13 +166,30 @@ function loadKatexFallback() {
   return fallbackPromise;
 }
 
+// Les deux scripts de MathScripts se chargent sans ordre garanti. Quand auto-render arrive avant
+// katex (vu le 21/12 sur un chapitre de prépa), il garde une référence vide à katex : chaque appel
+// lève une TypeError et les formules restent brutes jusqu'au rechargement de la page. On le
+// recharge alors une fois, katex étant là ; l'erreur survient avant toute modification du bloc.
+let autoRenderPromise = null;
+function rechargerAutoRender() {
+  if (!autoRenderPromise) autoRenderPromise = loadScript(`${KATEX_FALLBACK}/contrib/auto-render.min.js`);
+  return autoRenderPromise;
+}
+
 export function renderMathWhenReady(el) {
   if (!el) return Promise.resolve();
   return new Promise((resolve) => {
     const start = Date.now();
+    let rechargements = 0;
     (function attempt() {
-      if (window.renderMathInElement) {
-        window.renderMathInElement(el, { delimiters: KATEX_DELIMITERS, throwOnError: false });
+      if (window.katex && window.renderMathInElement) {
+        try {
+          window.renderMathInElement(el, { delimiters: KATEX_DELIMITERS, throwOnError: false });
+        } catch (e) {
+          if (rechargements++ > 1) throw e;
+          rechargerAutoRender().then(attempt);
+          return;
+        }
         // Les formules ont maintenant leur vraie largeur : chrome.js
         // (markScrollables) repère celles qui dépassent de l'écran.
         window.dispatchEvent(new CustomEvent("sc:content-rendered", { detail: el }));
