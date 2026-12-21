@@ -157,10 +157,11 @@ sujets en base (formats, langues, matières, facultés) : rien à retoucher quan
 Espace **« Prépa ECT / ECS »** (`lib/espaces.js`, clé `prepa`, couleur sky), créé le 2026-11-15 (« on va
 commencer à travailler sur classe prépa ECS et ECT », ECT d'abord). Niveau de concours `cnaem`
 (`lib/concoursNiveaux.js`, `isCnaem`, `optionCnaem`), liste `/concours/cnaem` (`app/concours/cnaem/page.js`,
-avec le tableau des épreuves et coefficients de la notice CNAEM 2024), onglet ouvert au premier sujet publié
+avec le tableau des épreuves et coefficients de la notice CNAEM 2026), onglet ouvert au premier sujet publié
 (`concours-cnaem`, `lib/contenusPublies.mjs`). Le CNAEM ouvre les 12 ENCG, l'ESCA et Rabat Business School
-(1 240 places en 2024) ; l'ISCAE n'y est plus. Précédent : 10 sujets ECT (2026-11-15) — économie-droit 2017
-à 2020, maths 2014, 2015, 2017 et 2019, gestion-management-informatique 2019 et 2020.
+(1 240 places en 2026) ; l'ISCAE n'y est plus. Précédent : 10 sujets ECT (2026-11-15) — économie-droit 2017
+à 2020, maths 2014, 2015, 2017 et 2019, gestion-management-informatique 2019 et 2020 ; puis 6 sujets ECS (2026-12-21) — maths 2014,
+2017 et 2020, entreprise 2019 et 2020, HGGMC 2019.
 1. **Fiche** (`concours.json`, schéma de la section C avec ces valeurs) : `id` `<annee>_CNAEM_<ECT|ECS>_<EcoDroit|Maths|Gestion>`,
    `ville: ""` (concours national : aucun hub de ville), `etablissement: "CNAEM"`, `filiere`
    `"Option technologique (ECT)"` ou `"Option scientifique (ECS)"`, `categorie: "CPGE"` (`lib/taxonomy.js`),
@@ -194,9 +195,12 @@ avec le tableau des épreuves et coefficients de la notice CNAEM 2024), onglet o
    publiés par erreur dans la Licence (chapitres 9 à 12 de `maths_cours`, `infogestion_cours`), retirés le
    même jour avec des 301 vers `/prepa/ect/…` (`public/_redirects`). Dans les gabarits md`…` de compléments,
    aucun backtick : code en blocs `~~~`, formules de tableur en `<code>`, références absolues de tableur
-   décrites en phrase (« touche F4 »), jamais avec `$`. Restent à faire, en cours de prépa : algèbre et
-   probabilités ECT, économie, droit, gestion, épreuves communes (culture générale, résumé, anglais, arabe),
-   puis toute l'option ECS (mathématiques, informatique, HGGMC). Les chapitres « prépa » d'`algebre_cours`
+   décrites en phrase (« touche F4 »), jamais avec `$`. Ajoutés le 2026-12-21 : `probabilites-ect` (5 chapitres) et
+   `algebre-ecs` (4 chapitres, premier cours ECS). Chaque nouveau cours reçoit son motif dans `MOTIFS_PREPA`.
+   Programme officiel : Python (plus Scilab), et pas de fonctions de plusieurs variables en maths ECT (le chapitre 2
+   d'`analyse-ect` le signale). Restent à faire, en cours de prépa : algèbre ECT, économie, droit, gestion, épreuves
+   communes (culture générale, résumé, anglais, arabe), puis, en ECS, analyse, probabilités, informatique, entreprise
+   et HGGMC. Les chapitres « prépa » d'`algebre_cours`
    (FSJES S2, chapitres 8 et 9, ajoutés le 2026-11-16) mélangent encore les deux : à traiter sur décision de Saad.
 2. **Source** : groupe-reussite.fr, page « annales concours Maroc CNAEM »
    (`/ressources/annales-concours-maroc-cnaem/`, PDF `…/Annales/concours-maroc/cnaem/cnaem-<epreuve>-ect-<annee>.pdf` ;
@@ -222,5 +226,6 @@ avec le tableau des épreuves et coefficients de la notice CNAEM 2024), onglet o
 6. Écriture par script (fiches en fin de tableau + miroirs `extraits/` et `corriges/`), contrôles de C1
    (rendu `marked`, `$` appariés, `formatQCM` sans `<!--c-->`, `git diff --numstat` = ajouts seuls), puis
    `npm run check`. Mettre à jour la ligne CNAEM de `public/llms.txt` (sessions et épreuves couvertes).
-   Suite logique : les épreuves de l'option ECS, puis les épreuves communes (dissertation de culture générale,
-   résumé, anglais).
+   Sujets disponibles à la source, pas encore en ligne (relevé du 2026-12-21) : ECS maths 2013, 2016 et 2019 (scans),
+   ECS entreprise 2015, 2017 et 2018, ECT éco-droit 2012 à 2016, ECT gestion 2012 à 2018, maths ECT 2018 (scan),
+   anglais 2014, 2015 et 2019.

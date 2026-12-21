@@ -1,5 +1,5 @@
 import { getAllPrepa, getPublicConcours, getCorrigeIdsLocal, getSettings } from "@/lib/store";
-import { isPrepaPublie, prepaModuleHref, prepaOptionHref, prepaOptionOuverte } from "@/lib/prepa";
+import { PREPA_OPTIONS, isPrepaPublie, prepaModuleHref, prepaOptionHref, prepaOptionOuverte } from "@/lib/prepa";
 import AdSlot from "../../_shared/AdSlot";
 import { chromeHtml, footerHtml } from "../../_shared/chrome";
 import { breadcrumbJsonLd, collectionJsonLd } from "../../_shared/listingSchema";
@@ -18,15 +18,15 @@ const PATH = "/concours/cnaem";
 export const metadata = {
   title: "Concours CNAEM : sujets ECT et ECS avec corrigés",
   description:
-    "Sujets réels du CNAEM (accès aux ENCG après la prépa ECT ou ECS) : économie-droit, gestion-management, mathématiques, avec corrigés détaillés.",
+    "Sujets réels du CNAEM (accès aux ENCG après la prépa ECT ou ECS) : économie-droit, gestion, mathématiques, entreprise, HGGMC, avec corrigés détaillés.",
   alternates: { canonical: PATH },
   // Un openGraph posé ici remplace celui de la racine, image comprise.
   openGraph: { title: "Concours CNAEM : sujets ECT et ECS avec corrigés", url: PATH, images: ["/opengraph-image"] },
 };
 
-// Épreuves écrites et coefficients, notice officielle du CNAEM, session 2024
+// Épreuves écrites et coefficients, notice officielle du CNAEM, session 2026
 // (total 30 dans chaque option). À revoir à chaque nouvelle notice.
-const NOTICE = "2024";
+const NOTICE = "2026";
 const EPREUVES = {
   ECT: [
     { nom: "Gestion, management et informatique", duree: "4 h", coef: 8 },
@@ -62,21 +62,26 @@ function buildFaq({ total, anneeMin, anneeMax, options }) {
     {
       question: "Qu'est-ce que le CNAEM ?",
       answer:
-        "Le Concours national d'accès aux écoles de management (CNAEM) est le concours que passent, en fin de deuxième année, les élèves des classes préparatoires économiques et commerciales (CPGE), option technologique (ECT) ou scientifique (ECS). Il ouvre l'accès en première année du cycle grande école des douze ENCG et de deux écoles privées associées (ESCA et Rabat Business School) : 1 240 places à la session 2024.",
+        "Le Concours national d'accès aux écoles de management (CNAEM) est le concours que passent, en fin de deuxième année, les élèves des classes préparatoires économiques et commerciales (CPGE), option technologique (ECT) ou scientifique (ECS). Il ouvre l'accès en première année du cycle grande école des douze ENCG et de deux écoles privées associées (ESCA et Rabat Business School) : 1 240 places à la session 2026.",
     },
     {
       question: "Comment se déroule le concours ?",
       answer:
-        "Trois jours d'écrits en mai (admissibilité), puis des oraux en juin (admission) : un entretien individuel sur le projet du candidat, un entretien sur un texte de presse tiré au sort et un entretien en anglais. Depuis 2024, une note minimale (seuil pédagogique) est exigée dans plusieurs épreuves écrites pour être admissible. Les places sont ensuite attribuées en ligne selon le classement et les vœux.",
+        "Trois jours d'écrits en mai (admissibilité), puis des oraux en juin (admission) : un entretien individuel sur le projet du candidat, un entretien sur un texte de presse tiré au sort et un entretien en anglais. Un candidat dont la moyenne à l'écrit est inférieure à 4/20 ne peut pas être admissible (arrêté n° 1066.25 du 21 avril 2025). L'écrit et l'oral comptent chacun pour la moitié de la note finale. Les places sont ensuite attribuées en ligne selon le classement et les vœux.",
     },
     {
       question: "Quelles sont les épreuves écrites de l'option ECT ?",
       answer:
-        "Gestion, management et informatique (4 h, coefficient 8), mathématiques (4 h, coefficient 6) et économie-droit (4 h, coefficient 6), plus les épreuves communes aux deux options : dissertation de culture générale (3 h, coefficient 3), anglais (2 h, coefficient 3), résumé de texte (2 h, coefficient 2) et culture arabe et traduction (2 h, coefficient 2). Ce sont les chiffres de la notice de la session 2024.",
+        "Gestion, management et informatique (4 h, coefficient 8), mathématiques (4 h, coefficient 6) et économie-droit (4 h, coefficient 6), plus les épreuves communes aux deux options : dissertation de culture générale (3 h, coefficient 3), anglais (2 h, coefficient 3), résumé de texte (2 h, coefficient 2) et culture arabe et traduction (2 h, coefficient 2). Ce sont les chiffres de la notice de la session 2026.",
+    },
+    {
+      question: "Quelles sont les épreuves écrites de l'option ECS ?",
+      answer:
+        "Mathématiques et informatique (4 h, coefficient 10), l'entreprise et son environnement (4 h, coefficient 5) et histoire, géographie et géopolitique du monde contemporain (4 h, coefficient 5), plus les mêmes épreuves communes que l'option ECT. Les mathématiques pèsent donc un tiers du total des coefficients.",
     },
     {
       question: "Quels sujets trouve-t-on ici ?",
-      answer: `${total} sujets des sessions ${anneeMin} à ${anneeMax}, ${options}, transcrits en entier, avec annexes et tableaux. On commence par les trois épreuves propres à l'option ECT ; les épreuves de l'option ECS suivront.`,
+      answer: `${total} sujets des sessions ${anneeMin} à ${anneeMax}, ${options}, avec leurs annexes et leurs tableaux. En option ECT : économie-droit, mathématiques et gestion, management et informatique. En option ECS : mathématiques et informatique, l'entreprise et son environnement, histoire, géographie et géopolitique. Les articles de presse et les extraits d'ouvrages des dossiers sont résumés, avec leur référence.`,
     },
     {
       question: "Comment les corrigés sont-ils rédigés ?",
@@ -101,8 +106,11 @@ export default async function CnaemPage() {
   const options = compte(concours, (c) => optionCnaem(c).court);
   const optionsTexte = options.map(([o, n]) => `${n} en option ${o}`).join(" et ");
   const faqs = buildFaq({ total: concours.length, anneeMin, anneeMax, options: optionsTexte });
-  // Cours de la prépa ECT (lib/prepa.js), séparés des cours de la Licence : la page n'envoie pas vers /cours.
-  const coursEct = prepaOptionOuverte("ect") ? (await getAllPrepa()).filter((c) => c.option === "ect" && isPrepaPublie(c)) : [];
+  // Cours de la prépa (lib/prepa.js), une liste par option, séparés des cours de la Licence : la page n'envoie pas vers /cours.
+  const prepa = (await getAllPrepa()).filter(isPrepaPublie);
+  const coursPrepa = PREPA_OPTIONS.filter((o) => prepaOptionOuverte(o.code))
+    .map((o) => ({ ...o, cours: prepa.filter((c) => c.option === o.code) }))
+    .filter((o) => o.cours.length > 0);
 
   return (
     <>
@@ -154,7 +162,7 @@ export default async function CnaemPage() {
           <ConcoursListing
             concours={concours}
             gridTitle="Sujets du CNAEM"
-            sideLinks={coursEct.map((c) => ({ href: prepaModuleHref(c), label: `Cours prépa ECT : ${c.module}` }))}
+            sideLinks={coursPrepa.flatMap((o) => o.cours.map((c) => ({ href: prepaModuleHref(c), label: `Cours prépa ${o.court} : ${c.module}` })))}
           />
 
           {epreuves.length > 0 && (
@@ -198,9 +206,15 @@ export default async function CnaemPage() {
             <p>
               Total des coefficients : 30 dans chaque option. En économie-droit (ECT), la sous-épreuve d&apos;économie
               (2 h 30, 60 % de la note) associe une note de synthèse sur dossier et une réflexion argumentée ; la
-              sous-épreuve de droit (1 h 30, 40 %) est un cas pratique. L&apos;épreuve de gestion part d&apos;une entreprise
+              sous-épreuve de droit (1 h 30, 40 %) est un cas pratique. En mathématiques (ECT), les exercices sont
+              indépendants et l&apos;un d&apos;eux au moins porte sur les probabilités. L&apos;épreuve de gestion part d&apos;une entreprise
               réelle présentée en annexes et la découpe en dossiers indépendants (comptabilité de gestion, finance,
               marketing, management, tableur).
+            </p>
+            <p>
+              En option ECS, l&apos;épreuve « L&apos;entreprise et son environnement » réunit deux sous-épreuves de 2 h qui
+              comptent chacune pour moitié : économie et droit, puis gestion et management. En histoire, géographie et
+              géopolitique, le candidat choisit une dissertation parmi deux sujets.
             </p>
           </section>
 
@@ -211,20 +225,21 @@ export default async function CnaemPage() {
             <p>
               {concours.length} sujets du CNAEM ({optionsTexte}), des sessions {anneeMin} à {anneeMax} : énoncés complets
               avec leurs annexes, corrigés détaillés dossier par dossier et export PDF gratuit, sans inscription.
-              {coursEct.length > 0 && (
-                <>
-                  {" "}Pour apprendre les notions qu&apos;ils demandent, les{" "}
-                  <a href={prepaOptionHref("ect")}>cours de la prépa ECT</a> sont écrits pour ces épreuves :{" "}
-                  {coursEct.map((c, i) => (
-                    <span key={c.id}>
-                      {i > 0 ? (i === coursEct.length - 1 ? " et " : ", ") : ""}
-                      <a href={prepaModuleHref(c)}>{c.module.toLowerCase()}</a>
-                    </span>
-                  ))}
-                  , chacun avec ses exercices corrigés dans l&apos;esprit du concours.
-                </>
-              )}
             </p>
+            {coursPrepa.map((o) => (
+              <p key={o.code}>
+                Pour apprendre les notions que demandent ces sujets,{" "}
+                <a href={prepaOptionHref(o.code)}>les cours de la prépa {o.court}</a> sont écrits pour les épreuves de
+                l&apos;option :{" "}
+                {o.cours.map((c, i) => (
+                  <span key={c.id}>
+                    {i > 0 ? (i === o.cours.length - 1 ? " et " : ", ") : ""}
+                    <a href={prepaModuleHref(c)}>{c.module.toLowerCase()}</a>
+                  </span>
+                ))}
+                , avec des exercices corrigés dans l&apos;esprit du concours.
+              </p>
+            ))}
           </section>
 
           <section className="cd-card sp-le-faq">

@@ -137,6 +137,10 @@ async function charger(chemin) {
   } finally { clearTimeout(t); }
 }
 
+// Les fiches de prépa n'ont pas de catégorie : le nom du module (« Mathématiques : Analyse »,
+// « Informatique de Gestion ») dit si la matière est formalisée (1 200 mots, §1.9 0).
+const sansAccents = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
 // ------------------------------------------------------------ cible → pages
 function resoudre(cible) {
   if (cible.startsWith("/")) {
@@ -149,7 +153,7 @@ function resoudre(cible) {
   if (d) return { id: cible, chemin: `/droit/${cible}`, espace: "droit", matiere: "droit", entree: d };
   const p = DONNEES.prepa.find((e) => e.id === cible);
   // L'URL d'un cours de prépa prend l'id sans le suffixe d'option (« micro-ect » → /prepa/ect/micro).
-  if (p) return { id: cible, chemin: `/prepa/${p.option}/${cible.replace(new RegExp(`-${p.option}$`), "")}`, espace: "prepa", matiere: p.category || "", entree: p };
+  if (p) return { id: cible, chemin: `/prepa/${p.option}/${cible.replace(new RegExp(`-${p.option}$`), "")}`, espace: "prepa", matiere: p.category || sansAccents(p.module), entree: p };
   return null;
 }
 
