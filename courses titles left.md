@@ -136,7 +136,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [ ] Droits réels ↔ droits réels principaux et accessoires déjà dans `droit-foncier-s4` (ch. 4-7) : renvoi possible
 - [ ] Droit de la preuve et authentification
 - [ ] Procédure pénale
-- [ ] Successions et droits patrimoniaux
+- [x] Successions et droits patrimoniaux — `successions-droits-patrimoniaux-s6` (S6), rédigé le 2026-12-21
 - [x] Modes alternatifs de règlement des conflits — `modes-alternatifs-reglement-conflits-s6` (S6), rédigé le 2026-12-06
 - [ ] Déontologie des professions juridiques et judiciaires
 

@@ -394,6 +394,14 @@ présenté comme règle marocaine.
   النيابة المؤقتة، الاختصاصات الذاتية والمشتركة والمنقولة، العرائض، مؤسسة التعاون بين الجماعات، مجموعة الجماعات الترابية،
   شركة التنمية المحلية، التعرض، التأشير، الحلول، اللجنة الخاصة، المذكرة القبلية، الوكيل القضائي للجماعات الترابية،
   اللجنة الجهوية للتنسيق.
+- **Dix-huitième « ajoute 2 cours left »** (2026-12-21) : module FR sans ↔ → `successions-droits-patrimoniaux-s6` « Successions et
+  droits patrimoniaux » (S6, `prive`, parcours `metiers-droit-justice`), 7 ch. : ouverture, fardh, taâsib et éviction, âoul et
+  radd, aïeul et cas nommés, testament / tanzil / legs obligatoire, liquidation et partage. Sources : Code de la famille
+  (art. 49, 277 à 400) avec le **guide pratique du ministère de la Justice**, loi 39-08 (art. 273 à 334), CGI (droits
+  d'enregistrement). Parts calculées par un moteur en fractions exactes contrôlé sur les exemples du guide. À retenir : au
+  Maroc le **radd profite aussi au conjoint** (art. 349) ; six héritiers jamais totalement évincés (art. 357) ; résultats algériens et
+  français écartés. `droit-famille-s3` ch. 7 corrigé au passage (révocation du testament : art. **286**, pas 284 ; forme : art. 296) et
+  relié au nouveau cours. `MOTIFS_DROIT` : 4 sujets « Successions ». Pas encore de version arabe.
 - **Premier « refais le cours » de Droit** (2026-12-12, « refais le cours Théorie générale du droit constitutionnel (S1) ») :
   réécriture complète de `theorie-generale-droit-constitutionnel-s1` (K3 + §1.9). Plan fixé sur le descriptif national
   (`tcn_droit-prive_fr.pdf`, UMI : I. définition de l'État … VII. révision) : les 7 chapitres publiés gardent leur titre
