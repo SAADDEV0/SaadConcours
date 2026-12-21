@@ -204,6 +204,10 @@ Règles des champs :
    Chrome, cas du 2026-12-16), ne pas chercher à la contourner. Prendre les lignes suivantes d'une autre
    source (wadifa-info.com : scans en `/content/modeles/<n°>/page_01.jpg`, bandeau vert du bas à rogner
    avant `filigrane-scans.mjs`), laisser les lignes fsjesmaster non cochées et le dire dans le compte rendu.
+   Chercher d'abord **la même ligne** chez wadifa : depuis décembre 2026 son catalogue
+   (`/fr/modeles-concours/acces-master-doctorat`, réf. 5850 à 6125) reprend beaucoup de sujets de la réserve
+   (10 sur 10 le 2026-12-21). Vérifier que la copie est complète (« page 1/4 », fin de phrase, dernière
+   question) : deux y étaient tronquées. Scans pâles : agrandir ×2 et foncer avant `filigrane-scans.mjs`.
    Le titre wadifa peut se tromper d'année : comparer le scan aux fiches de la même faculté (le « MIIEL
    2024-2025 » était le scan de `2023_Rabat_FSJESAgdal_MIIEL`).
 1. **Inventaire** : charger `concours.json`, lister les `source` (URLs) et les couples
