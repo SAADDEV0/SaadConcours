@@ -15,7 +15,7 @@ export default function BacChapitreClient({ editId }) {
 
   useEffect(() => {
     chromeScript();
-    document.querySelectorAll(".bac-tab-panel .cours-content").forEach((el) => renderMathWhenReady(el));
+    document.querySelectorAll(".bac-tab-panel .cours-content, .faq-ch .cours-content").forEach((el) => renderMathWhenReady(el));
     try {
       setAdmin(localStorage.getItem("sc_no_track") === "1");
     } catch {}

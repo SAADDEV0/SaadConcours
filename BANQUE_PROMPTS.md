@@ -16,6 +16,7 @@ redemander ce qui est déjà défini ici.** Ne pose une question que si la recet
 > | [`recettes/concours-speciaux.md`](recettes/concours-speciaux.md) | C9 licence d'excellence, C11 master droit, C13 CNAEM (+ lire concours.md) |
 > | [`recettes/cours-fsjes.md`](recettes/cours-fsjes.md) | K1-K4, schéma `cours.json`, norme « cours détaillé » |
 > | [`recettes/cours-droit.md`](recettes/cours-droit.md) | K5 cours de droit FR / arabe |
+> | [`recettes/faq-chapitres.md`](recettes/faq-chapitres.md) | K6 « Questions fréquentes » sous les chapitres |
 > | [`recettes/controle-cours.md`](recettes/controle-cours.md) | §1.9 contrôle d'un cours (avec toute recette de cours) |
 > | [`recettes/bac.md`](recettes/bac.md) | B1, B2 |
 > | [`recettes/evaluations.md`](recettes/evaluations.md) | E1, E2, E3 exercices corrigés |
@@ -49,6 +50,7 @@ redemander ce qui est déjà défini ici.** Ne pose une question que si la recet
 | `ajoute le cours <module>` · `ajoute les cours du S3` | [K1](recettes/cours-fsjes.md#k1--ajouter-un-cours-licence-fsjes) |
 | `complète le cours X par chapitres` · `ajoute QCM / résumés au cours X` | [K2](recettes/cours-fsjes.md#k2--compléter-un-cours-par-chapitres) |
 | `modifie / réécris le cours X` · `supprime le cours X` | [K3](recettes/cours-fsjes.md#k3--modifier-ou-supprimer-un-cours) |
+| `ajoute la FAQ du chapitre X` · `FAQ des 10 chapitres les plus visités` · `mets ce commentaire dans la FAQ` | [K6](recettes/faq-chapitres.md#k6--faq-dun-chapitre-ajoute-la-faq-du-chapitre-x--faq-des-10-chapitres-les-plus-visités--mets-ce-commentaire-dans-la-faq) |
 | `ajoute le cours de droit <module>` · `ajoute les cours du tronc commun droit` · `ajoute les cours S2 de droit` | [K5](recettes/cours-droit.md#k5--cours-de-droit-fsjes) |
 | `rédige les chapitres Bac de <matière> <niveau>` | [B1](recettes/bac.md#b1--rédiger-des-chapitres-bac) |
 | `ajoute les nationaux (bac)` · `ajoute les nationaux 2026` | [B2](recettes/bac.md#b2--examens-nationaux-2ème-bac) |
@@ -98,6 +100,7 @@ Un nombre dans la commande (« 10 concours », « 3 articles ») = quantité à 
 | Cours Bac | `lib/bacContenu/<niveau>/<fichier>.js` (déclarés dans `lib/bacContenu/index.js`) ; surcharges admin dans `public/data/bac.json` | `lib/bacProgramme.js` |
 | Examens nationaux Bac | `lib/bacNationaux.json` (catalogue) + PDF `public/bac/nationaux/<se|sgc|commun>/<matière>/<année>-<session>-<sujet|corrige>.pdf` | `lib/bacNationaux.js` |
 | Évaluations (QCM) | `public/data/quiz.json` | — |
+| FAQ des chapitres (« Questions fréquentes ») | `public/data/faq.json` (clé `path` = adresse du chapitre) | recette K6 |
 | Blog | `public/data/blog.json` | `lib/blogTaxonomy.js`, anti-doublon : `lib/blogDuplicates.js` |
 | News | `public/data/news.json` (aussi écrit par `scripts/fetch_almaster.py`) | — |
 | Plan comptable marocain (`/plan-comptable`) | `lib/planComptable.js` (classes, rubriques, postes, comptes + `NOTES`) | — |
@@ -228,7 +231,7 @@ Le site a été refusé par AdSense pour « low value content ». Les causes, co
   partir de ses requêtes Search Console (filtre Page) : titre absolu de 70 caractères au plus, sans le suffixe.
   Premier cas : comptagen1 (2026-12-02).
 - Pas de balisage `FAQPage` ni `SearchAction` : Google ne les affiche plus pour ce site. Une FAQ
-  reste une section visible normale.
+  reste une section visible normale (ex. « Questions fréquentes » des chapitres, recette K6, 2026-12-21).
 - Une page de liste n'envoie au navigateur que les données de ses cartes (`concoursListItem`,
   `blogListItem`) ; le texte intégral se charge à la demande depuis `/data/*.json`.
 - Une redirection publique va dans `public/_redirects` (301 servi avant le Worker), jamais dans un

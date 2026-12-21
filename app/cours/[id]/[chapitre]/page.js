@@ -17,6 +17,7 @@ import CahierCours, { CahierLien, CahierSide } from "../../../_shared/CahierCour
 import ChaineWhatsapp from "../../../_shared/ChaineWhatsapp";
 import Commentaires from "../../../_shared/Commentaires";
 import AvisUtile from "../../../_shared/AvisUtile";
+import FaqChapitre from "../../../_shared/FaqChapitre";
 import AdSlot from "../../../_shared/AdSlot";
 import { fitTitle, clampDescription } from "../../../_shared/seoText";
 import { Icon } from "../../../_shared/icons";
@@ -301,6 +302,8 @@ export default async function CoursChapitrePage(props) {
                   );
                 })}
               </div>
+
+              <FaqChapitre path={fsjesChapitreHref(c, ch)} />
 
               <AvisUtile />
 

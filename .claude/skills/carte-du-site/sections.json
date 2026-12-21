@@ -668,15 +668,18 @@
     },
     {
       "id": "commentaires",
-      "name": "Commentaires (questions des élèves)",
+      "name": "Commentaires & FAQ (questions des élèves)",
       "espace": "tous",
-      "role": "Questions/comments block under every chapter (cours, droit, bac, prépa), concours subject, blog article, cahier and QCM. Pages stay static: the block calls GET/POST /api/comments (entry Worker → D1) only when the reader nears the bottom. Moderated: nothing is public before approval in /admin/commentaires.",
+      "role": "Questions/comments block under every chapter (cours, droit, bac, prépa), concours subject, blog article, cahier and QCM. Pages stay static: the block calls GET/POST /api/comments (entry Worker → D1) only when the reader nears the bottom. Moderated: nothing is public before approval in /admin/commentaires. The best answered questions, plus questions written for the most-visited chapters, become a static « Questions fréquentes » section under chapters (public/data/faq.json, rendered at build by app/_shared/FaqChapitre.js, no FAQPage markup).",
       "routes": [],
-      "data": [],
+      "data": [
+        "public/data/faq.json"
+      ],
       "files": [
         "lib/comments.js",
         "app/_shared/Commentaires.js",
-        "app/admin/_features/Comments.js"
+        "app/admin/_features/Comments.js",
+        "app/_shared/FaqChapitre.js"
       ],
       "admin": [
         "/admin/commentaires"
@@ -685,7 +688,9 @@
         "/api/comments",
         "/api/admin/comments"
       ],
-      "recipes": [],
+      "recipes": [
+        "K6"
+      ],
       "links": [
         {
           "to": "stats",
@@ -694,11 +699,16 @@
         {
           "to": "admin",
           "why": "moderation screen + pending badge in the console menu"
+        },
+        {
+          "to": "cours-fsjes",
+          "why": "« Questions fréquentes » block on Licence, Droit, Bac and Prépa chapter pages (FaqChapitre), keyed by chapter path: a renamed chapter loses its FAQ until its entries are moved"
         }
       ],
       "rules": [
         "Anti-spam (lib/comments.js header): bot filter, honeypot, signed form token (>= 4 s), 3/10 min + 10/day per IP, no links / phone numbers, duplicate check, pending queue capped at 300, moderation before publication.",
-        "New page type with comments: add <Commentaires /> AND extend PATH_RE in lib/comments.js."
+        "New page type with comments: add <Commentaires /> AND extend PATH_RE in lib/comments.js.",
+        "FAQ entries are keyed by the chapter's path: when a chapter title (slug) changes, move its faq.json entries (recipe K6)."
       ]
     },
     {

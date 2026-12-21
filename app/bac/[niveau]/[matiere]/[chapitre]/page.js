@@ -15,6 +15,7 @@ import { Icon } from "../../../../_shared/icons";
 import ChaineWhatsapp from "../../../../_shared/ChaineWhatsapp";
 import Commentaires from "../../../../_shared/Commentaires";
 import AvisUtile from "../../../../_shared/AvisUtile";
+import FaqChapitre from "../../../../_shared/FaqChapitre";
 import { getSettings } from "@/lib/store";
 
 const SITE_URL = "https://www.saadconcours.space";
@@ -195,6 +196,8 @@ export default async function BacChapitrePage(props) {
                   );
                 })}
               </div>
+
+              <FaqChapitre path={bacChapitreHref(m, c)} lang={m.lang === "ar" ? "ar" : "fr"} />
 
               <AvisUtile lang={m.lang === "ar" ? "ar" : "fr"} />
 

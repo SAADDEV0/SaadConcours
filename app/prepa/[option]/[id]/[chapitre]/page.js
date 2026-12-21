@@ -11,6 +11,7 @@ import BacChapitreClient from "../../../../bac/BacChapitreClient";
 import AdSlot from "../../../../_shared/AdSlot";
 import Commentaires from "../../../../_shared/Commentaires";
 import AvisUtile from "../../../../_shared/AvisUtile";
+import FaqChapitre from "../../../../_shared/FaqChapitre";
 import ConcoursLies from "../../../../_shared/ConcoursLies";
 import ChaineWhatsapp from "../../../../_shared/ChaineWhatsapp";
 import { fitTitle, clampDescription } from "../../../../_shared/seoText";
@@ -275,6 +276,8 @@ export default async function PrepaChapitrePage(props) {
                   );
                 })}
               </div>
+
+              <FaqChapitre path={prepaChapitreHref(c, ch)} />
 
               <AvisUtile lang="fr" />
 

@@ -11,6 +11,7 @@ import BacChapitreClient from "../../../bac/BacChapitreClient";
 import AdSlot from "../../../_shared/AdSlot";
 import Commentaires from "../../../_shared/Commentaires";
 import AvisUtile from "../../../_shared/AvisUtile";
+import FaqChapitre from "../../../_shared/FaqChapitre";
 import { fitTitle, clampDescription } from "../../../_shared/seoText";
 import { droitLangueInfo, droitRangLabel } from "../../../../lib/droitTaxonomy";
 import { droitModule, droitModuleHref, droitChapitreHref, droitExamenHref, droitModuleIcon, droitOuvert, isDroitPublie, droitEquivalent } from "../../../../lib/droit";
@@ -319,6 +320,8 @@ export default async function DroitChapitrePage(props) {
                   );
                 })}
               </div>
+
+              <FaqChapitre path={droitChapitreHref(c, ch)} lang={ar ? "ar" : "fr"} />
 
               <AvisUtile lang={ar ? "ar" : "fr"} />
 

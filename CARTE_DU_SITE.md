@@ -22,8 +22,8 @@
 | **[News / concours ouverts (off the public site)](#news)** | aucun | — | 120 | /admin/annonces | N1 | 2026-11-21 |
 | **[Navigation, design & home](#navigation)** | tous | /, /a-propos +5 | — | — | X1 | 2026-12-21 |
 | **[Monétisation (AdSense/Ezoic, partners, WhatsApp)](#monetisation)** | tous | — | — | /admin/monetisation | X3 X4 | 2026-12-19 |
-| **[Stats, subscribers & KV (D1)](#stats)** | admin | — | — | /admin/abonnes | — | 2026-12-05 |
-| **[Commentaires (questions des élèves)](#commentaires)** | tous | — | — | /admin/commentaires | — | 2026-12-06 |
+| **[Stats, subscribers & KV (D1)](#stats)** | admin | — | — | /admin/abonnes | — | 2026-12-21 |
+| **[Commentaires & FAQ (questions des élèves)](#commentaires)** | tous | — | 51 | /admin/commentaires | K6 | 2026-12-06 |
 | **[Console /admin](#admin)** | admin | — | — | /admin | — | 2026-12-19 |
 | **[Réseaux sociaux (robot + carrousels)](#social)** | externe | — | — | /admin/social | R1 | 2026-11-25 |
 | **[PDF des pages (studio PDF)](#pdf)** | tous | — | — | /admin/pdf | — | 2026-12-21 |
@@ -41,7 +41,7 @@ Declared links (why) come from `sections.json`; code links are counted imports b
   - → **Réseaux sociaux (robot + carrousels)**: subjects are turned into Instagram/Facebook carousels (R1)
   - → **PDF des pages (studio PDF)**: every subject can be downloaded as PDF (app/_shared/concoursPdf.js)
   - → Stats, subscribers & KV (D1) _(code only, 2 imports)_
-  - → Commentaires (questions des élèves) _(code only, 1 import)_
+  - → Commentaires & FAQ (questions des élèves) _(code only, 1 import)_
   - → Blog (guides) _(code only, 1 import)_
   - → Cours de Droit (FR / AR) _(code only, 1 import)_
   - uses the shared shell: Navigation, design & home (70), Monétisation (AdSense/Ezoic, partners, WhatsApp) (14)
@@ -53,7 +53,7 @@ Declared links (why) come from `sections.json`; code links are counted imports b
   - → Stats, subscribers & KV (D1) _(code only, 2 imports)_
   - → PDF des pages (studio PDF) _(code only, 4 imports)_
   - → Bac Éco & Gestion _(code only, 2 imports)_
-  - → Commentaires (questions des élèves) _(code only, 1 import)_
+  - → Commentaires & FAQ (questions des élèves) _(code only, 2 imports)_
   - → Prépa ECT / ECS + CNAEM _(code only, 3 imports)_
   - uses the shared shell: Navigation, design & home (39), Monétisation (AdSense/Ezoic, partners, WhatsApp) (6)
 - **Cours de Droit (FR / AR)**
@@ -62,39 +62,39 @@ Declared links (why) come from `sections.json`; code links are counted imports b
   - → **Boutique (cahiers PDF via WhatsApp)**: law cahiers (FR and AR)
   - → **Cours Licence FSJES (économie-gestion)**: /droit/examen-blanc reuses the Licence exam generator (app/cours/examen-blanc/ExamenClient.js, espace 'droit') on public/data/banque-droit built by scripts/banque-licence.mjs
   - → Bac Éco & Gestion _(code only, 2 imports)_
-  - → Commentaires (questions des élèves) _(code only, 1 import)_
+  - → Commentaires & FAQ (questions des élèves) _(code only, 2 imports)_
   - → PDF des pages (studio PDF) _(code only, 1 import)_
   - uses the shared shell: Monétisation (AdSense/Ezoic, partners, WhatsApp) (6), Navigation, design & home (29)
 - **Bac Éco & Gestion**
   - → **Plan comptable marocain**: accounting chapters link to the chart of accounts
   - → Stats, subscribers & KV (D1) _(code only, 2 imports)_
   - → QCM / Évaluations (hidden) _(code only, 1 import)_
-  - → Commentaires (questions des élèves) _(code only, 1 import)_
+  - → Commentaires & FAQ (questions des élèves) _(code only, 2 imports)_
   - uses the shared shell: Navigation, design & home (27), Monétisation (AdSense/Ezoic, partners, WhatsApp) (4)
 - **Prépa ECT / ECS + CNAEM**
   - → **Concours (sujets réels)**: CNAEM subjects are concours entries (niveau 'cnaem'), listed at /concours/cnaem
   - → **Cours Licence FSJES (économie-gestion)**: /prepa/<option>/examen-blanc reuses the Licence exam generator (ExamenClient.js, espace 'prepa-<option>') on public/data/banque-prepa-<option> built by scripts/banque-licence.mjs
   - → Bac Éco & Gestion _(code only, 2 imports)_
-  - → Commentaires (questions des élèves) _(code only, 1 import)_
+  - → Commentaires & FAQ (questions des élèves) _(code only, 2 imports)_
   - uses the shared shell: Monétisation (AdSense/Ezoic, partners, WhatsApp) (8), Navigation, design & home (29)
 - **QCM / Évaluations (hidden)**
   - → Concours (sujets réels) _(code only, 3 imports)_
   - → PDF des pages (studio PDF) _(code only, 6 imports)_
   - → Stats, subscribers & KV (D1) _(code only, 2 imports)_
-  - → Commentaires (questions des élèves) _(code only, 1 import)_
+  - → Commentaires & FAQ (questions des élèves) _(code only, 1 import)_
   - uses the shared shell: Navigation, design & home (20), Monétisation (AdSense/Ezoic, partners, WhatsApp) (2)
 - **Blog (guides)**
   - → **Concours (sujets réels)**: articles link to subjects
   - → **Boutique (cahiers PDF via WhatsApp)**: cahier articles push to the shop
   - → Stats, subscribers & KV (D1) _(code only, 2 imports)_
-  - → Commentaires (questions des élèves) _(code only, 1 import)_
+  - → Commentaires & FAQ (questions des élèves) _(code only, 1 import)_
   - uses the shared shell: Navigation, design & home (18), Monétisation (AdSense/Ezoic, partners, WhatsApp) (3)
 - **Boutique (cahiers PDF via WhatsApp)**
   - → **Cours Licence FSJES (économie-gestion)**: cahier card on each matching course page
   - → **Concours (sujets réels)**: cahier card on matching subject pages (Master cahiers)
   - → **Monétisation (AdSense/Ezoic, partners, WhatsApp)**: WhatsApp floating button / channel
   - → Cours de Droit (FR / AR) _(code only, 3 imports)_
-  - → Commentaires (questions des élèves) _(code only, 1 import)_
+  - → Commentaires & FAQ (questions des élèves) _(code only, 1 import)_
   - uses the shared shell: Navigation, design & home (15), Monétisation (AdSense/Ezoic, partners, WhatsApp) (4)
 - **Plan comptable marocain**
   - → **Cours Licence FSJES (économie-gestion)**: accounting courses link to accounts
@@ -126,12 +126,14 @@ Declared links (why) come from `sections.json`; code links are counted imports b
   - → Cours Licence FSJES (économie-gestion) _(code only, 2 imports)_
   - → Cours de Droit (FR / AR) _(code only, 2 imports)_
   - uses the shared shell: Navigation, design & home (4)
-- **Commentaires (questions des élèves)**
+- **Commentaires & FAQ (questions des élèves)**
   - → **Stats, subscribers & KV (D1)**: comments live in the D1 KV store (keys comments:*), rate limits share lib/analytics.js
   - → **Console /admin**: moderation screen + pending badge in the console menu
+  - → **Cours Licence FSJES (économie-gestion)**: « Questions fréquentes » block on Licence, Droit, Bac and Prépa chapter pages (FaqChapitre), keyed by chapter path: a renamed chapter loses its FAQ until its entries are moved
+  - uses the shared shell: Navigation, design & home (2)
 - **Console /admin**
   - → **Build, déploiement & SEO**: each save = a commit on main = a Cloudflare deploy (3-5 min)
-  - → Commentaires (questions des élèves) _(code only, 1 import)_
+  - → Commentaires & FAQ (questions des élèves) _(code only, 1 import)_
   - → Concours (sujets réels) _(code only, 9 imports)_
   - → PDF des pages (studio PDF) _(code only, 9 imports)_
   - → Cours Licence FSJES (économie-gestion) _(code only, 3 imports)_
@@ -247,7 +249,7 @@ Law Licence courses S1→S6, common core then specialisations, in French and Ara
 - **Recipes**: K5 Cours de Droit (FSJES)
 - **What you type**: `ajoute le cours de droit <module>` · `ajoute les cours du tronc commun droit` · `ajoute les cours S2 de droit`
 - **Backlog**: `courses titles left.md`
-- **Used by**: Cours Licence FSJES (économie-gestion) (5), Navigation, design & home (8), Console /admin (2), Boutique (cahiers PDF via WhatsApp) (3), Build, déploiement & SEO (4), Concours (sujets réels) (1), Stats, subscribers & KV (D1) (2)
+- **Used by**: Cours Licence FSJES (économie-gestion) (5), Navigation, design & home (8), Console /admin (2), Boutique (cahiers PDF via WhatsApp) (3), Build, déploiement & SEO (4), Stats, subscribers & KV (D1) (2), Concours (sujets réels) (1)
 - ⚠️ Launch flag DROIT_LANCE in lib/contenusPublies.mjs.
 - **Last 30 days**: 29 commit(s), last 2026-12-21 — 6aa8178 PDF : fenêtre « Ton PDF se prépare… » avec cahier ou examen blanc
 
@@ -366,9 +368,9 @@ The shell every page uses: spaces registry, header/menu/footer, home page, searc
 - **Code** (41 files): `app/HomeClient.js`, `app/_shared/AvisUtile.js`, `app/_shared/BrandLogo.js`, `app/_shared/ChromeInit.js`, `app/_shared/CommunauteCta.js`, `app/_shared/DuaToast.js`, `app/_shared/EmailGateModal.js`, `app/_shared/JsonLd.js`, `app/_shared/MathScripts.js`, `app/_shared/ThemeToggle.js`, `app/_shared/appIcon.js`, `app/_shared/categoryStyle.js` +21
 - **Recipes**: X1 Ajouter une section (un espace)
 - **What you type**: `ajoute une section <public>`
-- **Used by**: Cours Licence FSJES (économie-gestion) (39), Concours (sujets réels) (70), Bac Éco & Gestion (27), Blog (guides) (18), Boutique (cahiers PDF via WhatsApp) (15), PDF des pages (studio PDF) (7), QCM / Évaluations (hidden) (20), Console /admin (9), Stats, subscribers & KV (D1) (4), News / concours ouverts (off the public site) (2), Cours de Droit (FR / AR) (29), Plan comptable marocain (11), Prépa ECT / ECS + CNAEM (29), Build, déploiement & SEO (5), Réseaux sociaux (robot + carrousels) (1)
+- **Used by**: Cours Licence FSJES (économie-gestion) (39), Concours (sujets réels) (70), Bac Éco & Gestion (27), Blog (guides) (18), Boutique (cahiers PDF via WhatsApp) (15), PDF des pages (studio PDF) (7), QCM / Évaluations (hidden) (20), Stats, subscribers & KV (D1) (4), Console /admin (9), News / concours ouverts (off the public site) (2), Cours de Droit (FR / AR) (29), Plan comptable marocain (11), Prépa ECT / ECS + CNAEM (29), Build, déploiement & SEO (5), Réseaux sociaux (robot + carrousels) (1), Commentaires & FAQ (questions des élèves) (2)
 - ⚠️ Add a section = one entry in lib/espaces.js (recipe X1). No 'bientôt' tabs (AdSense).
-- **Last 30 days**: 27 commit(s), last 2026-12-21 — 6aa8178 PDF : fenêtre « Ton PDF se prépare… » avec cahier ou examen blanc
+- **Last 30 days**: 28 commit(s), last 2026-12-21 — eaddbe1 Accueil : « Les plus téléchargés cette semaine »
 
 ### Monétisation (AdSense/Ezoic, partners, WhatsApp)
 <a id="monetisation"></a>
@@ -393,22 +395,26 @@ Visitor tracking batched to /api/track/batch → D1 database 'saad-concours-kv' 
 
 - **Admin**: `/admin/abonnes` `/admin/activite` `/admin/statistiques`
 - **API**: `/api/admin/activity` `/api/admin/metrics` `/api/admin/subscribers` `/api/admin/trash` `/api/kv` `/api/kv/pipeline` `/api/top-pdf` `/api/track/batch` `/api/track/concours-view` `/api/track/page-path` `/api/track/pageview` `/api/track/search-miss` `/top-pdf-titres.json`
-- **Code** (25 files): `.github/workflows/kv-migrate.yml`, `lib/analytics.js`, `lib/auditLog.js`, `lib/kvBridge.js`, `lib/kvD1.js`, `lib/redis.js`, `lib/subscribers.js`, `lib/trash.js`, `scripts/copy-kv.mjs`, `scripts/kv-to-d1.mjs`, `scripts/kvAuth.mjs`, `app/_shared/topPdf.js`
-- **Used by**: Navigation, design & home (2), Bac Éco & Gestion (2), Commentaires (questions des élèves) (4), Build, déploiement & SEO (1), Console /admin (7), News / concours ouverts (off the public site) (5), Blog (guides) (2), Concours (sujets réels) (2), Cours Licence FSJES (économie-gestion) (2), QCM / Évaluations (hidden) (2), Monétisation (AdSense/Ezoic, partners, WhatsApp) (1), PDF des pages (studio PDF) (1), Réseaux sociaux (robot + carrousels) (3)
+- **Code** (25 files): `.github/workflows/kv-migrate.yml`, `app/_shared/topPdf.js`, `lib/analytics.js`, `lib/auditLog.js`, `lib/kvBridge.js`, `lib/kvD1.js`, `lib/redis.js`, `lib/subscribers.js`, `lib/trash.js`, `scripts/copy-kv.mjs`, `scripts/kv-to-d1.mjs`, `scripts/kvAuth.mjs`
+- **Used by**: Navigation, design & home (2), Bac Éco & Gestion (2), Commentaires & FAQ (questions des élèves) (4), Build, déploiement & SEO (1), Console /admin (7), News / concours ouverts (off the public site) (5), Blog (guides) (2), Concours (sujets réels) (2), Cours Licence FSJES (économie-gestion) (2), QCM / Évaluations (hidden) (2), Monétisation (AdSense/Ezoic, partners, WhatsApp) (1), PDF des pages (studio PDF) (1), Réseaux sociaux (robot + carrousels) (3)
 - ⚠️ Only /api/track/batch is called by visitors. D1 free plan: 100k rows written/day.
-- **Last 30 days**: 9 commit(s), last 2026-12-05 — 07e83c4 Statistiques : filtre des robots compté à partir du 5 décembre, premier jour entier
+- **Last 30 days**: 10 commit(s), last 2026-12-21 — eaddbe1 Accueil : « Les plus téléchargés cette semaine »
 
-### Commentaires (questions des élèves)
+### Commentaires & FAQ (questions des élèves)
 <a id="commentaires"></a>
 
-Questions/comments block under every chapter (cours, droit, bac, prépa), concours subject, blog article, cahier and QCM. Pages stay static: the block calls GET/POST /api/comments (entry Worker → D1) only when the reader nears the bottom. Moderated: nothing is public before approval in /admin/commentaires.
+Questions/comments block under every chapter (cours, droit, bac, prépa), concours subject, blog article, cahier and QCM. Pages stay static: the block calls GET/POST /api/comments (entry Worker → D1) only when the reader nears the bottom. Moderated: nothing is public before approval in /admin/commentaires. The best answered questions, plus questions written for the most-visited chapters, become a static « Questions fréquentes » section under chapters (public/data/faq.json, rendered at build by app/_shared/FaqChapitre.js, no FAQPage markup).
 
 - **Admin**: `/admin/commentaires`
 - **API**: `/api/admin/comments` `/api/comments`
-- **Code** (5 files): `app/_shared/Commentaires.js`, `app/admin/_features/Comments.js`, `lib/comments.js`
-- **Used by**: Console /admin (1), Bac Éco & Gestion (1), Blog (guides) (1), Boutique (cahiers PDF via WhatsApp) (1), Concours (sujets réels) (1), Cours Licence FSJES (économie-gestion) (1), Cours de Droit (FR / AR) (1), QCM / Évaluations (hidden) (1), Prépa ECT / ECS + CNAEM (1)
+- **Data**: `public/data/faq.json` (51)
+- **Code** (6 files): `app/_shared/Commentaires.js`, `app/admin/_features/Comments.js`, `lib/comments.js`, `app/_shared/FaqChapitre.js`
+- **Recipes**: K6 FAQ d'un chapitre (`ajoute la FAQ du chapitre X` · `FAQ des 10 chapitres les plus visités` · `mets ce commentaire dans la FAQ`)
+- **What you type**: `ajoute la FAQ du chapitre X` · `FAQ des 10 chapitres les plus visités` · `mets ce commentaire dans la FAQ`
+- **Used by**: Console /admin (1), Bac Éco & Gestion (2), Blog (guides) (1), Boutique (cahiers PDF via WhatsApp) (1), Concours (sujets réels) (1), Cours Licence FSJES (économie-gestion) (2), Cours de Droit (FR / AR) (2), QCM / Évaluations (hidden) (1), Prépa ECT / ECS + CNAEM (2)
 - ⚠️ Anti-spam (lib/comments.js header): bot filter, honeypot, signed form token (>= 4 s), 3/10 min + 10/day per IP, no links / phone numbers, duplicate check, pending queue capped at 300, moderation before publication.
 - ⚠️ New page type with comments: add <Commentaires /> AND extend PATH_RE in lib/comments.js.
+- ⚠️ FAQ entries are keyed by the chapter's path: when a chapter title (slug) changes, move its faq.json entries (recipe K6).
 - **Last 30 days**: 1 commit(s), last 2026-12-06 — ad3f6ed Commentaires : questions des élèves sous chaque chapitre et page de contenu
 
 ### Console /admin
@@ -419,7 +425,7 @@ Password-protected console. The browser edits JSON from GitHub's CDN and /api/ad
 - **Admin**: `/admin` `/admin/login`
 - **API**: `/api/admin/login` `/api/admin/logout` `/api/admin/repo/blob` `/api/admin/repo/commit` `/api/admin/repo/head` `/api/admin/repo/raw`
 - **Code** (94 files): `app/admin/(panel)/layout.js`, `app/admin/_features/Activity.js`, `app/admin/_features/Bac.js`, `app/admin/_features/BoutiquePage.js`, `app/admin/_features/ConcoursPage.js`, `app/admin/_features/ContentEditor.js`, `app/admin/_features/ContentList.js`, `app/admin/_features/Coverage.js`, `app/admin/_features/Dashboard.js`, `app/admin/_features/Import.js`, `app/admin/_features/Monetisation.js`, `app/admin/_features/PdfStudio.js` +48
-- **Used by**: Commentaires (questions des élèves) (5), Stats, subscribers & KV (D1) (2), Build, déploiement & SEO (3), Réseaux sociaux (robot + carrousels) (3)
+- **Used by**: Commentaires & FAQ (questions des élèves) (7), Stats, subscribers & KV (D1) (2), Build, déploiement & SEO (3), Réseaux sociaux (robot + carrousels) (3)
 - ⚠️ Admin pages are prerendered client shells; never read cookies()/headers() server-side.
 - **Last 30 days**: 13 commit(s), last 2026-12-19 — 3c352a8 Monétisation : Ezoic en pilote (maths, compta générale 1) + mesure Web Vitals
 
@@ -470,7 +476,7 @@ next build → prerender-to-assets (pages served as static assets, never via the
 How the project is run: BANQUE_PROMPTS.md (commands → recipes, split into recettes/*.md), README (architecture rules), backlogs, strategy, and this map. Not deployed.
 
 - ⚠️ Content requests go through BANQUE_PROMPTS.md first, then only the recettes/ file of that recipe (CLAUDE.md).
-- **Last 30 days**: 80 commit(s), last 2026-12-21 — 506db8e Recette K3 : précédent « refaire le cours le plus visité » (Choix d'investissement)
+- **Last 30 days**: 81 commit(s), last 2026-12-21 — eaddbe1 Accueil : « Les plus téléchargés cette semaine »
 
 ## 6. Drift (code the map does not cover yet)
 

@@ -1,0 +1,462 @@
+[
+  {
+    "id": "cg1-intro-1",
+    "path": "/cours/comptagen1_cours/introduction-a-la-comptabilite-generale",
+    "q": "Faut-il être fort en maths pour réussir la comptabilité générale ?",
+    "a": "Non. Les calculs du S1 se limitent à des additions, des soustractions et des pourcentages (la TVA à 20 %, une remise de 5 %…). Ce qui fait la différence à l'examen, c'est la **logique** : savoir dans quelle masse du bilan va un élément, quel compte est débité et lequel est crédité, et pourquoi.\n\nLes erreurs qui coûtent des points sont presque toujours des erreurs de **classement** (une créance mise au passif, un emprunt mis en trésorerie), pas de calcul. Entraîne-toi donc surtout à justifier chaque écriture par une phrase : « l'entreprise reçoit… donc je débite… ».",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "cg1-intro-2",
+    "path": "/cours/comptagen1_cours/introduction-a-la-comptabilite-generale",
+    "q": "Pourquoi le cours parle-t-il de CGNC et non de PCG comme dans les livres français ?",
+    "a": "Parce que le Maroc a son propre référentiel : le **Code général de normalisation comptable** (CGNC), rendu obligatoire par la loi 9-88, qui contient le **plan comptable général des entreprises** (PCGE). Le PCG est le plan français, et sa numérotation est différente.\n\nAu Maroc, les classes sont : 1 financement permanent, 2 actif immobilisé, 3 actif circulant, 4 passif circulant, 5 trésorerie, 6 charges, 7 produits, 8 résultats. En France, la classe 4 regroupe les comptes de tiers et la classe 5 les comptes financiers. Un exercice corrigé tiré d'un manuel français te donnera donc de **faux numéros de comptes** : vérifie-les toujours dans le [plan comptable marocain](/plan-comptable).",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "cg1-intro-3",
+    "path": "/cours/comptagen1_cours/introduction-a-la-comptabilite-generale",
+    "q": "Un exercice comptable commence-t-il obligatoirement le 1er janvier ?",
+    "a": "Non. L'exercice comptable dure normalement **douze mois**, mais il n'est pas obligé de coïncider avec l'année civile : une entreprise peut clôturer ses comptes le 30 juin, par exemple. Dans la pratique, la grande majorité des entreprises marocaines clôturent au **31 décembre**.\n\nLe premier exercice d'une société nouvellement créée peut être plus court ou plus long que douze mois. Dans les exercices du S1, sauf indication contraire de l'énoncé, raisonne sur un exercice du 1er janvier au 31 décembre.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "cg1-intro-4",
+    "path": "/cours/comptagen1_cours/introduction-a-la-comptabilite-generale",
+    "q": "Les principes comptables sont-ils à apprendre par cœur ?",
+    "a": "Oui, leur **liste** et leur **définition** en une phrase, car ils tombent souvent en question de cours. Le CGNC en retient sept : continuité d'exploitation, permanence des méthodes, coût historique, spécialisation des exercices, prudence, clarté et importance significative.\n\nMais une définition seule rapporte peu de points. Pour chaque principe, prépare un **exemple** : la prudence, c'est constater une perte probable (une créance douteuse) sans constater un gain probable ; le coût historique, c'est garder un terrain à son prix d'achat même si sa valeur a doublé.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "cg1-intro-5",
+    "path": "/cours/comptagen1_cours/introduction-a-la-comptabilite-generale",
+    "q": "Quel est le lien entre une pièce justificative et une écriture comptable ?",
+    "a": "Toute écriture part d'une **pièce** : facture, relevé bancaire, bon de caisse, bulletin de paie. Sans pièce, pas d'écriture ; c'est aussi elle qui prouve l'opération en cas de contrôle fiscal.\n\nExemple : une facture d'achat de marchandises de 10 000 DH HT, TVA 20 %, payable à 30 jours, donne au journal :\n\n| Compte | Débit | Crédit |\n|---|---|---|\n| 6111 Achats de marchandises | 10 000 | |\n| 34552 État, TVA récupérable sur les charges | 2 000 | |\n| 4411 Fournisseurs | | 12 000 |\n\nLe montant HT va en charge, la TVA est une créance sur l'État, et le fournisseur attend le TTC.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "cg1-bilan-1",
+    "path": "/cours/comptagen1_cours/le-patrimoine-et-le-bilan",
+    "q": "Pourquoi le bilan est-il toujours équilibré ?",
+    "a": "Parce que l'actif et le passif décrivent **la même richesse** sous deux angles. Le passif dit d'où viennent les ressources (associés, banques, fournisseurs, bénéfices) ; l'actif dit ce qu'on en a fait (machines, stocks, créances, argent en banque). Chaque dirham obtenu se retrouve forcément quelque part à l'actif.\n\nLe **résultat** fait le lien : un bénéfice augmente les capitaux propres au passif en même temps que les biens ou la trésorerie à l'actif. Si ton bilan n'est pas équilibré à l'examen, il y a une erreur de classement ou un oubli, jamais une « différence » à mettre quelque part.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "cg1-bilan-2",
+    "path": "/cours/comptagen1_cours/le-patrimoine-et-le-bilan",
+    "q": "Le capital social, c'est l'argent que possède l'entreprise ?",
+    "a": "Non, c'est l'erreur la plus fréquente. Le **capital** est au passif : c'est ce que l'entreprise **doit** à ses associés, la mesure de leurs apports. L'argent réellement disponible apparaît à l'**actif**, en trésorerie (banque, caisse).\n\nLe jour de la création, les deux montants peuvent être égaux (apport de 100 000 DH déposés en banque). Mais dès que l'entreprise achète du matériel avec cet argent, la banque baisse à l'actif, le matériel apparaît, et le capital, lui, reste 100 000 DH au passif.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "cg1-bilan-3",
+    "path": "/cours/comptagen1_cours/le-patrimoine-et-le-bilan",
+    "q": "Où classer un véhicule acheté à crédit ?",
+    "a": "Le véhicule va à l'**actif immobilisé** (immobilisations corporelles, compte 2340 Matériel de transport), car il sert durablement l'activité. La dette, elle, dépend de qui fait crédit :\n\n- **crédit du vendeur** : dette sur acquisition d'immobilisation (4481), au passif circulant ;\n- **emprunt bancaire** : dette de financement (1481 Emprunts auprès des établissements de crédit), au financement permanent.\n\nLe mode de paiement ne change donc pas la place du véhicule, seulement celle de la dette.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "cg1-bilan-4",
+    "path": "/cours/comptagen1_cours/le-patrimoine-et-le-bilan",
+    "q": "Quelle différence entre le bilan comptable et le bilan financier ?",
+    "a": "Le **bilan comptable** est celui du CGNC : il classe les éléments par fonction (financement permanent, actif immobilisé, actif et passif circulants, trésorerie) et à leur valeur comptable. C'est le bilan du S1.\n\nLe **bilan financier**, vu en analyse financière, reclasse les mêmes éléments selon leur **liquidité** (actif) et leur **exigibilité** (passif), à plus ou moins d'un an, et souvent à leur valeur réelle. Il sert à juger la solvabilité de l'entreprise. Au S1, si l'énoncé dit « bilan » sans autre précision, c'est le bilan comptable.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "cg1-bilan-5",
+    "path": "/cours/comptagen1_cours/le-patrimoine-et-le-bilan",
+    "q": "Comment vérifier rapidement mon bilan avant de rendre la copie ?",
+    "a": "Quatre contrôles en deux minutes :\n\n1. **Totaux** : actif = passif.\n2. **Signes** : une perte s'inscrit en négatif dans les capitaux propres, jamais à l'actif.\n3. **Classement** : créances clients à l'actif, dettes fournisseurs au passif, découvert bancaire en trésorerie-passif, emprunt en financement permanent.\n4. **Résultat** : s'il est demandé par comparaison de bilans, recalcule-le (capitaux propres de fin − capitaux propres de début − apports + prélèvements) et vérifie qu'il colle au bilan.\n\nSi l'écart entre l'actif et le passif est égal au double d'un montant, tu as sans doute mis cet élément du mauvais côté.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "introdroit-1-1",
+    "path": "/cours/introdroit_cours/la-notion-de-droit-et-la-regle-de-droit",
+    "q": "Le droit et la loi, est-ce la même chose ?",
+    "a": "Non. La **loi**, au sens strict, est un texte voté par le Parlement dans les matières que la Constitution lui réserve (article 71 de la Constitution de 2011). Le **droit** (droit objectif) est bien plus large : il réunit toutes les règles juridiques en vigueur, quelle que soit leur source, Constitution, traités, lois, décrets, coutume, jurisprudence.\n\nLa loi est donc **une** source du droit parmi d'autres. À l'examen, n'écris pas « la loi » quand tu veux parler de l'ensemble des règles : écris « le droit » ou « la règle de droit ».",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "introdroit-1-2",
+    "path": "/cours/introdroit_cours/la-notion-de-droit-et-la-regle-de-droit",
+    "q": "Une règle religieuse peut-elle être une règle de droit au Maroc ?",
+    "a": "Oui, quand l'État l'intègre à son ordre juridique et la fait respecter par ses juridictions. Le **Code de la famille** de 2004 en est l'exemple type : beaucoup de ses règles viennent du fiqh, et son article 400 renvoie au rite malékite pour tout ce qu'il ne règle pas.\n\nCe qui fait d'une règle une règle de droit, ce n'est pas son origine (religieuse, morale, coutumière) mais le fait qu'elle soit assortie d'une **sanction prononcée par l'autorité publique**. Une règle purement religieuse que l'État n'a pas reprise reste une règle religieuse.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "introdroit-1-3",
+    "path": "/cours/introdroit_cours/la-notion-de-droit-et-la-regle-de-droit",
+    "q": "Que veut dire « nul n'est censé ignorer la loi » ?",
+    "a": "Que personne ne peut échapper à une règle en prétendant ne pas la connaître. Sans cette présomption, il suffirait de plaider l'ignorance pour ne jamais être sanctionné.\n\nEn contrepartie, l'État doit rendre la règle accessible : une loi n'entre en vigueur qu'après sa **publication au Bulletin officiel**. La Constitution de 2011 fait d'ailleurs de l'obligation de publication des normes juridiques un principe constitutionnel (article 6).",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "introdroit-1-4",
+    "path": "/cours/introdroit_cours/la-notion-de-droit-et-la-regle-de-droit",
+    "q": "Une règle de droit doit-elle viser tout le monde pour être « générale » ?",
+    "a": "Non. Une règle est **générale** quand elle vise des personnes **définies par une qualité** et non nommément : « les commerçants », « les salariés », « les conducteurs ». Elle s'applique à toute personne qui entre dans cette catégorie, aujourd'hui comme demain.\n\nÀ l'inverse, une décision qui désigne une personne précise (la nomination d'un fonctionnaire, un jugement entre deux parties) est une décision **individuelle**, pas une règle de droit, même si elle a une force obligatoire.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "introdroit-1-5",
+    "path": "/cours/introdroit_cours/la-notion-de-droit-et-la-regle-de-droit",
+    "q": "Quelle est la différence entre une sanction juridique et une sanction morale ?",
+    "a": "La sanction **morale** est intérieure ou sociale : remords, réprobation de l'entourage. Aucune autorité ne l'organise ni ne peut l'imposer.\n\nLa sanction **juridique** est organisée et mise en œuvre par l'autorité publique, au besoin par la force : peine (amende, prison), nullité d'un contrat, dommages-intérêts, exécution forcée, révocation d'un fonctionnaire. C'est ce critère de la **contrainte étatique** qu'il faut citer pour distinguer la règle de droit de la règle morale.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "micro1-intro-1",
+    "path": "/cours/micro_cours/introduction-objet-agents-et-marche",
+    "q": "Quelle différence entre microéconomie et macroéconomie ?",
+    "a": "La **microéconomie** étudie les décisions des agents pris un par un (un consommateur, une entreprise) et la formation des prix sur un marché donné : pourquoi j'achète moins de tomates quand leur prix monte, combien une entreprise produit.\n\nLa **macroéconomie** étudie l'économie dans son ensemble à travers des agrégats : PIB, chômage, inflation, commerce extérieur. Les deux se complètent, mais le tout n'est pas la simple somme des parties : un comportement raisonnable pour un individu (épargner davantage) peut avoir un effet inattendu pour l'ensemble de l'économie.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "micro1-intro-2",
+    "path": "/cours/micro_cours/introduction-objet-agents-et-marche",
+    "q": "Pourquoi la courbe de demande est-elle décroissante ?",
+    "a": "Quand le prix d'un bien baisse, on en achète en général davantage, pour deux raisons :\n\n- l'**effet de substitution** : le bien devient moins cher que ses substituts, on le préfère ;\n- l'**effet de revenu** : avec le même budget, on peut acheter plus.\n\nS'y ajoute l'utilité marginale décroissante : chaque unité supplémentaire apporte moins de satisfaction, on ne l'achète que si le prix baisse. Il existe des exceptions théoriques (biens de Giffen, biens de prestige dits de Veblen), mais à l'examen du S1 la demande est décroissante sauf si l'énoncé dit le contraire.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "micro1-intro-3",
+    "path": "/cours/micro_cours/introduction-objet-agents-et-marche",
+    "q": "Comment calculer un coût d'opportunité dans un exercice ?",
+    "a": "Le coût d'opportunité d'un choix, c'est **ce à quoi on renonce** pour le faire. Dans un exercice sur la frontière des possibilités de production, divise ce qu'on perd par ce qu'on gagne.\n\nExemple : un pays peut produire au maximum 100 tonnes de blé ou 50 tonnes de tissu, avec une frontière linéaire. Produire 1 tonne de tissu oblige à renoncer à $100 / 50 = 2$ tonnes de blé : le coût d'opportunité d'une tonne de tissu est 2 tonnes de blé, et celui d'une tonne de blé est 0,5 tonne de tissu. Si la frontière est courbe, ce coût augmente à mesure qu'on se spécialise.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "micro1-intro-4",
+    "path": "/cours/micro_cours/introduction-objet-agents-et-marche",
+    "q": "Faut-il savoir dériver pour la microéconomie du S1 ?",
+    "a": "Oui. Les dérivées servent dès les premiers chapitres : utilité marginale, coût marginal, élasticité, recherche d'un optimum. Il faut savoir dériver des fonctions simples ($x^n$, $\\sqrt{x}$, $\\ln x$, produits et quotients) et une fonction de deux variables par rapport à l'une d'elles (dérivée partielle).\n\nSi ces outils sont flous, revois-les dans le module de [Mathématiques S1](/cours/maths_cours) en parallèle : la micro n'ajoute aucune technique nouvelle, elle donne un sens économique aux calculs.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "micro1-intro-5",
+    "path": "/cours/micro_cours/introduction-objet-agents-et-marche",
+    "q": "Que veut dire « toutes choses égales par ailleurs » ?",
+    "a": "C'est l'hypothèse (en latin *ceteris paribus*) qui permet d'isoler l'effet d'une seule variable : on fait varier le prix et on suppose que tout le reste ne bouge pas, revenu, goûts, prix des autres biens.\n\nC'est grâce à elle qu'on trace une courbe de demande en fonction du seul prix. Quand une autre variable change (le revenu augmente), la courbe entière se **déplace**. C'est la base de la distinction entre mouvement le long de la courbe et déplacement de la courbe.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "isg-1-1",
+    "path": "/cours/introgestion_cours/qu-est-ce-que-la-gestion",
+    "q": "Quelle est la différence entre efficacité et efficience ?",
+    "a": "Être **efficace**, c'est atteindre l'objectif fixé. Être **efficient**, c'est l'atteindre en consommant le moins de ressources possible (temps, argent, personnel).\n\nExemple : deux agences bancaires ouvrent chacune 500 comptes dans le mois ; objectif atteint, elles sont toutes les deux efficaces. Si la première a mobilisé 4 conseillers et la seconde 8, la première est plus efficiente. Un bon gestionnaire cherche les deux à la fois, et c'est souvent ce couple de notions qu'on attend dans la définition de la gestion.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "isg-1-2",
+    "path": "/cours/introgestion_cours/qu-est-ce-que-la-gestion",
+    "q": "Quelles sont les fonctions du management selon Fayol ?",
+    "a": "Henri Fayol (*Administration industrielle et générale*, 1916) décrit cinq fonctions administratives, souvent résumées par le sigle **POCCC** :\n\n1. **Prévoir** : anticiper et fixer un programme d'action ;\n2. **Organiser** : réunir et structurer les moyens ;\n3. **Commander** : diriger le personnel ;\n4. **Coordonner** : harmoniser les actions ;\n5. **Contrôler** : vérifier que tout se passe comme prévu.\n\nÀ l'examen, on oppose souvent cette vision rationnelle à celle de Mintzberg, qui observe des managers à l'activité fragmentée et surtout orale.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "isg-1-3",
+    "path": "/cours/introgestion_cours/qu-est-ce-que-la-gestion",
+    "q": "Un manager et un chef d'entreprise, est-ce la même chose ?",
+    "a": "Pas forcément. Le chef d'entreprise qui crée et possède son entreprise est un **entrepreneur** : il apporte le capital et prend le risque. Le **manager** est celui qui dirige ; il peut être salarié, sans posséder l'entreprise.\n\nDans une petite entreprise, les deux rôles sont souvent réunis dans la même personne. Dans une grande société, ils sont séparés : les actionnaires possèdent, des dirigeants salariés gèrent. Cette séparation de la propriété et de la direction, analysée par Berle et Means dès 1932, pose la question du contrôle des dirigeants.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "isg-1-4",
+    "path": "/cours/introgestion_cours/qu-est-ce-que-la-gestion",
+    "q": "Faut-il connaître les dix rôles de Mintzberg ?",
+    "a": "Oui, et surtout savoir les **classer** dans leurs trois familles :\n\n- **interpersonnels** : symbole, leader, agent de liaison ;\n- **informationnels** : observateur actif, diffuseur, porte-parole ;\n- **décisionnels** : entrepreneur, régulateur, répartiteur de ressources, négociateur.\n\nUne bonne réponse illustre chaque famille par une situation concrète : le directeur d'une usine qui reçoit une délégation officielle (symbole), qui négocie avec un fournisseur (négociateur), qui règle une panne imprévue (régulateur).",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "isg-1-5",
+    "path": "/cours/introgestion_cours/qu-est-ce-que-la-gestion",
+    "q": "Comment réviser un module qui paraît « facile » comme l'introduction à la gestion ?",
+    "a": "Ce module semble simple parce qu'il n'a pas de calcul, mais les notes y sont souvent moyennes : les copies récitent des définitions sans les relier ni les illustrer. Pour gagner des points :\n\n- apprends chaque notion **avec son auteur et sa date** (Fayol 1916, Katz 1955, Mintzberg 1973) ;\n- prépare **un exemple marocain** par notion : une grande entreprise (OCP, une banque), une PME familiale, une coopérative, une administration ;\n- entraîne-toi à rédiger une réponse en trois temps : définir, expliquer, illustrer.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "macro1-1-1",
+    "path": "/cours/macro1_cours/introduction-a-la-macroeconomie-et-comptabilite-nationale",
+    "q": "Quelle différence entre le PIB et le revenu national brut (RNB) ?",
+    "a": "Le **PIB** mesure la richesse produite **sur le territoire** par les unités résidentes, quelle que soit leur nationalité. Le **RNB** part du PIB, ajoute les revenus primaires (salaires, intérêts, dividendes) reçus du reste du monde et retire ceux versés au reste du monde.\n\nAttention à un piège marocain : les **transferts des Marocains résidant à l'étranger** ne sont pas des revenus primaires mais des **transferts courants**. Ils n'entrent pas dans le RNB ; ils s'ajoutent ensuite pour obtenir le **revenu national disponible brut**.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "macro1-1-2",
+    "path": "/cours/macro1_cours/introduction-a-la-macroeconomie-et-comptabilite-nationale",
+    "q": "Pourquoi le PIB ne mesure-t-il pas le bien-être ?",
+    "a": "Le PIB mesure une **production**, pas une qualité de vie. Il ignore :\n\n- le **travail domestique** et bénévole, qui n'a pas de prix de marché ;\n- une partie de l'**économie informelle**, importante au Maroc ;\n- les **atteintes à l'environnement** (réparer une pollution augmente même le PIB) ;\n- la **répartition** des revenus : un PIB par habitant élevé peut cacher de fortes inégalités.\n\nC'est pourquoi on le complète par d'autres indicateurs, comme l'indice de développement humain (IDH) du PNUD, qui ajoute la santé et l'éducation.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "macro1-1-3",
+    "path": "/cours/macro1_cours/introduction-a-la-macroeconomie-et-comptabilite-nationale",
+    "q": "Comment utiliser le carré magique de Kaldor dans une dissertation ?",
+    "a": "Le carré magique résume les **quatre objectifs** de la politique économique : croissance, plein-emploi, stabilité des prix et équilibre extérieur. Il est « magique » parce qu'il est très difficile de les atteindre tous en même temps : une relance qui réduit le chômage peut accélérer l'inflation et creuser le déficit commercial.\n\nDans une dissertation, il sert de **grille d'évaluation** : pour juger la situation d'un pays ou une politique, passe en revue les quatre sommets et montre les arbitrages entre eux, plutôt que d'en commenter un seul.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "macro1-1-4",
+    "path": "/cours/macro1_cours/introduction-a-la-macroeconomie-et-comptabilite-nationale",
+    "q": "Classiques et keynésiens : que faut-il retenir pour le S1 ?",
+    "a": "L'essentiel tient en une opposition :\n\n- pour les **classiques**, les marchés s'ajustent d'eux-mêmes par les prix ; le chômage durable vient d'obstacles à cet ajustement, et l'État doit intervenir le moins possible ;\n- pour **Keynes** (1936), l'économie peut rester durablement en sous-emploi si la **demande effective** est insuffisante ; l'État doit alors la soutenir (dépenses publiques, baisse des taux).\n\nRetiens les noms, l'idée centrale et la recommandation de politique économique de chaque courant : c'est ce que les questions de cours demandent.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "macro1-1-5",
+    "path": "/cours/macro1_cours/introduction-a-la-macroeconomie-et-comptabilite-nationale",
+    "q": "Pourquoi ne pas additionner les chiffres d'affaires pour mesurer la production ?",
+    "a": "Parce qu'on compterait plusieurs fois la même chose. Prenons un agriculteur qui vend son blé 100 à un minotier, qui vend la farine 250 à un boulanger, qui vend le pain 400. La somme des chiffres d'affaires (750) compte le blé trois fois et la farine deux fois.\n\nLa comptabilité nationale additionne donc les **valeurs ajoutées** : 100 + 150 + 150 = 400, soit exactement la valeur du produit final. C'est pour cela que le PIB est la somme des valeurs ajoutées (plus les impôts sur les produits, nets des subventions).",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "maths-logique-1",
+    "path": "/cours/maths_cours/logique-et-raisonnement-mathematique",
+    "q": "Pourquoi « P ⇒ Q » est-elle vraie quand P est fausse ?",
+    "a": "Parce qu'une implication est une **promesse** : « si P, alors Q ». Elle n'est rompue que dans un seul cas, quand P est vraie et Q fausse. Si P est fausse, la promesse n'a pas été mise à l'épreuve : on la considère comme vraie.\n\nExemple : « si tu as 20 à l'examen, je t'offre un livre ». Si tu as 12, que je t'offre un livre ou non, je n'ai pas menti. La table de vérité de $P \\Rightarrow Q$ n'a donc qu'une ligne fausse : $P$ vraie, $Q$ fausse.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "maths-logique-2",
+    "path": "/cours/maths_cours/logique-et-raisonnement-mathematique",
+    "q": "Comment nier une phrase avec « pour tout » et « il existe » ?",
+    "a": "On inverse chaque quantificateur ($\\forall$ devient $\\exists$, $\\exists$ devient $\\forall$), dans le même ordre, puis on nie la propriété finale.\n\nExemple : la négation de\n$$\\forall x \\in \\mathbb{R},\\ \\exists y \\in \\mathbb{R},\\ x + y > 0$$\nest\n$$\\exists x \\in \\mathbb{R},\\ \\forall y \\in \\mathbb{R},\\ x + y \\leq 0.$$\nNe change jamais l'ordre des quantificateurs, et n'oublie pas que la négation de $>$ est $\\leq$, pas $<$.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "maths-logique-3",
+    "path": "/cours/maths_cours/logique-et-raisonnement-mathematique",
+    "q": "Quand utiliser un raisonnement par l'absurde plutôt que par contraposée ?",
+    "a": "Pour démontrer $P \\Rightarrow Q$ :\n\n- par **contraposée**, tu montres directement « non $Q$ ⇒ non $P$ ». C'est préférable quand la négation de $Q$ donne une hypothèse facile à exploiter ;\n- par l'**absurde**, tu supposes $P$ vraie **et** $Q$ fausse, et tu cherches une contradiction, quelle qu'elle soit.\n\nL'absurde est plus souple, car la contradiction peut venir de n'importe où ; c'est la méthode classique pour montrer que $\\sqrt{2}$ est irrationnel. Mais si ta preuve par l'absurde aboutit à « donc non $P$ », c'était en fait une contraposée : écris-la comme telle, c'est plus clair.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "maths-logique-4",
+    "path": "/cours/maths_cours/logique-et-raisonnement-mathematique",
+    "q": "Que faut-il écrire dans une récurrence pour avoir tous les points ?",
+    "a": "Trois étapes, clairement annoncées :\n\n1. **Initialisation** : vérifier la propriété au premier rang (souvent $n = 0$ ou $n = 1$) ;\n2. **Hérédité** : « supposons la propriété vraie à un rang $n$ fixé ; montrons-la au rang $n + 1$ », puis le calcul qui utilise cette hypothèse ;\n3. **Conclusion** : « par récurrence, la propriété est vraie pour tout $n$ ».\n\nExemple : pour $1 + 2 + \\dots + n = \\frac{n(n+1)}{2}$, l'hérédité consiste à ajouter $n + 1$ aux deux membres et à vérifier que $\\frac{n(n+1)}{2} + (n+1) = \\frac{(n+1)(n+2)}{2}$. Une hérédité sans initialisation ne démontre rien.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "maths-logique-5",
+    "path": "/cours/maths_cours/logique-et-raisonnement-mathematique",
+    "q": "La logique est-elle vraiment utile pour la suite de la licence ?",
+    "a": "Oui, même si ce chapitre paraît abstrait. Les négations et les implications reviennent partout : lire les hypothèses d'un théorème d'analyse, démontrer qu'une fonction est croissante, comprendre une condition « nécessaire » ou « suffisante » en microéconomie (la condition du premier ordre est nécessaire, pas suffisante, pour un maximum).\n\nC'est aussi un chapitre où les points sont **faciles à prendre** : les exercices de négation, de contraposée ou de récurrence suivent des méthodes fixes. Les maîtriser sécurise une partie de la note avant les chapitres plus calculatoires.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "ecomaroc-1-1",
+    "path": "/cours/ecomaroc_cours/les-structures-et-les-ressources-de-l-economie-marocaine",
+    "q": "Où trouver les chiffres officiels de l'économie marocaine ?",
+    "a": "Chaque institution produit ses propres statistiques :\n\n- le **Haut-Commissariat au Plan (HCP)** : comptes nationaux (PIB, croissance), recensements, emploi et chômage, prix à la consommation ;\n- **Bank Al-Maghrib** : inflation, monnaie, crédit, et son rapport annuel sur l'économie ;\n- le **ministère de l'Économie et des Finances** : loi de finances, budget de l'État, dette du Trésor ;\n- l'**Office des changes** : commerce extérieur, balance des paiements, transferts des Marocains du monde.\n\nDans une copie, cite toujours la **source** et l'**année** du chiffre : ces données sont révisées régulièrement.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "ecomaroc-1-2",
+    "path": "/cours/ecomaroc_cours/les-structures-et-les-ressources-de-l-economie-marocaine",
+    "q": "Pourquoi la croissance marocaine dépend-elle autant de la pluie ?",
+    "a": "Parce que l'agriculture reste largement **pluviale** : une grande partie des céréales n'est pas irriguée. Une année de sécheresse fait chuter la valeur ajoutée agricole, et la croissance du PIB avec elle ; une bonne année la fait rebondir.\n\nL'agriculture pèse environ un dixième du PIB, mais elle emploie un quart des actifs : une mauvaise récolte touche donc aussi les revenus et la consommation dans le monde rural. C'est pour cela que les analystes distinguent souvent la croissance **agricole** et la croissance **non agricole**, plus stable.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "ecomaroc-1-3",
+    "path": "/cours/ecomaroc_cours/les-structures-et-les-ressources-de-l-economie-marocaine",
+    "q": "PIB en valeur, PIB en volume : comment les distinguer dans un texte ?",
+    "a": "Le PIB **en valeur** (ou nominal) est calculé aux prix de l'année : il augmente aussi quand les prix montent. Le PIB **en volume** (ou réel) élimine l'effet des prix : c'est lui qui mesure la croissance réelle.\n\nEn première approximation : croissance en volume ≈ croissance en valeur − hausse des prix. Si le PIB en valeur progresse de 7 % et les prix de 3 %, la croissance réelle est d'environ 4 %. Dans un texte, « croissance économique » sans précision désigne presque toujours la croissance **en volume**.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "ecomaroc-1-4",
+    "path": "/cours/ecomaroc_cours/les-structures-et-les-ressources-de-l-economie-marocaine",
+    "q": "Le Maroc est-il un pays émergent ou un pays en développement ?",
+    "a": "Les deux termes se croisent. La **Banque mondiale** classe le Maroc parmi les pays à **revenu intermédiaire de la tranche inférieure**, selon le revenu national brut par habitant. Le terme « **émergent** » n'a pas de définition officielle : il désigne une économie en rattrapage, ouverte, qui s'industrialise et attire les investissements étrangers, ce qui correspond au Maroc dans plusieurs secteurs (automobile, aéronautique, phosphates).\n\nDans une copie, présente le Maroc comme une économie émergente **à revenu intermédiaire**, et nuance avec ses fragilités : chômage des jeunes, secteur informel, dépendance à la pluie.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "ecomaroc-1-5",
+    "path": "/cours/ecomaroc_cours/les-structures-et-les-ressources-de-l-economie-marocaine",
+    "q": "Qu'est-ce que le secteur informel et pourquoi pose-t-il problème ?",
+    "a": "Le secteur informel regroupe les activités qui produisent des biens et services légaux mais ne sont **pas enregistrées** : petits commerces, ateliers, vendeurs ambulants, services non déclarés. Le HCP le mesure par des enquêtes nationales spécifiques.\n\nIl fait vivre beaucoup de ménages, mais il pose trois problèmes : des recettes fiscales en moins pour l'État, des travailleurs **sans protection sociale**, et des unités souvent trop petites pour gagner en productivité. La généralisation de la protection sociale engagée depuis 2021 cherche justement à couvrir ces travailleurs.",
+    "lang": "fr",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "introdroit-ar-1-1",
+    "path": "/droit/introduction-etude-droit-ar-s1/chapitre-1",
+    "q": "ما الفرق بين القانون الوضعي والقانون الطبيعي؟",
+    "a": "**القانون الوضعي** هو مجموع القواعد القانونية النافذة فعلا في دولة معينة وفي زمن معين، كالقانون المغربي اليوم، ويطبقه القضاء ويقترن بجزاء.\n\nأما **القانون الطبيعي** فهو فكرة فلسفية: مبادئ عليا للعدل يكشفها العقل، ثابتة لا تتغير بتغير الزمان والمكان. لا يطبقه القاضي مباشرة، لكنه يُلهم المشرع ويُستعمل لنقد القانون الوضعي حين يبتعد عن العدل.",
+    "lang": "ar",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "introdroit-ar-1-2",
+    "path": "/droit/introduction-etude-droit-ar-s1/chapitre-1",
+    "q": "ما معنى قاعدة «لا يعذر أحد بجهله للقانون»؟",
+    "a": "معناها أنه لا يجوز لأي شخص أن يتهرب من تطبيق قاعدة قانونية بحجة أنه لا يعرفها، وإلا لأصبح الجهل وسيلة للإفلات من الجزاء.\n\nفي المقابل، تلتزم الدولة بتمكين الناس من معرفة القانون: فلا يصبح النص نافذا إلا بعد **نشره في الجريدة الرسمية**. وقد جعل دستور 2011 نشر القواعد القانونية مبدأ دستوريا (الفصل 6).",
+    "lang": "ar",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "introdroit-ar-1-3",
+    "path": "/droit/introduction-etude-droit-ar-s1/chapitre-1",
+    "q": "هل الشريعة الإسلامية مصدر للقانون المغربي؟",
+    "a": "نعم في عدد من المجالات. ينص الدستور على أن الإسلام دين الدولة (الفصل 3)، وتستمد **مدونة الأسرة** كثيرا من أحكامها من الفقه الإسلامي، وتحيل مادتها 400 على **المذهب المالكي** في كل ما لم يرد فيه نص.\n\nلكن القاعدة الدينية لا تصبح قاعدة قانونية إلا إذا تبنتها الدولة وأصبحت مقترنة **بجزاء توقعه السلطة العامة**؛ فالمعيار هو الجزاء لا المصدر.",
+    "lang": "ar",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "introdroit-ar-1-4",
+    "path": "/droit/introduction-etude-droit-ar-s1/chapitre-1",
+    "q": "ما أنواع الجزاء القانوني؟",
+    "a": "يختلف الجزاء باختلاف فرع القانون الذي وقعت مخالفته:\n\n- **الجزاء الجنائي**: العقوبة، كالغرامة أو الحبس أو السجن؛\n- **الجزاء المدني**: بطلان العقد، أو التعويض عن الضرر، أو التنفيذ الجبري؛\n- **الجزاء الإداري**: إلغاء القرار الإداري غير المشروع، أو العقوبة التأديبية للموظف.\n\nالقاسم المشترك بينها أنها **توقعها السلطة العامة** وتملك إجبار المخالف عليها، وهذا ما يميزها عن الجزاء الأخلاقي.",
+    "lang": "ar",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "introdroit-ar-1-5",
+    "path": "/droit/introduction-etude-droit-ar-s1/chapitre-1",
+    "q": "كيف أجيب عن سؤال «عرّف القاعدة القانونية وبيّن خصائصها» في الامتحان؟",
+    "a": "ابدأ **بتعريف** دقيق: القاعدة القانونية قاعدة عامة ومجردة تنظم سلوك الأفراد في المجتمع، وتقترن بجزاء مادي توقعه السلطة العامة على من يخالفها.\n\nثم خصص لكل **خاصية** فقرة تشرحها وتعطي مثالا: قاعدة سلوك اجتماعي، عامة ومجردة، ملزمة ومقترنة بجزاء. واختم بتمييز القاعدة القانونية عن قواعد الأخلاق والدين والمجاملات. الأمثلة المأخوذة من القانون المغربي (مدونة الأسرة، قانون الالتزامات والعقود، مدونة السير) هي ما يرفع النقطة.",
+    "lang": "ar",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "constit-ar-1-1",
+    "path": "/droit/theorie-generale-droit-constitutionnel-ar-s1/chapitre-1",
+    "q": "ما الفرق بين الدستور الجامد والدستور المرن؟",
+    "a": "**الدستور المرن** يمكن تعديله بنفس الإجراءات التي يُعدل بها القانون العادي. أما **الدستور الجامد** فيشترط لتعديله إجراءات أصعب وأكثر تعقيدا، مما يضمن سموه على القوانين العادية.\n\nالدستور المغربي لسنة 2011 دستور جامد: تنظم مراجعته الفصول من 172 إلى 175، ويمنع الفصل 175 أن تتناول المراجعة الأحكام المتعلقة بالدين الإسلامي، وبالنظام الملكي للدولة، وبالاختيار الديمقراطي للأمة، وبالمكتسبات في مجال الحريات والحقوق الأساسية.",
+    "lang": "ar",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "constit-ar-1-2",
+    "path": "/droit/theorie-generale-droit-constitutionnel-ar-s1/chapitre-1",
+    "q": "كم عدد الدساتير التي عرفها المغرب؟",
+    "a": "عرف المغرب المستقل **ستة دساتير**: 1962 و1970 و1972 و1992 و1996 و2011. ويعتبر بعض الفقه دستوري 1992 و1996 مراجعتين لدستور 1972 أكثر منهما دستورين جديدين، لذلك قد تجد في بعض المراجع عددا مختلفا.\n\nفي الامتحان، اذكر التواريخ الستة ونبّه إلى هذا الخلاف في التكييف، ثم ركّز على **دستور 2011** الذي جاء بعد خطاب 9 مارس 2011 واعتُمد بالاستفتاء في فاتح يوليوز 2011.",
+    "lang": "ar",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "constit-ar-1-3",
+    "path": "/droit/theorie-generale-droit-constitutionnel-ar-s1/chapitre-1",
+    "q": "ما هي القوانين التنظيمية وما مكانتها؟",
+    "a": "**القوانين التنظيمية** نصوص يحيل عليها الدستور لتفصيل تنظيم السلطات العامة وسيرها، كالقانون التنظيمي لمجلس النواب أو القانون التنظيمي لقانون المالية. يصادق عليها البرلمان وفق مسطرة خاصة (الفصل 85)، ولا يمكن إصدار الأمر بتنفيذها إلا بعد أن تصرح **المحكمة الدستورية** بمطابقتها للدستور (الفصل 132).\n\nمكانتها: أدنى من الدستور وأعلى من القانون العادي. وهي تدخل في القانون الدستوري بالمعيار **الموضوعي** رغم أنها ليست جزءا من الوثيقة الدستورية.",
+    "lang": "ar",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "constit-ar-1-4",
+    "path": "/droit/theorie-generale-droit-constitutionnel-ar-s1/chapitre-1",
+    "q": "ما دور المحكمة الدستورية في المغرب؟",
+    "a": "أحدث دستور 2011 **المحكمة الدستورية** خلفا للمجلس الدستوري، وتتولى أساسا **مراقبة دستورية القوانين**: فهي تنظر وجوبا في القوانين التنظيمية والأنظمة الداخلية لمجلسي البرلمان قبل تطبيقها، ويمكن أن تُحال عليها القوانين العادية قبل إصدار الأمر بتنفيذها (الفصل 132).\n\nكما خوّل لها الفصل 133 النظر في **الدفع بعدم دستورية قانون** يُثار أثناء النظر في قضية أمام المحاكم، إذا دفع أحد الأطراف بأن القانون يمس بالحقوق والحريات التي يضمنها الدستور.",
+    "lang": "ar",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "constit-ar-1-5",
+    "path": "/droit/theorie-generale-droit-constitutionnel-ar-s1/chapitre-1",
+    "q": "كيف أراجع مادة القانون الدستوري بفعالية؟",
+    "a": "ثلاث نصائح عملية:\n\n- اقرأ **نص دستور 2011** نفسه، ولو أبوابه الرئيسية: كثير من الأسئلة تطلب الاستدلال بفصل معين؛\n- احفظ أرقام **الفصول الأساسية** (الفصل 1 نظام الحكم، الفصل 6 سمو القانون ونشر القواعد القانونية، الفصول 172 إلى 175 المراجعة) واربط كل مفهوم نظري بمثال مغربي؛\n- قارن بين الأنظمة (بريطانيا بدستورها غير المدون، فرنسا، الولايات المتحدة): المقارنة هي ما يميز الأجوبة الجيدة في مادة النظرية العامة.",
+    "lang": "ar",
+    "source": "redaction",
+    "at": "2026-12-21"
+  },
+  {
+    "id": "com-mxl1l2lmhNyURyzl",
+    "path": "/droit/introduction-etude-droit-ar-s1/chapitre-2",
+    "q": "هل كل قانون يعتبر تشريعا؟",
+    "a": "لا: كل تشريع يعتبر قانونا، ولكن ليس كل قانون يعتبر تشريعا.\n\nالقانون بمعناه الواسع هو مجموع القواعد العامة المجردة والملزمة التي تنظم سلوك الأفراد في المجتمع، أيًّا كان مصدرها. أما التشريع فهو مصدر واحد فقط من مصادر هذه القواعد: القواعد المكتوبة التي تضعها السلطة المختصة (البرلمان، أو الحكومة في حدود اختصاصها).\n\nلذلك كل تشريع قانون، لكن توجد قواعد قانونية ليست تشريعًا، مثل قواعد العرف، والقواعد المستمدة من الفقه المالكي الذي يحيل عليه المشرع المغربي، كما في المادة 400 من مدونة الأسرة.",
+    "lang": "ar",
+    "source": "commentaire",
+    "commentId": "mxl1l2lmhNyURyzl",
+    "at": "2026-12-21"
+  }
+]
