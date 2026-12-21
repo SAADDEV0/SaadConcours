@@ -2,13 +2,13 @@
 
 Source : maquette Licence de la FSJES Mohammedia — https://fsjesm.ma/12367-2/
 (15 filières, S1 → S6). Comparaison faite le 2026-11-25 avec `public/data/cours.json` et `public/data/droit.json`.
-Mise à jour le 2026-12-13.
+Mise à jour le 2026-12-21.
 
 Non comptés : modules transversaux (Français, Anglais, Langues étrangères, MTU, Compétences numériques et IA,
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-13) : 20 en Économie-Gestion, 22 en Droit français, 39 en Droit arabe, soit 81 cases non cochées, dont 25 ↔ (≈ 56 vrais cours à écrire).**
+**Reste (2026-12-21) : 19 en Économie-Gestion, 21 en Droit français, 39 en Droit arabe, soit 79 cases non cochées, dont 25 ↔ (≈ 54 vrais cours à écrire).**
 
 ---
 
@@ -47,6 +47,8 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] قانون التأمين (S5, القانون الخاص — قانون المال والأعمال) — `droit-assurances-ar-s5`, rédigé le 2026-12-13 (équivalent arabe de `droitassurances_cours`, cours FSJES TBA S5)
 - [x] المالية المحلية (S5, القانون العام — الدراسات القانونية والإدارية والمالية) — `finances-locales-ar-s5`, rédigé le 2026-12-13 (équivalent arabe de `finlocales_cours`, cours FSJES S5, approche juridique : budget, visa, comptable, fiscalité locale, contrôle)
 - [x] الحكامة الترابية (S5, القانون العام — الدراسات القانونية والإدارية والمالية) — `gouvernance-territoriale-ar-s5`, rédigé le 2026-12-13 (équivalent arabe de `mgtpublic_cours`, approche juridique et institutionnelle : conseils et présidents, compétences, planification, pétitions, coopération, contrôle administratif, déconcentration)
+- [x] Successions et droits patrimoniaux (S6, Droit privé — Métiers du droit et de la justice) — `successions-droits-patrimoniaux-s6`, rédigé le 2026-12-21
+- [x] Analyse appliquée des données en finance et assurance (S6, Banque et assurance → filière TBA) — `donneesfinass_cours`, rédigé le 2026-12-21
 
 ---
 
@@ -102,7 +104,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] Crédits bancaires et gestion des risques crédits (S6) — `creditbancaire_cours`
 - [ ] Intelligence artificielle et e-banque (S6) ↔ `fintech_cours`, scoring de `creditbancaire_cours` : écarté le 2026-11-29
 - [ ] Finance et risques (S6) ↔ `risquebancaire_cours` : écarté le 2026-11-29
-- [ ] Analyse appliquée des données en finance et assurance (S6)
+- [x] Analyse appliquée des données en finance et assurance (S6) — `donneesfinass_cours`, rédigé le 2026-12-21
 
 ---
 

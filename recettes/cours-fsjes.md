@@ -342,6 +342,14 @@ Chaque chapitre = cours → au moins un exercice → correction détaillée.
    en français, point-virgule, virgule décimale. `MOTIFS` : 0 sujet pour R (aucune épreuve sur logiciel dans les sujets actuels,
    motif gardé pour les prochains), 2 pour l'informatique financière (épreuves « tableur » et « Excel »). Liens ajoutés dans les
    guides blog des masters Économétrie et Banque, assurance et marchés financiers.
+   Précédent : `ajoute 2 cours left` (2026-12-21) → un module de Gestion et un de Droit : `donneesfinass_cours` « Analyse Appliquée
+   des Données en Finance et Assurance » (`filiere: "tba"`, `category: "quant"`, 6 ch. : prime pure et ratio combiné, Poisson et
+   binomiale négative, GLM et crédibilité, Chain Ladder, score logistique, EWMA/GARCH/Kupiec) et
+   `successions-droits-patrimoniaux-s6` (voir `cours-droit.md`). Aucun descriptif ni polycopié marocain trouvé pour ce module :
+   plan bâti sur les méthodes absentes du site, le reste lié (`risquebancaire_cours` pour la VaR et la PSAP,
+   `creditbancaire_cours` pour la grille de score, `logicielr_cours`). Chiffres du secteur : rapport 2025 sur la stabilité
+   financière (BAM, ACAPS, AMMC). Barème officiel du bonus-malus non trouvé : exemple présenté comme « système d'école ».
+   Tous les nombres recalculés par Node. `MOTIFS` : actuariat, séries chronologiques, scoring.
 2. Plan calqué sur le programme national du module (chapitres réellement enseignés en FSJES).
 3. Rédiger `content` selon la convention ci-dessus (cours complet, pas un résumé).
 4. Si demandé ou si c'est un module prioritaire : faire aussi [K2](#k2--compléter-un-cours-par-chapitres).
