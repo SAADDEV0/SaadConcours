@@ -456,6 +456,18 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   par le bloc HTML (exercice non compté) ; (4) le module a un cahier payant (`docs/cahier-<module>/contenu/*.mjs`) :
   comparer les cas (titres, villes, auteurs) et réécrire tout exercice trop proche (règle « cahier exclusif »).
   `npm run dates:contenu` retire les pages Bac absentes du sparse-checkout : n'indexer que les lignes du module.
+  `refais le cours le plus visité (tu ne refais pas les cours déjà refaits)` (2026-12-21) → `choixinvest_cours` (dernier
+  du top 10 du 17 décembre : **le top 10 est épuisé**, la prochaine demande doit relire Search Console, 28 jours, filtre
+  `/cours/`, et écarter les cours dont le dernier commit est « cours refait »). Programme : descriptif de la licence de la
+  FSJES Aïn Chock (`fdc.ma/OLD_SITE/FDC/upLoadAvis/Descriptif.pdf`) ; Scribd (cours de la FSJES Agadir) illisible sans
+  compte, Hamliri chapitre 5 en 404 sur fdc.ma, moutamadris.ma renvoie du HTML à `curl`. Sections choisies hors de ce que
+  couvrent déjà le module et `analysefin`, `creditbancaire`, `tresorerie` (grep sur `cours.json`) : post-audit, inflation,
+  TRI multiples, durée optimale de renouvellement, options réelles, politique de dividende, emprunt bonifié, bêta
+  désendetté, BPA. Contrôle KaTeX des 9 chapitres en une fois : iframes ouvertes l'une après l'autre dans l'onglet du
+  serveur local (`window.open` navigue l'onglet lui-même) ; une iframe retirée avant la fin du chargement laisse des
+  « Cannot read properties of undefined (reading 'ParseError') » dans la console : recharger une page seule pour
+  vérifier qu'ils ne viennent pas du cours. Le texte avant `# CHAPITRE 1` (plan du cours) n'est pas affiché, mais le
+  formulaire final l'est : y ajouter une ligne par notion nouvelle.
 - Modifier : éditer `content` (respecter la convention), ou le fichier de compléments, puis
   contrôle [§1.9](controle-cours.md#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06)
   (`node scripts/controle-cours.mjs <id>`) : une réécriture est l'occasion de remettre les chiffres
