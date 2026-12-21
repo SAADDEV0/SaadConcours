@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { chromeScript } from "../../_shared/chrome";
 import { downloadCoursPdf } from "../../_shared/coursPdf";
+import { avecFenetrePdf } from "../../_shared/pdfPrepa";
 import { renderMathWhenReady } from "../../_shared/mathMarkdown";
 import { Icon } from "../../_shared/icons";
 
@@ -13,7 +14,9 @@ import { Icon } from "../../_shared/icons";
 // way BacChapitreClient does (only on the admin's own browser).
 // `source` : fichier qui porte le Markdown du module (les cours de Droit
 // vivent dans droit.json) ; `editHref` : écran de la console qui le modifie.
-export default function CoursDetailClient({ cours, source = "/data/cours.json", editHref = "/admin/cours" }) {
+// `offre` : suite proposée dans la fenêtre « Ton PDF se prépare… »
+// (app/_shared/pdfPrepa.js) — le cahier du module, sinon son examen blanc.
+export default function CoursDetailClient({ cours, offre = null, source = "/data/cours.json", editHref = "/admin/cours" }) {
   const [admin, setAdmin] = useState(false);
 
   useEffect(() => {
@@ -28,13 +31,19 @@ export default function CoursDetailClient({ cours, source = "/data/cours.json", 
       if (pdfBtn.disabled) return;
       pdfBtn.disabled = true;
       try {
-        const list = await fetch(source).then((r) => r.json());
-        const complet = list.find((x) => x.id === cours.id);
-        // Fiche complète (catégorie, semestre, filière : couleur et page de
-        // garde du PDF), complétée par ce que la page a reçu.
-        if (complet) await downloadCoursPdf({ ...complet, ...cours, content: complet.content });
+        await avecFenetrePdf(
+          async () => {
+            const list = await fetch(source).then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))));
+            const complet = list.find((x) => x.id === cours.id);
+            if (!complet) throw new Error("module introuvable");
+            // Fiche complète (catégorie, semestre, filière : couleur et page de
+            // garde du PDF), complétée par ce que la page a reçu.
+            await downloadCoursPdf({ ...complet, ...cours, content: complet.content });
+          },
+          { offre, ar: cours.langue === "ar" },
+        );
       } catch {
-        // Réseau coupé : le bouton redevient cliquable, rien d'autre à faire.
+        // Réseau coupé : la fenêtre le dit, le bouton redevient cliquable.
       } finally {
         pdfBtn.disabled = false;
       }
@@ -44,7 +53,7 @@ export default function CoursDetailClient({ cours, source = "/data/cours.json", 
       setAdmin(localStorage.getItem("sc_no_track") === "1");
     } catch {}
     return () => pdfBtn?.removeEventListener("click", onPdf);
-  }, [cours, source]);
+  }, [cours, offre, source]);
 
   if (!admin) return null;
   return (

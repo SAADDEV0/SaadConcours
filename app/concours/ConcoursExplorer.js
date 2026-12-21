@@ -3,6 +3,9 @@
 import { useEffect } from "react";
 import { chromeScript, queueTrackEvent } from "../_shared/chrome";
 import { downloadConcoursPdf } from "../_shared/concoursPdf";
+import { avecFenetrePdf, offreCahier, OFFRE_GENERATEUR } from "../_shared/pdfPrepa";
+import { cahierDuConcours } from "../../lib/boutique";
+import { isMaster } from "../../lib/concoursNiveaux";
 import { FILIERE_CATEGORIES, categoryOptions, subFiliereOptions } from "../../lib/taxonomy";
 import { concoursCardHtml, concoursGroupsHtml, compareConcoursRecents, anneeNum, anneeLabel } from "../_shared/concoursCard";
 import { difficulteNote } from "../_shared/format";
@@ -45,6 +48,18 @@ export default function ConcoursExplorer({ initialData, pageSize = 24 }) {
     // Cloudflare sert sans invoquer le Worker (~1 Mo compressé, une fois).
     let fullById = null;
     let fullPromise = null;
+    // Fiches de la boutique, pour proposer le cahier du Master dans la fenêtre
+    // du PDF. Injoignable : pas de cahier, le générateur est proposé.
+    let boutiquePromise = null;
+    function loadBoutique() {
+      if (!boutiquePromise) {
+        boutiquePromise = fetch("/data/boutique.json")
+          .then((r) => (r.ok ? r.json() : []))
+          .catch(() => []);
+      }
+      return boutiquePromise;
+    }
+
     function loadFull() {
       if (!fullPromise) {
         fullPromise = fetch("/data/concours.json")
@@ -223,11 +238,40 @@ export default function ConcoursExplorer({ initialData, pageSize = 24 }) {
         btn.addEventListener("click", async (e) => {
           e.preventDefault();
           e.stopPropagation();
+          if (btn.dataset.busy === "1") return;
+          btn.dataset.busy = "1";
           const id = card.dataset.id;
-          const c = (await loadFull())?.get(id);
+          // Fenêtre « Ton PDF se prépare… » ouverte dès le clic : la lecture
+          // de concours.json (plusieurs Mo) fait partie de l'attente. La suite
+          // proposée (le cahier du Master, sinon le générateur) est réglée
+          // quand le sujet est connu — d'où l'offre passée par une promesse.
+          let introuvable = false;
+          const donnees = Promise.all([loadFull(), loadBoutique()]);
+          const offre = donnees.then(([full, boutique]) => {
+            const c = full?.get(id);
+            if (!c) return null;
+            const cahier = isMaster(c) ? cahierDuConcours(boutique, c) : null;
+            return offreCahier(cahier) || OFFRE_GENERATEUR;
+          });
+          try {
+            await avecFenetrePdf(
+              async () => {
+                const c = (await donnees)[0]?.get(id);
+                if (!c) {
+                  introuvable = true;
+                  throw new Error("sujet introuvable");
+                }
+                await downloadConcoursPdf(c);
+              },
+              { offre },
+            );
+          } catch {
+            // Message d'erreur déjà affiché dans la fenêtre.
+          } finally {
+            btn.dataset.busy = "";
+          }
           // Fichier injoignable : la fiche du sujet a son propre bouton PDF.
-          if (c) downloadConcoursPdf(c);
-          else window.location.href = `/concours/${encodeURIComponent(id)}`;
+          if (introuvable) window.location.href = `/concours/${encodeURIComponent(id)}`;
         });
       });
     }

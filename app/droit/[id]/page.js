@@ -12,6 +12,7 @@ import { fitTitle, clampDescription } from "../../_shared/seoText";
 import { droitLangueInfo, droitRangLabel } from "../../../lib/droitTaxonomy";
 import { droitModule, droitModuleHref, droitChapitreHref, droitExamenHref, droitOuvert, isDroitPublie, droitEquivalent } from "../../../lib/droit";
 import { Icon } from "../../_shared/icons";
+import { offreCahier, offreExamen } from "../../_shared/pdfPrepa";
 import ChaineWhatsapp from "../../_shared/ChaineWhatsapp";
 import CahierCours, { CahierSide } from "../../_shared/CahierCours";
 import { cahierDuCours, formatPrix } from "../../../lib/boutique";
@@ -351,7 +352,12 @@ export default async function DroitModulePage(props) {
         </div>
       </div>
 
-      <CoursDetailClient cours={{ id: c.id, module: c.module, title: c.title, description: c.description, langue: c.langue }} source="/data/droit.json" editHref="/admin/droit" />
+      <CoursDetailClient
+        cours={{ id: c.id, module: c.module, title: c.title, description: c.description, langue: c.langue }}
+        offre={offreCahier(cahier) || offreExamen(droitExamenHref(c), chapitres.length, ar)}
+        source="/data/droit.json"
+        editHref="/admin/droit"
+      />
       <div dangerouslySetInnerHTML={{ __html: footerHtml() }} />
     </>
   );

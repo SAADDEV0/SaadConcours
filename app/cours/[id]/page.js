@@ -17,6 +17,7 @@ import { coursCategoryInfo, licenceParcoursLabel, licenceFiliereLabel, licenceSe
 import { fsjesModule, fsjesChapitreHref, fsjesExamenHref } from "../../../lib/fsjesChapitres";
 import { concoursDuModule } from "../../../lib/concoursParModule";
 import { Icon } from "../../_shared/icons";
+import { offreCahier, offreExamen } from "../../_shared/pdfPrepa";
 
 const SITE_URL = "https://www.saadconcours.space";
 const RESSOURCES = [
@@ -418,7 +419,7 @@ export default async function CoursModulePage(props) {
 
       {/* Sans le Markdown : il pèserait plus lourd que la page elle-même dans
           le HTML. Le bouton PDF le charge au clic. */}
-      <CoursDetailClient cours={{ id: c.id, module: c.module, title: c.title, description: c.description }} />
+      <CoursDetailClient cours={{ id: c.id, module: c.module, title: c.title, description: c.description }} offre={offreCahier(cahier) || offreExamen(fsjesExamenHref(c), chapitres.length)} />
       <div dangerouslySetInnerHTML={{ __html: footerHtml() }} />
     </>
   );

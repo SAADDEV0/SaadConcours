@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { chromeScript, trackConcoursView } from "../../_shared/chrome";
 import { downloadConcoursPdf } from "../../_shared/concoursPdf";
+import { avecFenetrePdf } from "../../_shared/pdfPrepa";
 import { renderMathWhenReady } from "../../_shared/mathMarkdown";
 import { Icon } from "../../_shared/icons";
 
@@ -94,9 +95,23 @@ export function ShareButton({ concours }) {
 // Exported separately, same reasoning as ShareButton. Sur la fiche, il vit
 // dans la barre d'onglets collante (className="sp-tab-pdf", label « PDF ») :
 // toujours à portée de doigt pendant la lecture du sujet.
-export function DownloadPdfButton({ concours, className = "dl-btn", label = "Télécharger en PDF" }) {
+// `offre` : la suite proposée dans la fenêtre « Ton PDF se prépare… »
+// (app/_shared/pdfPrepa.js) — le cahier du Master, sinon le générateur.
+export function DownloadPdfButton({ concours, offre = null, className = "dl-btn", label = "Télécharger en PDF" }) {
+  const [busy, setBusy] = useState(false);
+  async function onClick() {
+    if (busy) return;
+    setBusy(true);
+    try {
+      await avecFenetrePdf(() => downloadConcoursPdf(concours), { offre });
+    } catch {
+      // Message d'erreur déjà affiché dans la fenêtre.
+    } finally {
+      setBusy(false);
+    }
+  }
   return (
-    <button type="button" className={className} onClick={() => downloadConcoursPdf(concours)} aria-label="Télécharger le sujet en PDF">
+    <button type="button" className={className} onClick={onClick} disabled={busy} aria-label="Télécharger le sujet en PDF">
       <Icon name="file-pdf" size={18} />
       {label}
     </button>

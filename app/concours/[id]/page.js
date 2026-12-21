@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { marked } from "marked";
 import { getAllBoutique, getPublicConcours, getCorrigeFile, getCorrigeIdsLocal, getSettings } from "@/lib/store";
 import { cahierDuConcours } from "@/lib/boutique";
+import { offreCahier, OFFRE_GENERATEUR } from "../../_shared/pdfPrepa";
 import { CahierCarte, CahierSide } from "../../_shared/CahierCours";
 import { chromeHtml, footerHtml, partnerZoneHtml, pub } from "../../_shared/chrome";
 import CommunauteCta from "../../_shared/CommunauteCta";
@@ -322,7 +323,7 @@ export default async function ConcoursDetailPage(props) {
           {/* Actions : sous l'en-tête sur ordinateur, barre fixée en bas de
              l'écran (sous le pouce) sur téléphone. */}
           <div className="cd-actionbar">
-            <DownloadPdfButton concours={fullConcours} className="sp-btn primary" label="Télécharger le PDF" />
+            <DownloadPdfButton concours={fullConcours} offre={offreCahier(cahier) || OFFRE_GENERATEUR} className="sp-btn primary" label="Télécharger le PDF" />
             <ShareButton concours={shareInfo} />
           </div>
           <CahierCarte cahier={cahier} />
