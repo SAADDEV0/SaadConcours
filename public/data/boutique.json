@@ -40,7 +40,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-preparation-concours-master-cca/couverture-v2.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-12-02"
@@ -92,7 +92,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-preparation-concours-master-finance/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-12-02"
@@ -145,7 +145,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-preparation-concours-master-marketing-logistique/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-12-04"
@@ -188,7 +188,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-introduction-etude-droit-s1/couverture-v2.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-10-30"
@@ -232,7 +232,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-comptabilite-generale-1-s1/couverture-v2.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-10-30"
@@ -277,7 +277,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-comptabilite-generale-2-s2/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-12-02"
@@ -313,7 +313,7 @@
     "pointsForts": [
       "39 exercices de TD corrigés pas à pas, 3 par chapitre, avec renvoi au cours",
       "5 examens blancs gradués, dont un sujet au format de la faculté",
-      "QCM réservés au cours : les calculs se font en exercices rédigés, comme à l'examen",
+      "58 QCM corrigés et 26 questions de cours, réservés au cours : les calculs se font en exercices rédigés, comme à l'examen",
       "Lagrange, problème dual, Slutsky et Hicks expliqués avec des exercices corrigés",
       "Consommateur, producteur, coûts, concurrence, monopole et oligopole (Micro 1 et Micro 2)",
       "Lexique de 48 mots en français-arabe et mémo de la veille"
@@ -325,7 +325,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-microeconomie-s1/couverture-v5.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-10-30",
@@ -369,7 +369,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-comptabilite-analytique-s3/couverture-v2.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-10-30"
@@ -412,7 +412,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-introduction-sciences-de-gestion-s1/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-10-30"
@@ -455,7 +455,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-probabilites-s3/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-10-30"
@@ -498,7 +498,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-management-fondamental-s2/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-10-30"
@@ -542,7 +542,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-controle-de-gestion-s5/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-10-30"
@@ -585,7 +585,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-fiscalite-des-entreprises-s5/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-10-30"
@@ -628,7 +628,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-econometrie-s5/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-10-30"
@@ -671,7 +671,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-droit-des-societes-s3/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-10-31"
@@ -713,7 +713,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-theories-commerce-international-s5/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-10-31"
@@ -755,7 +755,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-introduction-economie-internationale-s5/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-10-31"
@@ -798,7 +798,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-comptabilite-nationale-s5/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-10-31"
@@ -841,7 +841,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-mathematiques-s1/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-10-31"
@@ -883,7 +883,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-macroeconomie-1-s1/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-11-05"
@@ -926,7 +926,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-management-des-organisations-s3/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-11-05"
@@ -969,7 +969,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-economie-du-maroc-s3/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-11-05"
@@ -1012,7 +1012,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-introduction-sciences-economiques-s1/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-11-06"
@@ -1055,7 +1055,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-choix-investissement-et-financement-s5/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-11-06"
@@ -1098,7 +1098,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-comptabilite-approfondie-s5/couverture-v2.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-11-06"
@@ -1141,7 +1141,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-droit-des-affaires-s5/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-11-06"
@@ -1186,7 +1186,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-droit-famille-arabe-s3/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-11-07"
@@ -1229,7 +1229,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-microeconomie-approfondie-s5/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-11-08"
@@ -1272,7 +1272,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-economie-entreprise-s1/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-11-09"
@@ -1315,7 +1315,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-gestion-ressources-humaines-s4/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-11-17"
@@ -1357,7 +1357,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-introduction-etude-droit-musulman-s1/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-11-19"
@@ -1399,7 +1399,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-sociologie-du-droit-s1/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-11-19"
@@ -1441,7 +1441,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-theorie-generale-droit-constitutionnel-s1/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-11-19"
@@ -1483,7 +1483,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-introduction-economie-gestion-s1/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-11-20"
@@ -1527,7 +1527,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-introduction-etude-charia-arabe-s1/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-11-25"
@@ -1571,7 +1571,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-introduction-science-politique-arabe-s1/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-11-25"
@@ -1615,7 +1615,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-theorie-generale-droit-constitutionnel-arabe-s1/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-11-25"
@@ -1659,7 +1659,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-sociologie-juridique-arabe-s1/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-11-26"

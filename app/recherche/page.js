@@ -11,6 +11,7 @@ import { BAC_MATIERES, bacMatiereHref, bacChapitreHref } from "../../lib/bacProg
 import { licenceSemestreLabel } from "../../lib/coursTaxonomy";
 import { fsjesModule, fsjesChapitreHref } from "../../lib/fsjesChapitres";
 import { PCGE, pcgeClasseHref, pcgeCompteHref, pcgeListe } from "../../lib/planComptable";
+import { notionsDuSujet } from "../../lib/rechercheTexte";
 import RechercheClient from "./RechercheClient";
 import { Icon } from "../_shared/icons";
 
@@ -30,7 +31,7 @@ export const metadata = {
 };
 
 // Entrée d'index : k = famille, t = titre, s = sous-titre affiché, u = lien,
-// x = texte cherché en plus (non affiché).
+// x = texte cherché en plus (non affiché), n = notions d'un sujet de concours.
 // Recherches proposées tant que le champ est vide.
 const SUGGESTIONS = ["CCA", "Finance", "Audit", "Marketing", "Agadir", "Casablanca", "Rabat", "Comptabilité générale", "Macroéconomie", "2025"];
 
@@ -51,15 +52,15 @@ export default async function RecherchePage() {
   const index = [];
   for (const c of concours) {
     const lieu = [c.etablissement, c.ville && !String(c.etablissement || "").includes(c.ville) ? c.ville : ""].filter(Boolean).join(", ");
-    index.push(
-      entree(
-        "concours",
-        c.master_reel || c.filiere || `${c.etablissement} — ${c.ville}`,
-        isCnaem(c) ? `CNAEM · ${c.annee} · Prépa ${optionCnaem(c).court}` : `${lieu} · ${c.annee}${isLicenceExcellence(c) ? " · Licence d'excellence" : isMasterDroit(c) ? " · Master de droit" : ""}`,
-        `/concours/${encodeURIComponent(c.id)}`,
-        [c.master_fr, c.filiere, ...(c.modules || []), isCnaem(c) ? "cnaem prepa cpge classes preparatoires encg" : isLicenceExcellence(c) ? "licence excellence" : isMasterDroit(c) ? "master droit juridique" : "master"].filter(Boolean).join(" ")
-      )
+    const e = entree(
+      "concours",
+      c.master_reel || c.filiere || `${c.etablissement} — ${c.ville}`,
+      isCnaem(c) ? `CNAEM · ${c.annee} · Prépa ${optionCnaem(c).court}` : `${lieu} · ${c.annee}${isLicenceExcellence(c) ? " · Licence d'excellence" : isMasterDroit(c) ? " · Master de droit" : ""}`,
+      `/concours/${encodeURIComponent(c.id)}`,
+      [c.master_fr, c.filiere, ...(c.modules || []), isCnaem(c) ? "cnaem prepa cpge classes preparatoires encg" : isLicenceExcellence(c) ? "licence excellence" : isMasterDroit(c) ? "master droit juridique" : "master"].filter(Boolean).join(" ")
     );
+    const n = notionsDuSujet(c, `${e.t} ${e.s} ${e.x}`);
+    index.push(n ? { ...e, n } : e);
   }
   for (const c of cours.filter((x) => x.available)) {
     const { chapitres } = fsjesModule(c);
@@ -163,7 +164,8 @@ export default async function RecherchePage() {
                 d&apos;entraînement et les articles du blog. Plusieurs mots se combinent : « CCA Agadir 2023 » ne garde
                 que les sujets qui contiennent les trois. Les accents et les majuscules ne comptent pas, et les petits
                 mots (« de », « la », « du ») sont ignorés. Pour un cours, cherche une notion du programme : « bilan »,
-                « TVA », « amortissement », « élasticité ».
+                « TVA », « amortissement », « élasticité ». La recherche marche aussi en arabe : « القانون »,
+                « المالية العامة ».
               </p>
             </div>
             <div className="sr-group">

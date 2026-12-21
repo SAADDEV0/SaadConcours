@@ -510,6 +510,7 @@
         "app/not-found.js",
         "app/opengraph-image.js",
         "app/recherche/**",
+        "lib/rechercheTexte.js",
         "app/a-propos/**",
         "app/contact/**",
         "app/faq/**",
