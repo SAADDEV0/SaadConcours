@@ -476,6 +476,11 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   « Cannot read properties of undefined (reading 'ParseError') » dans la console : recharger une page seule pour
   vérifier qu'ils ne viennent pas du cours. Le texte avant `# CHAPITRE 1` (plan du cours) n'est pas affiché, mais le
   formulaire final l'est : y ajouter une ligne par notion nouvelle.
+  `refais Économie d'Entreprise` (2026-12-21) → `ecoentreprise_cours` (enrichi : une section, 3 exercices et 2-3 QCM par
+  chapitre). La maquette `tcn_economie.pdf` ne donne que le titre et 45 h pour ce module : plan conservé. Chiffres : HCP,
+  comptes des secteurs institutionnels 2025 (sociétés non financières), OMTPME, Conseil de la concurrence, OMPIC. Si une
+  autre session modifie `cours.json` en même temps, indexer un blob « HEAD + mon cours » (`git hash-object -w`,
+  `git update-index --cacheinfo`) au lieu du fichier entier.
 - Modifier : éditer `content` (respecter la convention), ou le fichier de compléments, puis
   contrôle [§1.9](controle-cours.md#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06)
   (`node scripts/controle-cours.mjs <id>`) : une réécriture est l'occasion de remettre les chiffres
