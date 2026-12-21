@@ -1899,3 +1899,27 @@ div.home-link{cursor:default;}
   .pdfp-voile, .pdfp{transition:none;}
   .pdfp-barre span{animation:none; width:100%; opacity:.5;}
 }
+
+/* Accueil : « Les plus téléchargés cette semaine » (app/_shared/topPdf.js).
+   Six lignes vides réservent la place (pas de saut de mise en page), puis le
+   classement : rang, titre, type et nombre, icône PDF. */
+.hx-top{padding:8px 0 48px;}
+.hx-top .hx-h2{margin-bottom:6px;}
+.hx-top-lead{margin:0 0 16px; color:var(--text-dim); font-size:.95rem;}
+.hx-top-list .sp-row.hx-top-row{grid-template-columns:auto minmax(0,1fr) auto;}
+.hx-top-rank{
+  display:grid; place-items:center; width:32px; height:32px; border-radius:10px; font-weight:800; font-size:.95rem;
+  font-variant-numeric:tabular-nums; background:color-mix(in srgb, var(--accent) 12%, var(--bg-card)); color:var(--accent);
+}
+.hx-top-row:nth-child(-n+3) .hx-top-rank{background:var(--accent-fill, var(--accent)); color:#fff;}
+.hx-top-ic{color:var(--text-faint);}
+.hx-top-row:hover .hx-top-ic{color:var(--accent);}
+.hx-top-skel{display:block; min-height:62px; pointer-events:none;}
+.hx-top-skel::after{
+  content:""; display:block; width:min(60%, 360px); height:12px; margin-top:14px; border-radius:6px;
+  background:color-mix(in srgb, var(--text) 7%, transparent);
+}
+@media (max-width:560px){
+  .hx-top{padding-bottom:36px;}
+  .hx-top-rank{width:28px; height:28px; font-size:.88rem;}
+}

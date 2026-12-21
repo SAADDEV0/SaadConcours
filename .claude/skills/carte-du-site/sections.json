@@ -629,7 +629,10 @@
         "scripts/copy-kv.mjs",
         "scripts/kv-to-d1.mjs",
         "scripts/kvAuth.mjs",
-        ".github/workflows/kv-migrate.yml"
+        ".github/workflows/kv-migrate.yml",
+        "app/_shared/topPdf.js",
+        "app/api/top-pdf/route.js",
+        "app/top-pdf-titres.json/route.js"
       ],
       "admin": [
         "/admin/statistiques",
@@ -644,13 +647,19 @@
         "/api/admin/activity",
         "/api/admin/subscribers",
         "/api/admin/trash",
-        "/api/alerts/**"
+        "/api/alerts/**",
+        "/api/top-pdf",
+        "/top-pdf-titres.json"
       ],
       "recipes": [],
       "links": [
         {
           "to": "admin",
           "why": "dashboards read D1 through the Worker"
+        },
+        {
+          "to": "navigation",
+          "why": "home block 'Les plus téléchargés cette semaine' (app/_shared/topPdf.js): 7-day PDF ranking from D1 via /api/top-pdf (Cache API, 1 h) + titles from /top-pdf-titres.json (built)"
         }
       ],
       "rules": [

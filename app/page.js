@@ -274,6 +274,23 @@ export default async function HomePage() {
           </div>
         </section>
 
+        {/* Les plus téléchargés cette semaine : lignes vides réservées ici,
+           remplies dans le navigateur (app/_shared/topPdf.js), bloc retiré
+           s'il n'y a pas assez de téléchargements. */}
+        <section className="hx-top" id="topPdf" aria-labelledby="hxTopTitle">
+          <div className="hx-wrap">
+            <h2 id="hxTopTitle" className="hx-h2">
+              Les plus téléchargés cette semaine
+            </h2>
+            <p className="hx-top-lead">Les sujets et les cours que les étudiants ont le plus téléchargés en PDF ces 7 derniers jours.</p>
+            <div className="sp-rows hx-top-list" aria-busy="true">
+              {Array.from({ length: 6 }, (_, i) => (
+                <span key={i} className="sp-row hx-top-skel" aria-hidden="true" />
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* 3. Une section par niveau, sur le fond de sa couleur. */}
         {ESPACES_ACTIFS.map((e, i) => (
           <div key={e.key} className="home-band-group">
