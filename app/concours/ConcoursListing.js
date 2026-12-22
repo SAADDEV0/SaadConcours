@@ -26,10 +26,10 @@ const CATEGORIE_COURTE = {
 // filière, module) sont dans un panneau qui glisse du bas. Sur grand écran
 // (space.css, .sp-listing-layout), ce panneau devient une colonne fixe à
 // droite de la liste. Les sujets sont regroupés par année.
-export default function ConcoursListing({ concours: liste, gridTitle = "Tous les sujets", sideLinks = [] }) {
+export default function ConcoursListing({ concours: liste, gridTitle = "Tous les sujets", sideLinks = [], pageSize = CONCOURS_PAGE_SIZE }) {
   const concours = [...liste].sort(compareConcoursRecents);
   const nbResultats = `${concours.length} sujet${concours.length > 1 ? "s" : ""}`;
-  const restants = Math.max(0, concours.length - CONCOURS_PAGE_SIZE);
+  const restants = Math.max(0, concours.length - pageSize);
   const presentes = new Set(concours.map((c) => c.categorie).filter(Boolean));
   const categories = FILIERE_CATEGORIES.filter((cat) => presentes.has(cat.code));
   return (
@@ -98,8 +98,9 @@ export default function ConcoursListing({ concours: liste, gridTitle = "Tous les
             dangerouslySetInnerHTML={{
               // Les premières lignes seulement : la suite vient de initialData
               // (« Voir plus », filtres). Chaque fiche reste liée en HTML depuis
-              // son hub de ville et de master (lib/concoursHubs.js).
-              __html: concoursGroupsHtml(concours.slice(0, CONCOURS_PAGE_SIZE)),
+              // son hub de ville et de master (lib/concoursHubs.js). Le CNAEM
+              // n'en a pas : sa page passe un `pageSize` qui affiche tout.
+              __html: concoursGroupsHtml(concours.slice(0, pageSize)),
             }}
           />
           <div className="sp-more" id="moreWrap" hidden={restants === 0}>
@@ -178,7 +179,7 @@ export default function ConcoursListing({ concours: liste, gridTitle = "Tous les
       </div>
 
       {/* Données des lignes seulement : voir concoursListItem. */}
-      <ConcoursExplorer initialData={concours.map(concoursListItem)} pageSize={CONCOURS_PAGE_SIZE} />
+      <ConcoursExplorer initialData={concours.map(concoursListItem)} pageSize={pageSize} />
     </>
   );
 }

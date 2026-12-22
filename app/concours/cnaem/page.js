@@ -166,6 +166,9 @@ export default async function CnaemPage() {
           <ConcoursListing
             concours={concours}
             gridTitle="Sujets du CNAEM"
+            // Concours national, sans hub de ville ni de master : un sujet absent
+            // de la première page n'aurait aucun lien en HTML.
+            pageSize={Math.max(concours.length, 1)}
             sideLinks={coursPrepa.flatMap((o) => o.cours.map((c) => ({ href: prepaModuleHref(c), label: `Cours prépa ${o.court} : ${c.module}` })))}
           />
 

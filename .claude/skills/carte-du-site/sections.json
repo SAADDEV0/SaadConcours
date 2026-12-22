@@ -580,6 +580,7 @@
         "app/_shared/latexPlainText.js",
         "app/_shared/DuaToast.js",
         "app/_shared/AvisUtile.js",
+        "app/_shared/DateMaj.js",
         "app/_shared/CommunauteCta.js",
         "app/_shared/EmailGateModal.js",
         "lib/store.js",
