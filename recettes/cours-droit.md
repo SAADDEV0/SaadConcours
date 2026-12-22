@@ -210,7 +210,7 @@ présenté comme règle marocaine.
   loi 95-17 (art. 71-82), loi 39-08 (art. 4), Code du travail (516-518). `MOTIFS_DROIT` ajoutés (DIP, conflits de lois, exequatur ;
   contrats spéciaux, bail, cautionnement) : aucun sujet de Master Droit lié au 2026-12-04. `llms.txt` : Droit « du S1 au S6 ».
 - **Sixième « ajoute 2 cours left »** (2026-12-05) : deux modules de Droit privé — Droit des affaires (`prive`, parcours
-  `droit-financier-affaires`). **Procédure civile écartée** : le nouveau Code (loi 58-25) n'a pas pu être relu article par article ;
+  `droit-financier-affaires`). **Procédure civile écartée** : le nouveau Code (loi 58-25) n'avait pas pu être relu article par article (possible depuis le 2026-12-22 : PDF officiel d'adala.justice.gov.ma + `pdftotext`) ;
   « Entreprises en difficulté » et « Instruments de paiement » marqués ↔ `droitaffaires_cours` (ch. 9-10 et 6-7).
   `droit-concurrence-consommation-s5` (S5, 7 ch.) : fondements, pratiques anticoncurrentielles et restrictives, concentrations, Conseil
   de la concurrence, consommateur et clauses abusives, pratiques commerciales, garanties / crédit / action (lois 104-12 et 40-21,
@@ -438,3 +438,14 @@ présenté comme règle marocaine.
   Quand un semestre s'ajoute : mettre à jour la liste des modules dans `public/llms.txt` (règle 1.8).
   Concours de droit : entrés dans la base le 2026-10-22 (recette C11) ; une fiche `master_droit` mène aux
   cours de Droit de ses matières (`MOTIFS_DROIT`, `lib/concoursParModule.js`), dans la langue du sujet.
+- **Troisième « refais le cours » de Droit** (2026-12-22, « refaire les 2 cours les plus visités et non encore refaits ») :
+  `introduction-etude-droit-ar-s1` (premier en vues, chiffres de l'admin croisés avec la Search Console), **enrichi** : 3-4 sections
+  par chapitre avant « المنهجية », exercices 4-6, 2-3 QCM, et un **chapitre 8 ajouté à la fin** (التنظيم القضائي والدعوى وتنفيذ
+  الأحكام : points II et IV du programme national ; en arabe l'adresse est `chapitre-N`, donc jamais d'insertion au milieu).
+  Textes relus article par article : **loi 58-25** (procédure civile ; dahir 1-26-07, BO 7485 du 23 février 2026, en vigueur le
+  24 août 2026) et **loi 36-21** (état civil, abroge la 37-99). À retenir : art. 11 (capacité, qualité, intérêt), 30 (dernier
+  ressort jusqu'à 10 000 DH), 331 (proximité sous 5 000 DH), 375 (pas de cassation jusqu'à 30 000 DH), 204 et 380 (appel et
+  cassation 30 jours), 200 (opposition 15 jours), 47 (annulation 60 jours), 449 (exécution 30 ans). L'art. 644 **abroge** le CPC de
+  1974, les lois 53-95, 41-90 et 80-03 et les règles de procédure de la 42-10 : ne plus les citer comme droit en vigueur. DOC
+  art. 106 : 5 ans / 20 ans (texte arabe officiel ; le fichier français de `docs/_textes` porte une ancienne version).
+  **Piège QCM** : les réponses des anciens cours sont presque toutes en 2ᵉ position → les répartir par permutation des choix.
