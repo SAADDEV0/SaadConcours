@@ -1,7 +1,7 @@
 import { getPublicConcours, getAllCours, getAllDroit, getAllPrepa, getPublicQuiz, getAllBlog, getAllBoutique } from "@/lib/store";
 import { isProduitVisible } from "@/lib/boutique";
 import { findDuplicateBlogIds } from "@/lib/blogDuplicates";
-import { BAC_NIVEAUX, bacMatieres, bacMatiereHref, bacChapitreHref } from "@/lib/bacProgramme";
+import { BAC_NIVEAUX, bacMatieres, bacMatiereHref, bacChapitreHref, bacFiliereHref } from "@/lib/bacProgramme";
 import { getBacMatiereEffectif } from "@/lib/bacContenuEffectif";
 import { fsjesModule, fsjesChapitreHref } from "@/lib/fsjesChapitres";
 import { isCnaem, isLicenceExcellence, isMaster, isMasterDroit } from "@/lib/concoursNiveaux";
@@ -199,6 +199,8 @@ export default async function sitemap() {
   const bacRoutes = [];
   for (const n of BAC_NIVEAUX.filter((x) => x.available)) {
     bacRoutes.push({ url: `${SITE_URL}/bac/${n.code}`, changeFrequency: "monthly", priority: 0.7 });
+    // Pages des filières (SE, SGC) : datées comme une page de liste.
+    for (const f of n.filieres.filter((x) => x.slug)) bacRoutes.push({ url: `${SITE_URL}${bacFiliereHref(n.code, f.code)}`, changeFrequency: "monthly", priority: 0.7 });
     for (const m of bacMatieres(n.code)) {
       const contenu = await getBacMatiereEffectif(n.code, m.slug);
       const chapitres = m.chapitres
@@ -228,6 +230,7 @@ export default async function sitemap() {
   };
   for (const o of PREPA_OPTIONS) datesListes[`${SITE_URL}${prepaOptionHref(o.code)}`] = dateDe(prepaRoutes.filter((r) => r.url.startsWith(`${SITE_URL}${prepaOptionHref(o.code)}/`)));
   for (const n of BAC_NIVEAUX) datesListes[`${SITE_URL}/bac/${n.code}`] = dateDe(bacRoutes.filter((r) => r.url.startsWith(`${SITE_URL}/bac/${n.code}/`)));
+  for (const n of BAC_NIVEAUX) for (const f of n.filieres.filter((x) => x.slug)) datesListes[`${SITE_URL}${bacFiliereHref(n.code, f.code)}`] = datesListes[`${SITE_URL}/bac/${n.code}`];
   for (const r of [...staticRoutes, ...prepaRoutes, ...bacRoutes]) {
     if (!r.lastModified && datesListes[r.url]) r.lastModified = datesListes[r.url];
   }

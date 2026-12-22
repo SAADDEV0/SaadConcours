@@ -1,12 +1,13 @@
 import { notFound } from "next/navigation";
 import { chromeHtml, footerHtml } from "../../_shared/chrome";
 import ChromeInit from "../../_shared/ChromeInit";
-import { BAC_NIVEAUX, BAC_GROUPES, bacNiveauInfo, bacMatieres, bacMatiereHref, bacTextDir } from "../../../lib/bacProgramme";
+import { BAC_NIVEAUX, BAC_GROUPES, bacNiveauInfo, bacMatieres, bacMatiereHref, bacFiliereHref, bacChapitresFiliere, bacTextDir } from "../../../lib/bacProgramme";
 import { breadcrumbJsonLd, collectionJsonLd } from "../../_shared/listingSchema";
 import JsonLd from "../../_shared/JsonLd";
 import { clampDescription } from "../../_shared/seoText";
 import { Icon } from "../../_shared/icons";
 import { contenuOuvert } from "../../../lib/espaces";
+import { getBacMatiereEffectif } from "../../../lib/bacContenuEffectif";
 
 export const dynamic = "force-static";
 export const revalidate = false;
@@ -29,11 +30,11 @@ export async function generateMetadata(props) {
 // Sans elle, la page reprenait la description générique de app/bac/layout.js.
 function descriptionDe(info) {
   return clampDescription(
-    `Cours ${info.label} Sciences Économiques et Gestion au Maroc : ${bacMatieres(info.code).length} matières découpées en chapitres, avec exercices corrigés, résumés, QCM et examens nationaux.`,
+    `Cours ${info.label} Sciences Économiques (SE) et Gestion Comptable (SGC) : programme de chaque filière, exercices corrigés, QCM et examens nationaux.`,
   );
 }
 
-function MatiereCard({ m }) {
+function MatiereCard({ m, nb }) {
   return (
     <a className="bac-mat-card" href={bacMatiereHref(m)}>
       <span className="bac-mat-body">
@@ -44,11 +45,13 @@ function MatiereCard({ m }) {
           {m.description}
         </span>
         <span className="bac-mat-meta">
-          <span>{m.chapitres.length} chapitres</span>
-          <span className="bac-dot">·</span>
-          <span>
-            {m.nbUnites} unité{m.nbUnites > 1 ? "s" : ""}
-          </span>
+          {m.plans ? (
+            <span>
+              {nb(m, "se")} chapitres en SE · {nb(m, "sgc")} en SGC
+            </span>
+          ) : (
+            <span>{m.chapitres.length} chapitres · commun SE et SGC</span>
+          )}
           {m.examen && <span className="bac-badge">{m.examen.badge}</span>}
         </span>
       </span>
@@ -62,7 +65,10 @@ export default async function BacNiveauPage(props) {
   if (!info?.available) notFound();
 
   const matieres = bacMatieres(niveau);
-  const totalChapitres = matieres.reduce((n, m) => n + m.chapitres.length, 0);
+  // On ne compte que les chapitres rédigés, ceux qui ont une page.
+  const contenus = Object.fromEntries(await Promise.all(matieres.map(async (m) => [m.slug, await getBacMatiereEffectif(niveau, m.slug)])));
+  const nb = (m, filiere) => (filiere ? bacChapitresFiliere(m, filiere) : m.chapitres).filter((c) => contenus[m.slug][c.slug]).length;
+  const totalChapitres = matieres.reduce((n, m) => n + nb(m), 0);
   const niveauxPublies = BAC_NIVEAUX.filter((n) => n.available);
 
   return (
@@ -112,14 +118,28 @@ export default async function BacNiveauPage(props) {
             </div>
           )}
 
-          <div className="bac-filieres">
-            <span className="bac-filieres-label">{info.filieres.length > 1 ? "Programme commun aux filières" : "Filière"}</span>
-            {info.filieres.map((f) => (
-              <span key={f.code} className="bac-filiere-chip">
-                {f.label}
-              </span>
-            ))}
-          </div>
+          {/* La 2ème Bac se divise en deux filières : on choisit d'abord la sienne. */}
+          {info.filieres.length > 1 && (
+            <section className="bac-group">
+              <h2 className="bac-section-title">Choisis ta filière</h2>
+              <div className="bac-mat-grid bac-fil-grid">
+                {info.filieres.map((f) => (
+                  <a key={f.code} className="bac-mat-card bac-fil-card" href={bacFiliereHref(niveau, f.code)}>
+                    <span className="bac-mat-body">
+                      <span className="bac-nat-fil">{f.court}</span>
+                      <span className="bac-mat-name">{f.label}</span>
+                      <span className="bac-mat-desc">{f.presentation}</span>
+                      <span className="bac-mat-meta">
+                        <span>
+                          {matieres.length} matières · {matieres.reduce((n, m) => n + nb(m, f.code), 0)} chapitres
+                        </span>
+                      </span>
+                    </span>
+                  </a>
+                ))}
+              </div>
+            </section>
+          )}
 
           {BAC_GROUPES.map((g) => {
             const list = matieres.filter((m) => m.groupe === g.code);
@@ -129,7 +149,7 @@ export default async function BacNiveauPage(props) {
                 <h2 className="bac-section-title">{g.label}</h2>
                 <div className="bac-mat-grid">
                   {list.map((m) => (
-                    <MatiereCard key={m.slug} m={m} />
+                    <MatiereCard key={m.slug} m={m} nb={nb} />
                   ))}
                 </div>
               </section>

@@ -9,9 +9,10 @@ import { breadcrumbJsonLd } from "../../../../_shared/listingSchema";
 import JsonLd from "../../../../_shared/JsonLd";
 import BacQcm from "../../../BacQcm";
 import BacChapitreClient from "../../../BacChapitreClient";
-import { BAC_MATIERES_PUBLIEES, bacNiveauInfo, findBacMatiere, findBacChapitre, bacMatiereHref, bacChapitreHref, bacTextDir } from "../../../../../lib/bacProgramme";
+import { BAC_MATIERES_PUBLIEES, bacNiveauInfo, findBacMatiere, findBacChapitre, bacMatiereHref, bacChapitreHref, bacChapitresFiliere, bacTextDir } from "../../../../../lib/bacProgramme";
 import { getBacChapitreEffectif, getBacMatiereEffectif } from "../../../../../lib/bacContenuEffectif";
 import { Icon } from "../../../../_shared/icons";
+import BacFiliereChoix from "../../../BacFiliereChoix";
 import ChaineWhatsapp from "../../../../_shared/ChaineWhatsapp";
 import Commentaires from "../../../../_shared/Commentaires";
 import AvisUtile from "../../../../_shared/AvisUtile";
@@ -85,10 +86,14 @@ export default async function BacChapitrePage(props) {
   // Sommaire et navigation limités aux chapitres rédigés : les autres n'ont
   // pas de page.
   const matiereContenu = await getBacMatiereEffectif(niveau, matiere);
-  const chapitresRediges = m.chapitres.filter((x) => matiereContenu[x.slug]);
-  const i = chapitresRediges.findIndex((x) => x.slug === c.slug);
-  const prev = chapitresRediges[i - 1] || null;
-  const next = chapitresRediges[i + 1] || null;
+  // Une vue par filière concernée quand SE et SGC n'ont pas le même plan : la
+  // numérotation, le sommaire et « chapitre suivant » suivent la filière choisie.
+  const vues = (m.plans ? niv.filieres.filter((f) => c.filieres.includes(f.code)) : [null]).map((f) => {
+    const liste = (f ? bacChapitresFiliere(m, f.code) : m.chapitres).filter((x) => matiereContenu[x.slug]);
+    const i = liste.findIndex((x) => x.slug === c.slug);
+    return { f, classe: f ? `bac-fil-${f.code}` : "", liste, ici: liste[i], prev: liste[i - 1] || null, next: liste[i + 1] || null };
+  });
+  const propre = m.plans && vues.length === 1 ? vues[0].f : null;
   const onglets = ONGLETS.filter((o) => rempli(contenu[o.code]));
   const sommaire = sommaireDe(contenu.cours);
 
@@ -130,13 +135,18 @@ export default async function BacChapitrePage(props) {
       <BacChapitreClient editId={`${niveau}/${matiere}/${chapitre}`} />
       <div dangerouslySetInnerHTML={{ __html: chromeHtml({ active: "bac" }) }} />
 
-      <div className="bac-space">
+      <div className="bac-space" data-fil={vues[0].f?.code} suppressHydrationWarning>
         <div className="bac-wrap">
           <nav className="cd-breadcrumb">
             <a href="/">Accueil</a> <span>/</span> <a href={`/bac/${niveau}`}>Cours Bac · {niv.label}</a> <span>/</span>{" "}
             <a href={bacMatiereHref(m)} {...bacTextDir(m)}>
               {m.court}
-            </a> <span>/</span> <span>Chapitre {c.numero}</span>
+            </a> <span>/</span> 
+            {vues.map((v) => (
+              <span key={v.classe} className={v.classe}>
+                Chapitre {v.ici.numero}
+              </span>
+            ))}
           </nav>
 
           <div className="bac-mat-layout">
@@ -145,28 +155,35 @@ export default async function BacChapitrePage(props) {
                 <a href={bacMatiereHref(m)} className="bac-side-back">
                   <Icon e={m.icon} size={18} /> {m.court}
                 </a>
-                <ol className="bac-side-chaps" {...bacTextDir(m)}>
-                  {chapitresRediges.map((x) => (
-                    <li key={x.slug}>
-                      <a href={bacChapitreHref(m, x)} className={x.slug === c.slug ? "active" : ""} aria-current={x.slug === c.slug ? "page" : undefined}>
-                        <span>{x.numero}</span>
-                        {x.titre}
-                      </a>
-                    </li>
-                  ))}
-                </ol>
+                {vues.length > 1 && <BacFiliereChoix filieres={vues.map(({ f }) => ({ code: f.code, court: f.court, label: f.court }))} defaut={vues[0].f.code} />}
+                {vues.map((v) => (
+                  <ol key={v.classe} className={`bac-side-chaps ${v.classe}`} {...bacTextDir(m)}>
+                    {v.liste.map((x) => (
+                      <li key={x.slug}>
+                        <a href={bacChapitreHref(m, x)} className={x.slug === c.slug ? "active" : ""} aria-current={x.slug === c.slug ? "page" : undefined}>
+                          <span>{x.numero}</span>
+                          {x.titre}
+                        </a>
+                      </li>
+                    ))}
+                  </ol>
+                ))}
               </div>
             </aside>
 
             <main className="bac-main">
               <div className="bac-chap-hero">
-                <div className="bac-eyebrow">
-                  Chapitre {c.numero} · Semestre {c.semestre.slice(1)}
-                  {m.lang !== "ar" && ` · Unité ${c.uniteNumero}`}
-                </div>
+                {vues.map((v) => (
+                  <div key={v.classe} className={`bac-eyebrow ${v.classe}`}>
+                    {v.f
+                      ? `${v.f.court} · Partie ${v.ici.partie} · Chapitre ${v.ici.numero}`
+                      : `Chapitre ${c.numero} · Semestre ${c.semestre.slice(1)}${m.lang !== "ar" ? ` · Unité ${c.uniteNumero}` : ""}`}
+                  </div>
+                ))}
                 <h1 {...bacTextDir(m)}>{c.titre}</h1>
                 <div className="bac-chap-unite" {...bacTextDir(m)}>
                   {c.unite}
+                  {m.plans && <span className="bac-badge bac-fil-badge">{propre ? `Filière ${propre.label} seulement` : "Commun SE et SGC"}</span>}
                 </div>
               </div>
 
@@ -201,24 +218,26 @@ export default async function BacChapitrePage(props) {
 
               <AvisUtile lang={m.lang === "ar" ? "ar" : "fr"} />
 
-              <nav className="bac-pager">
-                {prev ? (
-                  <a href={bacChapitreHref(m, prev)} className="bac-pager-btn">
-                    <span>← Chapitre précédent</span>
-                    <strong {...bacTextDir(m)}>{prev.titre}</strong>
-                  </a>
-                ) : (
-                  <span />
-                )}
-                {next ? (
-                  <a href={bacChapitreHref(m, next)} className="bac-pager-btn next">
-                    <span>Chapitre suivant →</span>
-                    <strong {...bacTextDir(m)}>{next.titre}</strong>
-                  </a>
-                ) : (
-                  <span />
-                )}
-              </nav>
+              {vues.map(({ classe, prev, next }) => (
+                <nav key={classe} className={`bac-pager ${classe}`}>
+                  {prev ? (
+                    <a href={bacChapitreHref(m, prev)} className="bac-pager-btn">
+                      <span>← Chapitre précédent</span>
+                      <strong {...bacTextDir(m)}>{prev.titre}</strong>
+                    </a>
+                  ) : (
+                    <span />
+                  )}
+                  {next ? (
+                    <a href={bacChapitreHref(m, next)} className="bac-pager-btn next">
+                      <span>Chapitre suivant →</span>
+                      <strong {...bacTextDir(m)}>{next.titre}</strong>
+                    </a>
+                  ) : (
+                    <span />
+                  )}
+                </nav>
+              ))}
 
               <Commentaires lang={m.lang === "ar" ? "ar" : "fr"} />
 

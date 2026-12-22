@@ -7,7 +7,8 @@ import { droitRangLabelFr } from "../../lib/droitTaxonomy";
 import { isPrepaPublie, prepaChapitreHref, prepaModule, prepaModuleHref, prepaOption, prepaOptionOuverte } from "../../lib/prepa";
 import { contenuOuvert } from "../../lib/espaces";
 import { categoryLabel } from "../../lib/blogTaxonomy";
-import { BAC_MATIERES, bacMatiereHref, bacChapitreHref } from "../../lib/bacProgramme";
+import { BAC_MATIERES, BAC_NIVEAUX, bacMatiereHref, bacChapitreHref, bacFiliereHref } from "../../lib/bacProgramme";
+import { getBacMatiereEffectif } from "../../lib/bacContenuEffectif";
 import { licenceSemestreLabel } from "../../lib/coursTaxonomy";
 import { fsjesModule, fsjesChapitreHref } from "../../lib/fsjesChapitres";
 import { PCGE, pcgeClasseHref, pcgeCompteHref, pcgeListe } from "../../lib/planComptable";
@@ -95,10 +96,17 @@ export default async function RecherchePage() {
       index.push(entree("cours", titre, ["Droit", c.semestre, "cours de la Licence FSJES"].filter(Boolean).join(" · "), `/cours/${encodeURIComponent(cible.id)}`, [c.description, "droit"].filter(Boolean).join(" ")));
     }
   }
+  for (const f of BAC_NIVEAUX.find((n) => n.code === "2bac").filieres) {
+    index.push(entree("cours", `2ème Bac ${f.label}`, `Filière ${f.court} · programme, cours et examens`, bacFiliereHref("2bac", f.code), `bac ${f.code} 2bac filiere programme`));
+  }
   for (const m of BAC_MATIERES.filter((x) => x.niveau === "2bac" && !x.masquee)) {
-    index.push(entree("cours", m.nom, `2ᵉ Bac SEG · ${m.chapitres.length} chapitres`, bacMatiereHref(m), m.description || ""));
-    for (const ch of m.chapitres) {
-      index.push(entree("chapitre", ch.titre, `${m.court || m.nom} · 2ᵉ Bac · Chapitre ${ch.numero}`, bacChapitreHref(m, ch)));
+    // Chapitres rédigés seulement : les autres n'ont pas de page.
+    const contenu = await getBacMatiereEffectif(m.niveau, m.slug);
+    const chapitres = m.chapitres.filter((ch) => contenu[ch.slug]);
+    index.push(entree("cours", m.nom, `2ᵉ Bac SE et SGC · ${chapitres.length} chapitres`, bacMatiereHref(m), m.description || ""));
+    for (const ch of chapitres) {
+      const filieres = ch.filieres.length === 1 ? `2ᵉ Bac ${ch.filieres[0].toUpperCase()}` : "2ᵉ Bac";
+      index.push(entree("chapitre", ch.titre, `${m.court || m.nom} · ${filieres}`, bacChapitreHref(m, ch)));
     }
   }
   // TAFEM (/tafem) : le guide, les quatre épreuves, chaque fiche de méthode, les sujets.

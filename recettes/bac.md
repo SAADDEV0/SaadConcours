@@ -4,6 +4,27 @@
 
 ## B. BAC (Sciences Économiques & Gestion)
 
+### Deux filières en 2ème Bac : SE et SGC (2026-12-22)
+La 2ème Bac se divise en **Sciences Économiques** (SE) et **Sciences de Gestion Comptable** (SGC). Tout est dans
+`lib/bacProgramme.js` :
+- `filieres` du niveau : une page par filière, `/bac/2bac/sciences-economiques` et
+  `/bac/2bac/sciences-gestion-comptable` (`app/bac/BacFilierePage.js`) ;
+- `PLANS` : pour les trois matières différentes au national (comptabilité & maths financières, EGS, EOAE), le plan officiel
+  de chaque filière, avec parties et barème sur 20. Les autres matières sont communes ;
+- **un chapitre commun = une seule page** (jamais deux copies du même cours), citée dans les deux plans. Un chapitre propre
+  à une filière n'est cité que dans le sien et porte le badge « Filière … seulement ». Un nouveau chapitre s'ajoute donc à
+  son unité **et** au plan de sa filière ;
+- le choix SE / SGC de la page matière est fait en CSS (page statique, aucun appel Worker) ;
+- seuls les chapitres rédigés sont comptés, listés et indexés (règle 1.6).
+
+**Sources du programme** : les *cadres de référence* de l'examen national (Centre national de l'évaluation et des examens,
+version 2014), un par matière et par filière. Ils donnent les parties, le barème et ce qui n'est **pas** évalué. Lire ensuite les
+sujets et corrigés de la filière dans `public/bac/nationaux/` pour reprendre le type des questions, avec des entreprises et des
+chiffres inventés.
+
+**QCM** : pas de formule `$…$` dans les questions ni les réponses. Le QCM ne passe pas par KaTeX (`$A$1` y est une adresse
+Excel) : écrire `(1 + t)ⁿ`, `A₁`, `×`.
+
 ### B1 — Rédiger des chapitres Bac
 > **Avant d'écrire** : check programme marocain, check comptabilité marocaine, check SEO et minimums
 > d'exercices et de détails du [§1.9 0)](controle-cours.md#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06) (règle du 2026-12-07).

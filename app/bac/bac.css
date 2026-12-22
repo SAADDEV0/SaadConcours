@@ -63,6 +63,27 @@
 .bac-filieres-label{color:var(--text-faint);}
 .bac-filiere-chip{padding:3px 10px; border-radius:999px; background:var(--bg-inset); color:var(--text-dim); font-weight:600; border:1px solid var(--border);}
 
+/* ---------- Filières SE / SGC ----------
+   Les deux plans sont dans la page ; data-fil (BacFiliereChoix) dit lequel montrer. */
+.bac-space[data-fil="se"] .bac-fil-sgc, .bac-space[data-fil="sgc"] .bac-fil-se{display:none !important;}
+.bac-fil-choix{display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin-bottom:20px;}
+.bac-fil-choix-label{font-size:.84rem; color:var(--text-faint); margin-right:4px;}
+.bac-fil-court{display:none;}
+.bac-side-card .bac-fil-choix{margin:4px 0 8px;}
+.bac-side-card .bac-fil-choix .bac-year-tab{min-height:32px; padding:0 12px;}
+.bac-partie{scroll-margin-top:calc(var(--header-h) + 20px);}
+.bac-fil-badge{margin-left:8px;}
+.bac-fil-card .bac-nat-fil{align-self:flex-start;}
+.bac-fil-mat{margin-bottom:28px; scroll-margin-top:calc(var(--header-h) + 20px);}
+.bac-fil-mat-head{display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:4px 14px; margin:0 0 12px;}
+.bac-fil-mat-head h3{margin:0; font-size:1.05rem;}
+.bac-fil-mat-head a:hover{color:var(--accent);}
+.bac-unite-head h4{margin:2px 0 0; font-size:1rem;}
+@media (max-width:560px){
+  .bac-fil-long{display:none;}
+  .bac-fil-court{display:inline;}
+}
+
 /* ---------- Groupes et titres de section ---------- */
 .bac-group{margin-bottom:32px;}
 .bac-section-title{display:flex; align-items:center; gap:10px; font-size:1.15rem; font-weight:700; line-height:1.3; margin:0 0 14px;}
