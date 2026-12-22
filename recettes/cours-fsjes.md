@@ -487,6 +487,13 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   comptes des secteurs institutionnels 2025 (sociétés non financières), OMTPME, Conseil de la concurrence, OMPIC. Si une
   autre session modifie `cours.json` en même temps, indexer un blob « HEAD + mon cours » (`git hash-object -w`,
   `git update-index --cacheinfo`) au lieu du fichier entier.
+  `refaire les 2 cours les plus visités et non encore refaits` (2026-12-22) → `comptaana_cours` (deuxième en vues, après le cours
+  arabe d'introduction au droit, voir `cours-droit.md`). Plan des 8 chapitres conservé, enrichi (1-2 sections avant « Méthode »,
+  exercices 4-6, 2 QCM, 1 puce), et **chapitre 9 ajouté** « direct costing et coût marginal », demandé par le programme national (S3)
+  et absent. Coûts préétablis : une seule section d'ouverture, le reste est un renvoi vers `controlegestion_cours`. Tous les chiffres
+  recalculés avec Node. Un **cahier payant existe** (`cahier-comptabilite-analytique-s3`, Drive seulement) : son texte se lit dans
+  la visionneuse Drive en faisant défiler le document ; comparer les situations avant de publier de nouveaux exercices.
+  Contrôle KaTeX : les formules sont rendues **dans le navigateur**, le HTML du serveur garde les `$` ; compter `.katex-error` là.
 - Modifier : éditer `content` (respecter la convention), ou le fichier de compléments, puis
   contrôle [§1.9](controle-cours.md#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06)
   (`node scripts/controle-cours.mjs <id>`) : une réécriture est l'occasion de remettre les chiffres
