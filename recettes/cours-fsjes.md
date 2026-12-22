@@ -528,6 +528,13 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   tests. Quand un chapitre publié est réparti sur plusieurs chapitres, il ne garde pas son titre : son ancienne
   URL part en 301 vers le chapitre qui en reprend l'essentiel (ici `l-estimation-par-intervalle-de-confiance`).
   Mettre à jour aussi la 301 plus ancienne qui visait cette URL, pour éviter une redirection en deux temps.
+  Quatrième précédent : `ajoute cours Méthodologie de travail universitaire et fais cahier de préparation` + un support
+  PDF (2026-12-22). `mtu_cours` (S1, 9 chapitres) : 5 chapitres nouveaux et les 4 chapitres de méthode de
+  `languessoft_cours` (organisation, notes, sources, écrits), déplacés puis enrichis jusqu'aux minimums §1.9 ;
+  4 redirections 301, `languessoft_cours` garde 4 chapitres et renvoie à la MTU. **Un support de professeur peut être
+  périmé** : celui-ci décrivait la licence de 2023 (30 + 6 + 6 modules) ; l'arrêté n° 1890-25 (BO n° 7488 du
+  5 mars 2026) fixe 34 + 4 + 4. Vérifier au Bulletin officiel toute règle de validation, de crédits ou de part à
+  distance avant de la reprendre. Un module transversal n'est pas dans « courses titles left.md » : rien à cocher.
 
 ---
 
