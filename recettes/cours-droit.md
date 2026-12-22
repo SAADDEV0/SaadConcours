@@ -449,3 +449,14 @@ présenté comme règle marocaine.
   1974, les lois 53-95, 41-90 et 80-03 et les règles de procédure de la 42-10 : ne plus les citer comme droit en vigueur. DOC
   art. 106 : 5 ans / 20 ans (texte arabe officiel ; le fichier français de `docs/_textes` porte une ancienne version).
   **Piège QCM** : les réponses des anciens cours sont presque toutes en 2ᵉ position → les répartir par permutation des choix.
+- **Textes abrogés corrigés dans 30 cours** (2026-12-22, corrections ponctuelles, titres et adresses inchangés) : loi 58-25 à la
+  place du CPC de 1974, des lois 53-95, 41-90, 80-03 et de la procédure de la 42-10 ; loi 36-21 à la place de la 37-99. Attention,
+  changer le numéro ne suffit pas, **des règles ont changé** : tribunal de commerce au-delà de **80 000 DH** (art. 35, avant 20 000) ;
+  silence de l'administration **30 jours** et nouveau délai de **30 jours** après le rejet du recours gracieux (art. 47, avant 60) ;
+  recours direct devant la Cour de cassation **30 jours** (art. 382) ; recours parallèle : renvoi et régularisation, plus d'irrecevabilité
+  (art. 47) ; personnes nommées par dahir : tribunal administratif de leur domicile (art. 38 et 71), Rabat hors ressort (art. 39) ;
+  opposition **15 jours** et seulement si le jugement n'est pas susceptible d'appel (art. 200) ; évocation **obligatoire** (art. 221) ;
+  plus de curateur : adresse de la carte nationale (art. 86) ; surenchère immobilière du **tiers** sous 10 jours (art. 563, avant le sixième) ;
+  tierce opposition sous un an (art. 346 et 403) ; astreinte par le juge de l'exécution (art. 470) ; délais francs (art. 602) ; prise à
+  partie (art. 418 et suivants) ; rétractation (art. 429). Les exercices datés avant le 24 août 2026 gardent l'ancien délai (art. 643).
+  Déclaration tardive de naissance : autorisation de l'autorité centrale, tribunal en cas de refus (loi 36-21, art. 21).
