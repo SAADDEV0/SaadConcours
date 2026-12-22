@@ -196,9 +196,9 @@ avec le tableau des épreuves et coefficients de la notice CNAEM 2026), onglet o
    même jour avec des 301 vers `/prepa/ect/…` (`public/_redirects`). Dans les gabarits md`…` de compléments,
    aucun backtick : code en blocs `~~~`, formules de tableur en `<code>`, références absolues de tableur
    décrites en phrase (« touche F4 »), jamais avec `$`. Ajoutés le 2026-12-21 : `probabilites-ect` (5 chapitres) et
-   `algebre-ecs` (4 chapitres, premier cours ECS). Chaque nouveau cours reçoit son motif dans `MOTIFS_PREPA`.
+   `algebre-ecs` (4 chapitres, premier cours ECS) ; le 2026-12-22 : `algebre-ect` (4 chapitres). Chaque nouveau cours reçoit son motif dans `MOTIFS_PREPA`.
    Programme officiel : Python (plus Scilab), et pas de fonctions de plusieurs variables en maths ECT (le chapitre 2
-   d'`analyse-ect` le signale). Restent à faire, en cours de prépa : algèbre ECT, économie, droit, gestion, épreuves
+   d'`analyse-ect` le signale). Restent à faire, en cours de prépa : économie, droit, gestion, épreuves
    communes (culture générale, résumé, anglais, arabe), puis, en ECS, analyse, probabilités, informatique, entreprise
    et HGGMC. Les chapitres « prépa » d'`algebre_cours`
    (FSJES S2, chapitres 8 et 9, ajoutés le 2026-11-16) mélangent encore les deux : à traiter sur décision de Saad.
