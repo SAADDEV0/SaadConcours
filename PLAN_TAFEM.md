@@ -1,13 +1,14 @@
 # Plan : section Post-bac, TAFEM d'abord
 
 Établi le 2026-12-22. **Construit le même jour** à la demande de Saad (« ajoute tout ce qui est nécessaire de A à Z et
-aussi le générateur ») : guide, 4 pages de méthode (33 types), sujets 2023, 2022 et 2018, générateur. Mode d'emploi :
+aussi le générateur ») : guide, 4 pages de méthode (33 types), sujets 2023, 2022 et 2018, générateur.
+Sujets 2021 et 2019 ajoutés ensuite, le même jour. Mode d'emploi :
 recette X2 (`recettes/site.md`). Les sections 6 et 7 gardent le plan d'origine ; l'état réel est ci-dessous.
 
 | Fait | Reste à faire |
 |---|---|
-| `/tafem`, `/tafem/<épreuve>` (4), `/tafem/sujets/2023`, `2022`, `2018`, `/tafem/generateur` | Sujets 2021 et 2019, puis 2017 à 2007 |
-| 300 questions réelles expliquées, 209 inédites, 6 textes de mémorisation (60 questions), 34 modèles de problèmes | Plus d'inédites sur les types courts : problèmes, institutions, expressions |
+| `/tafem`, `/tafem/<épreuve>` (4), `/tafem/sujets/2023`, `2022`, `2021`, `2019`, `2018`, `/tafem/generateur` | Sujets 2017 à 2007 ; questions 31 à 34 de 2019 |
+| 496 questions réelles expliquées, 209 inédites, 6 textes de mémorisation (60 questions), 34 modèles de problèmes | Plus d'inédites sur les types courts : problèmes, institutions, expressions |
 | Calculateurs de score et de présélection | Points de la section 8, cahier TAFEM, vidéos, calendrier 2027 |
 
 Écarts avec le plan : pas de niveau `post_bac` ni de drapeau `TAFEM_LANCE` (la section s'ouvre quand
@@ -47,14 +48,14 @@ le même sujet pour tout le réseau. Calculatrice et téléphone interdits. Pas 
 
 **Durées** [O] : elles changent d'une année à l'autre, il faut donc lire les consignes du jour.
 
-| Sous-test | Questions | 2018 | 2022 | 2023 | 2024 |
-|---|---:|---:|---:|---:|---:|
-| 1. Mémorisation : lecture des 2 textes | | 20 min | 20 min | 20 min | **15 min** |
-| 1. Mémorisation : réponses | 20 | 15 min | 15 min | 15 min | 15 min |
-| 2. Résolution de problèmes | 20 | 45 min | 60 min | 60 min | **50 min** |
-| 3. Connaissances générales | 30 | 20 min | 20 min | 20 min | 20 min |
-| 4. Linguistique (français) | 30 | 20 min | 20 min | 20 min | 20 min |
-| **Total** | **100** | **2 h** | **2 h 15** | **2 h 15** | **2 h** |
+| Sous-test | Questions | 2018 | 2019 | 2021 | 2022 | 2023 | 2024 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 1. Mémorisation : lecture des 2 textes | | 20 min | 20 min | 20 min | 20 min | 20 min | **15 min** |
+| 1. Mémorisation : réponses | 20 | 15 min | 15 min | 15 min | 15 min | 15 min | 15 min |
+| 2. Résolution de problèmes | 20 | 45 min | 45 min | 60 min | 60 min | 60 min | **50 min** |
+| 3. Connaissances générales | 30 | 20 min | 20 min | 20 min | 20 min | 20 min | 20 min |
+| 4. Linguistique (français) | 30 | 20 min | 20 min | 20 min | 20 min | 20 min | 20 min |
+| **Total** | **100** | **2 h** | **2 h** | **2 h 15** | **2 h 15** | **2 h 15** | **2 h** |
 
 Pour 2025 et 2026, aucune durée officielle retrouvée. Référence d'entraînement : **2024**, la plus serrée.
 
@@ -161,10 +162,12 @@ Lecture des sujets 2018 (partielle), 2022 (complète) et 2023 (questions 1 à 78
 ### Annales (liens testés le 2026-12-22)
 | Source | Contenu | État |
 |---|---|---|
-| [tawjih.pro](https://tawjih.pro/fr/anciens-concours-encg) | 16 sujets : 2007 à 2019, 2021, 2022, 2023, sans corrigé | Tous les PDF répondent |
+| [tawjih.pro](https://tawjih.pro/fr/anciens-concours-encg) | 16 sujets : 2007 à 2019, 2021, 2022, 2023, sans corrigé | Tous les PDF répondent ; 2019 : page 14 du livret absente (questions 31 à 34), même scan chez Tawjihnet et dreamjob.ma |
 | [groupe-reussite.fr](https://groupe-reussite.fr/ressources/annales-concours-maroc-encg/) | Sujets et corrigés annoncés de 2007 à 2018 | Serveur instable ; 2012 et 2015 jamais ouverts |
 | [Forum Tawjihnet](https://www.tawjihnet.net/vb/t16747) | Sujets 2007 à 2019, 2021, 2023 (Drive, archive.org) | Liens non testés |
 | [dreamjob.ma](https://www.dreamjob.ma/orientation/exemple-concours-encg/) | Sujets et corrigés | Refuse la lecture automatique, à ouvrir à la main |
+
+**2019 est incomplet partout** : les questions 31 à 34 sont à demander aux abonnés, livret en main.
 
 **Introuvables : 2020, 2024, 2025, 2026.** À demander aux abonnés (chaîne WhatsApp, Instagram). Le premier site qui
 publie 2024 à 2026 avec corrigé prend un avantage net.

@@ -7,7 +7,7 @@ import JsonLd from "../../_shared/JsonLd";
 import ChaineWhatsapp from "../../_shared/ChaineWhatsapp";
 import { Icon } from "../../_shared/icons";
 import { EPREUVES, epreuveParSlug, typesDe } from "../../../lib/tafem";
-import { SUJETS, frequences, lireSujet, lireTextes } from "../../../lib/tafemDonnees";
+import { SUJETS, frequences, lireSujet, lireTextes, nbQuestionsReelles } from "../../../lib/tafemDonnees";
 import Question from "../Question";
 
 // Page de méthode d'une épreuve : une fiche par type de question (reconnaître,
@@ -97,7 +97,7 @@ export default async function EpreuvePage(props) {
   const settings = await getSettings().catch(() => null);
   const types = typesDe(e.key);
   const freq = frequences();
-  const total = e.nb * SUJETS.length;
+  const total = nbQuestionsReelles(e.key);
   const memo = e.key === "memorisation";
   // Trois vraies questions par type (les plus récentes, sans celles dont l'énoncé
   // est fautif) ; la mémorisation montre un texte inédit complet à la place.

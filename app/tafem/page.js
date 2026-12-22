@@ -6,7 +6,7 @@ import JsonLd from "../_shared/JsonLd";
 import ChaineWhatsapp from "../_shared/ChaineWhatsapp";
 import { Icon } from "../_shared/icons";
 import { DUREES, EPREUVES, TYPES, typesDe } from "../../lib/tafem";
-import { SUJETS, frequences } from "../../lib/tafemDonnees";
+import { SUJETS, frequences, lireSujet, nbQuestionsReelles } from "../../lib/tafemDonnees";
 import { CalculPreselection, CalculScore } from "./Calculateurs";
 
 export const dynamic = "force-static";
@@ -14,7 +14,8 @@ export const revalidate = false;
 
 const PATH = "/tafem";
 const TITRE = "TAFEM : réussir le concours des ENCG, méthode et sujets corrigés";
-const DESCRIPTION = "Le TAFEM expliqué : format, barème, durées, méthode pour chaque type de question, sujets 2023, 2022 et 2018 corrigés et générateur de tests.";
+const ANNEES = [...SUJETS].map((s) => s.annee).sort().join(", ").replace(/, (\d+)$/, " et $1");
+const DESCRIPTION = `Le TAFEM expliqué : format, barème, durées, méthode pour chaque type de question, sujets de ${ANNEES} corrigés et générateur de tests.`;
 
 export const metadata = {
   // absolute : le gabarit du site ajouterait son nom et dépasserait 65 caractères.
@@ -35,7 +36,7 @@ const PROGRAMME = [
 const FAQ = [
   ["Que veut dire TAFEM ?", "« Test d'Admission à la Formation en Management » sur les livrets du test. Certaines ENCG écrivent « Test d'Admissibilité ». C'est le même concours, commun à toutes les Écoles nationales de commerce et de gestion."],
   ["Faut-il répondre quand on hésite ?", "Oui, dès qu'une proposition est éliminée avec certitude : le gain moyen devient positif. Sans aucune idée, laisser vide ou répondre au hasard revient au même en moyenne, mais laisser vide fait gagner du temps."],
-  ["Y a-t-il de l'anglais au TAFEM ?", "Les livrets de 2018, 2022 et 2023 ne contiennent que du français dans l'épreuve de compétences linguistiques : orthographe, conjugaison, syntaxe et vocabulaire."],
+  ["Y a-t-il de l'anglais au TAFEM ?", `Les livrets de ${ANNEES} ne contiennent que du français dans l'épreuve de compétences linguistiques : orthographe, conjugaison, syntaxe et vocabulaire.`],
   ["Quel est le niveau en mathématiques ?", "Collège et tronc commun : pourcentages, fractions, moyennes, vitesses, ensembles. La difficulté vient du temps et de l'absence de calculatrice, pas du programme."],
   ["Peut-on revenir à une épreuve terminée ?", "Non. Chaque épreuve a son temps, et l'on ne peut ni revenir en arrière ni commencer la suivante en avance."],
   ["Le générateur est-il gratuit ?", "Oui, sans compte et sans inscription. Les réponses restent dans ton navigateur."],
@@ -44,7 +45,7 @@ const FAQ = [
 export default async function TafemPage() {
   const settings = await getSettings().catch(() => null);
   const freq = frequences();
-  const nbQuestions = SUJETS.length * 100;
+  const nbQuestions = nbQuestionsReelles();
 
   return (
     <>
@@ -145,7 +146,7 @@ export default async function TafemPage() {
                     </span>
                     <span className="sp-row-main">
                       <span className="sp-row-title">TAFEM {s.annee}</span>
-                      <span className="sp-row-desc">100 questions, chaque réponse expliquée.</span>
+                      <span className="sp-row-desc">{lireSujet(s.annee).length} questions, chaque réponse expliquée.</span>
                     </span>
                     <span className="sp-row-chev" aria-hidden="true">
                       ›

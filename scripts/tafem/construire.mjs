@@ -6,6 +6,8 @@
 //   <énoncé>                    « // » = retour à la ligne
 //   <A> | <B> | <C> | <D>
 //   <explication>
+// « %manquantes 31 32 » en tête d'un sujet : questions absentes de toutes les copies
+// connues du livret. Jamais inventées, la page du sujet le dit.
 // Sections « =memorisation », « =problemes », « =culture », « =francais ».
 // Inédites (inedites.txt, textes.txt) : la bonne réponse est écrite en premier,
 // les propositions sont mélangées ici, toujours de la même façon pour un même id.
@@ -76,11 +78,14 @@ fs.mkdirSync(SORTIE, { recursive: true });
 const reelles = [];
 for (const f of fs.readdirSync(ICI).filter((x) => /^\d{4}\.txt$/.test(x)).sort()) {
   const annee = Number(f.slice(0, 4));
-  const questions = lireQuestions(lire(f), { id: (ep, n) => `${annee}-${n}`, ou: f });
-  if (questions.length !== 100 || questions.some((q, i) => q.n !== i + 1)) erreurs.push(`${f}: 100 questions attendues dans l'ordre`);
+  const lignes = lire(f);
+  const manquantes = lignes[0].startsWith("%manquantes ") ? lignes.shift().split(" ").slice(1).map(Number) : [];
+  const questions = lireQuestions(lignes, { id: (ep, n) => `${annee}-${n}`, ou: f });
+  const attendues = Array.from({ length: 100 }, (_, i) => i + 1).filter((n) => !manquantes.includes(n));
+  if (questions.map((q) => q.n).join() !== attendues.join()) erreurs.push(`${f}: ${attendues.length} questions attendues dans l'ordre`);
   const bornes = { memorisation: [1, 20], problemes: [21, 40], culture: [41, 70], francais: [71, 100] };
   for (const q of questions) if (q.n < bornes[q.epreuve][0] || q.n > bornes[q.epreuve][1]) erreurs.push(`${f} @${q.n}: mauvaise épreuve ${q.epreuve}`);
-  ecrire(`sujet-${annee}.json`, { annee, questions });
+  ecrire(`sujet-${annee}.json`, { annee, ...(manquantes.length ? { manquantes } : {}), questions });
   reelles.push(...questions.map((q) => ({ ...q, annee })));
 }
 

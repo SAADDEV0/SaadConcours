@@ -4,7 +4,7 @@ import { breadcrumbJsonLd } from "../../_shared/listingSchema";
 import JsonLd from "../../_shared/JsonLd";
 import { EPREUVES, typesDe } from "../../../lib/tafem";
 import { MODELES } from "../../../lib/tafemProblemes";
-import { SUJETS, lireBanque, lireTextes } from "../../../lib/tafemDonnees";
+import { SUJETS, lireBanque, lireTextes, manquantesDe } from "../../../lib/tafemDonnees";
 import TafemClient from "./TafemClient";
 
 // Générateur de tests TAFEM : page prérendue, tirage et correction dans le
@@ -63,7 +63,7 @@ export default function GenerateurTafemPage() {
             </div>
           </section>
 
-          <TafemClient comptes={comptes} annees={SUJETS.map((s) => s.annee)} />
+          <TafemClient comptes={comptes} annees={SUJETS.map((s) => s.annee)} manquantes={Object.fromEntries(SUJETS.map((s) => [s.annee, manquantesDe(s.annee)]))} />
 
           <section className="cd-card tf-prose">
             <h2>Comment s&apos;en servir</h2>

@@ -1,0 +1,404 @@
+=memorisation
+@1 noms A
+Que signifie CSMD ?
+Commission Spéciale sur le Modèle de Développement. | Commission Spéciale Marocaine de Développement. | Conseil Spécial du Modèle de Développement. | Conseil Spécial Marocain de Développement.
+Deux points à fixer pendant la lecture : c'est une commission, pas un conseil, et le M est celui de « Modèle », pas de « Marocain ».
+@2 dates C
+La cérémonie de présentation du rapport de la CSMD devant Sa Majesté le Roi Mohammed VI a eu lieu le :
+25 mars 2021. | 25 avril 2021. | 25 mai 2021. | 25 juin 2021.
+Mardi 25 mai 2021. L'article est daté du 27 mai : la cérémonie a eu lieu deux jours avant, ce qui écarte les trois autres mois.
+@3 faits C
+Dans son rapport, la CSMD préconise, pour le changement voulu, de renouveler l'administration dans ses compétences et méthodes en utilisant au maximum le levier :
+de la formation continue. | de la motivation du personnel. | du numérique. | des processus de recrutement.
+Le rapport mise sur le numérique, pour sa capacité à transformer vite l'administration. Les trois autres idées sont plausibles, mais ne sont pas présentées comme le levier à utiliser.
+@4 chiffres C
+À l'horizon 2035, le rapport fixe comme objectif la réduction de la part de l'emploi informel à :
+10 % | 15 % | 20 % | 25 %
+Étiquettes voisines à ne pas mélanger : emploi informel 20 %, participation des femmes 45 % (contre 22 % en 2019), maîtrise des apprentissages 90 %, satisfaction 80 %.
+@5 faits A
+Pour garantir la mise en œuvre du NMD, la CSMD propose un mécanisme de suivi placé sous l'autorité :
+de Sa Majesté le Roi. | du Chef du gouvernement. | du Président de la chambre des représentants. | du Président de la chambre des conseillers.
+Le mécanisme est placé sous l'autorité du Roi, et c'est aussi à lui qu'il rend compte. L'information apparaît deux fois dans le dernier paragraphe.
+@6 chiffres C
+À l'horizon 2035, le rapport fixe comme objectif un taux de satisfaction des citoyens envers l'administration et les services publics de plus de :
+70 % | 75 % | 80 % | 85 %
+Satisfaction : plus de 80 %. Le 90 % du texte concerne les élèves qui maîtrisent les apprentissages de base à la fin du primaire.
+@7 noms B
+Le premier texte est extrait de :
+L'Économiste. | Aujourd'hui le Maroc. | Maroc Hebdo. | La Vie Économique.
+Le nom du journal et la date figurent sous le texte. Cette ligne peut tomber : la lire comme le reste.
+@8 noms C
+Dans le texte 1, que signifie NMD ?
+Normes du Modèle de Développement. | Normes Marocaines de Développement. | Nouveau Modèle de Développement. | Nouveau Modèle de Démocratie.
+Le sigle est développé entre parenthèses dans le texte. Un seul mot change d'une proposition à l'autre : « Nouveau » et « Développement ».
+@9 noms A
+La cérémonie de présentation du rapport de la CSMD a eu lieu au Palais Royal de :
+Fès. | Marrakech. | Rabat. | Tétouan.
+Lieu, date et personne se retiennent ensemble : Fès, 25 mai 2021, Chakib Benmoussa.
+@10 faits A
+Le niveau stratégique des politiques publiques, recommandé par la CSMD, relève :
+du champ politique. | de l'administration. | d'acteurs publics. | du partenariat public-privé.
+Le texte distingue trois niveaux : stratégique (champ politique), régulation (administration permanente), opérationnel (acteurs publics ou privés dans les territoires). Les autres propositions reprennent les deux derniers.
+@11 noms A
+Que signifie AMDIE ?
+Agence Marocaine de Développement des Investissements et des Exportations. | Agence Mondiale de Développement des Investissements et des Exportations. | Agence Marocaine de Développement des Importations et des Exportations. | Agence Mondiale de Développement des Importations et des Exportations.
+M comme « Marocaine », I comme « Investissements ». Le piège est « Importations », qui va trop bien avec « Exportations ».
+@12 noms B
+L'AMDIE a réalisé le rapport « Analyse de l'investissement en Afrique en 2020 » conjointement avec le cabinet :
+KPMG | Mazars | McKinsey | Zlecaf
+Le rapport est fait avec le cabinet Mazars. « Zlecaf » est bien dans le texte, mais c'est la zone de libre-échange continentale africaine, pas un cabinet.
+@13 chiffres A
+Sur le plan commercial, avec combien de pays amis le Maroc avait-il conclu près de 1 000 accords ?
+28 | 30 | 37 | 60
+Accords commerciaux : 28 pays. Investissements directs : 30 pays. Les deux nombres se suivent dans le texte, l'étiquette fait la différence.
+@14 chiffres C
+Entre 2003 et 2017, le Maroc a injecté en Afrique un stock de :
+28 milliards de dirhams | 30 milliards de dirhams | 37 milliards de dirhams | 53 milliards de dirhams
+37 milliards de dirhams. Les autres propositions reprennent des nombres du texte : 28 pays, 30 pays et la 53e place au classement.
+@15 chiffres D
+Sur la période 2003-2017, et par rapport aux IDE sortant du Royaume vers les marchés étrangers, les investissements directs du Maroc en Afrique représentent :
+30 %. | 40 %. | 50 %. | 60 %.
+En moyenne 60 % des investissements directs sortants. La « moitié » du texte parle d'autre chose : la part de l'Afrique de l'Ouest dans ces investissements.
+@16 noms D
+La région qui a accueilli plus de la moitié de la valeur des IDE marocains en Afrique est :
+L'Afrique de l'Est. | L'Afrique du Nord-Est. | L'Afrique du Nord-Ouest. | L'Afrique de l'Ouest.
+L'Afrique de l'Ouest regroupe l'essentiel des partenaires économiques du Maroc sur le continent.
+@17 chiffres D
+Quel est le classement Doing Business 2020 du Maroc ?
+13 | 28 | 38 | 53
+Trois rangs à associer à trois pays : île Maurice 13e, Rwanda 38e, Maroc 53e.
+@18 noms B
+Que signifie le modèle PPP dans le texte 2 ?
+Parité Public-Privé. | Partenariat Public-Privé. | Pôle Public-Privé. | Programme Public-Privé.
+PPP : partenariat public-privé, un contrat où une entreprise finance ou gère un équipement pour l'État. L'expression sert aussi en culture générale.
+@19 faits B
+En termes de classement Doing Business 2020, quel est le premier pays en Afrique ?
+Afrique du Sud. | Îles Maurice. | Maroc. | Rwanda.
+L'ordre est Maurice (13e), Rwanda (38e), Maroc (53e). L'Afrique du Sud est citée pour les partenariats public-privé, pas pour ce classement.
+@20 chiffres C
+Sur la période 2008-2018, combien d'économies africaines ont constitué plus de 50 % des initiatives réussies dans le modèle du PPP ?
+3 | 4 | 5 | 6
+Cinq économies : Afrique du Sud, Maroc, Nigeria, Égypte et Ghana. Compter les noms de la liste suffit à retrouver le nombre.
+=problemes
+@21 partages A
+Votre employeur vous charge de répartir une somme de 6 000 DH de façon directement proportionnelle à l'ancienneté des employés : 12, 9 et 3 ans, et à leurs charges de famille, respectivement : 3, 2 et 2 enfants. // Quelle est la part la plus faible ?
+600 DH | 1 000 DH | 1 200 DH | 1 800 DH
+Proportionnel aux deux critères : on les multiplie. 12 × 3 = 36, 9 × 2 = 18, 3 × 2 = 6, soit 60 parts. Une part vaut 6 000 ÷ 60 = 100 DH, et la plus petite est 6 × 100 = 600 DH. La somme 1 800 DH correspond au deuxième employé.
+@22 suites C
+Complétez la série suivante : 5 ; 8 ; 12 ; 17 ; 23 ; 30 ; 38 ; 47 ; … ; …
+56 ; 68 | 57 ; 69 | 57 ; 68 | 56 ; 69
+Les écarts augmentent de 1 : +3, +4, +5, +6, +7, +8, +9. On continue avec +10 et +11 : 47 + 10 = 57, puis 57 + 11 = 68. Même question qu'en 2019.
+@23 partages C
+Un commerçant décide de répartir entre ses trois employés une partie de son bénéfice. Cette répartition est à la fois proportionnelle à leurs années d'ancienneté (4 ans, 5 ans et 6 ans) et inversement proportionnelle à leurs absences durant l'année (4 jours, 3 jours et 2 jours). // Quelle part doit avoir le moins ancien des employés, si le plus ancien reçoit 2 295 DH ?
+725 DH | 755 DH | 765 DH | 775 DH
+On divise l'ancienneté par les absences : 4 ÷ 4 = 1 part pour le moins ancien, 6 ÷ 2 = 3 parts pour le plus ancien. Il reçoit donc trois fois moins : 2 295 ÷ 3 = 765 DH.
+@24 partages B
+Sur une carte à l'échelle 1/3 000 000, la distance Dakhla–Laâyoune est de 17 cm. Quelle est l'échelle d'une autre carte, sur laquelle ces deux villes sont distantes de 25,5 cm ?
+1/1 000 000 | 1/2 000 000 | 1/2 500 000 | 1/2 550 000
+La distance réelle ne change pas : 17 × 3 000 000 = 25,5 × N. Comme 25,5 = 1,5 × 17, N = 3 000 000 ÷ 1,5 = 2 000 000. Plus le dessin est grand, plus le dénominateur est petit.
+@25 vitesse D
+Un avion vole à une vitesse moyenne de 750 km/h avec une autonomie de 5 000 km. Au-delà de cette distance, il est obligé, tous les 5 000 km, de faire une escale technique de 1 h 30 min pour ravitailler l'appareil et contrôler son état. // Quelle est la durée d'un parcours Casa-Melbourne (17 000 km) ?
+22 h 40 min | 24 h 10 min | 25 h 40 min | 27 h 10 min
+Vol : 17 000 ÷ 750 = 22,67 h, soit 22 h 40. Escales à 5 000, 10 000 et 15 000 km : 3 × 1 h 30 = 4 h 30. Total : 27 h 10. Les autres propositions oublient une, deux ou trois escales.
+@26 partages B
+D'une somme d'argent, soit 7 050 DH, on fait quatre parts. La 1re part représente les 5/8 de la 2e et la moitié de la 4e. La 2e part est le tiers de la 3e. // Quelle est la valeur de la 2e part ?
+750 DH | 1 200 DH | 1 500 DH | 1 600 DH
+On prend 8 unités pour la 2e part : la 1re en vaut 5, la 4e 10 et la 3e 24. Total : 47 unités, et 7 050 ÷ 47 = 150. La 2e part vaut 8 × 150 = 1 200 DH. Les 750 et 1 500 DH proposés sont la 1re et la 4e part.
+@27 partages D
+Chasser l'intrus :
+4/14 | 6/21 | 18/63 | 28/84
+On simplifie chaque fraction : 4/14, 6/21 et 18/63 valent 2/7, alors que 28/84 vaut 1/3.
+@28 pourcentages D
+Une somme de 42 000 DH a été placée au taux de 6,5 % pendant 1 an 3 mois et 21 jours. // Quel est l'intérêt rapporté par cette somme ? (1 mois = 30 jours)
+3 500,50 DH | 3 550,50 DH | 3 570,50 DH | 3 571,75 DH
+Durée : 360 + 90 + 21 = 471 jours. Intérêt d'un an : 42 000 × 6,5 % = 2 730 DH. On calcule 2 730 × 471 ÷ 360 = 3 571,75 DH. Avec des mois de 30 jours, l'année compte 360 jours, pas 365.
+@29 logique A
+Trouver le code à trois chiffres différents, sachant que les cinq tentatives faites avant ont donné les résultats suivants : // 397 : un chiffre est bon et bien placé // 310 : un chiffre est bon et mal placé // 723 : deux chiffres sont bons et mal placés // 549 : rien n'est bon // 592 : un chiffre est bon et mal placé
+207 | 702 | 209 | 902
+549 élimine le 9, donc 209 et 902. Avec 397, un chiffre est bien placé : le 7 est en dernière position, ce qui écarte 702. Vérification de 207 : 0 mal placé dans 310, 7 et 2 mal placés dans 723, 2 mal placé dans 592.
+@30 suites D
+Trouver le nombre qui manque, au croisement d'une ligne et d'une colonne. // Ligne : 714 ; 510 ; 816 ; 612 ; ?. Colonne : ? ; 752 ; 532 ; 844 ; 936.
+812 | 818 | 312 | 918
+Ligne : les deux derniers chiffres sont le double du premier (7 et 14, 5 et 10, 8 et 16, 6 et 12). Colonne : le premier chiffre est la somme des deux autres (7 = 5 + 2, 9 = 3 + 6). Seul 918 respecte les deux : 9 et 18, puis 9 = 1 + 8.
+@31 suites A
+Quatre triangles portent un nombre à chaque sommet et un nombre à l'intérieur. Trouver le nombre qui manque à l'intérieur du quatrième. // Triangle 1 : sommet 3, base 7 et 5, intérieur 26. // Triangle 2 : sommet 1, base 3 et 2, intérieur 5. // Triangle 3 : sommet 2, base 8 et 6, intérieur 44. // Triangle 4 : sommet 5, base 9 et 4, intérieur ?
+11 | 12 | 13 | 14
+On multiplie les deux nombres de la base et on retire le carré du sommet : 7 × 5 − 9 = 26, 3 × 2 − 1 = 5, 8 × 6 − 4 = 44. Pour le quatrième : 9 × 4 − 25 = 11.
+@32 suites D!
+Quel est le nombre entier qui complète cette grille ? // Ligne 1 : 100 ; 10 ; 20 // Ligne 2 : 16 ; 18 ; ? // Ligne 3 : 52 ; 26 ; 52
+36 | 44 | 68 | 96
+Les lignes 1 et 3 ont la même somme : 100 + 10 + 20 = 130 et 52 + 26 + 52 = 130. Il faut donc 130 − 16 − 18 = 96, et les colonnes 1 et 3 ont alors aussi la même somme, 168. L'énoncé ne donne pas la règle, et 36 se défend : la 3e colonne serait le double de la 2e. Mais cette lecture laisse la 1re colonne sans explication, alors que 96 utilise toute la grille.
+@33 ensembles B
+Parmi 190 étudiants de la 3e année filière commerce d'une ENCG, 130 étudient l'espagnol, 80 l'allemand dont 60 % étudient aussi l'espagnol. Quel est le nombre d'étudiants de la 3e année filière commerce de cette ENCG qui n'étudient ni l'espagnol ni l'allemand ?
+10 | 28 | 32 | 48
+Les deux langues : 60 % de 80 = 48. Au moins une langue : 130 + 80 − 48 = 162. Aucune : 190 − 162 = 28. Les nombres 48 (les deux) et 32 (allemand seul) sont des résultats intermédiaires.
+@34 multiples C
+1998 est un nombre « heureux » car il existe deux nombres entiers dont la somme est 1998 et le produit est un multiple de 1998. Les deux nombres entiers sont :
+(222 ; 1776) | (444 ; 1554) | (666 ; 1332) | (888 ; 1110)
+Les quatre sommes valent 1998 : tout se joue sur le produit. 1998 = 3 × 666 et 1332 = 3 × 444, donc 666 × 1332 = 666 × 3 × 444 = 1998 × 444. Pour les autres couples, la division par 1998 ne tombe pas juste.
+@35 partages D
+Un père a 400 g de cacahouètes devant lui. Chaque minute, il mange 50 g et sa fille survient toutes les 2 minutes et prend le 1/5. // Les parts respectives du père et de sa fille sont :
+(200,5 g ; 199,5 g) | (199,5 g ; 200,5 g) | (250,6 g ; 149,4 g) | (309,6 g ; 90,4 g)
+Par tranches de 2 minutes, la fille prend 1/5 de ce qui reste : 400 − 100 = 300, elle prend 60, reste 240 ; 240 − 100 = 140, elle prend 28, reste 112 ; 112 − 100 = 12, elle prend 2,4, et le père finit les 9,6 g. Père : 300 + 9,6 = 309,6 g ; fille : 60 + 28 + 2,4 = 90,4 g.
+@36 vitesse B
+Un homme promène son chien sur un trajet [A–B] de 3 km. Le chien court deux fois plus rapidement que son maître. Le chien fait un aller-retour entre le point B (l'arrivée) et l'endroit où se trouve son maître. Quelle distance aura parcourue le chien ?
+3,5 km | 4 km | 4,5 km | 5 km
+Quand le chien arrive en B (3 km), le maître a fait 1,5 km : ils sont à 1,5 km l'un de l'autre. En se rapprochant, le chien fait les deux tiers de cet écart, soit 1 km, et le maître 0,5 km. Total du chien : 3 + 1 = 4 km.
+@37 logique A
+J'ai une balance à 2 plateaux. De combien de poids différents ai-je besoin (au minimum), pour pouvoir peser toutes les masses (entières) de 1 kg à 13 kg ?
+3 | 5 | 7 | 9
+Avec 1, 3 et 9 kg, on pèse tout, à condition de poser aussi des poids du côté de l'objet : 2 = 3 − 1, 5 = 9 − 3 − 1, 13 = 9 + 3 + 1. Deux poids ne suffisent pas : ils ne donnent que 4 masses au plus.
+@38 pourcentages B!
+Un robinet débite continuellement 20 litres d'eau par heure dans un récipient de 48 litres de volume qui fuit et perd chaque heure 10 % du volume d'eau qu'il contient. // Au bout de combien d'heures, le récipient va-t-il déborder ?
+2,5 | 3 | 3,5 | 3,75
+On compte heure par heure, +20 puis −10 % : 18 litres, puis 38 × 0,9 = 34,2, puis 54,2 × 0,9 = 48,78, plus que 48. Le débordement est donc atteint à la 3e heure. L'énoncé ne dit pas quand la fuite est comptée : si elle est continue, le récipient déborde un peu avant, vers 2 h 45, une durée qui n'est pas proposée.
+@39 equations B
+Hier, je suis allé acheter des fruits à la pièce. J'ai pris des poires, des mandarines et des kakis. De chacun, j'ai acheté autant que son prix à l'unité (par exemple : 4 pièces du fruit à 4 DH, 6 pièces du fruit à 6 DH, …). Chaque sorte de fruit coûte un prix différent, et mon ticket de caisse indique un total de 139 DH. // Combien aurais-je payé si je n'avais pris qu'un fruit de chaque sorte ?
+18 | 19 | 20 | 21
+On cherche trois carrés différents dont la somme est 139 : 81 + 49 + 9, soit des prix de 9, 7 et 3 DH. Un fruit de chaque : 9 + 7 + 3 = 19 DH. La décomposition 121 + 9 + 9 est exclue, car deux prix seraient égaux.
+@40 pourcentages B
+Un producteur vend durant le 1er mois 5 % de sa production ; le 2e mois, il vend 12 % de sa production. Il lui reste 17 430 kg. Quelle est sa production totale ?
+20 000 kg | 21 000 kg | 22 000 kg | 23 000 kg
+Les deux pourcentages portent sur la production totale : 17 % vendus, 83 % restants. 17 430 ÷ 0,83 = 21 000 kg. Vérification : 17 % de 21 000 = 3 570, et 21 000 − 3 570 = 17 430.
+=culture
+@41 arts B
+Quelle est la nationalité du célèbre dramaturge et poète William Shakespeare ?
+Américaine | Anglaise | Écossaise | Irlandaise
+Né à Stratford-upon-Avon en 1564, Shakespeare est l'auteur de Hamlet, Macbeth et Roméo et Juliette. Macbeth se passe en Écosse, mais son auteur est anglais.
+@42 organisations A
+Parmi ces pays, lequel n'est pas membre du groupement dénommé « G7 » ?
+La Chine | Le Canada | L'Italie | Le Japon
+G7 : États-Unis, Japon, Allemagne, France, Royaume-Uni, Italie, Canada. La Chine est membre du G20 et des BRICS.
+@43 economie D
+En 2019, dans quel secteur le Maroc a-t-il exporté le plus en termes de valeurs ?
+L'agro-alimentaire | La pêche | Le phosphate | L'industrie automobile
+En 2019, l'automobile vient en tête des exportations, devant l'agriculture et l'agroalimentaire, puis les phosphates et dérivés.
+@44 organisations D
+Le siège officiel du parlement européen se trouve à :
+Bruxelles | La Haye | Luxembourg | Strasbourg
+Le siège officiel est à Strasbourg. Bruxelles accueille des réunions et les commissions, d'où le piège, et La Haye la Cour internationale de Justice. Question voisine en 2019.
+@45 sciences A
+Laquelle des inventions suivantes doit-on à Alfred Nobel ?
+La dynamite | La machine à vapeur | L'électricité | Le téléphone
+Le chimiste suédois Alfred Nobel fait breveter la dynamite en 1867. Sa fortune finance les prix qui portent son nom. Le téléphone est associé à Bell, la machine à vapeur à Watt.
+@46 organisations C
+L'actuel Directeur Général de l'Organisation Mondiale de la Santé (OMS) est de nationalité :
+Américaine | Brésilienne | Éthiopienne | Thaïlandaise
+Tedros Adhanom Ghebreyesus, ancien ministre éthiopien, dirige l'OMS depuis 2017. Réélu en 2022 pour cinq ans, il termine son mandat en 2027.
+@47 geographie A
+Quelle est la capitale du Mali ?
+Bamako | Lagos | Nairobi | Tombouctou
+Bamako est la capitale du Mali. Tombouctou est aussi au Mali, mais n'est pas la capitale. Lagos est au Nigeria et Nairobi est la capitale du Kenya.
+@48 institutions D!
+Quel est le nombre actuel des universités publiques au Maroc ?
+15 | 14 | 13 | 12
+Le Maroc compte 12 universités publiques en 2021, et la question était déjà tombée en 2019. Le nombre peut changer : en octobre 2026, le ministre a présenté au Parlement un projet qui le porterait à 27.
+@49 economie B
+Les opérateurs Télécoms au Maroc sont au nombre de :
+2 | 3 | 4 | 5
+Trois opérateurs : Maroc Telecom, Orange et Inwi. L'ANRT, souvent citée avec eux, est le régulateur du secteur.
+@50 organisations D
+Le siège de l'Organisation Mondiale du Commerce (OMC) se trouve en :
+Belgique | Espagne | France | Suisse
+L'OMC siège à Genève, en Suisse, comme l'OMS et l'OIT.
+@51 actualite D
+Dans quelle ville chinoise, la pandémie du Coronavirus (Covid-19) a-t-elle été déclarée pour la première fois ?
+Pékin | Shanghai | Xi'an | Wuhan
+Les premiers cas sont signalés à Wuhan, dans la province du Hubei, en décembre 2019. L'OMS parle de pandémie en mars 2020.
+@52 actualite A!
+Au Maroc, les prochaines élections législatives auront lieu le :
+8 septembre 2021 | 8 octobre 2021 | 8 novembre 2021 | 8 décembre 2021
+Le scrutin a bien eu lieu le 8 septembre 2021, avec les élections communales et régionales. Les législatives suivantes se sont tenues le 23 septembre 2026.
+@53 organisations A
+L'UNICEF est une agence de l'Organisation des Nations Unies dont l'objectif est consacré à :
+L'amélioration de la condition des enfants | L'amélioration de la condition des femmes | L'amélioration de la condition des réfugiés politiques | L'amélioration de la condition des immigrés illégaux
+UNICEF : Fonds des Nations Unies pour l'enfance. Les femmes relèvent d'ONU Femmes, les réfugiés du HCR et les migrants de l'OIM.
+@54 institutions D
+La première femme marocaine nommée par Sa Majesté le Roi Mohammed VI en tant que présidente de la Cour des Comptes est :
+Amina Benkhadra | Miriem Bensalah-Chaqroun | Yasmina Baddou | Zineb El Adaoui
+Zineb El Adaoui est nommée en mars 2021 à la place de Driss Jettou. Miriem Bensalah-Chaqroun a présidé la CGEM, et Amina Benkhadra a été ministre de l'Énergie.
+@55 sport D
+Quelle épreuve sportive n'est pas programmée dans le triathlon ?
+Course à pied | Cyclisme | Natation | Saut en longueur
+« Tri- » : trois épreuves enchaînées, natation, cyclisme et course à pied. Le saut en longueur est une épreuve d'athlétisme.
+@56 sport A
+Qui a remporté le Tournoi de Roland-Garros 2021 ?
+Novak Djokovic | Rafael Nadal | Roger Federer | Stefanos Tsitsipas
+Djokovic bat Tsitsipas en finale en juin 2021, après avoir été mené deux sets à zéro. Nadal, le plus titré à Paris, avait perdu en demi-finale contre lui.
+@57 sport C!
+Où se tiendra la prochaine Coupe du Monde de Futsal de la FIFA ?
+Danemark | Estonie | Lituanie | Suède
+La Lituanie a organisé l'édition de septembre 2021, où le Maroc a atteint les quarts de finale. L'édition suivante a eu lieu en Ouzbékistan en 2024.
+@58 sport C
+Qui a remporté la Coupe de la Confédération de la CAF, édition 2020 ?
+Espérance de Tunis | Raja de Casablanca | Renaissance de Berkane | Zamalek
+La Renaissance de Berkane bat les Égyptiens de Pyramids 1-0 en finale, à Rabat, en octobre 2020. Le Zamalek l'avait battue en finale en 2019.
+@59 organisations D!
+M. António Guterres, l'actuel Secrétaire Général des Nations Unies, est de nationalité :
+Brésilienne | Chilienne | Italienne | Portugaise
+Ancien Premier ministre du Portugal, António Guterres dirige l'ONU depuis janvier 2017. « Brésilienne » joue sur la langue commune. Son second mandat s'achève le 31 décembre 2026 : vérifier le nom de l'année du concours.
+@60 actualite A
+Qui a remporté la médaille d'or de la 28e édition des Olympiades panafricaines des mathématiques en 2021 ?
+L'équipe marocaine | L'équipe nigériane | L'équipe sud-africaine | L'équipe tunisienne
+Le Maroc termine premier en mai 2021, devant l'Afrique du Sud et la Tunisie, pays organisateur. La même question est tombée en 2023, avec la même réponse.
+@61 institutions D
+Qu'appelle-t-on le quatrième pouvoir ?
+Le cinéma | Le pouvoir exécutif | Le pouvoir judiciaire | La presse et les médias
+Les trois premiers pouvoirs sont le législatif, l'exécutif et le judiciaire. On surnomme la presse « quatrième pouvoir » pour son influence sur l'opinion.
+@62 arts D
+Quel est le personnage principal du roman autobiographique La Boîte à merveilles d'Ahmed Sefrioui ?
+Sidi Ahmed | Sidi Allal | Sidi Brahim | Sidi Mohamed
+Le narrateur, un enfant de la médina de Fès, s'appelle Sidi Mohamed. Le piège est « Sidi Ahmed », qui rappelle le prénom de l'auteur.
+@63 arts B
+Dans quelle ville est organisé, chaque année, le Festival des musiques sacrées du monde ?
+Assilah | Fès | Meknès | Rabat
+Fès l'accueille depuis 1994. À Rabat, c'est Mawazine ; à Assilah, le Moussem culturel ; à Meknès, le festival du cinéma d'animation.
+@64 sport A
+Le sponsor officiel du Championnat du Maroc de Football, la Botola Pro (saison 2020/2021) est :
+Inwi | Maroc Telecom | OCP | Orange
+Inwi devient partenaire officiel à partir de la saison 2020-2021, à la place de Maroc Telecom : c'est l'ancien sponsor qui sert de piège.
+@65 arts A
+Quel est l'acteur principal du film franco-britannique The Father, sorti en 2020 ?
+Anthony Hopkins | Brad Pitt | Clint Eastwood | Morgan Freeman
+Anthony Hopkins y joue un père atteint de troubles de la mémoire. Le rôle lui vaut l'Oscar du meilleur acteur en avril 2021. Le film est réalisé par Florian Zeller.
+@66 institutions A
+Au Maroc, que signifie l'ONEE ?
+Office National de l'Électricité et de l'Eau Potable | Office National de l'Électricité et de l'Énergie | Office National de l'Électricité et de l'Énergie Renouvelable | Office National de l'Eau et des Énergies
+L'ONEE réunit depuis 2012 les anciens offices de l'électricité (ONE) et de l'eau potable (ONEP). Les énergies renouvelables ont leur propre agence, MASEN.
+@67 geographie A
+Le plus long fleuve du Maroc est :
+Drâa | Moulouya | Oum Errabiâ | Sebou
+Le Drâa mesure environ 1 100 km, mais son cours inférieur est presque toujours à sec. L'Oum Errabiâ, plus régulier, fait un peu plus de 550 km.
+@68 arts C
+Le « Slam » est :
+Un art calligraphique | Une chanson très rythmée | Une poésie orale, urbaine | Un sport de glisse
+Le slam est une poésie dite à voix haute devant un public, née à Chicago dans les années 1980. Le mot désigne la déclamation, pas une chanson.
+@69 sciences D
+Si on le chauffe beaucoup, le sable devient :
+Du calcaire | Du diamant | De la poussière | Du verre
+Le sable est riche en silice, qui fond à très haute température et donne du verre en refroidissant. Le diamant, lui, est du carbone.
+@70 economie B!
+Quelle est l'entreprise qui détient actuellement l'application mobile WhatsApp ?
+Apple | Facebook | Google | Microsoft
+Facebook a racheté WhatsApp en 2014. Quelques mois après ce concours, en octobre 2021, la société a pris le nom de Meta.
+=francais
+@71 vocabulaire C
+Les employés ont accueilli la nouvelle de leur licenciement avec effarement. « Effarement » signifie :
+colère | doute | étonnement | tristesse
+Être effaré, c'est être stupéfait et inquiet : « étonnement » est le plus proche. Le contexte pousse vers « tristesse » ou « colère », c'est le piège. Question déjà posée en 2018.
+@72 vocabulaire B
+La question de l'insertion professionnelle des jeunes se pose aujourd'hui avec d'autant plus d'acuité que le temps du plein emploi est révolu. « Est révolu » signifie :
+est revenu | est terminé | a évolué | a changé
+« Révolu » : achevé, passé pour de bon. « Est revenu » dit le contraire, et « a évolué » ne fait que ressembler au mot. Même question qu'en 2019.
+@73 orthographe A
+Choisir la phrase correctement orthographiée :
+J'ai dû me battre pour qu'elle ait le droit d'assister à cette soirée ! | J'ai du me battre pour qu'elle aie le droit d'assister à cette soirée ! | J'ai dû me battre pour qu'elle aie le droit d'assister à cette soirée ! | J'ai du me battre pour qu'elle ait le droit d'assister à cette soirée !
+Deux contrôles : le participe de « devoir » prend un accent, « dû », pour ne pas se confondre avec l'article ; et au subjonctif d'« avoir », c'est « que j'aie » mais « qu'elle ait ».
+@74 syntaxe B
+Ce sont des choses futiles … personne n'attache d'importance.
+dont | auxquelles | que | où
+On attache de l'importance à quelque chose : la préposition « à » et le féminin pluriel « choses » donnent « auxquelles ».
+@75 conjugaison C
+Le metteur en scène … les rôles entre les acteurs lorsqu'il … un bruit sourd venant des coulisses.
+répartissait / entendait | répartit / entendit | répartissait / entendit | répartit / entendait
+L'action en cours est à l'imparfait (« répartissait »), l'événement soudain qui l'interrompt au passé simple (« entendit »).
+@76 accords B
+Au cours de cette audience, vous et moi … intérêt à répondre honnêtement aux questions du juge.
+avez | avons | ai | ont
+« Vous et moi » équivaut à « nous » : dès que la 1re personne est dans le sujet, le verbe se met à la 1re personne du pluriel.
+@77 homophones C
+Quand vous étudierez la conjugaison, vous devrez apprendre à … les … active et passive ou encore le passé simple et le subjonctif imparfait.
+différencier / voies | différentier / voies | différencier / voix | différentier / voix
+« Différencier » : distinguer ; « différentier » est un terme de mathématiques. On parle de la voix active et de la voix passive ; une voie est un chemin.
+@78 nombres B
+… arbre-là, au fond du jardin, a plus de deux … ans.
+Cet / cent | Cet / cents | Ce / cent | Cette / cents
+« Arbre » est masculin et commence par une voyelle : « cet ». « Cent » est multiplié par deux et rien ne le suit dans le nombre : « deux cents ans ».
+@79 syntaxe B
+« Mon père m'a remis les clefs de la voiture. » La fonction de « m' » dans la phrase est :
+Complément d'objet | Complément d'objet indirect | Complément d'objet direct | Complément circonstanciel
+Remettre les clefs à qui ? À moi : « m' » est COI. Le COD est « les clefs ». Même phrase qu'en 2018.
+@80 vocabulaire B
+« En fin de réunion, la discussion est devenue oiseuse ; je suis alors parti. » Choisir le mot qui se rapproche le plus de « oiseuse ».
+utile | vaine | importante | intéressante
+« Oiseux » : qui ne sert à rien, qui ne mène à rien. La fin de la phrase le confirme : on quitte une discussion inutile. Question déjà posée en 2018.
+@81 syntaxe A
+Choisir l'expression à laquelle renvoie le pronom « en » dans la phrase suivante : « Tout problème complexe est vécu comme une énigme tant qu'on ne s'en est pas fait une représentation précise : il faut que l'élève y recherche des indices significatifs. »
+du problème | de l'énigme | des indices | de la représentation
+On remplace « en » : se faire une représentation précise du problème. L'énigme n'est qu'une comparaison, et les indices arrivent après. Même question qu'en 2018.
+@82 conjugaison D
+Quelle est l'expression correcte ?
+Je vous serai gré de bien vouloir | Je vous serais gré de bien vouloir | Je vous saurai gré de bien vouloir | Je vous saurais gré de bien vouloir
+L'expression est « savoir gré », jamais « être gré » : A et B sont exclues. Dans une lettre, on demande poliment au conditionnel : « je vous saurais gré ». Question déjà posée en 2018.
+@83 conjugaison D
+Je vous … quand j'… ma décision.
+aurais prévenu / avais pris | aurai prévenu / ai pris | ai prévenu / ai pris | préviendrai / aurai pris
+Deux actions à venir : la décision sera prise d'abord, donc futur antérieur (« aurai pris »), puis l'annonce au futur simple (« préviendrai »). La question est aussi tombée en 2018 et en 2023.
+@84 orthographe A
+Une des contraintes du secteur de santé marocaine est la … des ressources humaines.
+pénurie | pinurie | pénuris | pinuri
+« Pénurie » : manque de ce qui est nécessaire. Le nom est féminin et se termine par -ie.
+@85 vocabulaire C
+Donner l'intrus de ces mots :
+pleurer | sangloter | jouir | gémir
+Pleurer, sangloter et gémir expriment la douleur ou la peine. « Jouir » exprime le plaisir.
+@86 orthographe D
+Parmi les phrases suivantes, laquelle est correcte ?
+Nous sommes arrivés à un consensus après de longs échanges fatiguants. | Nous sommes arrivés à un concensus après de longs échanges fatiguants. | Nous sommes arrivés à un concensus après de longs échanges fatigants. | Nous sommes arrivés à un consensus après de longs échanges fatigants.
+« Consensus » s'écrit avec un s, comme « consentir ». L'adjectif « fatigant » n'a pas de u ; « fatiguant » est le participe présent, toujours invariable.
+@87 homophones D
+Sot, sceau, saut, seau sont des :
+homographes | synonymes | antonymes | homophones
+Ces mots ont le même son, mais une écriture et un sens différents : homophones. Des homographes s'écriraient de la même façon.
+@88 conjugaison A
+Le verbe « vendre » conjugué au passé simple, à la première personne du singulier, sera :
+vendis | vendai | vendais | vendus
+Les verbes en -endre font leur passé simple en -is : je vendis, il vendit. « Vendais » est l'imparfait, « vendus » le participe passé au pluriel.
+@89 vocabulaire A
+Les plateformes de la Royal Air Maroc (RAM) connaissent une affluence record suite aux Hautes instructions Royales. « Affluence » dans cette phrase signifie :
+abondance | euphorie | augmentation | saturation
+L'affluence est l'arrivée d'un très grand nombre de personnes : « abondance » est le terme le plus proche. « Augmentation » dit que le nombre monte, pas qu'il est élevé ; « saturation » dit que la limite est atteinte.
+@90 nombres C
+Un aller-retour, avec voiture, coûtera 4 500 DH à une famille de quatre personnes. Le pluriel de « aller-retour » est :
+Aller-retours | Allers-retour | Allers-retours | Allées-retours
+« Aller » et « retour » sont ici deux noms : chacun prend la marque du pluriel, des allers-retours.
+@91 syntaxe D
+« Elle montre à son frère les lettres qu'elle a reçues. » Les expressions « à son frère » et « les lettres qu'elle a reçues » seront remplacées par :
+le lui | la leur | lui en | les lui
+« Les lettres… » est un COD pluriel : « les ». « À son frère » est un COI singulier : « lui ». À la 3e personne, le COD passe devant : elle les lui montre.
+@92 vocabulaire A
+Donnez le synonyme du mot « paradoxe ».
+contresens | accord | refus | consensus
+Un paradoxe heurte la logique ou l'opinion commune. « Contresens » est la seule proposition qui garde l'idée de contradiction ; « accord » et « consensus » disent l'inverse.
+@93 syntaxe A
+« Quel était ton niveau de préparation à l'examen ? » « Quel » a pour fonction grammaticale :
+Attribut | Complément de manière | Sujet | Complément d'agent
+Le sujet est « ton niveau de préparation ». Relié à lui par le verbe « être », « quel » est attribut du sujet.
+@94 conjugaison B
+Cet enfant est très doué ; il … les problèmes difficiles
+résous | résout | résoud | résoue
+Les verbes en -soudre perdent le d au présent : je résous, il résout. « Coudre » et « moudre », eux, le gardent : il coud, il moud.
+@95 accords D
+Mon ami m'affirmait qu'il les …
+avaient vu | avaient vus | avait vu | avait vus
+Le sujet est « il » : « avait ». Le COD « les » est placé avant l'auxiliaire « avoir » : le participe s'accorde, « vus ».
+@96 homophones C
+Le paysan était … à faucher ses champs, lorsque l'orage éclata.
+pré | près | prêt | prét
+« Prêt à » : préparé, disposé à. « Près » se construit avec « de » : près de faucher. Un pré est une prairie.
+@97 expressions A
+Pour être un bon médecin d'urgences, il faut avoir des nerfs d'acier. « Avoir des nerfs d'acier » veut dire :
+avoir une maîtrise de soi | être optimiste | avoir une connaissance forte | être doué
+L'acier évoque la solidité : garder son calme dans les situations les plus tendues.
+@98 syntaxe B
+« L'exercice 2020 a été marqué par un fort repli des échanges extérieurs. » Quelle est la forme active de cette phrase ?
+Un fort repli des échanges extérieurs marque l'exercice 2020 | Un fort repli des échanges extérieurs a marqué l'exercice 2020 | Un fort repli des échanges extérieurs marquait l'exercice 2020 | Un fort repli des échanges extérieurs marqua l'exercice 2020
+Le temps se lit sur « être » : « a été » est au passé composé. À l'actif, le verbe garde ce temps : « a marqué ».
+@99 accords A
+Toutes les craintes qu'elle a … étaient sans fondements
+fait naître | faites naître | fait née | faite naître
+Le participe « fait » suivi d'un infinitif est toujours invariable, même si le COD est placé avant.
+@100 vocabulaire A
+Il a négocié l'affaire avec dextérité. « Dextérité » signifie :
+habileté | facilité | difficulté | rapidité
+« Dextérité » vient du latin dexter, « droit » : l'adresse de la main droite, puis l'habileté en général. On peut être habile sans être rapide.

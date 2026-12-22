@@ -1,0 +1,1461 @@
+{
+  "annee": 2019,
+  "manquantes": [
+    31,
+    32,
+    33,
+    34
+  ],
+  "questions": [
+    {
+      "id": "2019-1",
+      "n": 1,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "En quelle date a eu lieu le référendum instaurant le processus de la régionalisation avancée ?",
+      "options": [
+        "Le 30 juin 2011.",
+        "Le 30 juin 2012.",
+        "Le 31 juillet 2011.",
+        "Le 31 juillet 2012."
+      ],
+      "bonne": 2,
+      "explication": "L'article du livret écrit « 31 juillet 2011 », et c'est la réponse attendue : dans cette épreuve, on répond avec le texte. La vraie date du référendum constitutionnel est le 1er juillet 2011, à retenir pour la culture générale.",
+      "reserve": true
+    },
+    {
+      "id": "2019-2",
+      "n": 2,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "En quelle date, les décrets d'application de la loi organique sur les régions ont-ils été adoptés par les 2 chambres ?",
+      "options": [
+        "Juin 2017.",
+        "Juin 2018.",
+        "Juillet 2017.",
+        "Juillet 2018."
+      ],
+      "bonne": 1,
+      "explication": "Le texte dit que l'adoption n'a été bouclée qu'en juin 2018. Mois et année se retiennent ensemble : les propositions croisent les deux."
+    },
+    {
+      "id": "2019-3",
+      "n": 3,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "En quel mois ont eu lieu les élections parlementaires de 2011 ?",
+      "options": [
+        "Juillet.",
+        "Septembre.",
+        "Octobre.",
+        "Novembre."
+      ],
+      "bonne": 3,
+      "explication": "Élections de novembre 2011, quelques mois après le référendum. « Juillet » est le mois du référendum, placé là comme piège."
+    },
+    {
+      "id": "2019-4",
+      "n": 4,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "À l'horizon 2021, le budget des douze régions du Maroc devrait atteindre :",
+      "options": [
+        "10 milliards de DH.",
+        "10,5 milliards de DH.",
+        "11 milliards de DH.",
+        "11,5 milliards de DH."
+      ],
+      "bonne": 0,
+      "explication": "Deux budgets dans le texte : 4,8 milliards en 2019 et 10 milliards prévus en 2021. L'année demandée donne la réponse."
+    },
+    {
+      "id": "2019-5",
+      "n": 5,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En 2019, le budget prévu pour les régions s'élève à :",
+      "options": [
+        "4,6 milliards de DH.",
+        "4,8 milliards de DH.",
+        "5,6 milliards de DH.",
+        "5,8 milliards de DH."
+      ],
+      "bonne": 1,
+      "explication": "4,8 milliards au titre du budget 2019. À relier au chiffre de 2021 : un peu plus du double en deux ans."
+    },
+    {
+      "id": "2019-6",
+      "n": 6,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Que signifie « PDR » dans le texte ?",
+      "options": [
+        "Processus de Développement Régional.",
+        "Programme de Développement Régional.",
+        "Plans de Développement Régional.",
+        "Processus de Démocratisation Régionale."
+      ],
+      "bonne": 2,
+      "explication": "Le sigle est développé dès la première phrase. « Programme » est le terme de la loi, mais la question précise « dans le texte », et le texte dit « Plans »."
+    },
+    {
+      "id": "2019-7",
+      "n": 7,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Le processus de la régionalisation avancée permettra l'élaboration :",
+      "options": [
+        "des schémas régionaux d'aménagement du territoire.",
+        "des schémas locaux de développement du territoire.",
+        "des programmes de déconcentration régionale.",
+        "de la charte de décentralisation régionale."
+      ],
+      "bonne": 0,
+      "explication": "Schémas régionaux, aménagement du territoire : les deux morceaux comptent. La charte dont parle le texte est celle de la déconcentration, et elle n'était pas encore élaborée."
+    },
+    {
+      "id": "2019-8",
+      "n": 8,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Selon le texte, le projet de régionalisation avancée vise à favoriser :",
+      "options": [
+        "un développement socio-économique équitable.",
+        "un développement socio-culturel équitable.",
+        "un développement socio-économique durable.",
+        "un développement socio-culturel durable."
+      ],
+      "bonne": 0,
+      "explication": "Le mot « équité » est déjà dans le titre de l'article : il guide vers « équitable ». « Durable » apparaît plus loin, à propos du budget."
+    },
+    {
+      "id": "2019-9",
+      "n": 9,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En vertu de la loi de finances 2019, la part réservée aux régions au titre des recettes de l'IS et de l'IR a été relevée de :",
+      "options": [
+        "3 à 5 %.",
+        "4 à 5 %.",
+        "3 à 6 %.",
+        "4 à 6 %."
+      ],
+      "bonne": 1,
+      "explication": "Pour un « avant et après », retenir les deux bornes : de 4 à 5 %."
+    },
+    {
+      "id": "2019-10",
+      "n": 10,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Dans quel article de la constitution de 2011 figure la régionalisation élargie ?",
+      "options": [
+        "Article 7.",
+        "Article 9.",
+        "Article 13.",
+        "Article 17."
+      ],
+      "bonne": 1,
+      "explication": "L'article du livret cite « l'article 9 » : c'est la réponse attendue. En réalité, la régionalisation avancée figure à l'article premier et au titre IX de la Constitution, consacré aux régions.",
+      "reserve": true
+    },
+    {
+      "id": "2019-11",
+      "n": 11,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Depuis mars 2018, combien d'États membres de l'UA ont signé l'accord portant création de la Zlec ?",
+      "options": [
+        "50.",
+        "52.",
+        "53.",
+        "55."
+      ],
+      "bonne": 1,
+      "explication": "52 signataires sur 55 membres. Le total, 55, est proposé comme piège ; 22 était le nombre de ratifications nécessaires."
+    },
+    {
+      "id": "2019-12",
+      "n": 12,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Selon les estimations de l'UA, la Zlec permettra d'augmenter d'ici à 2022 le niveau du commerce intra-africain de près de :",
+      "options": [
+        "50 %.",
+        "55 %.",
+        "60 %.",
+        "65 %."
+      ],
+      "bonne": 2,
+      "explication": "Deux pourcentages à opposer : 16 % aujourd'hui, une hausse de près de 60 % d'ici 2022."
+    },
+    {
+      "id": "2019-13",
+      "n": 13,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Actuellement, le commerce intra-africain s'effectue à raison de :",
+      "options": [
+        "16 %.",
+        "17 %.",
+        "18 %.",
+        "19 %."
+      ],
+      "bonne": 0,
+      "explication": "16 % des échanges des pays africains se font avec le continent. Ne pas confondre avec les 2 % : la part de l'Afrique dans le commerce mondial."
+    },
+    {
+      "id": "2019-14",
+      "n": 14,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Selon les estimations de la BAD, la Zlec devra, durant les 5 prochaines années, doper le PIB du continent de plus de :",
+      "options": [
+        "34 milliards de dollars.",
+        "35 milliards de dollars.",
+        "36 milliards de dollars.",
+        "37 milliards de dollars."
+      ],
+      "bonne": 1,
+      "explication": "BAD, cinq ans, 35 milliards : la source fait partie de l'étiquette, car le texte cite aussi l'UA, le FMI et une commission de l'ONU."
+    },
+    {
+      "id": "2019-15",
+      "n": 15,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Selon certains experts, la Zlec permettrait de baisser les importations africaines de :",
+      "options": [
+        "10,2 milliards de dollars.",
+        "10,3 milliards de dollars.",
+        "10,4 milliards de dollars.",
+        "10,5 milliards de dollars."
+      ],
+      "bonne": 0,
+      "explication": "Les propositions ne diffèrent que par la décimale : il faut retenir le nombre exact, 10,2."
+    },
+    {
+      "id": "2019-16",
+      "n": 16,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En cas de signature de l'accord par les pays membres de l'UA, la zone offrira l'accès à un marché de :",
+      "options": [
+        "1,1 milliard de personnes.",
+        "1,2 milliard de personnes.",
+        "1,3 milliard de personnes.",
+        "1,5 milliard de personnes."
+      ],
+      "bonne": 1,
+      "explication": "1,2 milliard de personnes et 2 500 milliards de dollars de PIB cumulé : deux nombres de la même phrase, l'un en habitants, l'autre en dollars."
+    },
+    {
+      "id": "2019-17",
+      "n": 17,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Que signifie Zlec ?",
+      "options": [
+        "Zone de libre-échange continentale.",
+        "Zone de libre-export continentale.",
+        "Zone de libre-échange commerciale.",
+        "Zone de libre-export commerciale."
+      ],
+      "bonne": 0,
+      "explication": "E comme « échange », C comme « continentale ». Le sigle complet est Zlecaf, avec « africaine »."
+    },
+    {
+      "id": "2019-18",
+      "n": 18,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Selon le texte, la Zlec doit permettre :",
+      "options": [
+        "L'élimination progressive des droits de douane entre pays membres.",
+        "L'introduction d'une monnaie unique au niveau de la zone.",
+        "La libre circulation des personnes entre pays membres.",
+        "La création du parlement africain."
+      ],
+      "bonne": 0,
+      "explication": "Une zone de libre-échange supprime les droits de douane entre ses membres. Monnaie unique et libre circulation des personnes sont d'autres étapes, absentes du texte."
+    },
+    {
+      "id": "2019-19",
+      "n": 19,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "La Zlec est entrée en vigueur le :",
+      "options": [
+        "30 mars 2019.",
+        "30 avril 2019.",
+        "30 mai 2019.",
+        "30 juin 2019."
+      ],
+      "bonne": 2,
+      "explication": "Trois dates à placer : seuil de 22 ratifications le 29 avril, entrée en vigueur le 30 mai, lancement le 7 juillet à Niamey."
+    },
+    {
+      "id": "2019-20",
+      "n": 20,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Parmi les pays suivants, lequel n'a pas encore signé l'accord portant création de la Zlec ?",
+      "options": [
+        "L'Afrique du Sud.",
+        "L'Égypte.",
+        "Le Kenya.",
+        "Le Nigeria."
+      ],
+      "bonne": 3,
+      "explication": "Selon le texte, daté du 3 juin 2019, le Nigeria attendait une étude d'impact. Il a signé le 7 juillet 2019 à Niamey, quelques jours avant ce concours : la réponse n'est juste que d'après l'article.",
+      "reserve": true
+    },
+    {
+      "id": "2019-21",
+      "n": 21,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "On a partagé 144 dirhams entre trois personnes. La première prend 3 fois ce que prend la deuxième. La troisième prend le double de ce que prend la deuxième. Quelle est la part de la troisième personne ?",
+      "options": [
+        "48 dirhams",
+        "50 dirhams",
+        "52 dirhams",
+        "72 dirhams"
+      ],
+      "bonne": 0,
+      "explication": "On compte en parts : 3 + 1 + 2 = 6 parts, donc une part vaut 144 ÷ 6 = 24 DH. La troisième en prend 2 : 48 DH. Les 72 DH proposés sont la part de la première."
+    },
+    {
+      "id": "2019-22",
+      "n": 22,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "À l'occasion d'une fête scolaire, on a enregistré 160 entrées à 8 dirhams, 240 à 6 dirhams et 180 à 5 dirhams. On a vendu 450 billets de tombola.\nLa recette est répartie ainsi : 40 % pour la caisse des clubs de l'école, 25 % pour l'association des anciens élèves, 15 % de taxes, et le reste pour l'école est de 1 534 dirhams.\nCalculer le montant total de la recette.",
+      "options": [
+        "7 670 dirhams",
+        "7 770 dirhams",
+        "7 890 dirhams",
+        "7 950 dirhams"
+      ],
+      "bonne": 0,
+      "explication": "Le reste représente 100 − 40 − 25 − 15 = 20 %, soit un cinquième : 1 534 × 5 = 7 670 DH. Le détail des entrées et de la tombola ne sert à rien ici."
+    },
+    {
+      "id": "2019-23",
+      "n": 23,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Une personne achète 3,60 mètres de tissu. Si elle avait choisi un autre tissu valant 15 dirhams de moins par mètre, elle aurait pu acheter 4,20 mètres pour la même somme. Quel est le prix du mètre de tissu acheté ?",
+      "options": [
+        "103 dirhams",
+        "104 dirhams",
+        "105 dirhams",
+        "106 dirhams"
+      ],
+      "bonne": 2,
+      "explication": "3,6 p = 4,2 (p − 15), donc 0,6 p = 63 et p = 105 DH. Vérification : 3,6 × 105 = 378 et 4,2 × 90 = 378."
+    },
+    {
+      "id": "2019-24",
+      "n": 24,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Un contremaître reçoit 8 730 dirhams pour payer deux ouvriers. Le premier a travaillé 7 heures par jour pendant 13 jours. Le second a travaillé 10 heures par jour pendant 20 jours. Les ouvriers ont le même salaire horaire. Quelle somme sera remise à chacun d'eux ?",
+      "options": [
+        "(2 710 dirhams ; 6 020 dirhams)",
+        "(2 700 dirhams ; 6 030 dirhams)",
+        "(2 730 dirhams ; 6 000 dirhams)",
+        "(2 705 dirhams ; 6 025 dirhams)"
+      ],
+      "bonne": 2,
+      "explication": "Heures : 7 × 13 = 91 et 10 × 20 = 200, soit 291 heures. Salaire horaire : 8 730 ÷ 291 = 30 DH. Le premier reçoit 2 730 DH, le second 6 000 DH."
+    },
+    {
+      "id": "2019-25",
+      "n": 25,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Vous possédez une certaine somme d'argent dans votre porte-monnaie, vous dépensez les 3/5 de cette somme dans un premier magasin, puis les 4/7 de ce qui vous reste dans un autre magasin. Vous souhaiteriez ensuite acheter deux cassettes audio à 86,50 dirhams l'une, mais il vous manque 11 dirhams. Calculez la somme d'argent que vous possédiez au départ.",
+      "options": [
+        "945 dirhams",
+        "960 dirhams",
+        "970 dirhams",
+        "980 dirhams"
+      ],
+      "bonne": 0,
+      "explication": "Il reste 2 × 86,50 − 11 = 162 DH. Après les deux magasins, il reste 2/5 × 3/7 = 6/35 de la somme. Donc 162 ÷ 6 × 35 = 945 DH. Piège : les 4/7 portent sur le reste, pas sur le total."
+    },
+    {
+      "id": "2019-26",
+      "n": 26,
+      "epreuve": "problemes",
+      "type": "vitesse",
+      "enonce": "Deux machines M1 et M2 embouteillent de l'eau. M1 travaille 7 fois plus vite que M2. M1 remplit x bouteilles par minute ; les deux machines sont utilisées pendant 3 heures. Combien de bouteilles a-t-on remplies ?",
+      "options": [
+        "(8/7)x",
+        "(x + 1/7)180",
+        "(1440/7)x",
+        "(180/7)x"
+      ],
+      "bonne": 2,
+      "explication": "M2 remplit x/7 bouteille par minute. Ensemble : x + x/7 = (8/7)x par minute, pendant 180 minutes : 8 × 180 ÷ 7 = (1440/7)x. La première proposition oublie les 180 minutes ; la deuxième écrit 1/7 au lieu de x/7."
+    },
+    {
+      "id": "2019-27",
+      "n": 27,
+      "epreuve": "problemes",
+      "type": "intervalles",
+      "enonce": "Deux villages sont distants de 4,360 km. La route reliant ces deux villages est bordée d'arbres de part et d'autre. Les arbres sont espacés de 15 m, et le premier arbre se trouve à 200 m de la sortie de chaque village. Combien y a-t-il d'arbres sur la route reliant les deux villages ?",
+      "options": [
+        "264",
+        "265",
+        "520",
+        "530"
+      ],
+      "bonne": 3,
+      "explication": "Longueur plantée : 4 360 − 2 × 200 = 3 960 m, soit 3 960 ÷ 15 = 264 intervalles. Il y a un arbre de plus que d'intervalles : 265 par côté, et 530 pour les deux côtés de la route."
+    },
+    {
+      "id": "2019-28",
+      "n": 28,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "Siham a écrit cinq mots en respectant une même disposition de certaines lettres : Brigade, Cigale, Brigand, Intrigant, Fatigant.\nQuel mot, parmi les quatre suivants, respecte la règle choisie ?",
+      "options": [
+        "Bocage",
+        "Ermitage",
+        "Fringant",
+        "Manigance"
+      ],
+      "bonne": 3,
+      "explication": "Les cinq mots contiennent la suite de lettres « iga » : brIGAde, cIGAle, brIGAnd, intrIGAnt, fatIGAnt. Seul « manIGAnce » la contient aussi. « Fringant » a un n entre le i et le g."
+    },
+    {
+      "id": "2019-29",
+      "n": 29,
+      "epreuve": "problemes",
+      "type": "suffisance",
+      "enonce": "Sachant que y est égal à 75 % de x.\n(1) x > 150\n(2) x − y = 74\nLaquelle des propositions ci-dessous est vraie pour répondre à la question : quelle est la valeur de y ?",
+      "options": [
+        "L'information (1) permet à elle seule de répondre à la question, et l'information (2) à elle seule ne permet pas de répondre à la question.",
+        "L'information (2) permet à elle seule de répondre à la question, et l'information (1) à elle seule ne permet pas de répondre à la question.",
+        "Les deux informations (1) et (2) ensemble permettent de répondre à la question et aucune séparément ne le peut.",
+        "Les deux informations ensemble ne permettent pas de répondre à la question."
+      ],
+      "bonne": 1,
+      "explication": "(1) laisse une infinité de valeurs. Avec (2), x − y représente 25 % de x : x = 4 × 74 = 296 et y = 222. L'information (2) suffit donc seule."
+    },
+    {
+      "id": "2019-30",
+      "n": 30,
+      "epreuve": "problemes",
+      "type": "vitesse",
+      "enonce": "Un fabricant de photocopieuses garantit qu'une de ses machines peut réaliser une photocopie toutes les 2,5 secondes. À ce rythme, combien de photocopies peut-on effectuer en une heure ?",
+      "options": [
+        "1 400",
+        "1 440",
+        "3 600",
+        "9 000"
+      ],
+      "bonne": 1,
+      "explication": "Une heure compte 3 600 secondes : 3 600 ÷ 2,5 = 1 440. La proposition 9 000 multiplie au lieu de diviser."
+    },
+    {
+      "id": "2019-35",
+      "n": 35,
+      "epreuve": "problemes",
+      "type": "ensembles",
+      "enonce": "Parmi 38 étudiants de la 3e année filière commerce de l'ENCG, 26 apprennent l'espagnol, 15 l'allemand dont 8 apprennent aussi l'espagnol. Quel est le nombre d'étudiants de la 3e année filière commerce de l'ENCG qui n'apprennent aucune de ces langues ?",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "11"
+      ],
+      "bonne": 0,
+      "explication": "Au moins une langue : 26 + 15 − 8 = 33. Aucune : 38 − 33 = 5. Le nombre 7 correspond à ceux qui n'apprennent que l'allemand. La question revient en 2021 avec d'autres nombres."
+    },
+    {
+      "id": "2019-36",
+      "n": 36,
+      "epreuve": "problemes",
+      "type": "moyennes",
+      "enonce": "Au concours d'entrée à une école de gestion, on a fait passer un test de logique aux 2 400 étudiants admissibles. Le matin, 600 étudiants ont passé le test et la moyenne de leurs résultats a été de 62,5 %. L'après-midi, les 1 800 étudiants restants ont passé le même test et la moyenne de leurs résultats a été de 82,5 %. Quelle a été la moyenne des résultats de l'ensemble des 2 400 étudiants ?",
+      "options": [
+        "72,5 %",
+        "75,5 %",
+        "77,5 %",
+        "79,5 %"
+      ],
+      "bonne": 2,
+      "explication": "L'après-midi compte 3 fois plus d'étudiants : (62,5 + 3 × 82,5) ÷ 4 = 310 ÷ 4 = 77,5 %. Le piège est 72,5 %, la moyenne simple des deux groupes."
+    },
+    {
+      "id": "2019-37",
+      "n": 37,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Un capital est placé à intérêt simple.\nSi on le place pendant trois ans, la somme formée par le capital et les intérêts produits s'élève à 40 000 dirhams.\nSi on le place au même taux pendant 5 ans et six mois, la somme formée par le capital et les intérêts est, alors, de 46 000 dirhams.\nQuel est le montant de ce capital ?",
+      "options": [
+        "32 800 dirhams",
+        "35 000 dirhams",
+        "36 000 dirhams",
+        "36 200 dirhams"
+      ],
+      "bonne": 0,
+      "explication": "Les 2 ans et demi d'écart rapportent 6 000 DH, soit 2 400 DH par an. En trois ans : 7 200 DH d'intérêts. Capital : 40 000 − 7 200 = 32 800 DH."
+    },
+    {
+      "id": "2019-38",
+      "n": 38,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Les nombres manquants à la série suivante : 5 ; 8 ; 12 ; 17 ; 23 ; 30 ; 38 ; 47 ; … ; … sont :",
+      "options": [
+        "56 ; 68",
+        "56 ; 69",
+        "57 ; 68",
+        "57 ; 69"
+      ],
+      "bonne": 2,
+      "explication": "Écarts : +3, +4, +5, +6, +7, +8, +9, puis +10 et +11. Donc 57 et 68. La même suite est revenue en 2021."
+    },
+    {
+      "id": "2019-39",
+      "n": 39,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Sur une carte d'état-major, on note que 37,8 km sur le terrain est représenté par 2,7 cm. Quelle est l'échelle de cette carte ?",
+      "options": [
+        "1/1 000 000",
+        "1/1 300 000",
+        "1/1 400 000",
+        "1/1 500 000"
+      ],
+      "bonne": 2,
+      "explication": "On met tout en centimètres : 37,8 km = 3 780 000 cm. Puis 3 780 000 ÷ 2,7 = 1 400 000. Un kilomètre fait 100 000 cm : c'est là que se perdent les zéros."
+    },
+    {
+      "id": "2019-40",
+      "n": 40,
+      "epreuve": "problemes",
+      "type": "intervalles",
+      "enonce": "Fatima agence les nombres 1, 2, 3 et 4 de façon à former deux groupes de deux nombres dont la somme est 5. Elle trouve deux solutions : 1 + 4 et 2 + 3.\nElle utilise maintenant les nombres de 1 à 12. Elle veut former des groupes de trois nombres dont la somme est 15. Elle ne doit pas placer deux nombres identiques dans le même groupe.\nCombien trouve-t-elle de solutions ?",
+      "options": [
+        "5",
+        "9",
+        "11",
+        "12"
+      ],
+      "bonne": 3,
+      "explication": "On range par plus petit nombre. Avec 1 : (2 ; 12), (3 ; 11), (4 ; 10), (5 ; 9), (6 ; 8), soit 5. Avec 2 : (3 ; 10), (4 ; 9), (5 ; 8), (6 ; 7), soit 4. Avec 3 : (4 ; 8), (5 ; 7), soit 2. Avec 4 : (5 ; 6), soit 1. Total : 12."
+    },
+    {
+      "id": "2019-41",
+      "n": 41,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "En quel siècle a été fondée la dynastie Alaouite ?",
+      "options": [
+        "15e siècle",
+        "16e siècle",
+        "17e siècle",
+        "18e siècle"
+      ],
+      "bonne": 2,
+      "explication": "Les Alaouites s'imposent au Tafilalet au XVIIe siècle, puis Moulay Rachid réunit le pays dans les années 1660. Ils succèdent aux Saadiens."
+    },
+    {
+      "id": "2019-42",
+      "n": 42,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Que signifie « VAR », technologie récemment utilisée dans les matchs de football ?",
+      "options": [
+        "Vidéo Assistant Répétition",
+        "Vidéo Assistant Rétroaction",
+        "Video Assistant Referees",
+        "Vidéo Assistant Révision"
+      ],
+      "bonne": 2,
+      "explication": "Le sigle est anglais : video assistant referee, l'arbitre assistant vidéo. Le R est celui de referee, l'arbitre. La VAR a servi en Coupe du monde pour la première fois en 2018."
+    },
+    {
+      "id": "2019-43",
+      "n": 43,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Le premier journaliste arabe et africain élu en juin 2019 à la tête de la Fédération Internationale des Journalistes (FIJ) est :",
+      "options": [
+        "Younes MOUJAHID",
+        "Noureddine MIFTAH",
+        "Mohamed LAÂRAJ",
+        "Abdelmounaim DILAMI"
+      ],
+      "bonne": 0,
+      "explication": "Le Marocain Younes Moujahid est élu au congrès de Tunis en juin 2019, un mois avant le concours."
+    },
+    {
+      "id": "2019-44",
+      "n": 44,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "En quelle date, la LGV « AL BORAQ » a-t-elle été mise en service ?",
+      "options": [
+        "Octobre 2018",
+        "Novembre 2018",
+        "Décembre 2018",
+        "Janvier 2019"
+      ],
+      "bonne": 1,
+      "explication": "La ligne à grande vitesse Tanger–Casablanca est inaugurée le 15 novembre 2018 et ouverte aux voyageurs à la fin du même mois."
+    },
+    {
+      "id": "2019-45",
+      "n": 45,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Le mandat du gouvernement marocain est de :",
+      "options": [
+        "3 ans",
+        "4 ans",
+        "5 ans",
+        "6 ans"
+      ],
+      "bonne": 2,
+      "explication": "Le gouvernement est issu de la Chambre des représentants, élue pour 5 ans. Les 6 ans sont le mandat de la Chambre des conseillers."
+    },
+    {
+      "id": "2019-46",
+      "n": 46,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Quel est le nom du premier ministre britannique qui a démissionné suite à l'affaire BREXIT ?",
+      "options": [
+        "David Cameron",
+        "Boris Johnson",
+        "Jeremy Hunt",
+        "Theresa May"
+      ],
+      "bonne": 3,
+      "explication": "En juillet 2019, il s'agit de Theresa May, qui quitte ses fonctions faute d'avoir fait voter son accord de sortie. L'énoncé est imprécis : David Cameron avait lui aussi démissionné, en 2016, juste après le référendum.",
+      "reserve": true
+    },
+    {
+      "id": "2019-47",
+      "n": 47,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Le premier partenaire commercial du Maroc en 2018 est :",
+      "options": [
+        "La Turquie",
+        "La France",
+        "L'Espagne",
+        "La Chine"
+      ],
+      "bonne": 2,
+      "explication": "L'Espagne est le premier partenaire commercial du Maroc, devant la France. La question est revenue en 2023, avec la même réponse."
+    },
+    {
+      "id": "2019-48",
+      "n": 48,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Quel traité international vise la réduction de gaz à effet de serre ?",
+      "options": [
+        "Le traité de Kyôto",
+        "Le traité de Lisbonne",
+        "Le traité de Maastricht",
+        "Le traité de Nice"
+      ],
+      "bonne": 0,
+      "explication": "Le protocole de Kyoto date de 1997. Maastricht, Nice et Lisbonne sont des traités de l'Union européenne."
+    },
+    {
+      "id": "2019-49",
+      "n": 49,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Averroès (Ibn Rochd) est philosophe et médecin andalou du :",
+      "options": [
+        "10e siècle",
+        "11e siècle",
+        "12e siècle",
+        "13e siècle"
+      ],
+      "bonne": 2,
+      "explication": "Né à Cordoue en 1126, mort à Marrakech en 1198 : il vit au temps des Almohades, comme la Koutoubia et la tour Hassan."
+    },
+    {
+      "id": "2019-50",
+      "n": 50,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "La nouvelle guerre commerciale entre la Chine et les États-Unis d'Amérique s'est aggravée en 2019 suite à :",
+      "options": [
+        "L'introduction par les USA de nouvelles taxes douanières",
+        "La crise Huawei",
+        "Le retrait des USA de l'accord sur le nucléaire avec l'Iran",
+        "Le rapprochement économique entre la Chine et l'UE"
+      ],
+      "bonne": 0,
+      "explication": "Le 10 mai 2019, Washington fait passer de 10 à 25 % les droits sur 200 milliards de dollars de produits chinois, et Pékin riposte. Les sanctions contre Huawei suivent quelques jours plus tard et ont aussi aggravé les tensions : la question admet deux lectures, mais une guerre commerciale se mène d'abord par les droits de douane.",
+      "reserve": true
+    },
+    {
+      "id": "2019-51",
+      "n": 51,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Parmi ces quatre pièces de théâtre, laquelle n'a pas été écrite par Molière ?",
+      "options": [
+        "Le Jeu de l'amour et du hasard",
+        "Le Tartuffe",
+        "Le Malade imaginaire",
+        "Les Femmes savantes"
+      ],
+      "bonne": 0,
+      "explication": "Le Jeu de l'amour et du hasard (1730) est de Marivaux. Molière est mort en 1673."
+    },
+    {
+      "id": "2019-52",
+      "n": 52,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "À l'origine, Facebook était :",
+      "options": [
+        "Un site de rencontre",
+        "Un album de photos en ligne",
+        "Un réseau social de distraction",
+        "Un réseau social estudiantin"
+      ],
+      "bonne": 3,
+      "explication": "Mark Zuckerberg le lance en 2004 pour les étudiants de Harvard, avant de l'ouvrir à d'autres universités, puis à tous."
+    },
+    {
+      "id": "2019-53",
+      "n": 53,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Qui a écrit le livre « La Mémoire tatouée » ?",
+      "options": [
+        "Tahar Ben Jelloun",
+        "Driss Chraïbi",
+        "Abdelkebir Khatibi",
+        "Ahmed Sefrioui"
+      ],
+      "bonne": 2,
+      "explication": "La Mémoire tatouée (1971) est l'autobiographie d'Abdelkebir Khatibi. Chraïbi a écrit Le Passé simple, Sefrioui La Boîte à merveilles."
+    },
+    {
+      "id": "2019-54",
+      "n": 54,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "L'espace SCHENGEN est composé de :",
+      "options": [
+        "22 pays",
+        "24 pays",
+        "25 pays",
+        "26 pays"
+      ],
+      "bonne": 3,
+      "explication": "26 pays en 2019. La Croatie est entrée en 2023, puis la Bulgarie et la Roumanie pleinement en janvier 2025, ce qui porte le total à 29. Vérifier le nombre de l'année du concours.",
+      "reserve": true
+    },
+    {
+      "id": "2019-55",
+      "n": 55,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "En quel pays la Copa America de 2019 a-t-elle été organisée ?",
+      "options": [
+        "Argentine",
+        "Bolivie",
+        "Brésil",
+        "Uruguay"
+      ],
+      "bonne": 2,
+      "explication": "Le Brésil l'organise et la gagne en juillet 2019, contre le Pérou en finale."
+    },
+    {
+      "id": "2019-56",
+      "n": 56,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "La Coupe du monde de 2026 sera conjointement organisée par :",
+      "options": [
+        "USA – Mexique – Canada",
+        "USA – Mexique",
+        "USA – Canada",
+        "Canada – Mexique"
+      ],
+      "bonne": 0,
+      "explication": "Le trio nord-américain l'a emporté sur le Maroc au vote de juin 2018. Cette Coupe du monde a eu lieu ; celle de 2030 revient au Maroc, à l'Espagne et au Portugal.",
+      "reserve": true
+    },
+    {
+      "id": "2019-57",
+      "n": 57,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Quel est l'indice boursier non utilisé à la Bourse de Casablanca ?",
+      "options": [
+        "MASI",
+        "MADEX",
+        "CAC 40",
+        "CFG 25"
+      ],
+      "bonne": 2,
+      "explication": "Le CAC 40 est l'indice de la Bourse de Paris. MASI signifie Moroccan All Shares Index : le nom aide à le classer."
+    },
+    {
+      "id": "2019-58",
+      "n": 58,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Où siège l'OTAN ?",
+      "options": [
+        "En Allemagne",
+        "En Angleterre",
+        "En Belgique",
+        "En France"
+      ],
+      "bonne": 2,
+      "explication": "Le siège est à Bruxelles, en Belgique. Même information qu'en 2018, demandée alors par la ville."
+    },
+    {
+      "id": "2019-59",
+      "n": 59,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Le nombre des universités publiques au Maroc est de :",
+      "options": [
+        "12",
+        "13",
+        "14",
+        "15"
+      ],
+      "bonne": 0,
+      "explication": "12 universités publiques en 2019, et la même réponse en 2021. Le nombre peut changer : en octobre 2026, le ministre a présenté au Parlement un projet qui le porterait à 27.",
+      "reserve": true
+    },
+    {
+      "id": "2019-60",
+      "n": 60,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "En 2018, le secteur automobile a été classé au Maroc en termes de valeur d'exportation :",
+      "options": [
+        "En 1re position",
+        "En 2e position",
+        "En 3e position",
+        "En 4e position"
+      ],
+      "bonne": 0,
+      "explication": "L'automobile est le premier secteur exportateur du Maroc, devant l'agriculture et l'agroalimentaire, puis les phosphates. Question posée autrement en 2021."
+    },
+    {
+      "id": "2019-61",
+      "n": 61,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Quelle est l'origine du mouvement de revendication sociale, en France, connu sous le nom des gilets jaunes ?",
+      "options": [
+        "La politique fiscale",
+        "La hausse des prix du carburant",
+        "Le régime des retraites",
+        "La détérioration du pouvoir d'achat"
+      ],
+      "bonne": 1,
+      "explication": "Le mouvement naît en novembre 2018 contre la hausse du prix des carburants, due en partie à une taxe. La fiscalité et le pouvoir d'achat deviennent ensuite des revendications plus larges : la question porte sur l'origine."
+    },
+    {
+      "id": "2019-62",
+      "n": 62,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Le référendum relatif à l'approbation de la dernière constitution au Maroc a eu lieu en :",
+      "options": [
+        "2010",
+        "2011",
+        "2012",
+        "2013"
+      ],
+      "bonne": 1,
+      "explication": "Le 1er juillet 2011. La question est revenue en 2023."
+    },
+    {
+      "id": "2019-63",
+      "n": 63,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Le Cloud Computing est une technologie qui consiste à stocker et à traiter de l'information sur :",
+      "options": [
+        "des serveurs distants",
+        "des serveurs locaux",
+        "des disques durs externes",
+        "des sites internet"
+      ],
+      "bonne": 0,
+      "explication": "« Cloud » : le nuage. Les données sont dans des centres de calcul éloignés, accessibles par Internet, et non dans les locaux de l'utilisateur."
+    },
+    {
+      "id": "2019-64",
+      "n": 64,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Quel est le nom du 2e satellite marocain d'observation de la terre ?",
+      "options": [
+        "Mohammed VI – A",
+        "Mohammed VI – B",
+        "ATLAS – A",
+        "ATLAS – B"
+      ],
+      "bonne": 1,
+      "explication": "Mohammed VI-A est lancé en novembre 2017, Mohammed VI-B en novembre 2018. « 2e » correspond à la lettre B."
+    },
+    {
+      "id": "2019-65",
+      "n": 65,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Que signifie ANAPEC ?",
+      "options": [
+        "Agence Nationale de Promotion de l'Emploi et des Compétences",
+        "Association Nationale pour la Promotion de l'Emploi et des Compétences",
+        "Association Nationale des Programmes des Études Commerciales",
+        "Agence Nationale des Programmes des Études Commerciales"
+      ],
+      "bonne": 0,
+      "explication": "L'ANAPEC est un établissement public, donc une agence. Elle met en relation les chercheurs d'emploi et les employeurs."
+    },
+    {
+      "id": "2019-66",
+      "n": 66,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Quel est le joueur africain de football devenu président de la République du Libéria ?",
+      "options": [
+        "Didier Drogba",
+        "Roger Milla",
+        "Abédi Pelé",
+        "George Weah"
+      ],
+      "bonne": 3,
+      "explication": "George Weah, Ballon d'or 1995, a présidé le Liberia de janvier 2018 à janvier 2024. Drogba est ivoirien, Milla camerounais, Abédi Pelé ghanéen."
+    },
+    {
+      "id": "2019-67",
+      "n": 67,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Où siège le parlement européen ?",
+      "options": [
+        "Bruxelles",
+        "Luxembourg",
+        "Strasbourg",
+        "Vienne"
+      ],
+      "bonne": 2,
+      "explication": "Le siège officiel est à Strasbourg. Des réunions se tiennent aussi à Bruxelles, d'où la précision « siège officiel » ajoutée quand la question est revenue en 2021."
+    },
+    {
+      "id": "2019-68",
+      "n": 68,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Quelle est la monnaie unique des 15 pays de l'Afrique de l'Ouest ?",
+      "options": [
+        "Cedi",
+        "Franc",
+        "Franc CFA",
+        "Rand"
+      ],
+      "bonne": 2,
+      "explication": "Le franc CFA est la réponse attendue, mais l'énoncé est faux : sur les 15 pays que comptait alors la CEDEAO, 8 seulement l'utilisent, ceux de l'UEMOA. Le Ghana a le cedi, le Nigeria le naira. Le rand est la monnaie de l'Afrique du Sud.",
+      "reserve": true
+    },
+    {
+      "id": "2019-69",
+      "n": 69,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Qui a remporté la première édition de la Ligue des nations de l'UEFA ?",
+      "options": [
+        "France",
+        "Pays-Bas",
+        "Portugal",
+        "Suisse"
+      ],
+      "bonne": 2,
+      "explication": "Le Portugal bat les Pays-Bas 1-0 en finale, à Porto, en juin 2019. La Suisse avait perdu en demi-finale."
+    },
+    {
+      "id": "2019-70",
+      "n": 70,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quelle est la capitale du Ghana ?",
+      "options": [
+        "Abuja",
+        "Accra",
+        "Abidjan",
+        "Conakry"
+      ],
+      "bonne": 1,
+      "explication": "Accra : Ghana. Abuja : Nigeria. Conakry : Guinée. Abidjan est la plus grande ville de Côte d'Ivoire, dont la capitale est Yamoussoukro."
+    },
+    {
+      "id": "2019-71",
+      "n": 71,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Parmi les phrases suivantes, laquelle contient un participe passé mal accordé ?",
+      "options": [
+        "Les pièces que j'ai vu jouer",
+        "Combien avez-vous rencontré de personnes ?",
+        "Elle s'est construit une maison",
+        "Elles se sont lavées les mains"
+      ],
+      "bonne": 3,
+      "explication": "Le COD « les mains » est placé après le verbe : « elles se sont lavé les mains ». Même règle pour « elle s'est construit une maison », correct. Même question qu'en 2018."
+    },
+    {
+      "id": "2019-72",
+      "n": 72,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Une personne qui lit avec peine, en hésitant, est une personne qui …",
+      "options": [
+        "grommelle",
+        "marmonne",
+        "ânonne",
+        "susurre"
+      ],
+      "bonne": 2,
+      "explication": "« Ânonner » : lire ou réciter en butant sur les mots. Grommeler, c'est se plaindre entre ses dents ; marmonner, parler de façon confuse ; susurrer, parler tout bas."
+    },
+    {
+      "id": "2019-73",
+      "n": 73,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Le mot mal orthographié est :",
+      "options": [
+        "Ablution",
+        "Adduccion",
+        "Affliction",
+        "Annexion"
+      ],
+      "bonne": 1,
+      "explication": "On écrit « adduction », comme « conduction » ou « production ». « Annexion » prend bien un x, comme « connexion »."
+    },
+    {
+      "id": "2019-74",
+      "n": 74,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "Parmi ces expressions, une seule ne constitue pas un pléonasme, laquelle ?",
+      "options": [
+        "Comme par exemple",
+        "Une secousse sismique",
+        "Un bip sonore",
+        "Applaudir à deux mains"
+      ],
+      "bonne": 1,
+      "explication": "Un pléonasme répète la même idée. « Comme » et « par exemple » disent la même chose, un bip est toujours un son, on applaudit toujours avec les deux mains. Mais une secousse peut être électrique ou politique : « sismique » apporte une information."
+    },
+    {
+      "id": "2019-75",
+      "n": 75,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel est le synonyme de la phrase « Les yeux écarquillés, il attendait son acquiescement » ?",
+      "options": [
+        "Les yeux grands ouverts, il attendait sa condamnation",
+        "Les yeux grandes ouvertes, il attendait sa condamnation",
+        "Les yeux grands ouverts, il attendait sa relaxation",
+        "Les yeux grands ouverts, il attendait son adhésion"
+      ],
+      "bonne": 3,
+      "explication": "« Acquiescer » : donner son accord. « Adhésion » est donc le bon mot. Le piège est « acquittement », qui ressemble au mot et fait penser au tribunal."
+    },
+    {
+      "id": "2019-76",
+      "n": 76,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "« Dure fut la chute. » Quelle est la fonction du mot « dure » ?",
+      "options": [
+        "Sujet du verbe",
+        "Attribut du sujet",
+        "Adverbe de manière",
+        "Adjectif qualificatif"
+      ],
+      "bonne": 1,
+      "explication": "On remet la phrase dans l'ordre : la chute fut dure. « Dure » est relié au sujet par « être » : attribut. « Adjectif qualificatif » est sa nature, pas sa fonction."
+    },
+    {
+      "id": "2019-77",
+      "n": 77,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Quelle est la forme correcte ?",
+      "options": [
+        "Nous nous sommes dit au revoir",
+        "Nous nous sommes dits au revoir",
+        "Nous nous sommes dis au revoir",
+        "Nous nous sommes dites au revoir"
+      ],
+      "bonne": 0,
+      "explication": "On dit au revoir à quelqu'un : « nous » est COI, donc pas d'accord. « Dis » n'est pas un participe passé."
+    },
+    {
+      "id": "2019-78",
+      "n": 78,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Que signifie « nonobstant » ?",
+      "options": [
+        "En dépit de",
+        "Sous le prétexte de",
+        "À cause de",
+        "En conséquence de"
+      ],
+      "bonne": 0,
+      "explication": "« Nonobstant » se décompose en « non » et « obstant », qui fait obstacle : sans que cela empêche, donc malgré. Le mot est courant dans les textes juridiques."
+    },
+    {
+      "id": "2019-79",
+      "n": 79,
+      "epreuve": "francais",
+      "type": "nombres",
+      "enonce": "Lequel de ces noms n'est pas masculin ?",
+      "options": [
+        "Anagramme",
+        "Astérisque",
+        "Épiderme",
+        "Antre"
+      ],
+      "bonne": 0,
+      "explication": "On dit une anagramme, mais un astérisque, un épiderme, un antre. Une voyelle au début cache le genre : essayer avec « beau » ou « belle »."
+    },
+    {
+      "id": "2019-80",
+      "n": 80,
+      "epreuve": "francais",
+      "type": "nombres",
+      "enonce": "On écrit :",
+      "options": [
+        "Sept cents milles",
+        "Sept cents mille",
+        "Sept cent mille",
+        "Sept cent milles"
+      ],
+      "bonne": 2,
+      "explication": "« Mille » est toujours invariable. « Cent » perd son s dès qu'un autre nombre le suit, et « mille » en est un."
+    },
+    {
+      "id": "2019-81",
+      "n": 81,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "J'ai téléphoné à mes parents et … que je passerai les vacances chez eux.",
+      "options": [
+        "je leur ai dit",
+        "je leur ai dits",
+        "je leur ai dis",
+        "je leur ai dites"
+      ],
+      "bonne": 0,
+      "explication": "« Leur » est COI et le COD est la proposition « que je passerai… », placée après : pas d'accord. Le participe de « dire » s'écrit « dit », avec un t."
+    },
+    {
+      "id": "2019-82",
+      "n": 82,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "« La bulle technologique a fait le bonheur de certains investisseurs, notamment les professionnels qui ont eu la sagacité de vendre leurs actions avant l'effondrement des cours. » Quel est le sens du mot « sagacité » ?",
+      "options": [
+        "amabilité",
+        "facilité",
+        "naïveté",
+        "perspicacité"
+      ],
+      "bonne": 3,
+      "explication": "Vendre avant la chute suppose d'avoir compris avant les autres : finesse d'esprit, perspicacité. Le contexte suffit, même sans connaître le mot."
+    },
+    {
+      "id": "2019-83",
+      "n": 83,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Si tu … , tu … m'aider.",
+      "options": [
+        "étais venu / aurais pu",
+        "viens / pourrais",
+        "viendras / pourras",
+        "venais / pourras"
+      ],
+      "bonne": 0,
+      "explication": "Après « si », trois couples : présent et futur, imparfait et conditionnel présent, plus-que-parfait et conditionnel passé. Seule la première proposition respecte l'un d'eux. Jamais de futur après ce « si »."
+    },
+    {
+      "id": "2019-84",
+      "n": 84,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "« La question de l'insertion professionnelle des jeunes se pose aujourd'hui avec d'autant plus d'acuité que le temps du plein emploi est révolu. » Dans cette phrase, l'expression « est révolu » peut être remplacée par :",
+      "options": [
+        "est revenu",
+        "est terminé",
+        "a évolué",
+        "a changé"
+      ],
+      "bonne": 1,
+      "explication": "« Révolu » : passé, achevé. L'idée de fin manque dans « a évolué » et « a changé ». La phrase est revenue mot pour mot en 2021."
+    },
+    {
+      "id": "2019-85",
+      "n": 85,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "« Ces deux phénomènes ne sont pas toujours …, le premier pouvant se produire avant l'autre et vice versa. »",
+      "options": [
+        "Compatibles",
+        "Concomitants",
+        "Convergents",
+        "Consécutifs"
+      ],
+      "bonne": 1,
+      "explication": "« Concomitants » : qui se produisent en même temps. La suite explique la négation : l'un peut arriver avant l'autre. « Consécutifs » veut dire l'un après l'autre, le contraire de ce qu'il faut."
+    },
+    {
+      "id": "2019-86",
+      "n": 86,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel est l'intrus ?",
+      "options": [
+        "Envisager",
+        "Observer",
+        "Scruter",
+        "Guetter"
+      ],
+      "bonne": 0,
+      "explication": "Observer, scruter et guetter sont des façons de regarder. Envisager, c'est former un projet ou examiner une idée."
+    },
+    {
+      "id": "2019-87",
+      "n": 87,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel est l'antonyme de « éluder » ?",
+      "options": [
+        "Parler",
+        "Esquiver",
+        "Affronter",
+        "Trouver"
+      ],
+      "bonne": 2,
+      "explication": "« Éluder » une question, c'est l'éviter avec adresse. « Esquiver » est un synonyme ; le contraire est « affronter »."
+    },
+    {
+      "id": "2019-88",
+      "n": 88,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "Le proverbe « Il n'y a pas de fumée sans feu » veut dire :",
+      "options": [
+        "Il y a toujours une part de vérité à l'origine d'une rumeur",
+        "Il ne faut pas se fier aux commérages",
+        "Les rumeurs sont toujours mensongères",
+        "Il faut assumer les conséquences de ses actes"
+      ],
+      "bonne": 0,
+      "explication": "La fumée est la rumeur, le feu le fait réel qui l'a provoquée. B et C disent l'inverse."
+    },
+    {
+      "id": "2019-89",
+      "n": 89,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "« Dans un contexte aussi particulier, le discours du directeur était, plus encore qu'à l'accoutumée, empreint de déférence. » « Déférence » veut dire :",
+      "options": [
+        "dérision",
+        "considération",
+        "insolence",
+        "arrogance"
+      ],
+      "bonne": 1,
+      "explication": "« Déférence » : respect poli envers quelqu'un. Les trois autres mots expriment un manque de respect."
+    },
+    {
+      "id": "2019-90",
+      "n": 90,
+      "epreuve": "francais",
+      "type": "coherence",
+      "enonce": "Quelle signification le mot de liaison « de sorte que » véhicule-t-il dans la phrase : « Ce film a eu beaucoup de succès, de sorte qu'on devrait le voir à la télévision très prochainement » ?",
+      "options": [
+        "La cause",
+        "La manière",
+        "Le but",
+        "La conséquence"
+      ],
+      "bonne": 3,
+      "explication": "Le succès est la cause, le passage à la télévision le résultat. « De sorte que » suivi de l'indicatif ou du conditionnel marque la conséquence ; avec le subjonctif, il marque le but."
+    },
+    {
+      "id": "2019-91",
+      "n": 91,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "C'est un vol avec …",
+      "options": [
+        "effraction",
+        "infraction",
+        "efraction",
+        "affraction"
+      ],
+      "bonne": 0,
+      "explication": "« Effraction » : entrer en brisant une serrure ou une porte. Une infraction est une violation de la loi. « Efraction » et « affraction » n'existent pas."
+    },
+    {
+      "id": "2019-92",
+      "n": 92,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Elles se sont … et se sont … pendant une heure",
+      "options": [
+        "téléphonées – parlées",
+        "téléphonées – parlé",
+        "téléphoné – parlé",
+        "téléphoné – parlées"
+      ],
+      "bonne": 2,
+      "explication": "Téléphoner à, parler à : « se » est COI dans les deux cas, donc aucun accord. La question est revenue en 2023."
+    },
+    {
+      "id": "2019-93",
+      "n": 93,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "Que signifie l'expression « mettre la charrue avant les bœufs » ?",
+      "options": [
+        "Se tromper lourdement",
+        "Être très têtu",
+        "Vouloir faire des choses très vite",
+        "Respecter les priorités"
+      ],
+      "bonne": 2,
+      "explication": "L'expression veut dire faire les choses dans le mauvais ordre, commencer par la fin. Aucune proposition ne le dit exactement ; la plus proche est C, car c'est souvent la hâte qui fait sauter des étapes. D dit le contraire.",
+      "reserve": true
+    },
+    {
+      "id": "2019-94",
+      "n": 94,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Après quel signe de ponctuation ne met-on pas de majuscule ?",
+      "options": [
+        "Le point d'exclamation",
+        "Le point d'interrogation",
+        "Le point-virgule",
+        "Le point"
+      ],
+      "bonne": 2,
+      "explication": "Le point-virgule sépare deux parties d'une même phrase : on continue en minuscule. Les trois autres peuvent terminer une phrase."
+    },
+    {
+      "id": "2019-95",
+      "n": 95,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "Hier soir, les négociateurs ont fait tout … pour concilier les parties patronales et syndicales",
+      "options": [
+        "leur pouvoir",
+        "leur possible",
+        "en leur possible",
+        "en leur pouvoir"
+      ],
+      "bonne": 1,
+      "explication": "L'expression est « faire tout son possible », donc « tout leur possible ». On dit aussi « tout ce qui est en leur pouvoir », mais avec « ce qui est » : D est incomplète."
+    },
+    {
+      "id": "2019-96",
+      "n": 96,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Quelle est la bonne orthographe ?",
+      "options": [
+        "Labirinte",
+        "labyrinte",
+        "labyrinthe",
+        "labirinthe"
+      ],
+      "bonne": 2,
+      "explication": "Le mot vient du grec : un y puis « th », comme dans « rythme » ou « mythe » pour le y."
+    },
+    {
+      "id": "2019-97",
+      "n": 97,
+      "epreuve": "francais",
+      "type": "coherence",
+      "enonce": "… la pluie aura bien imprégné le sol, je prendrai la masse et j'irai enfoncer les piquets.",
+      "options": [
+        "Lorsque",
+        "Alors que",
+        "Tandis que",
+        "Bien que"
+      ],
+      "bonne": 0,
+      "explication": "Le futur antérieur « aura imprégné » marque une action terminée avant les autres : il faut une conjonction de temps, « lorsque ». « Bien que » demanderait le subjonctif."
+    },
+    {
+      "id": "2019-98",
+      "n": 98,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "« Tu ne cesses de nous faire l'apologie de ton voisin. » Que signifie le mot « apologie » ?",
+      "options": [
+        "description",
+        "éloge",
+        "critique",
+        "exégèse"
+      ],
+      "bonne": 1,
+      "explication": "Une apologie défend ou vante quelqu'un : un éloge. L'exégèse est l'explication d'un texte."
+    },
+    {
+      "id": "2019-99",
+      "n": 99,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel est l'antonyme de l'adjectif « factice » ?",
+      "options": [
+        "artificiel",
+        "simulé",
+        "naturel",
+        "imité"
+      ],
+      "bonne": 2,
+      "explication": "« Factice » : faux, fabriqué. Trois propositions sont des synonymes ; seul « naturel » s'y oppose."
+    },
+    {
+      "id": "2019-100",
+      "n": 100,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quelle est la signification du préfixe « archéo- » ?",
+      "options": [
+        "sacré",
+        "pure",
+        "ancien",
+        "moderne"
+      ],
+      "bonne": 2,
+      "explication": "« Archéo- » : ancien, comme dans « archéologie », l'étude des civilisations anciennes."
+    }
+  ]
+}

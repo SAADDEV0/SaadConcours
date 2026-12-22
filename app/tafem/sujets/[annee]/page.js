@@ -7,7 +7,7 @@ import JsonLd from "../../../_shared/JsonLd";
 import ChaineWhatsapp from "../../../_shared/ChaineWhatsapp";
 import { Icon } from "../../../_shared/icons";
 import { DUREES, EPREUVES, LETTRES } from "../../../../lib/tafem";
-import { SUJETS, lireSujet } from "../../../../lib/tafemDonnees";
+import { SUJETS, lireSujet, manquantesDe } from "../../../../lib/tafemDonnees";
 import Question from "../../Question";
 
 export const dynamic = "force-static";
@@ -21,8 +21,8 @@ export function generateStaticParams() {
   return SUJETS.map((s) => ({ annee: String(s.annee) }));
 }
 
-const titreDe = (s) => `Sujet TAFEM ${s.annee} corrigé : 100 questions expliquées`;
-const descriptionDe = (s) => `TAFEM ${s.annee} (concours ENCG) : les 100 questions avec réponse, explication et méthode. Textes de mémorisation : ${s.themes}.`;
+const titreDe = (s) => `Sujet TAFEM ${s.annee} corrigé : ${lireSujet(s.annee).length} questions expliquées`;
+const descriptionDe = (s) => `TAFEM ${s.annee} (concours ENCG) : ${lireSujet(s.annee).length} questions avec réponse, explication et méthode. Textes de mémorisation : ${s.themes}.`;
 
 export async function generateMetadata(props) {
   const s = sujetDe((await props.params).annee);
@@ -46,6 +46,7 @@ export default async function SujetTafemPage(props) {
   const questions = lireSujet(s.annee);
   const duree = DUREES.find((d) => d.annee === s.annee);
   const reserves = questions.filter((q) => q.reserve).map((q) => q.n);
+  const manquantes = manquantesDe(s.annee);
   const autres = SUJETS.filter((x) => x.annee !== s.annee);
 
   return (
@@ -80,9 +81,15 @@ export default async function SujetTafemPage(props) {
               <div className="bac-eyebrow">Concours d&apos;accès aux ENCG · Session {s.annee}</div>
               <h1>Sujet du TAFEM {s.annee} corrigé</h1>
               <p>
-                Les 100 questions du test, dans l&apos;ordre du livret. Réponds d&apos;abord, puis ouvre la réponse : elle donne
+                {manquantes.length ? `${questions.length} des 100 questions` : "Les 100 questions"} du test, dans l&apos;ordre du livret. Réponds d&apos;abord, puis ouvre la réponse : elle donne
                 l&apos;explication et la méthode du type de question. Durée de cette session : {duree.total}.
               </p>
+              {manquantes.length > 0 && (
+                <p>
+                  Il manque les questions {manquantes[0]} à {manquantes[manquantes.length - 1]} : leur page est absente de toutes les
+                  copies du livret que nous avons trouvées.
+                </p>
+              )}
               <div className="sp-hero-actions">
                 <a className="sp-btn" href={`/tafem/generateur#e=${s.annee}`}>
                   <Icon name="clock" size={18} />
@@ -136,7 +143,7 @@ export default async function SujetTafemPage(props) {
                       </p>
                       <ul>
                         {s.textes.map((t, i) => (
-                          <li key={t.date}>
+                          <li key={i}>
                             <strong>
                               Texte {i + 1} (questions {i * 10 + 1} à {i * 10 + 10}) :
                             </strong>{" "}
@@ -151,7 +158,11 @@ export default async function SujetTafemPage(props) {
                     </>
                   ) : (
                     <p>
-                      {e.nb} questions en {duree[e.key]} minutes. <a href={`/tafem/${e.slug}`}>Méthode de cette épreuve</a>
+                      {e.nb} questions en {duree[e.key]} minutes
+                      {e.key === "problemes" && manquantes.length > 0
+                        ? `, dont ${e.nb - manquantes.length} ici (page des questions ${manquantes[0]} à ${manquantes[manquantes.length - 1]} introuvable)`
+                        : ""}
+                      . <a href={`/tafem/${e.slug}`}>Méthode de cette épreuve</a>
                     </p>
                   )}
                 </div>

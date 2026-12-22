@@ -1,0 +1,389 @@
+%manquantes 31 32 33 34
+=memorisation
+@1 dates C!
+En quelle date a eu lieu le référendum instaurant le processus de la régionalisation avancée ?
+Le 30 juin 2011. | Le 30 juin 2012. | Le 31 juillet 2011. | Le 31 juillet 2012.
+L'article du livret écrit « 31 juillet 2011 », et c'est la réponse attendue : dans cette épreuve, on répond avec le texte. La vraie date du référendum constitutionnel est le 1er juillet 2011, à retenir pour la culture générale.
+@2 dates B
+En quelle date, les décrets d'application de la loi organique sur les régions ont-ils été adoptés par les 2 chambres ?
+Juin 2017. | Juin 2018. | Juillet 2017. | Juillet 2018.
+Le texte dit que l'adoption n'a été bouclée qu'en juin 2018. Mois et année se retiennent ensemble : les propositions croisent les deux.
+@3 dates D
+En quel mois ont eu lieu les élections parlementaires de 2011 ?
+Juillet. | Septembre. | Octobre. | Novembre.
+Élections de novembre 2011, quelques mois après le référendum. « Juillet » est le mois du référendum, placé là comme piège.
+@4 chiffres A
+À l'horizon 2021, le budget des douze régions du Maroc devrait atteindre :
+10 milliards de DH. | 10,5 milliards de DH. | 11 milliards de DH. | 11,5 milliards de DH.
+Deux budgets dans le texte : 4,8 milliards en 2019 et 10 milliards prévus en 2021. L'année demandée donne la réponse.
+@5 chiffres B
+En 2019, le budget prévu pour les régions s'élève à :
+4,6 milliards de DH. | 4,8 milliards de DH. | 5,6 milliards de DH. | 5,8 milliards de DH.
+4,8 milliards au titre du budget 2019. À relier au chiffre de 2021 : un peu plus du double en deux ans.
+@6 noms C
+Que signifie « PDR » dans le texte ?
+Processus de Développement Régional. | Programme de Développement Régional. | Plans de Développement Régional. | Processus de Démocratisation Régionale.
+Le sigle est développé dès la première phrase. « Programme » est le terme de la loi, mais la question précise « dans le texte », et le texte dit « Plans ».
+@7 faits A
+Le processus de la régionalisation avancée permettra l'élaboration :
+des schémas régionaux d'aménagement du territoire. | des schémas locaux de développement du territoire. | des programmes de déconcentration régionale. | de la charte de décentralisation régionale.
+Schémas régionaux, aménagement du territoire : les deux morceaux comptent. La charte dont parle le texte est celle de la déconcentration, et elle n'était pas encore élaborée.
+@8 faits A
+Selon le texte, le projet de régionalisation avancée vise à favoriser :
+un développement socio-économique équitable. | un développement socio-culturel équitable. | un développement socio-économique durable. | un développement socio-culturel durable.
+Le mot « équité » est déjà dans le titre de l'article : il guide vers « équitable ». « Durable » apparaît plus loin, à propos du budget.
+@9 chiffres B
+En vertu de la loi de finances 2019, la part réservée aux régions au titre des recettes de l'IS et de l'IR a été relevée de :
+3 à 5 %. | 4 à 5 %. | 3 à 6 %. | 4 à 6 %.
+Pour un « avant et après », retenir les deux bornes : de 4 à 5 %.
+@10 chiffres B!
+Dans quel article de la constitution de 2011 figure la régionalisation élargie ?
+Article 7. | Article 9. | Article 13. | Article 17.
+L'article du livret cite « l'article 9 » : c'est la réponse attendue. En réalité, la régionalisation avancée figure à l'article premier et au titre IX de la Constitution, consacré aux régions.
+@11 chiffres B
+Depuis mars 2018, combien d'États membres de l'UA ont signé l'accord portant création de la Zlec ?
+50. | 52. | 53. | 55.
+52 signataires sur 55 membres. Le total, 55, est proposé comme piège ; 22 était le nombre de ratifications nécessaires.
+@12 chiffres C
+Selon les estimations de l'UA, la Zlec permettra d'augmenter d'ici à 2022 le niveau du commerce intra-africain de près de :
+50 %. | 55 %. | 60 %. | 65 %.
+Deux pourcentages à opposer : 16 % aujourd'hui, une hausse de près de 60 % d'ici 2022.
+@13 chiffres A
+Actuellement, le commerce intra-africain s'effectue à raison de :
+16 %. | 17 %. | 18 %. | 19 %.
+16 % des échanges des pays africains se font avec le continent. Ne pas confondre avec les 2 % : la part de l'Afrique dans le commerce mondial.
+@14 chiffres B
+Selon les estimations de la BAD, la Zlec devra, durant les 5 prochaines années, doper le PIB du continent de plus de :
+34 milliards de dollars. | 35 milliards de dollars. | 36 milliards de dollars. | 37 milliards de dollars.
+BAD, cinq ans, 35 milliards : la source fait partie de l'étiquette, car le texte cite aussi l'UA, le FMI et une commission de l'ONU.
+@15 chiffres A
+Selon certains experts, la Zlec permettrait de baisser les importations africaines de :
+10,2 milliards de dollars. | 10,3 milliards de dollars. | 10,4 milliards de dollars. | 10,5 milliards de dollars.
+Les propositions ne diffèrent que par la décimale : il faut retenir le nombre exact, 10,2.
+@16 chiffres B
+En cas de signature de l'accord par les pays membres de l'UA, la zone offrira l'accès à un marché de :
+1,1 milliard de personnes. | 1,2 milliard de personnes. | 1,3 milliard de personnes. | 1,5 milliard de personnes.
+1,2 milliard de personnes et 2 500 milliards de dollars de PIB cumulé : deux nombres de la même phrase, l'un en habitants, l'autre en dollars.
+@17 noms A
+Que signifie Zlec ?
+Zone de libre-échange continentale. | Zone de libre-export continentale. | Zone de libre-échange commerciale. | Zone de libre-export commerciale.
+E comme « échange », C comme « continentale ». Le sigle complet est Zlecaf, avec « africaine ».
+@18 faits A
+Selon le texte, la Zlec doit permettre :
+L'élimination progressive des droits de douane entre pays membres. | L'introduction d'une monnaie unique au niveau de la zone. | La libre circulation des personnes entre pays membres. | La création du parlement africain.
+Une zone de libre-échange supprime les droits de douane entre ses membres. Monnaie unique et libre circulation des personnes sont d'autres étapes, absentes du texte.
+@19 dates C
+La Zlec est entrée en vigueur le :
+30 mars 2019. | 30 avril 2019. | 30 mai 2019. | 30 juin 2019.
+Trois dates à placer : seuil de 22 ratifications le 29 avril, entrée en vigueur le 30 mai, lancement le 7 juillet à Niamey.
+@20 noms D!
+Parmi les pays suivants, lequel n'a pas encore signé l'accord portant création de la Zlec ?
+L'Afrique du Sud. | L'Égypte. | Le Kenya. | Le Nigeria.
+Selon le texte, daté du 3 juin 2019, le Nigeria attendait une étude d'impact. Il a signé le 7 juillet 2019 à Niamey, quelques jours avant ce concours : la réponse n'est juste que d'après l'article.
+=problemes
+@21 partages A
+On a partagé 144 dirhams entre trois personnes. La première prend 3 fois ce que prend la deuxième. La troisième prend le double de ce que prend la deuxième. Quelle est la part de la troisième personne ?
+48 dirhams | 50 dirhams | 52 dirhams | 72 dirhams
+On compte en parts : 3 + 1 + 2 = 6 parts, donc une part vaut 144 ÷ 6 = 24 DH. La troisième en prend 2 : 48 DH. Les 72 DH proposés sont la part de la première.
+@22 pourcentages A
+À l'occasion d'une fête scolaire, on a enregistré 160 entrées à 8 dirhams, 240 à 6 dirhams et 180 à 5 dirhams. On a vendu 450 billets de tombola. // La recette est répartie ainsi : 40 % pour la caisse des clubs de l'école, 25 % pour l'association des anciens élèves, 15 % de taxes, et le reste pour l'école est de 1 534 dirhams. // Calculer le montant total de la recette.
+7 670 dirhams | 7 770 dirhams | 7 890 dirhams | 7 950 dirhams
+Le reste représente 100 − 40 − 25 − 15 = 20 %, soit un cinquième : 1 534 × 5 = 7 670 DH. Le détail des entrées et de la tombola ne sert à rien ici.
+@23 equations C
+Une personne achète 3,60 mètres de tissu. Si elle avait choisi un autre tissu valant 15 dirhams de moins par mètre, elle aurait pu acheter 4,20 mètres pour la même somme. Quel est le prix du mètre de tissu acheté ?
+103 dirhams | 104 dirhams | 105 dirhams | 106 dirhams
+3,6 p = 4,2 (p − 15), donc 0,6 p = 63 et p = 105 DH. Vérification : 3,6 × 105 = 378 et 4,2 × 90 = 378.
+@24 partages C
+Un contremaître reçoit 8 730 dirhams pour payer deux ouvriers. Le premier a travaillé 7 heures par jour pendant 13 jours. Le second a travaillé 10 heures par jour pendant 20 jours. Les ouvriers ont le même salaire horaire. Quelle somme sera remise à chacun d'eux ?
+(2 710 dirhams ; 6 020 dirhams) | (2 700 dirhams ; 6 030 dirhams) | (2 730 dirhams ; 6 000 dirhams) | (2 705 dirhams ; 6 025 dirhams)
+Heures : 7 × 13 = 91 et 10 × 20 = 200, soit 291 heures. Salaire horaire : 8 730 ÷ 291 = 30 DH. Le premier reçoit 2 730 DH, le second 6 000 DH.
+@25 partages A
+Vous possédez une certaine somme d'argent dans votre porte-monnaie, vous dépensez les 3/5 de cette somme dans un premier magasin, puis les 4/7 de ce qui vous reste dans un autre magasin. Vous souhaiteriez ensuite acheter deux cassettes audio à 86,50 dirhams l'une, mais il vous manque 11 dirhams. Calculez la somme d'argent que vous possédiez au départ.
+945 dirhams | 960 dirhams | 970 dirhams | 980 dirhams
+Il reste 2 × 86,50 − 11 = 162 DH. Après les deux magasins, il reste 2/5 × 3/7 = 6/35 de la somme. Donc 162 ÷ 6 × 35 = 945 DH. Piège : les 4/7 portent sur le reste, pas sur le total.
+@26 vitesse C
+Deux machines M1 et M2 embouteillent de l'eau. M1 travaille 7 fois plus vite que M2. M1 remplit x bouteilles par minute ; les deux machines sont utilisées pendant 3 heures. Combien de bouteilles a-t-on remplies ?
+(8/7)x | (x + 1/7)180 | (1440/7)x | (180/7)x
+M2 remplit x/7 bouteille par minute. Ensemble : x + x/7 = (8/7)x par minute, pendant 180 minutes : 8 × 180 ÷ 7 = (1440/7)x. La première proposition oublie les 180 minutes ; la deuxième écrit 1/7 au lieu de x/7.
+@27 intervalles D
+Deux villages sont distants de 4,360 km. La route reliant ces deux villages est bordée d'arbres de part et d'autre. Les arbres sont espacés de 15 m, et le premier arbre se trouve à 200 m de la sortie de chaque village. Combien y a-t-il d'arbres sur la route reliant les deux villages ?
+264 | 265 | 520 | 530
+Longueur plantée : 4 360 − 2 × 200 = 3 960 m, soit 3 960 ÷ 15 = 264 intervalles. Il y a un arbre de plus que d'intervalles : 265 par côté, et 530 pour les deux côtés de la route.
+@28 logique D
+Siham a écrit cinq mots en respectant une même disposition de certaines lettres : Brigade, Cigale, Brigand, Intrigant, Fatigant. // Quel mot, parmi les quatre suivants, respecte la règle choisie ?
+Bocage | Ermitage | Fringant | Manigance
+Les cinq mots contiennent la suite de lettres « iga » : brIGAde, cIGAle, brIGAnd, intrIGAnt, fatIGAnt. Seul « manIGAnce » la contient aussi. « Fringant » a un n entre le i et le g.
+@29 suffisance B
+Sachant que y est égal à 75 % de x. // (1) x > 150 // (2) x − y = 74 // Laquelle des propositions ci-dessous est vraie pour répondre à la question : quelle est la valeur de y ?
+L'information (1) permet à elle seule de répondre à la question, et l'information (2) à elle seule ne permet pas de répondre à la question. | L'information (2) permet à elle seule de répondre à la question, et l'information (1) à elle seule ne permet pas de répondre à la question. | Les deux informations (1) et (2) ensemble permettent de répondre à la question et aucune séparément ne le peut. | Les deux informations ensemble ne permettent pas de répondre à la question.
+(1) laisse une infinité de valeurs. Avec (2), x − y représente 25 % de x : x = 4 × 74 = 296 et y = 222. L'information (2) suffit donc seule.
+@30 vitesse B
+Un fabricant de photocopieuses garantit qu'une de ses machines peut réaliser une photocopie toutes les 2,5 secondes. À ce rythme, combien de photocopies peut-on effectuer en une heure ?
+1 400 | 1 440 | 3 600 | 9 000
+Une heure compte 3 600 secondes : 3 600 ÷ 2,5 = 1 440. La proposition 9 000 multiplie au lieu de diviser.
+@35 ensembles A
+Parmi 38 étudiants de la 3e année filière commerce de l'ENCG, 26 apprennent l'espagnol, 15 l'allemand dont 8 apprennent aussi l'espagnol. Quel est le nombre d'étudiants de la 3e année filière commerce de l'ENCG qui n'apprennent aucune de ces langues ?
+5 | 7 | 9 | 11
+Au moins une langue : 26 + 15 − 8 = 33. Aucune : 38 − 33 = 5. Le nombre 7 correspond à ceux qui n'apprennent que l'allemand. La question revient en 2021 avec d'autres nombres.
+@36 moyennes C
+Au concours d'entrée à une école de gestion, on a fait passer un test de logique aux 2 400 étudiants admissibles. Le matin, 600 étudiants ont passé le test et la moyenne de leurs résultats a été de 62,5 %. L'après-midi, les 1 800 étudiants restants ont passé le même test et la moyenne de leurs résultats a été de 82,5 %. Quelle a été la moyenne des résultats de l'ensemble des 2 400 étudiants ?
+72,5 % | 75,5 % | 77,5 % | 79,5 %
+L'après-midi compte 3 fois plus d'étudiants : (62,5 + 3 × 82,5) ÷ 4 = 310 ÷ 4 = 77,5 %. Le piège est 72,5 %, la moyenne simple des deux groupes.
+@37 pourcentages A
+Un capital est placé à intérêt simple. // Si on le place pendant trois ans, la somme formée par le capital et les intérêts produits s'élève à 40 000 dirhams. // Si on le place au même taux pendant 5 ans et six mois, la somme formée par le capital et les intérêts est, alors, de 46 000 dirhams. // Quel est le montant de ce capital ?
+32 800 dirhams | 35 000 dirhams | 36 000 dirhams | 36 200 dirhams
+Les 2 ans et demi d'écart rapportent 6 000 DH, soit 2 400 DH par an. En trois ans : 7 200 DH d'intérêts. Capital : 40 000 − 7 200 = 32 800 DH.
+@38 suites C
+Les nombres manquants à la série suivante : 5 ; 8 ; 12 ; 17 ; 23 ; 30 ; 38 ; 47 ; … ; … sont :
+56 ; 68 | 56 ; 69 | 57 ; 68 | 57 ; 69
+Écarts : +3, +4, +5, +6, +7, +8, +9, puis +10 et +11. Donc 57 et 68. La même suite est revenue en 2021.
+@39 partages C
+Sur une carte d'état-major, on note que 37,8 km sur le terrain est représenté par 2,7 cm. Quelle est l'échelle de cette carte ?
+1/1 000 000 | 1/1 300 000 | 1/1 400 000 | 1/1 500 000
+On met tout en centimètres : 37,8 km = 3 780 000 cm. Puis 3 780 000 ÷ 2,7 = 1 400 000. Un kilomètre fait 100 000 cm : c'est là que se perdent les zéros.
+@40 intervalles D
+Fatima agence les nombres 1, 2, 3 et 4 de façon à former deux groupes de deux nombres dont la somme est 5. Elle trouve deux solutions : 1 + 4 et 2 + 3. // Elle utilise maintenant les nombres de 1 à 12. Elle veut former des groupes de trois nombres dont la somme est 15. Elle ne doit pas placer deux nombres identiques dans le même groupe. // Combien trouve-t-elle de solutions ?
+5 | 9 | 11 | 12
+On range par plus petit nombre. Avec 1 : (2 ; 12), (3 ; 11), (4 ; 10), (5 ; 9), (6 ; 8), soit 5. Avec 2 : (3 ; 10), (4 ; 9), (5 ; 8), (6 ; 7), soit 4. Avec 3 : (4 ; 8), (5 ; 7), soit 2. Avec 4 : (5 ; 6), soit 1. Total : 12.
+=culture
+@41 histoire C
+En quel siècle a été fondée la dynastie Alaouite ?
+15e siècle | 16e siècle | 17e siècle | 18e siècle
+Les Alaouites s'imposent au Tafilalet au XVIIe siècle, puis Moulay Rachid réunit le pays dans les années 1660. Ils succèdent aux Saadiens.
+@42 sport C
+Que signifie « VAR », technologie récemment utilisée dans les matchs de football ?
+Vidéo Assistant Répétition | Vidéo Assistant Rétroaction | Video Assistant Referees | Vidéo Assistant Révision
+Le sigle est anglais : video assistant referee, l'arbitre assistant vidéo. Le R est celui de referee, l'arbitre. La VAR a servi en Coupe du monde pour la première fois en 2018.
+@43 actualite A
+Le premier journaliste arabe et africain élu en juin 2019 à la tête de la Fédération Internationale des Journalistes (FIJ) est :
+Younes MOUJAHID | Noureddine MIFTAH | Mohamed LAÂRAJ | Abdelmounaim DILAMI
+Le Marocain Younes Moujahid est élu au congrès de Tunis en juin 2019, un mois avant le concours.
+@44 economie B
+En quelle date, la LGV « AL BORAQ » a-t-elle été mise en service ?
+Octobre 2018 | Novembre 2018 | Décembre 2018 | Janvier 2019
+La ligne à grande vitesse Tanger–Casablanca est inaugurée le 15 novembre 2018 et ouverte aux voyageurs à la fin du même mois.
+@45 institutions C
+Le mandat du gouvernement marocain est de :
+3 ans | 4 ans | 5 ans | 6 ans
+Le gouvernement est issu de la Chambre des représentants, élue pour 5 ans. Les 6 ans sont le mandat de la Chambre des conseillers.
+@46 actualite D!
+Quel est le nom du premier ministre britannique qui a démissionné suite à l'affaire BREXIT ?
+David Cameron | Boris Johnson | Jeremy Hunt | Theresa May
+En juillet 2019, il s'agit de Theresa May, qui quitte ses fonctions faute d'avoir fait voter son accord de sortie. L'énoncé est imprécis : David Cameron avait lui aussi démissionné, en 2016, juste après le référendum.
+@47 economie C
+Le premier partenaire commercial du Maroc en 2018 est :
+La Turquie | La France | L'Espagne | La Chine
+L'Espagne est le premier partenaire commercial du Maroc, devant la France. La question est revenue en 2023, avec la même réponse.
+@48 organisations A
+Quel traité international vise la réduction de gaz à effet de serre ?
+Le traité de Kyôto | Le traité de Lisbonne | Le traité de Maastricht | Le traité de Nice
+Le protocole de Kyoto date de 1997. Maastricht, Nice et Lisbonne sont des traités de l'Union européenne.
+@49 histoire C
+Averroès (Ibn Rochd) est philosophe et médecin andalou du :
+10e siècle | 11e siècle | 12e siècle | 13e siècle
+Né à Cordoue en 1126, mort à Marrakech en 1198 : il vit au temps des Almohades, comme la Koutoubia et la tour Hassan.
+@50 economie A!
+La nouvelle guerre commerciale entre la Chine et les États-Unis d'Amérique s'est aggravée en 2019 suite à :
+L'introduction par les USA de nouvelles taxes douanières | La crise Huawei | Le retrait des USA de l'accord sur le nucléaire avec l'Iran | Le rapprochement économique entre la Chine et l'UE
+Le 10 mai 2019, Washington fait passer de 10 à 25 % les droits sur 200 milliards de dollars de produits chinois, et Pékin riposte. Les sanctions contre Huawei suivent quelques jours plus tard et ont aussi aggravé les tensions : la question admet deux lectures, mais une guerre commerciale se mène d'abord par les droits de douane.
+@51 arts A
+Parmi ces quatre pièces de théâtre, laquelle n'a pas été écrite par Molière ?
+Le Jeu de l'amour et du hasard | Le Tartuffe | Le Malade imaginaire | Les Femmes savantes
+Le Jeu de l'amour et du hasard (1730) est de Marivaux. Molière est mort en 1673.
+@52 economie D
+À l'origine, Facebook était :
+Un site de rencontre | Un album de photos en ligne | Un réseau social de distraction | Un réseau social estudiantin
+Mark Zuckerberg le lance en 2004 pour les étudiants de Harvard, avant de l'ouvrir à d'autres universités, puis à tous.
+@53 arts C
+Qui a écrit le livre « La Mémoire tatouée » ?
+Tahar Ben Jelloun | Driss Chraïbi | Abdelkebir Khatibi | Ahmed Sefrioui
+La Mémoire tatouée (1971) est l'autobiographie d'Abdelkebir Khatibi. Chraïbi a écrit Le Passé simple, Sefrioui La Boîte à merveilles.
+@54 organisations D!
+L'espace SCHENGEN est composé de :
+22 pays | 24 pays | 25 pays | 26 pays
+26 pays en 2019. La Croatie est entrée en 2023, puis la Bulgarie et la Roumanie pleinement en janvier 2025, ce qui porte le total à 29. Vérifier le nombre de l'année du concours.
+@55 sport C
+En quel pays la Copa America de 2019 a-t-elle été organisée ?
+Argentine | Bolivie | Brésil | Uruguay
+Le Brésil l'organise et la gagne en juillet 2019, contre le Pérou en finale.
+@56 sport A!
+La Coupe du monde de 2026 sera conjointement organisée par :
+USA – Mexique – Canada | USA – Mexique | USA – Canada | Canada – Mexique
+Le trio nord-américain l'a emporté sur le Maroc au vote de juin 2018. Cette Coupe du monde a eu lieu ; celle de 2030 revient au Maroc, à l'Espagne et au Portugal.
+@57 economie C
+Quel est l'indice boursier non utilisé à la Bourse de Casablanca ?
+MASI | MADEX | CAC 40 | CFG 25
+Le CAC 40 est l'indice de la Bourse de Paris. MASI signifie Moroccan All Shares Index : le nom aide à le classer.
+@58 organisations C
+Où siège l'OTAN ?
+En Allemagne | En Angleterre | En Belgique | En France
+Le siège est à Bruxelles, en Belgique. Même information qu'en 2018, demandée alors par la ville.
+@59 institutions A!
+Le nombre des universités publiques au Maroc est de :
+12 | 13 | 14 | 15
+12 universités publiques en 2019, et la même réponse en 2021. Le nombre peut changer : en octobre 2026, le ministre a présenté au Parlement un projet qui le porterait à 27.
+@60 economie A
+En 2018, le secteur automobile a été classé au Maroc en termes de valeur d'exportation :
+En 1re position | En 2e position | En 3e position | En 4e position
+L'automobile est le premier secteur exportateur du Maroc, devant l'agriculture et l'agroalimentaire, puis les phosphates. Question posée autrement en 2021.
+@61 actualite B
+Quelle est l'origine du mouvement de revendication sociale, en France, connu sous le nom des gilets jaunes ?
+La politique fiscale | La hausse des prix du carburant | Le régime des retraites | La détérioration du pouvoir d'achat
+Le mouvement naît en novembre 2018 contre la hausse du prix des carburants, due en partie à une taxe. La fiscalité et le pouvoir d'achat deviennent ensuite des revendications plus larges : la question porte sur l'origine.
+@62 institutions B
+Le référendum relatif à l'approbation de la dernière constitution au Maroc a eu lieu en :
+2010 | 2011 | 2012 | 2013
+Le 1er juillet 2011. La question est revenue en 2023.
+@63 sciences A
+Le Cloud Computing est une technologie qui consiste à stocker et à traiter de l'information sur :
+des serveurs distants | des serveurs locaux | des disques durs externes | des sites internet
+« Cloud » : le nuage. Les données sont dans des centres de calcul éloignés, accessibles par Internet, et non dans les locaux de l'utilisateur.
+@64 sciences B
+Quel est le nom du 2e satellite marocain d'observation de la terre ?
+Mohammed VI – A | Mohammed VI – B | ATLAS – A | ATLAS – B
+Mohammed VI-A est lancé en novembre 2017, Mohammed VI-B en novembre 2018. « 2e » correspond à la lettre B.
+@65 institutions A
+Que signifie ANAPEC ?
+Agence Nationale de Promotion de l'Emploi et des Compétences | Association Nationale pour la Promotion de l'Emploi et des Compétences | Association Nationale des Programmes des Études Commerciales | Agence Nationale des Programmes des Études Commerciales
+L'ANAPEC est un établissement public, donc une agence. Elle met en relation les chercheurs d'emploi et les employeurs.
+@66 sport D
+Quel est le joueur africain de football devenu président de la République du Libéria ?
+Didier Drogba | Roger Milla | Abédi Pelé | George Weah
+George Weah, Ballon d'or 1995, a présidé le Liberia de janvier 2018 à janvier 2024. Drogba est ivoirien, Milla camerounais, Abédi Pelé ghanéen.
+@67 organisations C
+Où siège le parlement européen ?
+Bruxelles | Luxembourg | Strasbourg | Vienne
+Le siège officiel est à Strasbourg. Des réunions se tiennent aussi à Bruxelles, d'où la précision « siège officiel » ajoutée quand la question est revenue en 2021.
+@68 economie C!
+Quelle est la monnaie unique des 15 pays de l'Afrique de l'Ouest ?
+Cedi | Franc | Franc CFA | Rand
+Le franc CFA est la réponse attendue, mais l'énoncé est faux : sur les 15 pays que comptait alors la CEDEAO, 8 seulement l'utilisent, ceux de l'UEMOA. Le Ghana a le cedi, le Nigeria le naira. Le rand est la monnaie de l'Afrique du Sud.
+@69 sport C
+Qui a remporté la première édition de la Ligue des nations de l'UEFA ?
+France | Pays-Bas | Portugal | Suisse
+Le Portugal bat les Pays-Bas 1-0 en finale, à Porto, en juin 2019. La Suisse avait perdu en demi-finale.
+@70 geographie B
+Quelle est la capitale du Ghana ?
+Abuja | Accra | Abidjan | Conakry
+Accra : Ghana. Abuja : Nigeria. Conakry : Guinée. Abidjan est la plus grande ville de Côte d'Ivoire, dont la capitale est Yamoussoukro.
+=francais
+@71 accords D
+Parmi les phrases suivantes, laquelle contient un participe passé mal accordé ?
+Les pièces que j'ai vu jouer | Combien avez-vous rencontré de personnes ? | Elle s'est construit une maison | Elles se sont lavées les mains
+Le COD « les mains » est placé après le verbe : « elles se sont lavé les mains ». Même règle pour « elle s'est construit une maison », correct. Même question qu'en 2018.
+@72 vocabulaire C
+Une personne qui lit avec peine, en hésitant, est une personne qui …
+grommelle | marmonne | ânonne | susurre
+« Ânonner » : lire ou réciter en butant sur les mots. Grommeler, c'est se plaindre entre ses dents ; marmonner, parler de façon confuse ; susurrer, parler tout bas.
+@73 orthographe B
+Le mot mal orthographié est :
+Ablution | Adduccion | Affliction | Annexion
+On écrit « adduction », comme « conduction » ou « production ». « Annexion » prend bien un x, comme « connexion ».
+@74 expressions B
+Parmi ces expressions, une seule ne constitue pas un pléonasme, laquelle ?
+Comme par exemple | Une secousse sismique | Un bip sonore | Applaudir à deux mains
+Un pléonasme répète la même idée. « Comme » et « par exemple » disent la même chose, un bip est toujours un son, on applaudit toujours avec les deux mains. Mais une secousse peut être électrique ou politique : « sismique » apporte une information.
+@75 vocabulaire D
+Quel est le synonyme de la phrase « Les yeux écarquillés, il attendait son acquiescement » ?
+Les yeux grands ouverts, il attendait sa condamnation | Les yeux grandes ouvertes, il attendait sa condamnation | Les yeux grands ouverts, il attendait sa relaxation | Les yeux grands ouverts, il attendait son adhésion
+« Acquiescer » : donner son accord. « Adhésion » est donc le bon mot. Le piège est « acquittement », qui ressemble au mot et fait penser au tribunal.
+@76 syntaxe B
+« Dure fut la chute. » Quelle est la fonction du mot « dure » ?
+Sujet du verbe | Attribut du sujet | Adverbe de manière | Adjectif qualificatif
+On remet la phrase dans l'ordre : la chute fut dure. « Dure » est relié au sujet par « être » : attribut. « Adjectif qualificatif » est sa nature, pas sa fonction.
+@77 accords A
+Quelle est la forme correcte ?
+Nous nous sommes dit au revoir | Nous nous sommes dits au revoir | Nous nous sommes dis au revoir | Nous nous sommes dites au revoir
+On dit au revoir à quelqu'un : « nous » est COI, donc pas d'accord. « Dis » n'est pas un participe passé.
+@78 vocabulaire A
+Que signifie « nonobstant » ?
+En dépit de | Sous le prétexte de | À cause de | En conséquence de
+« Nonobstant » se décompose en « non » et « obstant », qui fait obstacle : sans que cela empêche, donc malgré. Le mot est courant dans les textes juridiques.
+@79 nombres A
+Lequel de ces noms n'est pas masculin ?
+Anagramme | Astérisque | Épiderme | Antre
+On dit une anagramme, mais un astérisque, un épiderme, un antre. Une voyelle au début cache le genre : essayer avec « beau » ou « belle ».
+@80 nombres C
+On écrit :
+Sept cents milles | Sept cents mille | Sept cent mille | Sept cent milles
+« Mille » est toujours invariable. « Cent » perd son s dès qu'un autre nombre le suit, et « mille » en est un.
+@81 conjugaison A
+J'ai téléphoné à mes parents et … que je passerai les vacances chez eux.
+je leur ai dit | je leur ai dits | je leur ai dis | je leur ai dites
+« Leur » est COI et le COD est la proposition « que je passerai… », placée après : pas d'accord. Le participe de « dire » s'écrit « dit », avec un t.
+@82 vocabulaire D
+« La bulle technologique a fait le bonheur de certains investisseurs, notamment les professionnels qui ont eu la sagacité de vendre leurs actions avant l'effondrement des cours. » Quel est le sens du mot « sagacité » ?
+amabilité | facilité | naïveté | perspicacité
+Vendre avant la chute suppose d'avoir compris avant les autres : finesse d'esprit, perspicacité. Le contexte suffit, même sans connaître le mot.
+@83 conjugaison A
+Si tu … , tu … m'aider.
+étais venu / aurais pu | viens / pourrais | viendras / pourras | venais / pourras
+Après « si », trois couples : présent et futur, imparfait et conditionnel présent, plus-que-parfait et conditionnel passé. Seule la première proposition respecte l'un d'eux. Jamais de futur après ce « si ».
+@84 vocabulaire B
+« La question de l'insertion professionnelle des jeunes se pose aujourd'hui avec d'autant plus d'acuité que le temps du plein emploi est révolu. » Dans cette phrase, l'expression « est révolu » peut être remplacée par :
+est revenu | est terminé | a évolué | a changé
+« Révolu » : passé, achevé. L'idée de fin manque dans « a évolué » et « a changé ». La phrase est revenue mot pour mot en 2021.
+@85 vocabulaire B
+« Ces deux phénomènes ne sont pas toujours …, le premier pouvant se produire avant l'autre et vice versa. »
+Compatibles | Concomitants | Convergents | Consécutifs
+« Concomitants » : qui se produisent en même temps. La suite explique la négation : l'un peut arriver avant l'autre. « Consécutifs » veut dire l'un après l'autre, le contraire de ce qu'il faut.
+@86 vocabulaire A
+Quel est l'intrus ?
+Envisager | Observer | Scruter | Guetter
+Observer, scruter et guetter sont des façons de regarder. Envisager, c'est former un projet ou examiner une idée.
+@87 vocabulaire C
+Quel est l'antonyme de « éluder » ?
+Parler | Esquiver | Affronter | Trouver
+« Éluder » une question, c'est l'éviter avec adresse. « Esquiver » est un synonyme ; le contraire est « affronter ».
+@88 expressions A
+Le proverbe « Il n'y a pas de fumée sans feu » veut dire :
+Il y a toujours une part de vérité à l'origine d'une rumeur | Il ne faut pas se fier aux commérages | Les rumeurs sont toujours mensongères | Il faut assumer les conséquences de ses actes
+La fumée est la rumeur, le feu le fait réel qui l'a provoquée. B et C disent l'inverse.
+@89 vocabulaire B
+« Dans un contexte aussi particulier, le discours du directeur était, plus encore qu'à l'accoutumée, empreint de déférence. » « Déférence » veut dire :
+dérision | considération | insolence | arrogance
+« Déférence » : respect poli envers quelqu'un. Les trois autres mots expriment un manque de respect.
+@90 coherence D
+Quelle signification le mot de liaison « de sorte que » véhicule-t-il dans la phrase : « Ce film a eu beaucoup de succès, de sorte qu'on devrait le voir à la télévision très prochainement » ?
+La cause | La manière | Le but | La conséquence
+Le succès est la cause, le passage à la télévision le résultat. « De sorte que » suivi de l'indicatif ou du conditionnel marque la conséquence ; avec le subjonctif, il marque le but.
+@91 orthographe A
+C'est un vol avec …
+effraction | infraction | efraction | affraction
+« Effraction » : entrer en brisant une serrure ou une porte. Une infraction est une violation de la loi. « Efraction » et « affraction » n'existent pas.
+@92 accords C
+Elles se sont … et se sont … pendant une heure
+téléphonées – parlées | téléphonées – parlé | téléphoné – parlé | téléphoné – parlées
+Téléphoner à, parler à : « se » est COI dans les deux cas, donc aucun accord. La question est revenue en 2023.
+@93 expressions C!
+Que signifie l'expression « mettre la charrue avant les bœufs » ?
+Se tromper lourdement | Être très têtu | Vouloir faire des choses très vite | Respecter les priorités
+L'expression veut dire faire les choses dans le mauvais ordre, commencer par la fin. Aucune proposition ne le dit exactement ; la plus proche est C, car c'est souvent la hâte qui fait sauter des étapes. D dit le contraire.
+@94 orthographe C
+Après quel signe de ponctuation ne met-on pas de majuscule ?
+Le point d'exclamation | Le point d'interrogation | Le point-virgule | Le point
+Le point-virgule sépare deux parties d'une même phrase : on continue en minuscule. Les trois autres peuvent terminer une phrase.
+@95 expressions B
+Hier soir, les négociateurs ont fait tout … pour concilier les parties patronales et syndicales
+leur pouvoir | leur possible | en leur possible | en leur pouvoir
+L'expression est « faire tout son possible », donc « tout leur possible ». On dit aussi « tout ce qui est en leur pouvoir », mais avec « ce qui est » : D est incomplète.
+@96 orthographe C
+Quelle est la bonne orthographe ?
+Labirinte | labyrinte | labyrinthe | labirinthe
+Le mot vient du grec : un y puis « th », comme dans « rythme » ou « mythe » pour le y.
+@97 coherence A
+… la pluie aura bien imprégné le sol, je prendrai la masse et j'irai enfoncer les piquets.
+Lorsque | Alors que | Tandis que | Bien que
+Le futur antérieur « aura imprégné » marque une action terminée avant les autres : il faut une conjonction de temps, « lorsque ». « Bien que » demanderait le subjonctif.
+@98 vocabulaire B
+« Tu ne cesses de nous faire l'apologie de ton voisin. » Que signifie le mot « apologie » ?
+description | éloge | critique | exégèse
+Une apologie défend ou vante quelqu'un : un éloge. L'exégèse est l'explication d'un texte.
+@99 vocabulaire C
+Quel est l'antonyme de l'adjectif « factice » ?
+artificiel | simulé | naturel | imité
+« Factice » : faux, fabriqué. Trois propositions sont des synonymes ; seul « naturel » s'y oppose.
+@100 vocabulaire C
+Quelle est la signification du préfixe « archéo- » ?
+sacré | pure | ancien | moderne
+« Archéo- » : ancien, comme dans « archéologie », l'étude des civilisations anciennes.

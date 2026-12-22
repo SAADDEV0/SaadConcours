@@ -91,7 +91,12 @@ function CarteQuestion({ q, n, reponse, corrige, choisir }) {
   );
 }
 
-export default function TafemClient({ comptes, annees }) {
+export default function TafemClient({ comptes, annees, manquantes = {} }) {
+  // Questions absentes du livret retrouvé : « , sauf 31 à 34 ».
+  const sauf = (annee) => {
+    const m = manquantes[annee] || [];
+    return m.length ? `, sauf ${m[0]} à ${m[m.length - 1]}` : "";
+  };
   const [reg, setReg] = useState(DEFAUT);
   const [test, setTest] = useState(null); // { etapes, reglages, revision }
   const [etape, setEtape] = useState(0);
@@ -304,7 +309,7 @@ export default function TafemClient({ comptes, annees }) {
       : test.reglages.mode === "complet"
         ? "Test complet"
         : test.reglages.mode === "sujet"
-          ? `Sujet ${test.reglages.annee}, questions 21 à 100`
+          ? `Sujet ${test.reglages.annee}, questions 21 à 100${sauf(test.reglages.annee)}`
           : epreuveParCle(test.reglages.epreuve).label;
 
   const memo = reg.mode === "epreuve" && reg.epreuve === "memorisation";
@@ -368,7 +373,7 @@ export default function TafemClient({ comptes, annees }) {
                   <Icon name="file-pen" size={18} />
                 </span>
                 <strong>Un vrai sujet</strong>
-                <span>Questions 21 à 100</span>
+                <span>Questions 21 à 100{reg.mode === "sujet" ? sauf(reg.annee || annees[0]) : ""}</span>
               </button>
             </div>
           </fieldset>

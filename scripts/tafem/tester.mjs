@@ -4,7 +4,7 @@
 import fs from "node:fs";
 import { MODELES, genererProbleme, nb } from "../../lib/tafemProblemes.js";
 import { construireTest, noter, versHash, depuisHash } from "../../lib/tafemTirage.js";
-import { typesDe, EPREUVES } from "../../lib/tafem.js";
+import { typesDe, EPREUVES, DUREES } from "../../lib/tafem.js";
 
 const D = new URL("../../public/data/tafem/", import.meta.url);
 const lire = (f) => JSON.parse(fs.readFileSync(new URL(f, D), "utf8"));
@@ -85,9 +85,12 @@ for (const e of EPREUVES.slice(1)) for (const ty of [null, ...typesDe(e.key).map
   verifier(new Set(q.map((x) => x.id)).size === q.length, `${e.key} ${ty} doublon`);
   if (q.length < 10) mini.push(`${ty}/${origine}:${q.length}`);
 }
-for (const annee of [2018, 2022, 2023]) {
-  const s = construireTest({ mode: "sujet", annee, graine: 1 }, { sujet: lire(`sujet-${annee}.json`) });
-  verifier(s.flatMap((e) => e.questions).length === 80, `sujet ${annee}`);
+for (const f of fs.readdirSync(D).filter((x) => /^sujet-\d{4}\.json$/.test(x))) {
+  const sujet = lire(f);
+  const s = construireTest({ mode: "sujet", annee: sujet.annee, graine: 1 }, { sujet });
+  verifier(s.flatMap((e) => e.questions).length === 80 - (sujet.manquantes?.length || 0), `sujet ${sujet.annee}`);
+  const d = DUREES.find((x) => x.annee === sujet.annee);
+  verifier(d && s.every((e) => e.minutes === d[e.epreuve]), `durées ${sujet.annee}`);
 }
 const reg = { mode: "epreuve", epreuve: "francais", types: ["accords", "syntaxe"], nombre: 30, origine: "reel", chrono: false, graine: 99 };
 verifier(JSON.stringify(depuisHash(versHash(reg))) === JSON.stringify(reg), `lien : ${versHash(reg)}`);

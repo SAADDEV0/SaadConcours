@@ -72,8 +72,11 @@ Plan, sources et niveaux de preuve : `PLAN_TAFEM.md`. L'espace Taalim reste supp
    réponse la plus défendable ; la question sort alors du générateur.
 4. Une réponse d'actualité porte sa date. Les articles de presse de la mémorisation **ne sont pas reproduits** :
    journal, date et sujet seulement, plus les faits utiles dans les explications.
-5. Ajouter l'année dans `SUJETS` (`lib/tafemDonnees.js`), dans `DUREES` (`lib/tafem.js`) avec les durées du livret,
-   et celle des problèmes dans `construireTest` (`lib/tafemTirage.js`) si elle n'est pas de 60 minutes.
+5. Ajouter l'année dans `SUJETS` (`lib/tafemDonnees.js`) et dans `DUREES` (`lib/tafem.js`) avec les durées du livret :
+   le générateur les lit là, `tester.mjs` les contrôle. Les années et les totaux affichés se calculent tout seuls.
+   Restent à la main : `public/llms.txt` et le tableau d'état de `PLAN_TAFEM.md`.
+6. **Page absente du livret** (2019, questions 31 à 34) : on n'invente pas et on ne reprend pas un énoncé sans origine
+   sûre. Première ligne du fichier : `%manquantes 31 32 33 34` ; la page du sujet et le générateur le disent tout seuls.
 
 **« ajoute des questions TAFEM »** : `inedites.txt` (bonne réponse **en premier**, le script mélange), faits stables,
 jamais une question d'un cahier payant. Vérifier qu'aucune autre proposition n'est défendable.

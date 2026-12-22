@@ -1,0 +1,1512 @@
+{
+  "annee": 2021,
+  "questions": [
+    {
+      "id": "2021-1",
+      "n": 1,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Que signifie CSMD ?",
+      "options": [
+        "Commission Spéciale sur le Modèle de Développement.",
+        "Commission Spéciale Marocaine de Développement.",
+        "Conseil Spécial du Modèle de Développement.",
+        "Conseil Spécial Marocain de Développement."
+      ],
+      "bonne": 0,
+      "explication": "Deux points à fixer pendant la lecture : c'est une commission, pas un conseil, et le M est celui de « Modèle », pas de « Marocain »."
+    },
+    {
+      "id": "2021-2",
+      "n": 2,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "La cérémonie de présentation du rapport de la CSMD devant Sa Majesté le Roi Mohammed VI a eu lieu le :",
+      "options": [
+        "25 mars 2021.",
+        "25 avril 2021.",
+        "25 mai 2021.",
+        "25 juin 2021."
+      ],
+      "bonne": 2,
+      "explication": "Mardi 25 mai 2021. L'article est daté du 27 mai : la cérémonie a eu lieu deux jours avant, ce qui écarte les trois autres mois."
+    },
+    {
+      "id": "2021-3",
+      "n": 3,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Dans son rapport, la CSMD préconise, pour le changement voulu, de renouveler l'administration dans ses compétences et méthodes en utilisant au maximum le levier :",
+      "options": [
+        "de la formation continue.",
+        "de la motivation du personnel.",
+        "du numérique.",
+        "des processus de recrutement."
+      ],
+      "bonne": 2,
+      "explication": "Le rapport mise sur le numérique, pour sa capacité à transformer vite l'administration. Les trois autres idées sont plausibles, mais ne sont pas présentées comme le levier à utiliser."
+    },
+    {
+      "id": "2021-4",
+      "n": 4,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "À l'horizon 2035, le rapport fixe comme objectif la réduction de la part de l'emploi informel à :",
+      "options": [
+        "10 %",
+        "15 %",
+        "20 %",
+        "25 %"
+      ],
+      "bonne": 2,
+      "explication": "Étiquettes voisines à ne pas mélanger : emploi informel 20 %, participation des femmes 45 % (contre 22 % en 2019), maîtrise des apprentissages 90 %, satisfaction 80 %."
+    },
+    {
+      "id": "2021-5",
+      "n": 5,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Pour garantir la mise en œuvre du NMD, la CSMD propose un mécanisme de suivi placé sous l'autorité :",
+      "options": [
+        "de Sa Majesté le Roi.",
+        "du Chef du gouvernement.",
+        "du Président de la chambre des représentants.",
+        "du Président de la chambre des conseillers."
+      ],
+      "bonne": 0,
+      "explication": "Le mécanisme est placé sous l'autorité du Roi, et c'est aussi à lui qu'il rend compte. L'information apparaît deux fois dans le dernier paragraphe."
+    },
+    {
+      "id": "2021-6",
+      "n": 6,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "À l'horizon 2035, le rapport fixe comme objectif un taux de satisfaction des citoyens envers l'administration et les services publics de plus de :",
+      "options": [
+        "70 %",
+        "75 %",
+        "80 %",
+        "85 %"
+      ],
+      "bonne": 2,
+      "explication": "Satisfaction : plus de 80 %. Le 90 % du texte concerne les élèves qui maîtrisent les apprentissages de base à la fin du primaire."
+    },
+    {
+      "id": "2021-7",
+      "n": 7,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Le premier texte est extrait de :",
+      "options": [
+        "L'Économiste.",
+        "Aujourd'hui le Maroc.",
+        "Maroc Hebdo.",
+        "La Vie Économique."
+      ],
+      "bonne": 1,
+      "explication": "Le nom du journal et la date figurent sous le texte. Cette ligne peut tomber : la lire comme le reste."
+    },
+    {
+      "id": "2021-8",
+      "n": 8,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Dans le texte 1, que signifie NMD ?",
+      "options": [
+        "Normes du Modèle de Développement.",
+        "Normes Marocaines de Développement.",
+        "Nouveau Modèle de Développement.",
+        "Nouveau Modèle de Démocratie."
+      ],
+      "bonne": 2,
+      "explication": "Le sigle est développé entre parenthèses dans le texte. Un seul mot change d'une proposition à l'autre : « Nouveau » et « Développement »."
+    },
+    {
+      "id": "2021-9",
+      "n": 9,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "La cérémonie de présentation du rapport de la CSMD a eu lieu au Palais Royal de :",
+      "options": [
+        "Fès.",
+        "Marrakech.",
+        "Rabat.",
+        "Tétouan."
+      ],
+      "bonne": 0,
+      "explication": "Lieu, date et personne se retiennent ensemble : Fès, 25 mai 2021, Chakib Benmoussa."
+    },
+    {
+      "id": "2021-10",
+      "n": 10,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Le niveau stratégique des politiques publiques, recommandé par la CSMD, relève :",
+      "options": [
+        "du champ politique.",
+        "de l'administration.",
+        "d'acteurs publics.",
+        "du partenariat public-privé."
+      ],
+      "bonne": 0,
+      "explication": "Le texte distingue trois niveaux : stratégique (champ politique), régulation (administration permanente), opérationnel (acteurs publics ou privés dans les territoires). Les autres propositions reprennent les deux derniers."
+    },
+    {
+      "id": "2021-11",
+      "n": 11,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Que signifie AMDIE ?",
+      "options": [
+        "Agence Marocaine de Développement des Investissements et des Exportations.",
+        "Agence Mondiale de Développement des Investissements et des Exportations.",
+        "Agence Marocaine de Développement des Importations et des Exportations.",
+        "Agence Mondiale de Développement des Importations et des Exportations."
+      ],
+      "bonne": 0,
+      "explication": "M comme « Marocaine », I comme « Investissements ». Le piège est « Importations », qui va trop bien avec « Exportations »."
+    },
+    {
+      "id": "2021-12",
+      "n": 12,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "L'AMDIE a réalisé le rapport « Analyse de l'investissement en Afrique en 2020 » conjointement avec le cabinet :",
+      "options": [
+        "KPMG",
+        "Mazars",
+        "McKinsey",
+        "Zlecaf"
+      ],
+      "bonne": 1,
+      "explication": "Le rapport est fait avec le cabinet Mazars. « Zlecaf » est bien dans le texte, mais c'est la zone de libre-échange continentale africaine, pas un cabinet."
+    },
+    {
+      "id": "2021-13",
+      "n": 13,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Sur le plan commercial, avec combien de pays amis le Maroc avait-il conclu près de 1 000 accords ?",
+      "options": [
+        "28",
+        "30",
+        "37",
+        "60"
+      ],
+      "bonne": 0,
+      "explication": "Accords commerciaux : 28 pays. Investissements directs : 30 pays. Les deux nombres se suivent dans le texte, l'étiquette fait la différence."
+    },
+    {
+      "id": "2021-14",
+      "n": 14,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Entre 2003 et 2017, le Maroc a injecté en Afrique un stock de :",
+      "options": [
+        "28 milliards de dirhams",
+        "30 milliards de dirhams",
+        "37 milliards de dirhams",
+        "53 milliards de dirhams"
+      ],
+      "bonne": 2,
+      "explication": "37 milliards de dirhams. Les autres propositions reprennent des nombres du texte : 28 pays, 30 pays et la 53e place au classement."
+    },
+    {
+      "id": "2021-15",
+      "n": 15,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Sur la période 2003-2017, et par rapport aux IDE sortant du Royaume vers les marchés étrangers, les investissements directs du Maroc en Afrique représentent :",
+      "options": [
+        "30 %.",
+        "40 %.",
+        "50 %.",
+        "60 %."
+      ],
+      "bonne": 3,
+      "explication": "En moyenne 60 % des investissements directs sortants. La « moitié » du texte parle d'autre chose : la part de l'Afrique de l'Ouest dans ces investissements."
+    },
+    {
+      "id": "2021-16",
+      "n": 16,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "La région qui a accueilli plus de la moitié de la valeur des IDE marocains en Afrique est :",
+      "options": [
+        "L'Afrique de l'Est.",
+        "L'Afrique du Nord-Est.",
+        "L'Afrique du Nord-Ouest.",
+        "L'Afrique de l'Ouest."
+      ],
+      "bonne": 3,
+      "explication": "L'Afrique de l'Ouest regroupe l'essentiel des partenaires économiques du Maroc sur le continent."
+    },
+    {
+      "id": "2021-17",
+      "n": 17,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Quel est le classement Doing Business 2020 du Maroc ?",
+      "options": [
+        "13",
+        "28",
+        "38",
+        "53"
+      ],
+      "bonne": 3,
+      "explication": "Trois rangs à associer à trois pays : île Maurice 13e, Rwanda 38e, Maroc 53e."
+    },
+    {
+      "id": "2021-18",
+      "n": 18,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Que signifie le modèle PPP dans le texte 2 ?",
+      "options": [
+        "Parité Public-Privé.",
+        "Partenariat Public-Privé.",
+        "Pôle Public-Privé.",
+        "Programme Public-Privé."
+      ],
+      "bonne": 1,
+      "explication": "PPP : partenariat public-privé, un contrat où une entreprise finance ou gère un équipement pour l'État. L'expression sert aussi en culture générale."
+    },
+    {
+      "id": "2021-19",
+      "n": 19,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "En termes de classement Doing Business 2020, quel est le premier pays en Afrique ?",
+      "options": [
+        "Afrique du Sud.",
+        "Îles Maurice.",
+        "Maroc.",
+        "Rwanda."
+      ],
+      "bonne": 1,
+      "explication": "L'ordre est Maurice (13e), Rwanda (38e), Maroc (53e). L'Afrique du Sud est citée pour les partenariats public-privé, pas pour ce classement."
+    },
+    {
+      "id": "2021-20",
+      "n": 20,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Sur la période 2008-2018, combien d'économies africaines ont constitué plus de 50 % des initiatives réussies dans le modèle du PPP ?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "bonne": 2,
+      "explication": "Cinq économies : Afrique du Sud, Maroc, Nigeria, Égypte et Ghana. Compter les noms de la liste suffit à retrouver le nombre."
+    },
+    {
+      "id": "2021-21",
+      "n": 21,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Votre employeur vous charge de répartir une somme de 6 000 DH de façon directement proportionnelle à l'ancienneté des employés : 12, 9 et 3 ans, et à leurs charges de famille, respectivement : 3, 2 et 2 enfants.\nQuelle est la part la plus faible ?",
+      "options": [
+        "600 DH",
+        "1 000 DH",
+        "1 200 DH",
+        "1 800 DH"
+      ],
+      "bonne": 0,
+      "explication": "Proportionnel aux deux critères : on les multiplie. 12 × 3 = 36, 9 × 2 = 18, 3 × 2 = 6, soit 60 parts. Une part vaut 6 000 ÷ 60 = 100 DH, et la plus petite est 6 × 100 = 600 DH. La somme 1 800 DH correspond au deuxième employé."
+    },
+    {
+      "id": "2021-22",
+      "n": 22,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Complétez la série suivante : 5 ; 8 ; 12 ; 17 ; 23 ; 30 ; 38 ; 47 ; … ; …",
+      "options": [
+        "56 ; 68",
+        "57 ; 69",
+        "57 ; 68",
+        "56 ; 69"
+      ],
+      "bonne": 2,
+      "explication": "Les écarts augmentent de 1 : +3, +4, +5, +6, +7, +8, +9. On continue avec +10 et +11 : 47 + 10 = 57, puis 57 + 11 = 68. Même question qu'en 2019."
+    },
+    {
+      "id": "2021-23",
+      "n": 23,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Un commerçant décide de répartir entre ses trois employés une partie de son bénéfice. Cette répartition est à la fois proportionnelle à leurs années d'ancienneté (4 ans, 5 ans et 6 ans) et inversement proportionnelle à leurs absences durant l'année (4 jours, 3 jours et 2 jours).\nQuelle part doit avoir le moins ancien des employés, si le plus ancien reçoit 2 295 DH ?",
+      "options": [
+        "725 DH",
+        "755 DH",
+        "765 DH",
+        "775 DH"
+      ],
+      "bonne": 2,
+      "explication": "On divise l'ancienneté par les absences : 4 ÷ 4 = 1 part pour le moins ancien, 6 ÷ 2 = 3 parts pour le plus ancien. Il reçoit donc trois fois moins : 2 295 ÷ 3 = 765 DH."
+    },
+    {
+      "id": "2021-24",
+      "n": 24,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Sur une carte à l'échelle 1/3 000 000, la distance Dakhla–Laâyoune est de 17 cm. Quelle est l'échelle d'une autre carte, sur laquelle ces deux villes sont distantes de 25,5 cm ?",
+      "options": [
+        "1/1 000 000",
+        "1/2 000 000",
+        "1/2 500 000",
+        "1/2 550 000"
+      ],
+      "bonne": 1,
+      "explication": "La distance réelle ne change pas : 17 × 3 000 000 = 25,5 × N. Comme 25,5 = 1,5 × 17, N = 3 000 000 ÷ 1,5 = 2 000 000. Plus le dessin est grand, plus le dénominateur est petit."
+    },
+    {
+      "id": "2021-25",
+      "n": 25,
+      "epreuve": "problemes",
+      "type": "vitesse",
+      "enonce": "Un avion vole à une vitesse moyenne de 750 km/h avec une autonomie de 5 000 km. Au-delà de cette distance, il est obligé, tous les 5 000 km, de faire une escale technique de 1 h 30 min pour ravitailler l'appareil et contrôler son état.\nQuelle est la durée d'un parcours Casa-Melbourne (17 000 km) ?",
+      "options": [
+        "22 h 40 min",
+        "24 h 10 min",
+        "25 h 40 min",
+        "27 h 10 min"
+      ],
+      "bonne": 3,
+      "explication": "Vol : 17 000 ÷ 750 = 22,67 h, soit 22 h 40. Escales à 5 000, 10 000 et 15 000 km : 3 × 1 h 30 = 4 h 30. Total : 27 h 10. Les autres propositions oublient une, deux ou trois escales."
+    },
+    {
+      "id": "2021-26",
+      "n": 26,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "D'une somme d'argent, soit 7 050 DH, on fait quatre parts. La 1re part représente les 5/8 de la 2e et la moitié de la 4e. La 2e part est le tiers de la 3e.\nQuelle est la valeur de la 2e part ?",
+      "options": [
+        "750 DH",
+        "1 200 DH",
+        "1 500 DH",
+        "1 600 DH"
+      ],
+      "bonne": 1,
+      "explication": "On prend 8 unités pour la 2e part : la 1re en vaut 5, la 4e 10 et la 3e 24. Total : 47 unités, et 7 050 ÷ 47 = 150. La 2e part vaut 8 × 150 = 1 200 DH. Les 750 et 1 500 DH proposés sont la 1re et la 4e part."
+    },
+    {
+      "id": "2021-27",
+      "n": 27,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Chasser l'intrus :",
+      "options": [
+        "4/14",
+        "6/21",
+        "18/63",
+        "28/84"
+      ],
+      "bonne": 3,
+      "explication": "On simplifie chaque fraction : 4/14, 6/21 et 18/63 valent 2/7, alors que 28/84 vaut 1/3."
+    },
+    {
+      "id": "2021-28",
+      "n": 28,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Une somme de 42 000 DH a été placée au taux de 6,5 % pendant 1 an 3 mois et 21 jours.\nQuel est l'intérêt rapporté par cette somme ? (1 mois = 30 jours)",
+      "options": [
+        "3 500,50 DH",
+        "3 550,50 DH",
+        "3 570,50 DH",
+        "3 571,75 DH"
+      ],
+      "bonne": 3,
+      "explication": "Durée : 360 + 90 + 21 = 471 jours. Intérêt d'un an : 42 000 × 6,5 % = 2 730 DH. On calcule 2 730 × 471 ÷ 360 = 3 571,75 DH. Avec des mois de 30 jours, l'année compte 360 jours, pas 365."
+    },
+    {
+      "id": "2021-29",
+      "n": 29,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "Trouver le code à trois chiffres différents, sachant que les cinq tentatives faites avant ont donné les résultats suivants :\n397 : un chiffre est bon et bien placé\n310 : un chiffre est bon et mal placé\n723 : deux chiffres sont bons et mal placés\n549 : rien n'est bon\n592 : un chiffre est bon et mal placé",
+      "options": [
+        "207",
+        "702",
+        "209",
+        "902"
+      ],
+      "bonne": 0,
+      "explication": "549 élimine le 9, donc 209 et 902. Avec 397, un chiffre est bien placé : le 7 est en dernière position, ce qui écarte 702. Vérification de 207 : 0 mal placé dans 310, 7 et 2 mal placés dans 723, 2 mal placé dans 592."
+    },
+    {
+      "id": "2021-30",
+      "n": 30,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Trouver le nombre qui manque, au croisement d'une ligne et d'une colonne.\nLigne : 714 ; 510 ; 816 ; 612 ; ?. Colonne : ? ; 752 ; 532 ; 844 ; 936.",
+      "options": [
+        "812",
+        "818",
+        "312",
+        "918"
+      ],
+      "bonne": 3,
+      "explication": "Ligne : les deux derniers chiffres sont le double du premier (7 et 14, 5 et 10, 8 et 16, 6 et 12). Colonne : le premier chiffre est la somme des deux autres (7 = 5 + 2, 9 = 3 + 6). Seul 918 respecte les deux : 9 et 18, puis 9 = 1 + 8."
+    },
+    {
+      "id": "2021-31",
+      "n": 31,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Quatre triangles portent un nombre à chaque sommet et un nombre à l'intérieur. Trouver le nombre qui manque à l'intérieur du quatrième.\nTriangle 1 : sommet 3, base 7 et 5, intérieur 26.\nTriangle 2 : sommet 1, base 3 et 2, intérieur 5.\nTriangle 3 : sommet 2, base 8 et 6, intérieur 44.\nTriangle 4 : sommet 5, base 9 et 4, intérieur ?",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "bonne": 0,
+      "explication": "On multiplie les deux nombres de la base et on retire le carré du sommet : 7 × 5 − 9 = 26, 3 × 2 − 1 = 5, 8 × 6 − 4 = 44. Pour le quatrième : 9 × 4 − 25 = 11."
+    },
+    {
+      "id": "2021-32",
+      "n": 32,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Quel est le nombre entier qui complète cette grille ?\nLigne 1 : 100 ; 10 ; 20\nLigne 2 : 16 ; 18 ; ?\nLigne 3 : 52 ; 26 ; 52",
+      "options": [
+        "36",
+        "44",
+        "68",
+        "96"
+      ],
+      "bonne": 3,
+      "explication": "Les lignes 1 et 3 ont la même somme : 100 + 10 + 20 = 130 et 52 + 26 + 52 = 130. Il faut donc 130 − 16 − 18 = 96, et les colonnes 1 et 3 ont alors aussi la même somme, 168. L'énoncé ne donne pas la règle, et 36 se défend : la 3e colonne serait le double de la 2e. Mais cette lecture laisse la 1re colonne sans explication, alors que 96 utilise toute la grille.",
+      "reserve": true
+    },
+    {
+      "id": "2021-33",
+      "n": 33,
+      "epreuve": "problemes",
+      "type": "ensembles",
+      "enonce": "Parmi 190 étudiants de la 3e année filière commerce d'une ENCG, 130 étudient l'espagnol, 80 l'allemand dont 60 % étudient aussi l'espagnol. Quel est le nombre d'étudiants de la 3e année filière commerce de cette ENCG qui n'étudient ni l'espagnol ni l'allemand ?",
+      "options": [
+        "10",
+        "28",
+        "32",
+        "48"
+      ],
+      "bonne": 1,
+      "explication": "Les deux langues : 60 % de 80 = 48. Au moins une langue : 130 + 80 − 48 = 162. Aucune : 190 − 162 = 28. Les nombres 48 (les deux) et 32 (allemand seul) sont des résultats intermédiaires."
+    },
+    {
+      "id": "2021-34",
+      "n": 34,
+      "epreuve": "problemes",
+      "type": "multiples",
+      "enonce": "1998 est un nombre « heureux » car il existe deux nombres entiers dont la somme est 1998 et le produit est un multiple de 1998. Les deux nombres entiers sont :",
+      "options": [
+        "(222 ; 1776)",
+        "(444 ; 1554)",
+        "(666 ; 1332)",
+        "(888 ; 1110)"
+      ],
+      "bonne": 2,
+      "explication": "Les quatre sommes valent 1998 : tout se joue sur le produit. 1998 = 3 × 666 et 1332 = 3 × 444, donc 666 × 1332 = 666 × 3 × 444 = 1998 × 444. Pour les autres couples, la division par 1998 ne tombe pas juste."
+    },
+    {
+      "id": "2021-35",
+      "n": 35,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Un père a 400 g de cacahouètes devant lui. Chaque minute, il mange 50 g et sa fille survient toutes les 2 minutes et prend le 1/5.\nLes parts respectives du père et de sa fille sont :",
+      "options": [
+        "(200,5 g ; 199,5 g)",
+        "(199,5 g ; 200,5 g)",
+        "(250,6 g ; 149,4 g)",
+        "(309,6 g ; 90,4 g)"
+      ],
+      "bonne": 3,
+      "explication": "Par tranches de 2 minutes, la fille prend 1/5 de ce qui reste : 400 − 100 = 300, elle prend 60, reste 240 ; 240 − 100 = 140, elle prend 28, reste 112 ; 112 − 100 = 12, elle prend 2,4, et le père finit les 9,6 g. Père : 300 + 9,6 = 309,6 g ; fille : 60 + 28 + 2,4 = 90,4 g."
+    },
+    {
+      "id": "2021-36",
+      "n": 36,
+      "epreuve": "problemes",
+      "type": "vitesse",
+      "enonce": "Un homme promène son chien sur un trajet [A–B] de 3 km. Le chien court deux fois plus rapidement que son maître. Le chien fait un aller-retour entre le point B (l'arrivée) et l'endroit où se trouve son maître. Quelle distance aura parcourue le chien ?",
+      "options": [
+        "3,5 km",
+        "4 km",
+        "4,5 km",
+        "5 km"
+      ],
+      "bonne": 1,
+      "explication": "Quand le chien arrive en B (3 km), le maître a fait 1,5 km : ils sont à 1,5 km l'un de l'autre. En se rapprochant, le chien fait les deux tiers de cet écart, soit 1 km, et le maître 0,5 km. Total du chien : 3 + 1 = 4 km."
+    },
+    {
+      "id": "2021-37",
+      "n": 37,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "J'ai une balance à 2 plateaux. De combien de poids différents ai-je besoin (au minimum), pour pouvoir peser toutes les masses (entières) de 1 kg à 13 kg ?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "bonne": 0,
+      "explication": "Avec 1, 3 et 9 kg, on pèse tout, à condition de poser aussi des poids du côté de l'objet : 2 = 3 − 1, 5 = 9 − 3 − 1, 13 = 9 + 3 + 1. Deux poids ne suffisent pas : ils ne donnent que 4 masses au plus."
+    },
+    {
+      "id": "2021-38",
+      "n": 38,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Un robinet débite continuellement 20 litres d'eau par heure dans un récipient de 48 litres de volume qui fuit et perd chaque heure 10 % du volume d'eau qu'il contient.\nAu bout de combien d'heures, le récipient va-t-il déborder ?",
+      "options": [
+        "2,5",
+        "3",
+        "3,5",
+        "3,75"
+      ],
+      "bonne": 1,
+      "explication": "On compte heure par heure, +20 puis −10 % : 18 litres, puis 38 × 0,9 = 34,2, puis 54,2 × 0,9 = 48,78, plus que 48. Le débordement est donc atteint à la 3e heure. L'énoncé ne dit pas quand la fuite est comptée : si elle est continue, le récipient déborde un peu avant, vers 2 h 45, une durée qui n'est pas proposée.",
+      "reserve": true
+    },
+    {
+      "id": "2021-39",
+      "n": 39,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Hier, je suis allé acheter des fruits à la pièce. J'ai pris des poires, des mandarines et des kakis. De chacun, j'ai acheté autant que son prix à l'unité (par exemple : 4 pièces du fruit à 4 DH, 6 pièces du fruit à 6 DH, …). Chaque sorte de fruit coûte un prix différent, et mon ticket de caisse indique un total de 139 DH.\nCombien aurais-je payé si je n'avais pris qu'un fruit de chaque sorte ?",
+      "options": [
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "bonne": 1,
+      "explication": "On cherche trois carrés différents dont la somme est 139 : 81 + 49 + 9, soit des prix de 9, 7 et 3 DH. Un fruit de chaque : 9 + 7 + 3 = 19 DH. La décomposition 121 + 9 + 9 est exclue, car deux prix seraient égaux."
+    },
+    {
+      "id": "2021-40",
+      "n": 40,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Un producteur vend durant le 1er mois 5 % de sa production ; le 2e mois, il vend 12 % de sa production. Il lui reste 17 430 kg. Quelle est sa production totale ?",
+      "options": [
+        "20 000 kg",
+        "21 000 kg",
+        "22 000 kg",
+        "23 000 kg"
+      ],
+      "bonne": 1,
+      "explication": "Les deux pourcentages portent sur la production totale : 17 % vendus, 83 % restants. 17 430 ÷ 0,83 = 21 000 kg. Vérification : 17 % de 21 000 = 3 570, et 21 000 − 3 570 = 17 430."
+    },
+    {
+      "id": "2021-41",
+      "n": 41,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Quelle est la nationalité du célèbre dramaturge et poète William Shakespeare ?",
+      "options": [
+        "Américaine",
+        "Anglaise",
+        "Écossaise",
+        "Irlandaise"
+      ],
+      "bonne": 1,
+      "explication": "Né à Stratford-upon-Avon en 1564, Shakespeare est l'auteur de Hamlet, Macbeth et Roméo et Juliette. Macbeth se passe en Écosse, mais son auteur est anglais."
+    },
+    {
+      "id": "2021-42",
+      "n": 42,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Parmi ces pays, lequel n'est pas membre du groupement dénommé « G7 » ?",
+      "options": [
+        "La Chine",
+        "Le Canada",
+        "L'Italie",
+        "Le Japon"
+      ],
+      "bonne": 0,
+      "explication": "G7 : États-Unis, Japon, Allemagne, France, Royaume-Uni, Italie, Canada. La Chine est membre du G20 et des BRICS."
+    },
+    {
+      "id": "2021-43",
+      "n": 43,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "En 2019, dans quel secteur le Maroc a-t-il exporté le plus en termes de valeurs ?",
+      "options": [
+        "L'agro-alimentaire",
+        "La pêche",
+        "Le phosphate",
+        "L'industrie automobile"
+      ],
+      "bonne": 3,
+      "explication": "En 2019, l'automobile vient en tête des exportations, devant l'agriculture et l'agroalimentaire, puis les phosphates et dérivés."
+    },
+    {
+      "id": "2021-44",
+      "n": 44,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Le siège officiel du parlement européen se trouve à :",
+      "options": [
+        "Bruxelles",
+        "La Haye",
+        "Luxembourg",
+        "Strasbourg"
+      ],
+      "bonne": 3,
+      "explication": "Le siège officiel est à Strasbourg. Bruxelles accueille des réunions et les commissions, d'où le piège, et La Haye la Cour internationale de Justice. Question voisine en 2019."
+    },
+    {
+      "id": "2021-45",
+      "n": 45,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Laquelle des inventions suivantes doit-on à Alfred Nobel ?",
+      "options": [
+        "La dynamite",
+        "La machine à vapeur",
+        "L'électricité",
+        "Le téléphone"
+      ],
+      "bonne": 0,
+      "explication": "Le chimiste suédois Alfred Nobel fait breveter la dynamite en 1867. Sa fortune finance les prix qui portent son nom. Le téléphone est associé à Bell, la machine à vapeur à Watt."
+    },
+    {
+      "id": "2021-46",
+      "n": 46,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "L'actuel Directeur Général de l'Organisation Mondiale de la Santé (OMS) est de nationalité :",
+      "options": [
+        "Américaine",
+        "Brésilienne",
+        "Éthiopienne",
+        "Thaïlandaise"
+      ],
+      "bonne": 2,
+      "explication": "Tedros Adhanom Ghebreyesus, ancien ministre éthiopien, dirige l'OMS depuis 2017. Réélu en 2022 pour cinq ans, il termine son mandat en 2027."
+    },
+    {
+      "id": "2021-47",
+      "n": 47,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quelle est la capitale du Mali ?",
+      "options": [
+        "Bamako",
+        "Lagos",
+        "Nairobi",
+        "Tombouctou"
+      ],
+      "bonne": 0,
+      "explication": "Bamako est la capitale du Mali. Tombouctou est aussi au Mali, mais n'est pas la capitale. Lagos est au Nigeria et Nairobi est la capitale du Kenya."
+    },
+    {
+      "id": "2021-48",
+      "n": 48,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Quel est le nombre actuel des universités publiques au Maroc ?",
+      "options": [
+        "15",
+        "14",
+        "13",
+        "12"
+      ],
+      "bonne": 3,
+      "explication": "Le Maroc compte 12 universités publiques en 2021, et la question était déjà tombée en 2019. Le nombre peut changer : en octobre 2026, le ministre a présenté au Parlement un projet qui le porterait à 27.",
+      "reserve": true
+    },
+    {
+      "id": "2021-49",
+      "n": 49,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Les opérateurs Télécoms au Maroc sont au nombre de :",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "bonne": 1,
+      "explication": "Trois opérateurs : Maroc Telecom, Orange et Inwi. L'ANRT, souvent citée avec eux, est le régulateur du secteur."
+    },
+    {
+      "id": "2021-50",
+      "n": 50,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Le siège de l'Organisation Mondiale du Commerce (OMC) se trouve en :",
+      "options": [
+        "Belgique",
+        "Espagne",
+        "France",
+        "Suisse"
+      ],
+      "bonne": 3,
+      "explication": "L'OMC siège à Genève, en Suisse, comme l'OMS et l'OIT."
+    },
+    {
+      "id": "2021-51",
+      "n": 51,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Dans quelle ville chinoise, la pandémie du Coronavirus (Covid-19) a-t-elle été déclarée pour la première fois ?",
+      "options": [
+        "Pékin",
+        "Shanghai",
+        "Xi'an",
+        "Wuhan"
+      ],
+      "bonne": 3,
+      "explication": "Les premiers cas sont signalés à Wuhan, dans la province du Hubei, en décembre 2019. L'OMS parle de pandémie en mars 2020."
+    },
+    {
+      "id": "2021-52",
+      "n": 52,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Au Maroc, les prochaines élections législatives auront lieu le :",
+      "options": [
+        "8 septembre 2021",
+        "8 octobre 2021",
+        "8 novembre 2021",
+        "8 décembre 2021"
+      ],
+      "bonne": 0,
+      "explication": "Le scrutin a bien eu lieu le 8 septembre 2021, avec les élections communales et régionales. Les législatives suivantes se sont tenues le 23 septembre 2026.",
+      "reserve": true
+    },
+    {
+      "id": "2021-53",
+      "n": 53,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "L'UNICEF est une agence de l'Organisation des Nations Unies dont l'objectif est consacré à :",
+      "options": [
+        "L'amélioration de la condition des enfants",
+        "L'amélioration de la condition des femmes",
+        "L'amélioration de la condition des réfugiés politiques",
+        "L'amélioration de la condition des immigrés illégaux"
+      ],
+      "bonne": 0,
+      "explication": "UNICEF : Fonds des Nations Unies pour l'enfance. Les femmes relèvent d'ONU Femmes, les réfugiés du HCR et les migrants de l'OIM."
+    },
+    {
+      "id": "2021-54",
+      "n": 54,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "La première femme marocaine nommée par Sa Majesté le Roi Mohammed VI en tant que présidente de la Cour des Comptes est :",
+      "options": [
+        "Amina Benkhadra",
+        "Miriem Bensalah-Chaqroun",
+        "Yasmina Baddou",
+        "Zineb El Adaoui"
+      ],
+      "bonne": 3,
+      "explication": "Zineb El Adaoui est nommée en mars 2021 à la place de Driss Jettou. Miriem Bensalah-Chaqroun a présidé la CGEM, et Amina Benkhadra a été ministre de l'Énergie."
+    },
+    {
+      "id": "2021-55",
+      "n": 55,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Quelle épreuve sportive n'est pas programmée dans le triathlon ?",
+      "options": [
+        "Course à pied",
+        "Cyclisme",
+        "Natation",
+        "Saut en longueur"
+      ],
+      "bonne": 3,
+      "explication": "« Tri- » : trois épreuves enchaînées, natation, cyclisme et course à pied. Le saut en longueur est une épreuve d'athlétisme."
+    },
+    {
+      "id": "2021-56",
+      "n": 56,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Qui a remporté le Tournoi de Roland-Garros 2021 ?",
+      "options": [
+        "Novak Djokovic",
+        "Rafael Nadal",
+        "Roger Federer",
+        "Stefanos Tsitsipas"
+      ],
+      "bonne": 0,
+      "explication": "Djokovic bat Tsitsipas en finale en juin 2021, après avoir été mené deux sets à zéro. Nadal, le plus titré à Paris, avait perdu en demi-finale contre lui."
+    },
+    {
+      "id": "2021-57",
+      "n": 57,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Où se tiendra la prochaine Coupe du Monde de Futsal de la FIFA ?",
+      "options": [
+        "Danemark",
+        "Estonie",
+        "Lituanie",
+        "Suède"
+      ],
+      "bonne": 2,
+      "explication": "La Lituanie a organisé l'édition de septembre 2021, où le Maroc a atteint les quarts de finale. L'édition suivante a eu lieu en Ouzbékistan en 2024.",
+      "reserve": true
+    },
+    {
+      "id": "2021-58",
+      "n": 58,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Qui a remporté la Coupe de la Confédération de la CAF, édition 2020 ?",
+      "options": [
+        "Espérance de Tunis",
+        "Raja de Casablanca",
+        "Renaissance de Berkane",
+        "Zamalek"
+      ],
+      "bonne": 2,
+      "explication": "La Renaissance de Berkane bat les Égyptiens de Pyramids 1-0 en finale, à Rabat, en octobre 2020. Le Zamalek l'avait battue en finale en 2019."
+    },
+    {
+      "id": "2021-59",
+      "n": 59,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "M. António Guterres, l'actuel Secrétaire Général des Nations Unies, est de nationalité :",
+      "options": [
+        "Brésilienne",
+        "Chilienne",
+        "Italienne",
+        "Portugaise"
+      ],
+      "bonne": 3,
+      "explication": "Ancien Premier ministre du Portugal, António Guterres dirige l'ONU depuis janvier 2017. « Brésilienne » joue sur la langue commune. Son second mandat s'achève le 31 décembre 2026 : vérifier le nom de l'année du concours.",
+      "reserve": true
+    },
+    {
+      "id": "2021-60",
+      "n": 60,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Qui a remporté la médaille d'or de la 28e édition des Olympiades panafricaines des mathématiques en 2021 ?",
+      "options": [
+        "L'équipe marocaine",
+        "L'équipe nigériane",
+        "L'équipe sud-africaine",
+        "L'équipe tunisienne"
+      ],
+      "bonne": 0,
+      "explication": "Le Maroc termine premier en mai 2021, devant l'Afrique du Sud et la Tunisie, pays organisateur. La même question est tombée en 2023, avec la même réponse."
+    },
+    {
+      "id": "2021-61",
+      "n": 61,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Qu'appelle-t-on le quatrième pouvoir ?",
+      "options": [
+        "Le cinéma",
+        "Le pouvoir exécutif",
+        "Le pouvoir judiciaire",
+        "La presse et les médias"
+      ],
+      "bonne": 3,
+      "explication": "Les trois premiers pouvoirs sont le législatif, l'exécutif et le judiciaire. On surnomme la presse « quatrième pouvoir » pour son influence sur l'opinion."
+    },
+    {
+      "id": "2021-62",
+      "n": 62,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Quel est le personnage principal du roman autobiographique La Boîte à merveilles d'Ahmed Sefrioui ?",
+      "options": [
+        "Sidi Ahmed",
+        "Sidi Allal",
+        "Sidi Brahim",
+        "Sidi Mohamed"
+      ],
+      "bonne": 3,
+      "explication": "Le narrateur, un enfant de la médina de Fès, s'appelle Sidi Mohamed. Le piège est « Sidi Ahmed », qui rappelle le prénom de l'auteur."
+    },
+    {
+      "id": "2021-63",
+      "n": 63,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Dans quelle ville est organisé, chaque année, le Festival des musiques sacrées du monde ?",
+      "options": [
+        "Assilah",
+        "Fès",
+        "Meknès",
+        "Rabat"
+      ],
+      "bonne": 1,
+      "explication": "Fès l'accueille depuis 1994. À Rabat, c'est Mawazine ; à Assilah, le Moussem culturel ; à Meknès, le festival du cinéma d'animation."
+    },
+    {
+      "id": "2021-64",
+      "n": 64,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Le sponsor officiel du Championnat du Maroc de Football, la Botola Pro (saison 2020/2021) est :",
+      "options": [
+        "Inwi",
+        "Maroc Telecom",
+        "OCP",
+        "Orange"
+      ],
+      "bonne": 0,
+      "explication": "Inwi devient partenaire officiel à partir de la saison 2020-2021, à la place de Maroc Telecom : c'est l'ancien sponsor qui sert de piège."
+    },
+    {
+      "id": "2021-65",
+      "n": 65,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Quel est l'acteur principal du film franco-britannique The Father, sorti en 2020 ?",
+      "options": [
+        "Anthony Hopkins",
+        "Brad Pitt",
+        "Clint Eastwood",
+        "Morgan Freeman"
+      ],
+      "bonne": 0,
+      "explication": "Anthony Hopkins y joue un père atteint de troubles de la mémoire. Le rôle lui vaut l'Oscar du meilleur acteur en avril 2021. Le film est réalisé par Florian Zeller."
+    },
+    {
+      "id": "2021-66",
+      "n": 66,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Au Maroc, que signifie l'ONEE ?",
+      "options": [
+        "Office National de l'Électricité et de l'Eau Potable",
+        "Office National de l'Électricité et de l'Énergie",
+        "Office National de l'Électricité et de l'Énergie Renouvelable",
+        "Office National de l'Eau et des Énergies"
+      ],
+      "bonne": 0,
+      "explication": "L'ONEE réunit depuis 2012 les anciens offices de l'électricité (ONE) et de l'eau potable (ONEP). Les énergies renouvelables ont leur propre agence, MASEN."
+    },
+    {
+      "id": "2021-67",
+      "n": 67,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Le plus long fleuve du Maroc est :",
+      "options": [
+        "Drâa",
+        "Moulouya",
+        "Oum Errabiâ",
+        "Sebou"
+      ],
+      "bonne": 0,
+      "explication": "Le Drâa mesure environ 1 100 km, mais son cours inférieur est presque toujours à sec. L'Oum Errabiâ, plus régulier, fait un peu plus de 550 km."
+    },
+    {
+      "id": "2021-68",
+      "n": 68,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Le « Slam » est :",
+      "options": [
+        "Un art calligraphique",
+        "Une chanson très rythmée",
+        "Une poésie orale, urbaine",
+        "Un sport de glisse"
+      ],
+      "bonne": 2,
+      "explication": "Le slam est une poésie dite à voix haute devant un public, née à Chicago dans les années 1980. Le mot désigne la déclamation, pas une chanson."
+    },
+    {
+      "id": "2021-69",
+      "n": 69,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Si on le chauffe beaucoup, le sable devient :",
+      "options": [
+        "Du calcaire",
+        "Du diamant",
+        "De la poussière",
+        "Du verre"
+      ],
+      "bonne": 3,
+      "explication": "Le sable est riche en silice, qui fond à très haute température et donne du verre en refroidissant. Le diamant, lui, est du carbone."
+    },
+    {
+      "id": "2021-70",
+      "n": 70,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Quelle est l'entreprise qui détient actuellement l'application mobile WhatsApp ?",
+      "options": [
+        "Apple",
+        "Facebook",
+        "Google",
+        "Microsoft"
+      ],
+      "bonne": 1,
+      "explication": "Facebook a racheté WhatsApp en 2014. Quelques mois après ce concours, en octobre 2021, la société a pris le nom de Meta.",
+      "reserve": true
+    },
+    {
+      "id": "2021-71",
+      "n": 71,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Les employés ont accueilli la nouvelle de leur licenciement avec effarement. « Effarement » signifie :",
+      "options": [
+        "colère",
+        "doute",
+        "étonnement",
+        "tristesse"
+      ],
+      "bonne": 2,
+      "explication": "Être effaré, c'est être stupéfait et inquiet : « étonnement » est le plus proche. Le contexte pousse vers « tristesse » ou « colère », c'est le piège. Question déjà posée en 2018."
+    },
+    {
+      "id": "2021-72",
+      "n": 72,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "La question de l'insertion professionnelle des jeunes se pose aujourd'hui avec d'autant plus d'acuité que le temps du plein emploi est révolu. « Est révolu » signifie :",
+      "options": [
+        "est revenu",
+        "est terminé",
+        "a évolué",
+        "a changé"
+      ],
+      "bonne": 1,
+      "explication": "« Révolu » : achevé, passé pour de bon. « Est revenu » dit le contraire, et « a évolué » ne fait que ressembler au mot. Même question qu'en 2019."
+    },
+    {
+      "id": "2021-73",
+      "n": 73,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Choisir la phrase correctement orthographiée :",
+      "options": [
+        "J'ai dû me battre pour qu'elle ait le droit d'assister à cette soirée !",
+        "J'ai du me battre pour qu'elle aie le droit d'assister à cette soirée !",
+        "J'ai dû me battre pour qu'elle aie le droit d'assister à cette soirée !",
+        "J'ai du me battre pour qu'elle ait le droit d'assister à cette soirée !"
+      ],
+      "bonne": 0,
+      "explication": "Deux contrôles : le participe de « devoir » prend un accent, « dû », pour ne pas se confondre avec l'article ; et au subjonctif d'« avoir », c'est « que j'aie » mais « qu'elle ait »."
+    },
+    {
+      "id": "2021-74",
+      "n": 74,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Ce sont des choses futiles … personne n'attache d'importance.",
+      "options": [
+        "dont",
+        "auxquelles",
+        "que",
+        "où"
+      ],
+      "bonne": 1,
+      "explication": "On attache de l'importance à quelque chose : la préposition « à » et le féminin pluriel « choses » donnent « auxquelles »."
+    },
+    {
+      "id": "2021-75",
+      "n": 75,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Le metteur en scène … les rôles entre les acteurs lorsqu'il … un bruit sourd venant des coulisses.",
+      "options": [
+        "répartissait / entendait",
+        "répartit / entendit",
+        "répartissait / entendit",
+        "répartit / entendait"
+      ],
+      "bonne": 2,
+      "explication": "L'action en cours est à l'imparfait (« répartissait »), l'événement soudain qui l'interrompt au passé simple (« entendit »)."
+    },
+    {
+      "id": "2021-76",
+      "n": 76,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Au cours de cette audience, vous et moi … intérêt à répondre honnêtement aux questions du juge.",
+      "options": [
+        "avez",
+        "avons",
+        "ai",
+        "ont"
+      ],
+      "bonne": 1,
+      "explication": "« Vous et moi » équivaut à « nous » : dès que la 1re personne est dans le sujet, le verbe se met à la 1re personne du pluriel."
+    },
+    {
+      "id": "2021-77",
+      "n": 77,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Quand vous étudierez la conjugaison, vous devrez apprendre à … les … active et passive ou encore le passé simple et le subjonctif imparfait.",
+      "options": [
+        "différencier / voies",
+        "différentier / voies",
+        "différencier / voix",
+        "différentier / voix"
+      ],
+      "bonne": 2,
+      "explication": "« Différencier » : distinguer ; « différentier » est un terme de mathématiques. On parle de la voix active et de la voix passive ; une voie est un chemin."
+    },
+    {
+      "id": "2021-78",
+      "n": 78,
+      "epreuve": "francais",
+      "type": "nombres",
+      "enonce": "… arbre-là, au fond du jardin, a plus de deux … ans.",
+      "options": [
+        "Cet / cent",
+        "Cet / cents",
+        "Ce / cent",
+        "Cette / cents"
+      ],
+      "bonne": 1,
+      "explication": "« Arbre » est masculin et commence par une voyelle : « cet ». « Cent » est multiplié par deux et rien ne le suit dans le nombre : « deux cents ans »."
+    },
+    {
+      "id": "2021-79",
+      "n": 79,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "« Mon père m'a remis les clefs de la voiture. » La fonction de « m' » dans la phrase est :",
+      "options": [
+        "Complément d'objet",
+        "Complément d'objet indirect",
+        "Complément d'objet direct",
+        "Complément circonstanciel"
+      ],
+      "bonne": 1,
+      "explication": "Remettre les clefs à qui ? À moi : « m' » est COI. Le COD est « les clefs ». Même phrase qu'en 2018."
+    },
+    {
+      "id": "2021-80",
+      "n": 80,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "« En fin de réunion, la discussion est devenue oiseuse ; je suis alors parti. » Choisir le mot qui se rapproche le plus de « oiseuse ».",
+      "options": [
+        "utile",
+        "vaine",
+        "importante",
+        "intéressante"
+      ],
+      "bonne": 1,
+      "explication": "« Oiseux » : qui ne sert à rien, qui ne mène à rien. La fin de la phrase le confirme : on quitte une discussion inutile. Question déjà posée en 2018."
+    },
+    {
+      "id": "2021-81",
+      "n": 81,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Choisir l'expression à laquelle renvoie le pronom « en » dans la phrase suivante : « Tout problème complexe est vécu comme une énigme tant qu'on ne s'en est pas fait une représentation précise : il faut que l'élève y recherche des indices significatifs. »",
+      "options": [
+        "du problème",
+        "de l'énigme",
+        "des indices",
+        "de la représentation"
+      ],
+      "bonne": 0,
+      "explication": "On remplace « en » : se faire une représentation précise du problème. L'énigme n'est qu'une comparaison, et les indices arrivent après. Même question qu'en 2018."
+    },
+    {
+      "id": "2021-82",
+      "n": 82,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Quelle est l'expression correcte ?",
+      "options": [
+        "Je vous serai gré de bien vouloir",
+        "Je vous serais gré de bien vouloir",
+        "Je vous saurai gré de bien vouloir",
+        "Je vous saurais gré de bien vouloir"
+      ],
+      "bonne": 3,
+      "explication": "L'expression est « savoir gré », jamais « être gré » : A et B sont exclues. Dans une lettre, on demande poliment au conditionnel : « je vous saurais gré ». Question déjà posée en 2018."
+    },
+    {
+      "id": "2021-83",
+      "n": 83,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Je vous … quand j'… ma décision.",
+      "options": [
+        "aurais prévenu / avais pris",
+        "aurai prévenu / ai pris",
+        "ai prévenu / ai pris",
+        "préviendrai / aurai pris"
+      ],
+      "bonne": 3,
+      "explication": "Deux actions à venir : la décision sera prise d'abord, donc futur antérieur (« aurai pris »), puis l'annonce au futur simple (« préviendrai »). La question est aussi tombée en 2018 et en 2023."
+    },
+    {
+      "id": "2021-84",
+      "n": 84,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Une des contraintes du secteur de santé marocaine est la … des ressources humaines.",
+      "options": [
+        "pénurie",
+        "pinurie",
+        "pénuris",
+        "pinuri"
+      ],
+      "bonne": 0,
+      "explication": "« Pénurie » : manque de ce qui est nécessaire. Le nom est féminin et se termine par -ie."
+    },
+    {
+      "id": "2021-85",
+      "n": 85,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Donner l'intrus de ces mots :",
+      "options": [
+        "pleurer",
+        "sangloter",
+        "jouir",
+        "gémir"
+      ],
+      "bonne": 2,
+      "explication": "Pleurer, sangloter et gémir expriment la douleur ou la peine. « Jouir » exprime le plaisir."
+    },
+    {
+      "id": "2021-86",
+      "n": 86,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Parmi les phrases suivantes, laquelle est correcte ?",
+      "options": [
+        "Nous sommes arrivés à un consensus après de longs échanges fatiguants.",
+        "Nous sommes arrivés à un concensus après de longs échanges fatiguants.",
+        "Nous sommes arrivés à un concensus après de longs échanges fatigants.",
+        "Nous sommes arrivés à un consensus après de longs échanges fatigants."
+      ],
+      "bonne": 3,
+      "explication": "« Consensus » s'écrit avec un s, comme « consentir ». L'adjectif « fatigant » n'a pas de u ; « fatiguant » est le participe présent, toujours invariable."
+    },
+    {
+      "id": "2021-87",
+      "n": 87,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Sot, sceau, saut, seau sont des :",
+      "options": [
+        "homographes",
+        "synonymes",
+        "antonymes",
+        "homophones"
+      ],
+      "bonne": 3,
+      "explication": "Ces mots ont le même son, mais une écriture et un sens différents : homophones. Des homographes s'écriraient de la même façon."
+    },
+    {
+      "id": "2021-88",
+      "n": 88,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Le verbe « vendre » conjugué au passé simple, à la première personne du singulier, sera :",
+      "options": [
+        "vendis",
+        "vendai",
+        "vendais",
+        "vendus"
+      ],
+      "bonne": 0,
+      "explication": "Les verbes en -endre font leur passé simple en -is : je vendis, il vendit. « Vendais » est l'imparfait, « vendus » le participe passé au pluriel."
+    },
+    {
+      "id": "2021-89",
+      "n": 89,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Les plateformes de la Royal Air Maroc (RAM) connaissent une affluence record suite aux Hautes instructions Royales. « Affluence » dans cette phrase signifie :",
+      "options": [
+        "abondance",
+        "euphorie",
+        "augmentation",
+        "saturation"
+      ],
+      "bonne": 0,
+      "explication": "L'affluence est l'arrivée d'un très grand nombre de personnes : « abondance » est le terme le plus proche. « Augmentation » dit que le nombre monte, pas qu'il est élevé ; « saturation » dit que la limite est atteinte."
+    },
+    {
+      "id": "2021-90",
+      "n": 90,
+      "epreuve": "francais",
+      "type": "nombres",
+      "enonce": "Un aller-retour, avec voiture, coûtera 4 500 DH à une famille de quatre personnes. Le pluriel de « aller-retour » est :",
+      "options": [
+        "Aller-retours",
+        "Allers-retour",
+        "Allers-retours",
+        "Allées-retours"
+      ],
+      "bonne": 2,
+      "explication": "« Aller » et « retour » sont ici deux noms : chacun prend la marque du pluriel, des allers-retours."
+    },
+    {
+      "id": "2021-91",
+      "n": 91,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "« Elle montre à son frère les lettres qu'elle a reçues. » Les expressions « à son frère » et « les lettres qu'elle a reçues » seront remplacées par :",
+      "options": [
+        "le lui",
+        "la leur",
+        "lui en",
+        "les lui"
+      ],
+      "bonne": 3,
+      "explication": "« Les lettres… » est un COD pluriel : « les ». « À son frère » est un COI singulier : « lui ». À la 3e personne, le COD passe devant : elle les lui montre."
+    },
+    {
+      "id": "2021-92",
+      "n": 92,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Donnez le synonyme du mot « paradoxe ».",
+      "options": [
+        "contresens",
+        "accord",
+        "refus",
+        "consensus"
+      ],
+      "bonne": 0,
+      "explication": "Un paradoxe heurte la logique ou l'opinion commune. « Contresens » est la seule proposition qui garde l'idée de contradiction ; « accord » et « consensus » disent l'inverse."
+    },
+    {
+      "id": "2021-93",
+      "n": 93,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "« Quel était ton niveau de préparation à l'examen ? » « Quel » a pour fonction grammaticale :",
+      "options": [
+        "Attribut",
+        "Complément de manière",
+        "Sujet",
+        "Complément d'agent"
+      ],
+      "bonne": 0,
+      "explication": "Le sujet est « ton niveau de préparation ». Relié à lui par le verbe « être », « quel » est attribut du sujet."
+    },
+    {
+      "id": "2021-94",
+      "n": 94,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Cet enfant est très doué ; il … les problèmes difficiles",
+      "options": [
+        "résous",
+        "résout",
+        "résoud",
+        "résoue"
+      ],
+      "bonne": 1,
+      "explication": "Les verbes en -soudre perdent le d au présent : je résous, il résout. « Coudre » et « moudre », eux, le gardent : il coud, il moud."
+    },
+    {
+      "id": "2021-95",
+      "n": 95,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Mon ami m'affirmait qu'il les …",
+      "options": [
+        "avaient vu",
+        "avaient vus",
+        "avait vu",
+        "avait vus"
+      ],
+      "bonne": 3,
+      "explication": "Le sujet est « il » : « avait ». Le COD « les » est placé avant l'auxiliaire « avoir » : le participe s'accorde, « vus »."
+    },
+    {
+      "id": "2021-96",
+      "n": 96,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Le paysan était … à faucher ses champs, lorsque l'orage éclata.",
+      "options": [
+        "pré",
+        "près",
+        "prêt",
+        "prét"
+      ],
+      "bonne": 2,
+      "explication": "« Prêt à » : préparé, disposé à. « Près » se construit avec « de » : près de faucher. Un pré est une prairie."
+    },
+    {
+      "id": "2021-97",
+      "n": 97,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "Pour être un bon médecin d'urgences, il faut avoir des nerfs d'acier. « Avoir des nerfs d'acier » veut dire :",
+      "options": [
+        "avoir une maîtrise de soi",
+        "être optimiste",
+        "avoir une connaissance forte",
+        "être doué"
+      ],
+      "bonne": 0,
+      "explication": "L'acier évoque la solidité : garder son calme dans les situations les plus tendues."
+    },
+    {
+      "id": "2021-98",
+      "n": 98,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "« L'exercice 2020 a été marqué par un fort repli des échanges extérieurs. » Quelle est la forme active de cette phrase ?",
+      "options": [
+        "Un fort repli des échanges extérieurs marque l'exercice 2020",
+        "Un fort repli des échanges extérieurs a marqué l'exercice 2020",
+        "Un fort repli des échanges extérieurs marquait l'exercice 2020",
+        "Un fort repli des échanges extérieurs marqua l'exercice 2020"
+      ],
+      "bonne": 1,
+      "explication": "Le temps se lit sur « être » : « a été » est au passé composé. À l'actif, le verbe garde ce temps : « a marqué »."
+    },
+    {
+      "id": "2021-99",
+      "n": 99,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Toutes les craintes qu'elle a … étaient sans fondements",
+      "options": [
+        "fait naître",
+        "faites naître",
+        "fait née",
+        "faite naître"
+      ],
+      "bonne": 0,
+      "explication": "Le participe « fait » suivi d'un infinitif est toujours invariable, même si le COD est placé avant."
+    },
+    {
+      "id": "2021-100",
+      "n": 100,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Il a négocié l'affaire avec dextérité. « Dextérité » signifie :",
+      "options": [
+        "habileté",
+        "facilité",
+        "difficulté",
+        "rapidité"
+      ],
+      "bonne": 0,
+      "explication": "« Dextérité » vient du latin dexter, « droit » : l'adresse de la main droite, puis l'habileté en général. On peut être habile sans être rapide."
+    }
+  ]
+}

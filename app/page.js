@@ -11,7 +11,7 @@ import { LICENCE_SEMESTRES } from "../lib/coursTaxonomy";
 import { fsjesModule } from "../lib/fsjesChapitres";
 import { ESPACES_ACTIFS, espaceClass } from "../lib/espaces";
 import { EPREUVES, TYPES as TAFEM_TYPES } from "../lib/tafem";
-import { SUJETS as TAFEM_SUJETS } from "../lib/tafemDonnees";
+import { SUJETS as TAFEM_SUJETS, lireSujet as lireSujetTafem, nbQuestionsReelles } from "../lib/tafemDonnees";
 import HomeClient from "./HomeClient";
 import AdSlot from "./_shared/AdSlot";
 import BandeUniversites from "./_shared/BandeUniversites";
@@ -106,7 +106,7 @@ export default async function HomePage() {
   // Tuiles des niveaux : une ligne de chiffres sous le nom.
   const TUILES = {
     bac: { chiffres: `${matieresBac.length} matières · ${chapitresBac} chapitres · examens nationaux` },
-    postbac: { chiffres: `TAFEM : ${TAFEM_SUJETS.length * 100} questions réelles expliquées, générateur de tests` },
+    postbac: { chiffres: `TAFEM : ${nbQuestionsReelles()} questions réelles expliquées, générateur de tests` },
     prepa: { chiffres: "Sujets du CNAEM corrigés, cours de prépa" },
     licence: { chiffres: `${coursPublies.length + droitModules.length} modules · ${nombre(chapitresFsjes + chapitresDroit)} chapitres · ${licenceExc.length} sujets d'excellence` },
     master: { chiffres: `${nombre(master.length)} sujets réels · ${nombre(master.filter(aCorrige).length)} corrigés · ${etablissements} établissements` },
@@ -117,7 +117,7 @@ export default async function HomePage() {
   // d'ici affiche ses onglets.
   const CHIFFRES = {
     bac: [[matieresBac.length, "matières"], [chapitresBac, "chapitres"]],
-    postbac: [[TAFEM_SUJETS.length * 100, "questions réelles"], [TAFEM_TYPES.length, "fiches de méthode"]],
+    postbac: [[nbQuestionsReelles(), "questions réelles"], [TAFEM_TYPES.length, "fiches de méthode"]],
     licence: [[coursPublies.length + droitModules.length, "modules"], [chapitresFsjes + chapitresDroit, "chapitres"], [licenceExc.length, "sujets d'excellence"]],
     master: [[master.length, "sujets réels"], [master.filter(aCorrige).length, "corrigés"], [etablissements, "établissements"]],
   };
@@ -145,7 +145,7 @@ export default async function HomePage() {
     postbac: (
       <div className="home-links">
         {EPREUVES.map((e) => carte({ href: `/tafem/${e.slug}`, titre: e.label, icone: e.icon, ligne: `${e.nb} questions · méthode par type` }))}
-        {TAFEM_SUJETS.map((s) => carte({ href: `/tafem/sujets/${s.annee}`, titre: `Sujet TAFEM ${s.annee}`, icone: "file-pen", ligne: "100 réponses expliquées" }))}
+        {TAFEM_SUJETS.map((s) => carte({ href: `/tafem/sujets/${s.annee}`, titre: `Sujet TAFEM ${s.annee}`, icone: "file-pen", ligne: `${lireSujetTafem(s.annee).length} réponses expliquées` }))}
         {carte({ href: "/tafem/generateur", titre: "Générateur de tests", icone: "dice", ligne: "Par épreuve ou test complet" })}
       </div>
     ),
