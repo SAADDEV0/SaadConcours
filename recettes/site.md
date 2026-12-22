@@ -63,7 +63,7 @@ Plan, sources et niveaux de preuve : `PLAN_TAFEM.md`. L'espace Taalim reste supp
 - `node scripts/tafem/tester.mjs` : recalcule chaque modèle par une autre voie, 1 500 tirages. **Obligatoire** après
   toute modification des deux fichiers ci-dessus ou de la banque.
 - Pages : `app/tafem/` (guide, `[epreuve]`, `sujets/[annee]`, `generateur`). PDF d'un sujet ou d'un test :
-  `app/tafem/pdfTafem.js`, bouton `BoutonPdf.js` (fabriqué dans le navigateur, rien à déposer).
+  `app/tafem/pdfTafem.js`, bouton `BoutonPdf.js` (fabriqué dans le navigateur, rien à déposer), sous la fenêtre commune « Ton PDF se prépare… » (`app/_shared/pdfPrepa.js`).
 
 **« ajoute le sujet TAFEM <année> »**
 1. Trouver le livret (17 sujets sont déjà en ligne ; il manque 2020, 2025 et 2026), le lire page par

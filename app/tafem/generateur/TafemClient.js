@@ -5,6 +5,7 @@ import { mmss } from "../../_shared/genCommun";
 import { Icon } from "../../_shared/icons";
 import { EPREUVES, LETTRES, epreuveParCle, lienMethode, reponseDe, typeParCle, typesDe } from "../../../lib/tafem";
 import { pdfTafem } from "../pdfTafem";
+import { avecFenetrePdf } from "../../_shared/pdfPrepa";
 import { ORIGINES, construireTest, depuisHash, minutesPour, noter, versHash } from "../../../lib/tafemTirage";
 
 // Générateur de tests TAFEM (voir page.js). Trois phases : les réglages, le test
@@ -277,28 +278,33 @@ export default function TafemClient({ comptes, annees, manquantes = {} }) {
     }
   };
 
+  const fabriquerPdf = async () => {
+    const vrai = test.reglages.mode === "sujet" && !test.revision;
+    const doc = await pdfTafem({
+      etapes: test.etapes,
+      revision: !!test.revision,
+      ...(vrai ? { numero: (q) => q.n } : {}),
+      entete: {
+        eyebrow: "Test d'entraînement TAFEM · SaadConcours",
+        crumb: "Test TAFEM généré",
+        titre: "Test d'entraînement au TAFEM",
+        page: "Test d'entraînement au TAFEM",
+        cellules: [
+          ["Épreuve", titreTest],
+          ["Questions", String(questions.length)],
+          ["Barème", "+3 / −1 / 0"],
+          ["Date", new Date().toLocaleDateString("fr-FR")],
+        ],
+      },
+    });
+    doc.save("Test TAFEM - SaadConcours.pdf");
+  };
+
+  // Fenêtre sans suite proposée : l'élève est déjà dans son test.
   const telecharger = async () => {
     setPdf("en-cours");
     try {
-      const vrai = test.reglages.mode === "sujet" && !test.revision;
-      const doc = await pdfTafem({
-        etapes: test.etapes,
-        revision: !!test.revision,
-        ...(vrai ? { numero: (q) => q.n } : {}),
-        entete: {
-          eyebrow: "Test d'entraînement TAFEM · SaadConcours",
-          crumb: "Test TAFEM généré",
-          titre: "Test d'entraînement au TAFEM",
-          page: "Test d'entraînement au TAFEM",
-          cellules: [
-            ["Épreuve", titreTest],
-            ["Questions", String(questions.length)],
-            ["Barème", "+3 / −1 / 0"],
-            ["Date", new Date().toLocaleDateString("fr-FR")],
-          ],
-        },
-      });
-      doc.save("Test TAFEM - SaadConcours.pdf");
+      await avecFenetrePdf(fabriquerPdf);
       setPdf("");
     } catch {
       setPdf("erreur");

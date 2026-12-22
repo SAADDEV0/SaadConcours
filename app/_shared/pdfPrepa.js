@@ -6,7 +6,8 @@ import { formatPrix, produitImage } from "../../lib/boutique";
 // fenêtre occupe ce temps au lieu d'un bouton figé, puis propose UNE suite
 // utile au même module :
 //   - le cahier de préparation, quand le module ou le Master en a un ;
-//   - sinon l'examen blanc du module (cours), ou le générateur de concours.
+//   - sinon l'examen blanc du module (cours), ou le générateur de concours ;
+//   - pour un sujet du TAFEM, le même sujet à refaire avec chrono et note.
 // Règles (promotion discrète) : ouverte seulement après un clic sur
 // « Télécharger », jamais de pub dedans (interdit par AdSense/Ezoic dans une
 // fenêtre), le téléchargement n'attend jamais l'élève, et elle se ferme d'un
@@ -84,6 +85,15 @@ export const OFFRE_GENERATEUR = {
   titre: "Générateur de concours",
   contenu: "Choisis tes modules : un sujet d'entraînement tiré des vrais concours, avec sa correction",
 };
+
+export function offreTafem(annee) {
+  return {
+    type: "test",
+    href: `/tafem/generateur#e=${annee}`,
+    titre: `Refaire le TAFEM ${annee}`,
+    contenu: "Le sujet dans les conditions du concours, avec chrono et note",
+  };
+}
 
 function offreHtml(o, t) {
   if (!o) return "";
