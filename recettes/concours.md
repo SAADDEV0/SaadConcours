@@ -410,5 +410,6 @@ fiche) : aucune étude de cas ne doit passer en QCM.
 keep Droit — la FSJES, c'est l'économie-gestion et le droit »). Pages, console, données (`encg.json`, les
 4 sujets Taalim et leurs scans), niveaux `post_bac` / `taalim` et catégorie ENS retirés ; anciennes adresses en
 301 (`public/_redirects`). Les sujets de **Master** passés dans une ENCG restent des concours de Master (C1).
-Une demande « ajoute un cours ENCG », « ajoute un concours TAFEM » ou « ajoute un sujet Taalim » : **ne pas
-recréer l'espace**, le signaler et demander. Un sujet de Master d'une ENCG suit C1/C2.
+**Le TAFEM a été rouvert le 2026-12-22** (`/tafem`) : « ajoute un sujet TAFEM » suit X2 (`recettes/site.md`).
+Une demande « ajoute un cours ENCG » ou « ajoute un sujet Taalim » : **ne pas recréer l'espace**, le signaler et
+demander. Un sujet de Master d'une ENCG suit C1/C2.

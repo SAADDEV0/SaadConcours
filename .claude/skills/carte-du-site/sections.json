@@ -248,6 +248,52 @@
       ]
     },
     {
+      "id": "tafem",
+      "name": "Post-bac · TAFEM",
+      "espace": "postbac",
+      "role": "TAFEM (ENCG entrance test): guide, one method sheet per question type, real papers with every answer explained, and a test generator.",
+      "routes": [
+        "/tafem",
+        "/tafem/**"
+      ],
+      "data": [
+        "public/data/tafem/**"
+      ],
+      "files": [
+        "app/tafem/**",
+        "lib/tafem.js",
+        "lib/tafemProblemes.js",
+        "lib/tafemTirage.js",
+        "lib/tafemDonnees.js",
+        "scripts/tafem/**",
+        "PLAN_TAFEM.md"
+      ],
+      "admin": [],
+      "api": [],
+      "recipes": [
+        "X2"
+      ],
+      "links": [
+        {
+          "to": "concours",
+          "why": "the generator reuses the gen-* styles and the PDF builder (app/_shared/concoursPdf.js)"
+        },
+        {
+          "to": "prepa",
+          "why": "the guide links CPGE students to the CNAEM papers"
+        },
+        {
+          "to": "bac",
+          "why": "the 2nd-year Bac page links to /tafem"
+        }
+      ],
+      "rules": [
+        "JSON in public/data/tafem is generated: edit scripts/tafem/*.txt, then run construire.mjs and tester.mjs.",
+        "The competition only: no ENCG courses.",
+        "Press articles of the memory test are never reproduced."
+      ]
+    },
+    {
       "id": "prepa",
       "name": "Prépa ECT / ECS + CNAEM",
       "espace": "prepa",

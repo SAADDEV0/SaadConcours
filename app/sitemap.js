@@ -11,6 +11,8 @@ import { PREPA_OPTIONS, prepaModule, prepaModuleHref, prepaChapitreHref, prepaOp
 import { masterHref, masterHubs, villeHref, villeHubs } from "@/lib/concoursHubs";
 import { dateContenu, plusRecente, valeurChapitre, valeurModule, valeurBac, valeurPcgeHub, valeurPcgeClasse } from "@/lib/datesContenu";
 import DATES_CONTENU from "@/lib/datesContenu.json";
+import { EPREUVES } from "@/lib/tafem";
+import { SUJETS as TAFEM_SUJETS } from "@/lib/tafemDonnees";
 import * as planComptable from "@/lib/planComptable";
 import { PCGE, PCGE_HUB, pcgeClasseHref } from "@/lib/planComptable";
 
@@ -160,6 +162,17 @@ export default async function sitemap() {
     ...prepaPublies.flatMap((c) => moduleRoutes(c, prepaModule(c), prepaModuleHref(c), prepaChapitreHref)),
   ];
 
+  // TAFEM (/tafem) : datées par les sujets (lib/tafemDonnees.js, date_ajout / date_maj).
+  const tafemRoutes = [];
+  if (contenuOuvert("tafem")) {
+    const dateSujet = (s) => s.date_maj || s.date_ajout;
+    const derniere = plusRecenteConnue(TAFEM_SUJETS.map(dateSujet));
+    tafemRoutes.push({ url: `${SITE_URL}/tafem`, changeFrequency: "weekly", priority: 0.8, lastModified: derniere });
+    tafemRoutes.push({ url: `${SITE_URL}/tafem/generateur`, changeFrequency: "monthly", priority: 0.7, lastModified: derniere });
+    for (const e of EPREUVES) tafemRoutes.push(route(`/tafem/${e.slug}`, 0.7, derniere));
+    for (const s of TAFEM_SUJETS) tafemRoutes.push(route(`/tafem/sujets/${s.annee}`, 0.7, dateSujet(s)));
+  }
+
   const quizRoutes = quiz
     .filter((q) => q.available)
     .map((q) => ({
@@ -219,5 +232,5 @@ export default async function sitemap() {
     if (!r.lastModified && datesListes[r.url]) r.lastModified = datesListes[r.url];
   }
 
-  return [...staticRoutes, ...concoursRoutes, ...coursRoutes, ...droitRoutes, ...prepaRoutes, ...quizRoutes, ...blogRoutes, ...boutiqueRoutes, ...bacRoutes];
+  return [...staticRoutes, ...concoursRoutes, ...coursRoutes, ...droitRoutes, ...prepaRoutes, ...tafemRoutes, ...quizRoutes, ...blogRoutes, ...boutiqueRoutes, ...bacRoutes];
 }

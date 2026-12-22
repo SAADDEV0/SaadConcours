@@ -303,9 +303,14 @@ html.header-hidden header.site-header{transform:translateY(-100%);}
   .header-tool{display:none;}
   .search-box{width:170px;}
 }
-@media (max-width:1000px){
+/* 1060px : cinq espaces dans le header depuis l'espace Post-bac (2026-12-22). */
+@media (max-width:1060px){
   .search-box{display:none;}
   .search-btn{display:flex;}
+}
+@media (min-width:861px) and (max-width:940px){
+  .header-inner{gap:10px;}
+  .site-nav .nav-link{padding-left:10px; padding-right:10px;}
 }
 @media (max-width:860px){
   :root{--gutter:16px;}

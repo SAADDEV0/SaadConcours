@@ -1,0 +1,1513 @@
+{
+  "annee": 2023,
+  "questions": [
+    {
+      "id": "2023-1",
+      "n": 1,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En dessous de quelle disponibilité en eau douce, l'on peut dire qu'une région souffre du stress hydrique ?",
+      "options": [
+        "500 m³",
+        "1 000 m³",
+        "1 100 m³",
+        "1 500 m³"
+      ],
+      "bonne": 1,
+      "explication": "Le texte donne deux chiffres voisins : 500 m³, la situation du Maroc, et 1 000 m³, le seuil du stress hydrique. La question porte sur le seuil."
+    },
+    {
+      "id": "2023-2",
+      "n": 2,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Quel est le pourcentage du déficit en eau des grands barrages enregistré durant la période septembre 2022–mars 2023 par rapport aux apports moyens ?",
+      "options": [
+        "62 %",
+        "66 %",
+        "72 %",
+        "76 %"
+      ],
+      "bonne": 0,
+      "explication": "Étiquette à retenir : « apports des barrages, déficit de 62 % »."
+    },
+    {
+      "id": "2023-3",
+      "n": 3,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Que signifie l'acronyme PNAEPI ?",
+      "options": [
+        "Programme National pour l'Eau Potable et l'Irrigation.",
+        "Programme National Appliqué à l'Eau Potable et l'Irrigation.",
+        "Programme National d'Aménagement en Eau Potable et l'Irrigation.",
+        "Programme National Assisté en Eau Potable et en Irrigation."
+      ],
+      "bonne": 0,
+      "explication": "Un sigle développé dans le texte est presque toujours demandé : le « A » ne correspond ici à aucun mot du nom officiel cité."
+    },
+    {
+      "id": "2023-4",
+      "n": 4,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Dans sa première version, à combien s'élève en milliards de dirhams le coût de la mise en œuvre du PNAEPI ?",
+      "options": [
+        "115,4",
+        "115,5",
+        "116,4",
+        "116,5"
+      ],
+      "bonne": 0,
+      "explication": "Le programme est passé de 115,4 à 150 milliards. « Première version » désigne le montant de départ, celui de 2020."
+    },
+    {
+      "id": "2023-5",
+      "n": 5,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "Pour quelle période, le Maroc met-il en place le plan de l'eau en vue de faire face aux conséquences climatiques ?",
+      "options": [
+        "2020–2030.",
+        "2020–2040.",
+        "2020–2050.",
+        "2020–2060."
+      ],
+      "bonne": 2,
+      "explication": "Deux périodes se ressemblent dans le texte : le PNAEPI (2020–2027) et le Plan de l'eau (2020–2050)."
+    },
+    {
+      "id": "2023-6",
+      "n": 6,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Quelle est la capacité en m³/jour de la première station de dessalement déjà installée à Laâyoune ?",
+      "options": [
+        "10 000",
+        "15 000",
+        "26 000",
+        "62 000"
+      ],
+      "bonne": 2,
+      "explication": "26 000 (première station) + 26 000 (extension) + 10 000 (eaux souterraines) = 62 000. Les trois nombres du texte servent de pièges."
+    },
+    {
+      "id": "2023-7",
+      "n": 7,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "À l'horizon 2030, le Maroc ambitionne de disposer de :",
+      "options": [
+        "Une dizaine de stations de dessalement.",
+        "Une douzaine de stations de dessalement.",
+        "Une vingtaine de stations de dessalement.",
+        "Une trentaine de stations de dessalement."
+      ],
+      "bonne": 2,
+      "explication": "Objectif 2030 : une vingtaine de stations. À ne pas confondre avec le nombre actuel, 9."
+    },
+    {
+      "id": "2023-8",
+      "n": 8,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "De combien de stations de dessalement le Maroc dispose-t-il aujourd'hui ?",
+      "options": [
+        "6 stations",
+        "7 stations",
+        "8 stations",
+        "9 stations"
+      ],
+      "bonne": 3,
+      "explication": "« Aujourd'hui, neuf stations » : le chiffre actuel s'oppose à l'objectif de 2030."
+    },
+    {
+      "id": "2023-9",
+      "n": 9,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Quelle sera la capacité annuelle en m³ de la station de dessalement de Chtouka Aït Baha, suite à son extension ?",
+      "options": [
+        "135 millions",
+        "140 millions",
+        "145 millions",
+        "150 millions"
+      ],
+      "bonne": 1,
+      "explication": "La station produit 275 000 m³ par jour et atteindra 140 millions de m³ par an après extension. Bien distinguer « par jour » et « par an »."
+    },
+    {
+      "id": "2023-10",
+      "n": 10,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "En quelle année s'achèveront les travaux de construction de la station de dessalement de l'eau de mer à Dakhla ?",
+      "options": [
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "bonne": 2,
+      "explication": "Étiquette à retenir : « Dakhla, fin des travaux, 2025 »."
+    },
+    {
+      "id": "2023-11",
+      "n": 11,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Selon le Forum Économique Mondial, combien d'emplois sont appelés à disparaître d'ici cinq ans ?",
+      "options": [
+        "10 millions.",
+        "12 millions.",
+        "14 millions.",
+        "16 millions."
+      ],
+      "bonne": 2,
+      "explication": "C'est le chiffre du titre, et il se retrouve par calcul : 83 millions d'emplois détruits − 69 millions créés = 14 millions."
+    },
+    {
+      "id": "2023-12",
+      "n": 12,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "La quatrième édition du rapport du WEF vise à analyser comment les macro-tendances et l'adoption de technologies sont susceptibles de reconfigurer les marchés du travail au cours de la période :",
+      "options": [
+        "2023–2025.",
+        "2023–2026.",
+        "2023–2027.",
+        "2023–2028."
+      ],
+      "bonne": 2,
+      "explication": "Rapport de 2023, période de cinq années : 2023 à 2027."
+    },
+    {
+      "id": "2023-13",
+      "n": 13,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "La quatrième édition du rapport « Future of jobs » du WEF a été publiée :",
+      "options": [
+        "Le premier mars 2023.",
+        "Le premier avril 2023.",
+        "Le premier mai 2023.",
+        "Le premier juin 2023."
+      ],
+      "bonne": 2,
+      "explication": "La date tombe le jour de la fête du Travail, un bon repère pour un rapport sur l'emploi."
+    },
+    {
+      "id": "2023-14",
+      "n": 14,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "En 2023, le sommet sur la croissance a eu lieu à :",
+      "options": [
+        "Bruxelles.",
+        "Genève.",
+        "Londres.",
+        "Paris."
+      ],
+      "bonne": 1,
+      "explication": "Le Forum économique mondial a son siège près de Genève : l'association aide à retenir."
+    },
+    {
+      "id": "2023-15",
+      "n": 15,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Pour réaliser le rapport sur l'avenir du travail, combien d'entreprises de 45 pays ont été interrogées ?",
+      "options": [
+        "700",
+        "703",
+        "800",
+        "803"
+      ],
+      "bonne": 3,
+      "explication": "Retenir le nombre exact, pas l'arrondi : 803 entreprises, 45 pays."
+    },
+    {
+      "id": "2023-16",
+      "n": 16,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Au cours des cinq prochaines années, la prévision de taux de croissance des spécialistes des véhicules autonomes et électriques est de plus de :",
+      "options": [
+        "20 %",
+        "35 %",
+        "40 %",
+        "50 %"
+      ],
+      "bonne": 2,
+      "explication": "Le texte classe : véhicules autonomes 40 %, protection de l'environnement 35 %, autres métiers 30 %."
+    },
+    {
+      "id": "2023-17",
+      "n": 17,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Juste derrière les spécialistes des véhicules autonomes et électriques, quels sont les employés les plus recherchés ?",
+      "options": [
+        "Les experts en IA et apprentissage automatique.",
+        "Les professionnels de la protection de l'environnement.",
+        "Les spécialistes du développement durable.",
+        "Les ingénieurs Fintech."
+      ],
+      "bonne": 0,
+      "explication": "Une liste ordonnée se retient avec son ordre : véhicules, IA, environnement."
+    },
+    {
+      "id": "2023-18",
+      "n": 18,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Avant la fin de la décennie, quels sont les emplois qui devraient connaître le taux de déclin le plus rapide ?",
+      "options": [
+        "Emplois de caissiers de banque et de commis connexes.",
+        "Les conducteurs de camions lourds.",
+        "Les conducteurs d'autobus.",
+        "Les mécaniciens et réparateurs de machines."
+      ],
+      "bonne": 0,
+      "explication": "Les trois autres métiers sont cités dans le texte, mais parmi ceux qui créent le plus d'emplois."
+    },
+    {
+      "id": "2023-19",
+      "n": 19,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Quelle est la proportion des entreprises qui ont participé à l'élaboration du rapport sur l'avenir du travail et qui envisagent d'adopter l'IA, le big data et le cloud computing ?",
+      "options": [
+        "Plus de 1/4.",
+        "Plus de 1/2.",
+        "Plus de 2/3.",
+        "Plus de 3/4."
+      ],
+      "bonne": 3,
+      "explication": "Une fraction écrite dans le texte est une donnée comme une autre : la noter pendant la lecture."
+    },
+    {
+      "id": "2023-20",
+      "n": 20,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "D'après le rapport sur l'avenir du travail, quel est le pourcentage des emplois qui devrait être perturbé au cours des cinq prochaines années ?",
+      "options": [
+        "20 %",
+        "22 %",
+        "23 %",
+        "25 %"
+      ],
+      "bonne": 2,
+      "explication": "« Près d'un quart » est précisé entre parenthèses : 23 %. Le 25 % du texte concerne les pertes d'emplois liées à l'IA."
+    },
+    {
+      "id": "2023-21",
+      "n": 21,
+      "epreuve": "problemes",
+      "type": "intervalles",
+      "enonce": "Un escargot veut grimper au sommet d'un mur de 10 mètres de haut. Il se trouve qu'il se déplace d'une façon très particulière : pendant la journée il monte 3 mètres et durant la nuit il redescend de 2 mètres.\nEn partant de l'évidence qu'il débute son ascension un matin, combien de jours lui faudra-t-il pour accéder au sommet de ce mur ?",
+      "options": [
+        "9 jours",
+        "10 jours",
+        "11 jours",
+        "12 jours"
+      ],
+      "bonne": 1,
+      "explication": "Le calcul juste donne 8 jours : après 7 jours et 7 nuits, il est à 7 m ; le 8e jour, il monte 3 m et atteint 10 m. Cette réponse n'est pas proposée, le sujet contient donc une erreur. La réponse la plus proche de l'intention du sujet est 10 (1 m gagné par jour), mais ce raisonnement oublie que l'escargot ne redescend plus une fois arrivé.",
+      "reserve": true
+    },
+    {
+      "id": "2023-22",
+      "n": 22,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Compléter cette suite logique : 89 ; 87 ; 83 ; 77 ; 69 ; …",
+      "options": [
+        "47",
+        "53",
+        "59",
+        "62"
+      ],
+      "bonne": 2,
+      "explication": "On écrit les écarts : −2, −4, −6, −8. Le suivant est −10, donc 69 − 10 = 59."
+    },
+    {
+      "id": "2023-23",
+      "n": 23,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Si je permute les chiffres de mon âge, j'obtiens l'âge de ma fille. Quand cette dernière est née, j'avais entre 20 et 30 ans. Quel était mon âge à sa naissance ?",
+      "options": [
+        "26",
+        "27",
+        "28",
+        "29"
+      ],
+      "bonne": 1,
+      "explication": "L'écart entre un nombre de deux chiffres et le nombre permuté est toujours un multiple de 9. Entre 20 et 30, le seul multiple de 9 est 27."
+    },
+    {
+      "id": "2023-24",
+      "n": 24,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Aicha sort d'une salle de mariage et voit des enfants entourés de chats. Elle s'amuse à compter les têtes, les jambes et les pattes de ce drôle d'ensemble. Elle trouve 22 têtes et un total de 68 jambes et pattes. À votre avis, combien y a-t-il d'enfants et de chats ?",
+      "options": [
+        "(10 et 11)",
+        "(10 et 12)",
+        "(11 et 10)",
+        "(12 et 10)"
+      ],
+      "bonne": 1,
+      "explication": "22 têtes à 2 pattes = 44. Il en manque 68 − 44 = 24, soit 24 ÷ 2 = 12 chats, donc 10 enfants. L'ordre de la question est « enfants et chats » : (10 et 12)."
+    },
+    {
+      "id": "2023-25",
+      "n": 25,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Je suis un garçon. La dernière fois, au parc, lorsque je regardais autour de moi, je voyais autant de filles que de garçons. Mais si une fille regardait autour d'elle, elle aurait vu deux fois plus de garçons que de filles. Combien de personnes étaient au parc ?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "bonne": 2,
+      "explication": "Celui qui regarde ne se compte pas. G − 1 = F et G = 2(F − 1). Donc F + 1 = 2F − 2, F = 3 et G = 4 : 7 personnes."
+    },
+    {
+      "id": "2023-26",
+      "n": 26,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Un petit garçon raconte ses vacances : « il y a eu 11 jours de pluie ; pendant ces 11 jours, quand il pleuvait le matin, il faisait beau l'après-midi et s'il pleuvait l'après-midi, il avait fait beau le matin. »\nAu total, ce petit garçon a eu 9 matinées et 12 après-midis sans pluie. Combien de jours de vacances a eu ce petit garçon ?",
+      "options": [
+        "10",
+        "16",
+        "21",
+        "32"
+      ],
+      "bonne": 1,
+      "explication": "On compte les demi-journées : 9 + 12 = 21 sans pluie, et 11 avec pluie (une par jour de pluie). 21 + 11 = 32 demi-journées, soit 16 jours."
+    },
+    {
+      "id": "2023-27",
+      "n": 27,
+      "epreuve": "problemes",
+      "type": "vitesse",
+      "enonce": "Achraf peint une maison en 6 jours ; son collègue Brahim, lui, peut faire le même travail en 3 jours seulement. Combien de temps faudrait-il pour repeindre cette maison s'ils unissaient leurs forces ?",
+      "options": [
+        "1 jour et demi",
+        "2 jours",
+        "2 jours et demi",
+        "3 jours"
+      ],
+      "bonne": 1,
+      "explication": "On additionne les parts faites en un jour, jamais les durées : 1/6 + 1/3 = 1/2 maison par jour, donc 2 jours."
+    },
+    {
+      "id": "2023-28",
+      "n": 28,
+      "epreuve": "problemes",
+      "type": "ensembles",
+      "enonce": "Dans une classe de 30 élèves ayant soit dix ans, soit six ans, 16 d'entre eux sont des garçons, 13 ont six ans et 6 sont des filles qui n'ont pas dix ans. Combien d'élèves de cette classe sont des garçons de dix ans ?",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "15"
+      ],
+      "bonne": 1,
+      "explication": "Tableau à double entrée : 13 élèves de six ans dont 6 filles, donc 7 garçons de six ans. Garçons de dix ans : 16 − 7 = 9."
+    },
+    {
+      "id": "2023-29",
+      "n": 29,
+      "epreuve": "problemes",
+      "type": "ensembles",
+      "enonce": "Durant un test de mathématiques, 18 étudiants répondent correctement à la première question, 23 répondent correctement à la seconde question, 8 répondent correctement aux deux questions et 11 répondent incorrectement aux deux questions.\nCombien d'étudiants participent au test ?",
+      "options": [
+        "44",
+        "49",
+        "52",
+        "60"
+      ],
+      "bonne": 0,
+      "explication": "Au moins une bonne réponse : 18 + 23 − 8 = 33. On ajoute les 11 qui n'en ont aucune : 44."
+    },
+    {
+      "id": "2023-30",
+      "n": 30,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Amine dépense 30 % de son revenu pour payer ses impôts et 30 % du reste pour payer ses dépenses personnelles.\nQuel pourcentage de son revenu dépense-t-il pour ses dépenses personnelles ?",
+      "options": [
+        "9 %",
+        "17 %",
+        "21 %",
+        "30 %"
+      ],
+      "bonne": 2,
+      "explication": "Il reste 70 % après l'impôt, et 30 % de 70 % = 21 %."
+    },
+    {
+      "id": "2023-31",
+      "n": 31,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Trouver le nombre manquant, au croisement d'une colonne et d'une ligne.\nColonne : 36 ; 81 ; 121 ; ? ; 64. Ligne : 28 ; 84 ; ? ; 98 ; 21.",
+      "options": [
+        "49",
+        "91",
+        "144",
+        "289"
+      ],
+      "bonne": 0,
+      "explication": "La colonne ne contient que des carrés (6², 9², 11², 8²), la ligne que des multiples de 7. Un carré multiple de 7 : 49."
+    },
+    {
+      "id": "2023-32",
+      "n": 32,
+      "epreuve": "problemes",
+      "type": "moyennes",
+      "enonce": "La moyenne des âges des parents de Samir est 49 ans. Le père a huit ans de plus que la mère. Si la moyenne de l'âge de Samir et de celui de son père est 27 ans, quel est l'âge de Samir ?",
+      "options": [
+        "1 an",
+        "5 ans",
+        "9 ans",
+        "Les informations fournies ne permettent pas de répondre à la question."
+      ],
+      "bonne": 0,
+      "explication": "Moyenne 49 et écart 8 : le père a 49 + 4 = 53 ans. Samir + 53 = 2 × 27 = 54, donc Samir a 1 an."
+    },
+    {
+      "id": "2023-33",
+      "n": 33,
+      "epreuve": "problemes",
+      "type": "suffisance",
+      "enonce": "Dans un lycée, quelle proportion de garçons y a-t-il dans les classes de la 2e année Bac ?\n(1) 60 % des élèves du lycée sont des filles.\n(2) 25 % des élèves du lycée sont en 2e année Bac.",
+      "options": [
+        "L'information (1) permet à elle seule de répondre à la question, et l'information (2) à elle seule ne permet pas de répondre à la question.",
+        "L'information (2) permet à elle seule de répondre à la question, et l'information (1) à elle seule ne permet pas de répondre à la question.",
+        "Les deux informations (1) et (2) ensemble permettent de répondre à la question et aucune séparément ne le peut.",
+        "Les deux informations ensemble ne permettent pas de répondre à la question."
+      ],
+      "bonne": 3,
+      "explication": "On connaît la part des filles dans tout le lycée, pas dans les classes de 2e année Bac. Rien ne dit que la répartition y est la même : même ensemble, les informations ne suffisent pas."
+    },
+    {
+      "id": "2023-34",
+      "n": 34,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Le prix d'un fauteuil a augmenté une première fois de 25 %, puis encore de 25 %, et enfin, pendant les soldes, ce même fauteuil avait un rabais de 40 %. Quelle est l'affirmation vraie ?",
+      "options": [
+        "Le prix soldé est égal au prix initial.",
+        "Le prix soldé est supérieur de plus de 5 % au prix initial.",
+        "Le prix soldé est supérieur de moins de 5 % au prix initial.",
+        "Le prix soldé est inférieur de plus de 5 % au prix initial."
+      ],
+      "bonne": 3,
+      "explication": "On multiplie les coefficients : 1,25 × 1,25 × 0,60 = 0,9375. Le prix final est inférieur de 6,25 % au prix de départ."
+    },
+    {
+      "id": "2023-35",
+      "n": 35,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Aymen a acheté une voiture qui consomme 1 litre tous les 6 km en ville et 1 litre tous les 10 km en autoroute. Pendant un voyage, Aymen a utilisé 200 litres pour parcourir une distance totale de 1 800 km.\nCombien de km Aymen a-t-il roulé en ville ?",
+      "options": [
+        "150 km",
+        "175 km",
+        "300 km",
+        "1 500 km"
+      ],
+      "bonne": 2,
+      "explication": "En testant 300 km : 300 ÷ 6 = 50 litres en ville et 1 500 ÷ 10 = 150 litres sur autoroute, soit 200 litres. Partir des réponses est plus rapide que l'équation."
+    },
+    {
+      "id": "2023-36",
+      "n": 36,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "Laquelle des expressions suivantes est la plus petite sachant que le réel Q est strictement supérieur à 5 ?",
+      "options": [
+        "(Q+1)/5",
+        "Q/5",
+        "5/Q",
+        "5/(Q+1)"
+      ],
+      "bonne": 3,
+      "explication": "On prend une valeur simple, Q = 10 : 2,2 ; 2 ; 0,5 ; 5/11 ≈ 0,45. La plus petite est 5/(Q+1), car son dénominateur est le plus grand."
+    },
+    {
+      "id": "2023-37",
+      "n": 37,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "On considère la proposition suivante : « Je passerai mes vacances d'été en Égypte ou en Turquie ».\nLa négation de cette proposition est :",
+      "options": [
+        "Je ne passerai pas mes vacances d'été en Égypte ou en Turquie.",
+        "Je ne passerai pas mes vacances d'été en Égypte ni en Turquie.",
+        "Je ne partirai pas pendant les vacances d'été.",
+        "Je ne passerai pas mes vacances d'hiver en Égypte ou en Turquie."
+      ],
+      "bonne": 1,
+      "explication": "La négation de « A ou B » est « ni A ni B » : les deux destinations sont exclues."
+    },
+    {
+      "id": "2023-38",
+      "n": 38,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Un groupe d'étudiants décide d'acheter un cadeau d'anniversaire à leur ami. Cela leur coûtera 44 dirhams chacun. Cependant, si deux d'entre eux décident de ne pas payer, cela coûtera 52 dirhams aux payeurs. Combien coûte le cadeau ?",
+      "options": [
+        "410 DH",
+        "468 DH",
+        "518 DH",
+        "572 DH"
+      ],
+      "bonne": 3,
+      "explication": "44n = 52(n − 2), donc 8n = 104 et n = 13. Le cadeau coûte 44 × 13 = 572 DH. Raccourci : le prix doit être divisible par 44 et par 52, seul 572 convient."
+    },
+    {
+      "id": "2023-39",
+      "n": 39,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "La production totale des récoltes de 3 exploitations est de 65 800 tonnes. Le triple de la production de la 2e est égal aux 7/5 de celle de la 1re et aux 9/4 de celle de la 3e.\nQuelle est la production de chaque exploitation ?",
+      "options": [
+        "Prod1 = 31 500 tonnes ; Prod2 = 14 700 tonnes ; Prod3 = 19 600 tonnes",
+        "Prod1 = 14 700 tonnes ; Prod2 = 19 600 tonnes ; Prod3 = 31 500 tonnes",
+        "Prod1 = 31 500 tonnes ; Prod2 = 19 600 tonnes ; Prod3 = 14 700 tonnes",
+        "Prod1 = 19 600 tonnes ; Prod2 = 14 700 tonnes ; Prod3 = 31 500 tonnes"
+      ],
+      "bonne": 0,
+      "explication": "On teste : 3 × 14 700 = 44 100 ; 7/5 × 31 500 = 44 100 ; 9/4 × 19 600 = 44 100. Les trois sont égaux. Autre raccourci : 7/5 < 9/4 < 3, donc la 1re produit le plus et la 2e le moins."
+    },
+    {
+      "id": "2023-40",
+      "n": 40,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Quatre cases se suivent. Case 1 : le nombre 12 et un triangle dans un carré. Case 2 : le nombre 24 et un carré dans un hexagone. Case 3 : le nombre 15 et un triangle dans un pentagone.\nQuelle case peut compléter la série ?",
+      "options": [
+        "Le nombre 6 et un triangle dans un triangle",
+        "Le nombre 4 et un cercle dans un trapèze",
+        "Le nombre 16 et un triangle dans un pentagone",
+        "Le nombre 16 et un carré dans un carré"
+      ],
+      "bonne": 3,
+      "explication": "Le nombre est le produit des nombres de côtés : 4 × 3 = 12, 6 × 4 = 24, 5 × 3 = 15. Seul le carré dans le carré est juste : 4 × 4 = 16."
+    },
+    {
+      "id": "2023-41",
+      "n": 41,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Le Roi du Maroc Mohammed VI a décidé d'instaurer le Nouvel An amazigh comme jour férié national officiel payé. En quel mois du calendrier grégorien fête-t-on le Nouvel An amazigh ?",
+      "options": [
+        "Novembre",
+        "Décembre",
+        "Janvier",
+        "Février"
+      ],
+      "bonne": 2,
+      "explication": "Le Nouvel An amazigh (Id Yennayer) est un jour férié officiel fixé au 14 janvier, décision annoncée en mai 2023."
+    },
+    {
+      "id": "2023-42",
+      "n": 42,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Lequel de ces romans est une œuvre de Victor Hugo ?",
+      "options": [
+        "Germinal",
+        "L'Assommoir",
+        "Les Misérables",
+        "Le Père Goriot"
+      ],
+      "bonne": 2,
+      "explication": "Les Misérables (1862) est de Victor Hugo. Germinal et L'Assommoir sont de Zola, Le Père Goriot de Balzac."
+    },
+    {
+      "id": "2023-43",
+      "n": 43,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quel est le plus grand pays du monde en termes de superficie ?",
+      "options": [
+        "Le Canada",
+        "La Chine",
+        "Les États-Unis",
+        "La Russie"
+      ],
+      "bonne": 3,
+      "explication": "La Russie couvre environ 17 millions de km², loin devant le Canada (près de 10 millions)."
+    },
+    {
+      "id": "2023-44",
+      "n": 44,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Qui a inventé le téléphone ?",
+      "options": [
+        "Alexander Graham Bell",
+        "Guglielmo Marconi",
+        "Nikola Tesla",
+        "Thomas Edison"
+      ],
+      "bonne": 0,
+      "explication": "Bell dépose le brevet du téléphone en 1876. Marconi est associé à la radio, Edison à l'ampoule et au phonographe."
+    },
+    {
+      "id": "2023-45",
+      "n": 45,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Où auront lieu les Jeux olympiques de 2024 ?",
+      "options": [
+        "Paris",
+        "Madrid",
+        "Londres",
+        "Amsterdam"
+      ],
+      "bonne": 0,
+      "explication": "Paris a accueilli les Jeux d'été de 2024, après Tokyo et avant Los Angeles (2028).",
+      "reserve": true
+    },
+    {
+      "id": "2023-46",
+      "n": 46,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Qui a peint la Joconde ?",
+      "options": [
+        "Claude Monet",
+        "Léonard de Vinci",
+        "Pablo Picasso",
+        "Vincent van Gogh"
+      ],
+      "bonne": 1,
+      "explication": "La Joconde, peinte par Léonard de Vinci au début du XVIe siècle, est exposée au musée du Louvre."
+    },
+    {
+      "id": "2023-47",
+      "n": 47,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "L'Alhambra est l'un des monuments les plus connus de l'architecture arabo-musulmane. Il est situé à :",
+      "options": [
+        "Almeria",
+        "Cordoue",
+        "Grenade",
+        "Séville"
+      ],
+      "bonne": 2,
+      "explication": "L'Alhambra domine Grenade. À Cordoue se trouve la Grande Mosquée, à Séville la Giralda."
+    },
+    {
+      "id": "2023-48",
+      "n": 48,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quel est le plus grand pays d'Afrique en termes de population ?",
+      "options": [
+        "L'Afrique du Sud",
+        "L'Égypte",
+        "L'Éthiopie",
+        "Le Nigéria"
+      ],
+      "bonne": 3,
+      "explication": "Le Nigéria dépasse 200 millions d'habitants. En superficie, le plus grand pays d'Afrique est l'Algérie."
+    },
+    {
+      "id": "2023-49",
+      "n": 49,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Parmi ces équipes, laquelle n'a pas été qualifiée pour la Coupe du monde U-17 édition FIFA 2023 ?",
+      "options": [
+        "Le Mali",
+        "Le Maroc",
+        "Le Nigéria",
+        "Le Sénégal"
+      ],
+      "bonne": 2,
+      "explication": "Les qualifiés africains étaient le Sénégal, le Maroc, le Mali et le Burkina Faso."
+    },
+    {
+      "id": "2023-50",
+      "n": 50,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "La nouvelle marque automobile 100 % marocaine « Namx » fonctionne :",
+      "options": [
+        "à l'électrique",
+        "à l'essence",
+        "au gasoil",
+        "à l'hydrogène vert"
+      ],
+      "bonne": 3,
+      "explication": "Namx a présenté un véhicule alimenté à l'hydrogène, avec des capsules amovibles."
+    },
+    {
+      "id": "2023-51",
+      "n": 51,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "La finale de la Coupe d'Afrique des nations de football féminin, édition 2022, a opposé le Maroc :",
+      "options": [
+        "à l'Afrique du Sud",
+        "au Nigéria",
+        "au Sénégal",
+        "à la Zambie"
+      ],
+      "bonne": 0,
+      "explication": "L'Afrique du Sud a battu le Maroc 2-1 en finale, à Rabat."
+    },
+    {
+      "id": "2023-52",
+      "n": 52,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Quel est le principal partenaire commercial du Maroc ?",
+      "options": [
+        "L'Allemagne",
+        "L'Espagne",
+        "Les États-Unis",
+        "La France"
+      ],
+      "bonne": 1,
+      "explication": "L'Espagne est le premier partenaire commercial du Maroc, devant la France."
+    },
+    {
+      "id": "2023-53",
+      "n": 53,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Quel est le principal secteur économique au Maroc ?",
+      "options": [
+        "L'agriculture",
+        "L'industrie automobile",
+        "Les services financiers",
+        "Le tourisme"
+      ],
+      "bonne": 0,
+      "explication": "Parmi les quatre propositions, l'agriculture est celle qui pèse le plus dans l'emploi. En valeur, l'ensemble des services représente plus de la moitié du PIB, mais il n'est pas proposé.",
+      "reserve": true
+    },
+    {
+      "id": "2023-54",
+      "n": 54,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Dans quelle ville se trouve la célèbre tour penchée ?",
+      "options": [
+        "Barcelone",
+        "Munich",
+        "Rome",
+        "Pise"
+      ],
+      "bonne": 3,
+      "explication": "La tour de Pise, en Toscane (Italie), est le clocher de la cathédrale de la ville."
+    },
+    {
+      "id": "2023-55",
+      "n": 55,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quelle est la plus grande chaîne de montagnes du monde ?",
+      "options": [
+        "Les Alpes",
+        "Les Andes",
+        "L'Himalaya",
+        "Les Rocheuses"
+      ],
+      "bonne": 1,
+      "explication": "Les Andes sont la plus longue chaîne continentale (environ 7 000 km). L'Himalaya est la plus haute (Everest, 8 849 m). « La plus grande » est imprécis : l'étendue désigne les Andes.",
+      "reserve": true
+    },
+    {
+      "id": "2023-56",
+      "n": 56,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Quel pays est actuellement le plus grand exportateur mondial ?",
+      "options": [
+        "L'Allemagne",
+        "La Chine",
+        "Les États-Unis",
+        "Le Japon"
+      ],
+      "bonne": 1,
+      "explication": "La Chine est le premier exportateur mondial de marchandises, devant les États-Unis et l'Allemagne."
+    },
+    {
+      "id": "2023-57",
+      "n": 57,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Quel pays est le plus grand producteur de pétrole au monde ?",
+      "options": [
+        "L'Arabie saoudite",
+        "Les États-Unis",
+        "L'Iran",
+        "La Russie"
+      ],
+      "bonne": 1,
+      "explication": "Les États-Unis sont les premiers producteurs depuis la fin des années 2010, grâce au pétrole de schiste."
+    },
+    {
+      "id": "2023-58",
+      "n": 58,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Quel est le dernier pays à avoir adhéré à l'OTAN ?",
+      "options": [
+        "La Bosnie-Herzégovine",
+        "La Finlande",
+        "La Géorgie",
+        "La Suède"
+      ],
+      "bonne": 1,
+      "explication": "En juillet 2023, c'était la Finlande (4 avril 2023). Depuis, la Suède a adhéré à son tour, en mars 2024.",
+      "reserve": true
+    },
+    {
+      "id": "2023-59",
+      "n": 59,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Quelle est la plus grande économie d'Amérique du Sud ?",
+      "options": [
+        "L'Argentine",
+        "Le Brésil",
+        "Le Chili",
+        "La Colombie"
+      ],
+      "bonne": 1,
+      "explication": "Le Brésil a de loin le PIB le plus élevé d'Amérique du Sud ; il est membre du G20 et des BRICS."
+    },
+    {
+      "id": "2023-60",
+      "n": 60,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Quelle est l'organisation internationale responsable de la réglementation du commerce mondial ?",
+      "options": [
+        "OMC",
+        "OMS",
+        "OPEP",
+        "UNESCO"
+      ],
+      "bonne": 0,
+      "explication": "L'Organisation mondiale du commerce (OMC) a été créée par l'accord de Marrakech, signé en avril 1994."
+    },
+    {
+      "id": "2023-61",
+      "n": 61,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Quelle est la plus grande planète du système solaire ?",
+      "options": [
+        "Jupiter",
+        "Mars",
+        "Mercure",
+        "Saturne"
+      ],
+      "bonne": 0,
+      "explication": "Jupiter est la plus grande, Mercure la plus petite."
+    },
+    {
+      "id": "2023-62",
+      "n": 62,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Quelle est l'unité de mesure de la force ?",
+      "options": [
+        "Le Kelvin",
+        "Le Kilogramme",
+        "Le Mètre",
+        "Le Newton"
+      ],
+      "bonne": 3,
+      "explication": "Force : newton. Température : kelvin. Masse : kilogramme. Longueur : mètre."
+    },
+    {
+      "id": "2023-63",
+      "n": 63,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Quelle est l'organisation internationale créée en 1945 pour promouvoir la paix et la coopération entre les nations ?",
+      "options": [
+        "OCDE",
+        "OIT",
+        "OMS",
+        "ONU"
+      ],
+      "bonne": 3,
+      "explication": "L'ONU naît en 1945 (charte de San Francisco). L'OIT date de 1919, l'OMS de 1948, l'OCDE de 1961."
+    },
+    {
+      "id": "2023-64",
+      "n": 64,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Quelle est l'organisation chargée de la régulation du secteur des télécommunications au Maroc ?",
+      "options": [
+        "L'ANRT",
+        "La HACA",
+        "Maroc Télécom",
+        "L'ONDA"
+      ],
+      "bonne": 0,
+      "explication": "ANRT : télécommunications. HACA : audiovisuel. ONDA : aéroports. Maroc Télécom est un opérateur, pas un régulateur."
+    },
+    {
+      "id": "2023-65",
+      "n": 65,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "En quelle année a eu lieu la dernière révision constitutionnelle majeure au Maroc ?",
+      "options": [
+        "2010",
+        "2011",
+        "2013",
+        "2014"
+      ],
+      "bonne": 1,
+      "explication": "La Constitution actuelle a été adoptée par référendum le 1er juillet 2011."
+    },
+    {
+      "id": "2023-66",
+      "n": 66,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Sous quel règne, la Tour Hassan a-t-elle été construite au 12e siècle ?",
+      "options": [
+        "Les Almohades",
+        "Les Almoravides",
+        "Les Idrissides",
+        "Les Saadiens"
+      ],
+      "bonne": 0,
+      "explication": "Le sultan almohade Yacoub El Mansour lance le chantier à la fin du XIIe siècle. Même question qu'en 2022."
+    },
+    {
+      "id": "2023-67",
+      "n": 67,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "L'université, considérée par l'UNESCO comme étant la plus ancienne dans le monde, construite en 859 et encore en activité est :",
+      "options": [
+        "Université Al Quaraouiyine",
+        "Université de Bologne",
+        "Université de Salamanque",
+        "Université Al-Azhar"
+      ],
+      "bonne": 0,
+      "explication": "Al Quaraouiyine a été fondée à Fès en 859 par Fatima al-Fihriya."
+    },
+    {
+      "id": "2023-68",
+      "n": 68,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "La prochaine Coupe du monde FIFA 2026 sera organisée par les trois nations suivantes :",
+      "options": [
+        "États-Unis / Mexique / Canada",
+        "États-Unis / Mexique / Argentine",
+        "États-Unis / Brésil / Argentine",
+        "Mexique / Argentine / Brésil"
+      ],
+      "bonne": 0,
+      "explication": "Le Mondial 2026 a été organisé par les États-Unis, le Mexique et le Canada. Celui de 2030 revient au Maroc, à l'Espagne et au Portugal.",
+      "reserve": true
+    },
+    {
+      "id": "2023-69",
+      "n": 69,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Quelle est l'équipe nationale qui a remporté l'édition 2023 des Olympiades panafricaines des mathématiques ?",
+      "options": [
+        "Marocaine",
+        "Nigérienne",
+        "Sud-Africaine",
+        "Tunisienne"
+      ],
+      "bonne": 0,
+      "explication": "Le Maroc a terminé premier à Kigali, en mai 2023, devant l'Algérie et l'Afrique du Sud."
+    },
+    {
+      "id": "2023-70",
+      "n": 70,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Quelle est la fête nationale marocaine, célébrée le 20 août de chaque année ?",
+      "options": [
+        "La fête de la jeunesse",
+        "La fête de l'indépendance",
+        "La fête du Trône",
+        "La révolution du Roi et du peuple"
+      ],
+      "bonne": 3,
+      "explication": "20 août : Révolution du Roi et du Peuple (1953). 21 août : fête de la Jeunesse. 30 juillet : fête du Trône. 18 novembre : fête de l'Indépendance."
+    },
+    {
+      "id": "2023-71",
+      "n": 71,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Quelle est la forme passive de la phrase : « La tempête déracina plusieurs arbres » ?",
+      "options": [
+        "Plusieurs arbres déracinèrent la tempête",
+        "Plusieurs arbres furent déracinés par la tempête",
+        "Plusieurs arbres seront déracinés par la tempête",
+        "Plusieurs arbres étaient déracinés par la tempête"
+      ],
+      "bonne": 1,
+      "explication": "Le verbe est au passé simple : au passif, « être » se met au passé simple, « furent », suivi du participe accordé avec « arbres »."
+    },
+    {
+      "id": "2023-72",
+      "n": 72,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "« Le thym est une plante médicinale qui a des vertus curatives. » Le sens de cette phrase est :",
+      "options": [
+        "Le thym est une plante qui a des vertus calmantes",
+        "Le thym agit comme un somnifère",
+        "Le thym est une plante qui guérit",
+        "Le thym a des vertus qui permettent de maigrir"
+      ],
+      "bonne": 2,
+      "explication": "« Curatif » vient de « cure » : qui sert à guérir. Le contraire dans le temps est « préventif »."
+    },
+    {
+      "id": "2023-73",
+      "n": 73,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "« Des bénévoles étaient à pied d'œuvre pour achalander la boutique. » Quel est le sens du verbe « achalander » ?",
+      "options": [
+        "approvisionner",
+        "consumer",
+        "déposséder",
+        "épuiser"
+      ],
+      "bonne": 0,
+      "explication": "Dans l'usage courant, une boutique bien achalandée est bien approvisionnée. Au sens premier, « achalandé » veut dire « qui a beaucoup de clients »."
+    },
+    {
+      "id": "2023-74",
+      "n": 74,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "De ces verbes, lequel est du 3e groupe ?",
+      "options": [
+        "Finir",
+        "Fournir",
+        "Courir",
+        "Polir"
+      ],
+      "bonne": 2,
+      "explication": "Test : le participe présent. « Finissant, fournissant, polissant » (2e groupe), mais « courant » : 3e groupe."
+    },
+    {
+      "id": "2023-75",
+      "n": 75,
+      "epreuve": "francais",
+      "type": "nombres",
+      "enonce": "Lequel de ces noms est féminin ?",
+      "options": [
+        "Agrume",
+        "Arcane",
+        "Auspices",
+        "Offre"
+      ],
+      "bonne": 3,
+      "explication": "On dit un agrume, un arcane, d'heureux auspices, mais une offre."
+    },
+    {
+      "id": "2023-76",
+      "n": 76,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "« Les jeunes candidats sont animés par leur motivation pour passer le concours. » Quelle est la fonction grammaticale de « par leur motivation » ?",
+      "options": [
+        "Complément d'adjectif",
+        "COI",
+        "COD",
+        "Complément d'agent"
+      ],
+      "bonne": 3,
+      "explication": "La phrase est au passif. À l'actif : « leur motivation anime les candidats ». Le groupe introduit par « par » fait l'action : complément d'agent."
+    },
+    {
+      "id": "2023-77",
+      "n": 77,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel est l'antonyme de « précaire » ?",
+      "options": [
+        "Instable",
+        "Durable",
+        "Séculaire",
+        "Éphémère"
+      ],
+      "bonne": 1,
+      "explication": "« Précaire » signifie fragile, qui peut cesser à tout moment. « Instable » et « éphémère » sont des synonymes : le piège est de lire trop vite « antonyme »."
+    },
+    {
+      "id": "2023-78",
+      "n": 78,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "C'est un témoin digne de …",
+      "options": [
+        "foi",
+        "foie",
+        "fois",
+        "foix"
+      ],
+      "bonne": 0,
+      "explication": "« Digne de foi » : à qui l'on peut faire confiance. Le foie est l'organe, une fois marque la répétition."
+    },
+    {
+      "id": "2023-79",
+      "n": 79,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Tu ne peux imaginer les choses que je me suis …",
+      "options": [
+        "dites",
+        "dit",
+        "dis",
+        "dite"
+      ],
+      "bonne": 0,
+      "explication": "Verbe pronominal : on cherche le COD. Je me suis dit quoi ? « que », mis pour « les choses », placé avant : accord au féminin pluriel."
+    },
+    {
+      "id": "2023-80",
+      "n": 80,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "C'est le monsieur … je t'ai parlé hier … m'a tout raconté",
+      "options": [
+        "dont / qui",
+        "dont / laquelle",
+        "que / qui",
+        "que / lequel"
+      ],
+      "bonne": 0,
+      "explication": "Parler de quelqu'un : « dont ». Puis le pronom est sujet de « a raconté » : « qui »."
+    },
+    {
+      "id": "2023-81",
+      "n": 81,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Une argumentation fallacieuse est une argumentation …",
+      "options": [
+        "interdite",
+        "sincère",
+        "structurée",
+        "trompeuse"
+      ],
+      "bonne": 3,
+      "explication": "« Fallacieux » : qui cherche à tromper. Même famille que « fallace »."
+    },
+    {
+      "id": "2023-82",
+      "n": 82,
+      "epreuve": "francais",
+      "type": "nombres",
+      "enonce": "Quel est le nombre mal orthographié ?",
+      "options": [
+        "six mille huit cents",
+        "deux cent",
+        "quatre-vingt-dix",
+        "deux cent trente-deux"
+      ],
+      "bonne": 1,
+      "explication": "« Cent » multiplié et placé en fin de nombre prend un s : deux cents. Il le perd s'il est suivi d'un autre nombre : deux cent trente-deux."
+    },
+    {
+      "id": "2023-83",
+      "n": 83,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Avec les Soft Skills, les étudiants … des compétences relatives à la manière de se comporter ou d'agir",
+      "options": [
+        "acquerront",
+        "acquereront",
+        "aquerront",
+        "aquereront"
+      ],
+      "bonne": 0,
+      "explication": "Futur de « acquérir » : j'acquerrai, avec deux r et sans e entre eux, comme « courir » et « mourir ». Le verbe s'écrit avec « acq- »."
+    },
+    {
+      "id": "2023-84",
+      "n": 84,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Il faut bien … dire que … n'est pas par l'oisiveté que … construit une carrière",
+      "options": [
+        "se, se, se",
+        "se, ce, ce",
+        "se, ce, se",
+        "ce, ce, se"
+      ],
+      "bonne": 2,
+      "explication": "« Se » devant un verbe pronominal (se dire, se construire), « ce » devant « est »."
+    },
+    {
+      "id": "2023-85",
+      "n": 85,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Elle cassa la noix de cola … mangea une partie",
+      "options": [
+        "et",
+        "et en",
+        "et y",
+        "et la"
+      ],
+      "bonne": 1,
+      "explication": "Une partie de la noix : le complément introduit par « de » est repris par « en »."
+    },
+    {
+      "id": "2023-86",
+      "n": 86,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Depuis que mon fils est au collège, on … beaucoup de travail",
+      "options": [
+        "exige",
+        "exige de lui",
+        "en exige",
+        "l'exige"
+      ],
+      "bonne": 1,
+      "explication": "On exige quelque chose de quelqu'un : « on exige de lui beaucoup de travail ». « En » ferait double emploi avec « de travail »."
+    },
+    {
+      "id": "2023-87",
+      "n": 87,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "La glossophobie est la peur :",
+      "options": [
+        "des lieux publics",
+        "de parler en public",
+        "d'être victime des moqueries",
+        "des lieux clos"
+      ],
+      "bonne": 1,
+      "explication": "« Glosso- » : la langue, la parole. Lieux publics : agoraphobie. Lieux clos : claustrophobie."
+    },
+    {
+      "id": "2023-88",
+      "n": 88,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "On risque de tomber dans un piège … on ne pourrait pas sortir",
+      "options": [
+        "qu'",
+        "dont",
+        "de quoi",
+        "dans lequel"
+      ],
+      "bonne": 1,
+      "explication": "On sort d'un piège : le pronom relatif qui remplace « de » est « dont »."
+    },
+    {
+      "id": "2023-89",
+      "n": 89,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Il s'est demandé … faisait le service des …",
+      "options": [
+        "que … eaux ?",
+        "que … eaux.",
+        "ce que … eaux ?",
+        "ce que … eau."
+      ],
+      "bonne": 2,
+      "explication": "À l'interrogation indirecte, « que » devient « ce que » et la phrase se termine par un point : « ce que faisait le service des eaux. » Aucune proposition n'est entièrement juste ; la seule qui garde « ce que » et « eaux » comporte seulement une erreur de ponctuation.",
+      "reserve": true
+    },
+    {
+      "id": "2023-90",
+      "n": 90,
+      "epreuve": "francais",
+      "type": "coherence",
+      "enonce": "« La culture est l'un des concepts les plus importants de la sociologie. … l'impression … au sein du public, selon laquelle la culture est le sujet … de la sociologie … »",
+      "options": [
+        "Donc / existant / unique / est vraie",
+        "C'est pourquoi / qui s'est créée / premier / est fausse",
+        "Toutefois / qui s'est répandue / marginal / est trompeuse",
+        "Cependant / qui s'est ancrée / unique / est fausse"
+      ],
+      "bonne": 3,
+      "explication": "La première phrase dit « l'un des concepts » : la suite corrige l'idée qu'il serait le seul. Il faut donc une opposition (cependant), « unique » et « fausse »."
+    },
+    {
+      "id": "2023-91",
+      "n": 91,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Dans la phrase suivante, quelle est la préposition adéquate ?\n« Il est difficile de concilier les études … les hobbies »",
+      "options": [
+        "avec",
+        "dans",
+        "par",
+        "sans"
+      ],
+      "bonne": 0,
+      "explication": "On concilie une chose avec une autre (ou une chose et une autre)."
+    },
+    {
+      "id": "2023-92",
+      "n": 92,
+      "epreuve": "francais",
+      "type": "coherence",
+      "enonce": "… deux systèmes est que le premier se base sur … alors que le second se base sur la logique.",
+      "options": [
+        "La ressemblance entre les / le sentiment",
+        "L'élément commun aux / l'impression",
+        "La différence entre les / l'imagination",
+        "Ce qui distingue les / l'appréciation"
+      ],
+      "bonne": 2,
+      "explication": "« Alors que » annonce une opposition : il faut « la différence », et un terme qui s'oppose nettement à la logique, « l'imagination »."
+    },
+    {
+      "id": "2023-93",
+      "n": 93,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "La signification contraire du mot « préjudiciable » est :",
+      "options": [
+        "Salutaire",
+        "Sectaire",
+        "Dommageable",
+        "Nuisible"
+      ],
+      "bonne": 0,
+      "explication": "« Préjudiciable » : qui cause un tort. « Dommageable » et « nuisible » sont des synonymes ; le contraire est « salutaire », bénéfique."
+    },
+    {
+      "id": "2023-94",
+      "n": 94,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "C'est vraiment un temps à ne pas mettre un … dehors.",
+      "options": [
+        "chien",
+        "chat",
+        "nez",
+        "doigt"
+      ],
+      "bonne": 0,
+      "explication": "L'expression figée est « un temps à ne pas mettre un chien dehors » : un très mauvais temps."
+    },
+    {
+      "id": "2023-95",
+      "n": 95,
+      "epreuve": "francais",
+      "type": "coherence",
+      "enonce": "Lorsque l'on dit que la persuasion est … mais qu'au contraire l'explication est …, on ne prétend pas dire qu'il n'y a pas de place dans la persuasion pour … . Bien au contraire, les choses deviendraient plus persuasives si elles se basaient sur une analyse …",
+      "options": [
+        "objective / subjective / la subjectivité / objective",
+        "subjective / objective / la subjectivité / objective",
+        "objective / subjective / l'objectivité / objective",
+        "subjective / objective / l'objectivité / objective"
+      ],
+      "bonne": 3,
+      "explication": "Persuader touche aux sentiments (subjectif), expliquer s'appuie sur les faits (objectif). La suite nuance : la persuasion garde une place pour l'objectivité."
+    },
+    {
+      "id": "2023-96",
+      "n": 96,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Je vous … quand j'… ma décision.",
+      "options": [
+        "aurais prévenu / avais pris",
+        "aurais prévenu / ai pris",
+        "préviendrais / aurai pris",
+        "préviendrai / aurai pris"
+      ],
+      "bonne": 3,
+      "explication": "Futur simple pour l'action principale, futur antérieur pour celle qui sera terminée avant. Question déjà posée en 2018."
+    },
+    {
+      "id": "2023-97",
+      "n": 97,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Choisissez le terme dont le sens se rapproche le plus du terme « incurie ».\n« Cette affaire a mis au jour l'incurie de certains des soignants. »",
+      "options": [
+        "l'attention",
+        "la sollicitude",
+        "la négligence",
+        "la vélocité"
+      ],
+      "bonne": 2,
+      "explication": "« In- » (sans) et « -curie » (soin, comme dans « cure ») : manque de soin, négligence."
+    },
+    {
+      "id": "2023-98",
+      "n": 98,
+      "epreuve": "francais",
+      "type": "coherence",
+      "enonce": "Complétez les phrases suivantes avec les groupes de mots qui vous semblent assurer la meilleure cohérence textuelle :\nIl choisira l'école dans laquelle il fera ses études … il aura recueilli tous les renseignements voulus. … il va devoir faire un choix entre neuf écoles, … dix.",
+      "options": [
+        "quand / Mais / vraisemblablement",
+        "lorsque / Après tout / et même",
+        "pendant qu' / A fortiori / peut-être",
+        "après qu' / A priori / voire"
+      ],
+      "bonne": 3,
+      "explication": "« Après que » se construit avec le futur antérieur, « a priori » annonce une estimation, et « voire » renchérit : neuf, voire dix."
+    },
+    {
+      "id": "2023-99",
+      "n": 99,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Parmi les propositions suivantes, laquelle fait figure d'intruse ?",
+      "options": [
+        "La mer est sans route, la mer est sans explication",
+        "Tout son labeur ne représente en réalité qu'une goutte d'eau dans l'océan du travail qu'il reste à accomplir",
+        "Son explication était claire comme de l'eau de roche",
+        "Il y a un véritable gouffre entre le champion du monde et ses rivaux"
+      ],
+      "bonne": 3,
+      "explication": "Les trois premières phrases emploient le vocabulaire de l'eau (mer, goutte d'eau, océan, eau de roche). La dernière parle d'un gouffre, sans eau. L'énoncé ne précise pas le critère : le champ lexical est le plus solide.",
+      "reserve": true
+    },
+    {
+      "id": "2023-100",
+      "n": 100,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Elles se sont … et se sont … pendant une heure.",
+      "options": [
+        "téléphonées / parlées",
+        "téléphonées / parlé",
+        "téléphoné / parlé",
+        "téléphoné / parlées"
+      ],
+      "bonne": 2,
+      "explication": "On téléphone à quelqu'un, on parle à quelqu'un : « se » est COI, il n'y a pas de COD, donc aucun accord."
+    }
+  ]
+}

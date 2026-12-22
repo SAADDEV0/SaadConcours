@@ -1,0 +1,1511 @@
+{
+  "annee": 2022,
+  "questions": [
+    {
+      "id": "2022-1",
+      "n": 1,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En 2022, selon le gouverneur de BAM, le taux de croissance de l'économie marocaine ne dépassera pas :",
+      "options": [
+        "0,7 %",
+        "1,4 %",
+        "1,7 %",
+        "2 %"
+      ],
+      "bonne": 0,
+      "explication": "Croissance 2022 : 0,7 %, après 7,3 % en 2021. Le 1,4 % est l'inflation de 2021, le 2 % une croissance possible si la pluie revenait."
+    },
+    {
+      "id": "2022-2",
+      "n": 2,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le gouverneur de BAM a annoncé mardi 22 mars à Rabat que l'inflation au Maroc atteindra en 2022 :",
+      "options": [
+        "1,4 %",
+        "1,8 %",
+        "4,7 %",
+        "4,8 %"
+      ],
+      "bonne": 2,
+      "explication": "Trois taux d'inflation dans le texte : 1,4 % en 2021, 1,8 % prévu au départ, 4,7 % annoncé pour 2022."
+    },
+    {
+      "id": "2022-3",
+      "n": 3,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Quel était le taux d'inflation au Maroc en 2021 ?",
+      "options": [
+        "1,4 %",
+        "1,5 %",
+        "1,6 %",
+        "1,8 %"
+      ],
+      "bonne": 0,
+      "explication": "Il faut attacher chaque taux à son année : 2021, c'est 1,4 %."
+    },
+    {
+      "id": "2022-4",
+      "n": 4,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Quel est le levier qui permettra de dégager 4,5 milliards de dirhams supplémentaires en vue de renflouer les caisses de l'État ?",
+      "options": [
+        "Les recettes générées par les résultats du groupe OCP.",
+        "Les recettes générées par les résultats de l'industrie de l'automobile.",
+        "Les recettes générées par les résultats de l'industrie aéronautique.",
+        "Les transferts des MRE."
+      ],
+      "bonne": 0,
+      "explication": "Deux leviers : les financements innovants, puis les recettes de monopole, qui viennent surtout de l'OCP (4,5 milliards)."
+    },
+    {
+      "id": "2022-5",
+      "n": 5,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Quelles étaient les prévisions initiales relatives à l'inflation au Maroc, annoncées par la BAM, avant la tenue de la réunion du mardi 22 mars à Rabat ?",
+      "options": [
+        "1,4 %",
+        "1,6 %",
+        "1,7 %",
+        "1,8 %"
+      ],
+      "bonne": 3,
+      "explication": "« Prévisions initiales » : 1,8 %, corrigées ensuite à 4,7 %."
+    },
+    {
+      "id": "2022-6",
+      "n": 6,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Quel était le taux de croissance de l'économie marocaine en 2021 ?",
+      "options": [
+        "3,7 %",
+        "4,6 %",
+        "4,7 %",
+        "7,3 %"
+      ],
+      "bonne": 3,
+      "explication": "« Rebond de 7,3 % en 2021 ». Les autres taux sont le déficit du compte courant 2023 (3,7 %), la croissance prévue en 2023 (4,6 %) et l'inflation (4,7 %)."
+    },
+    {
+      "id": "2022-7",
+      "n": 7,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Selon le gouverneur de BAM, la production céréalière lors d'une année agricole moyenne s'élève à :",
+      "options": [
+        "70 millions de quintaux.",
+        "75 millions de quintaux.",
+        "85 millions de quintaux.",
+        "103,2 millions de quintaux."
+      ],
+      "bonne": 1,
+      "explication": "Trois récoltes : 25 millions en 2022, 103,2 millions l'année précédente, 75 millions pour une année moyenne."
+    },
+    {
+      "id": "2022-8",
+      "n": 8,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Dans le texte, que signifie LPL ?",
+      "options": [
+        "Ligne de Précaution et de Liquidité.",
+        "Ligne de Prévision et de Liquidité.",
+        "Loi de Précaution et de Liquidité.",
+        "Loi de Prévision et de Liquidité."
+      ],
+      "bonne": 0,
+      "explication": "La LPL est une ligne de crédit du FMI, à titre de précaution. Un sigle développé dans le texte est à retenir mot à mot."
+    },
+    {
+      "id": "2022-9",
+      "n": 9,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En 2021, les transferts des MRE ont atteint le record de :",
+      "options": [
+        "79,3 milliards de dirhams.",
+        "83,3 milliards de dirhams.",
+        "93,3 milliards de dirhams.",
+        "103,3 milliards de dirhams."
+      ],
+      "bonne": 2,
+      "explication": "Record de 2021 : 93,3 milliards. Le 79,3 est la prévision pour 2022."
+    },
+    {
+      "id": "2022-10",
+      "n": 10,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Quelles étaient les prévisions de l'exécutif initialement prévues dans la loi de finances relativement aux financements innovants ?",
+      "options": [
+        "8 milliards de dirhams.",
+        "10 milliards de dirhams.",
+        "12 milliards de dirhams.",
+        "20 milliards de dirhams."
+      ],
+      "bonne": 2,
+      "explication": "12 milliards au départ, 20 milliards attendus, soit un surplus de 8 milliards. Les trois nombres sont proposés : « initialement » désigne 12."
+    },
+    {
+      "id": "2022-11",
+      "n": 11,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Pour lutter contre le stress hydrique, le ministre de l'Équipement et de l'eau a proposé au parlement une feuille de route composée de :",
+      "options": [
+        "Trois axes.",
+        "Quatre axes.",
+        "Cinq axes.",
+        "Six axes."
+      ],
+      "bonne": 1,
+      "explication": "Barrages, dessalement, eaux usées, lutte contre le gaspillage : quatre axes. Recompter la liste vaut mieux que retenir le nombre seul."
+    },
+    {
+      "id": "2022-12",
+      "n": 12,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Selon le ministère de l'Équipement et de l'eau, le nombre de nouveaux contrats de nappes phréatiques mis en place en 2022 s'élève à :",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "bonne": 1,
+      "explication": "Étiquette à retenir : « contrats de nappe, 6, en 2022 »."
+    },
+    {
+      "id": "2022-13",
+      "n": 13,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Selon le ministère de l'équipement et de l'eau, les apports en eau pour la saison 2022 connaîtront une diminution de :",
+      "options": [
+        "33 %",
+        "54 %",
+        "70 %",
+        "80 %"
+      ],
+      "bonne": 3,
+      "explication": "Apports : −80 %. Le 33 % est le taux de remplissage des barrages."
+    },
+    {
+      "id": "2022-14",
+      "n": 14,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En 2022, le taux de remplissage des barrages a atteint :",
+      "options": [
+        "32 %",
+        "33 %",
+        "42 %",
+        "43 %"
+      ],
+      "bonne": 1,
+      "explication": "Le taux de 33 % est cité deux fois dans le texte : une donnée répétée a de fortes chances d'être demandée."
+    },
+    {
+      "id": "2022-15",
+      "n": 15,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "L'objectif global du programme de renforcement des barrages prévoit à l'horizon 2027, la réalisation de :",
+      "options": [
+        "16 barrages.",
+        "19 barrages.",
+        "20 barrages.",
+        "24 barrages."
+      ],
+      "bonne": 2,
+      "explication": "16 barrages lancés, 20 à l'horizon 2027. 19 et 24 sont des capacités en milliards de m³."
+    },
+    {
+      "id": "2022-16",
+      "n": 16,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Laquelle des villes suivantes bénéficiera des projets de dessalement de l'eau de mer ?",
+      "options": [
+        "Essaouira.",
+        "Rabat.",
+        "Safi.",
+        "Tanger."
+      ],
+      "bonne": 2,
+      "explication": "Villes citées : Dakhla, Agadir, Casablanca, Safi et El Jadida (Jorf Lasfar)."
+    },
+    {
+      "id": "2022-17",
+      "n": 17,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "La capacité totale de stockage des barrages au Maroc, à l'horizon 2027, s'élèvera à :",
+      "options": [
+        "19 milliards de mètres cubes.",
+        "20 milliards de mètres cubes.",
+        "24 milliards de mètres cubes.",
+        "25 milliards de mètres cubes."
+      ],
+      "bonne": 2,
+      "explication": "La capacité passe de 19 à 24 milliards de m³. « À l'horizon 2027 » désigne la valeur d'arrivée."
+    },
+    {
+      "id": "2022-18",
+      "n": 18,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le programme de dessalement de l'eau de mer prévoit la construction d'une :",
+      "options": [
+        "dizaine de stations.",
+        "quinzaine de stations.",
+        "vingtaine de stations.",
+        "trentaine de stations."
+      ],
+      "bonne": 2,
+      "explication": "Une vingtaine de stations : le même objectif revient dans le texte du TAFEM 2023."
+    },
+    {
+      "id": "2022-19",
+      "n": 19,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Des stations de dessalement de l'eau de mer ont été lancées dans les villes suivantes :",
+      "options": [
+        "Agadir et Casablanca.",
+        "Agadir et Jorf Lasfar",
+        "Dakhla et Agadir.",
+        "Dakhla et Casablanca."
+      ],
+      "bonne": 2,
+      "explication": "Déjà lancées : Dakhla et Agadir. Casablanca, Safi et Jorf Lasfar sont encore des projets."
+    },
+    {
+      "id": "2022-20",
+      "n": 20,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Selon le ministère de l'Équipement et de l'eau, le nombre de barrages collinaires prévu d'ici à 2023 sera de :",
+      "options": [
+        "100 barrages.",
+        "110 barrages.",
+        "120 barrages.",
+        "130 barrages."
+      ],
+      "bonne": 2,
+      "explication": "Dernière donnée du texte : 120 barrages collinaires. La fin d'un texte est souvent lue trop vite."
+    },
+    {
+      "id": "2022-21",
+      "n": 21,
+      "epreuve": "problemes",
+      "type": "ensembles",
+      "enonce": "Dans une ville donnée, sur 100 adultes, 85 sont mariés et 80 propriétaires d'une maison. Quel est le nombre minimum de ceux qui sont à la fois mariés et propriétaires d'une maison ?",
+      "options": [
+        "5",
+        "65",
+        "70",
+        "80"
+      ],
+      "bonne": 1,
+      "explication": "Minimum de la partie commune : 85 + 80 − 100 = 65. Autre voie : 15 non mariés et 20 non propriétaires excluent au plus 35 personnes."
+    },
+    {
+      "id": "2022-22",
+      "n": 22,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Quatre frères achètent un cadeau pour leur mère. Le premier paie un sixième du cadeau, le second paie un septième du cadeau et le dernier paie le double de la somme de ses deux frères. Il leur manque encore 300 DH pour payer le cadeau.\nCombien vaut le cadeau ?",
+      "options": [
+        "3 600 DH",
+        "3 900 DH",
+        "4 200 DH",
+        "4 500 DH"
+      ],
+      "bonne": 2,
+      "explication": "1/6 + 1/7 = 13/42, et le double 26/42 : total 39/42. Il manque 3/42 = 1/14, soit 300 DH, donc 300 × 14 = 4 200 DH. Raccourci : le prix se divise par 6 et par 7, donc par 42 ; seul 4 200 convient."
+    },
+    {
+      "id": "2022-23",
+      "n": 23,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "A, B et C sont trois chiffres différents compris entre 1 et 9. ABC est un nombre de trois chiffres et C9 est un nombre de deux chiffres.\nQue vaut A + B + C sachant que ABC + C9 = 300 ?",
+      "options": [
+        "7",
+        "9",
+        "11",
+        "15"
+      ],
+      "bonne": 2,
+      "explication": "Chiffre des unités : C + 9 se termine par 0, donc C = 1. ABC = 300 − 19 = 281, et 2 + 8 + 1 = 11."
+    },
+    {
+      "id": "2022-24",
+      "n": 24,
+      "epreuve": "problemes",
+      "type": "moyennes",
+      "enonce": "Dans un groupe de six personnes, deux ont une masse de 60 kg tandis que trois ont une masse d'une fois et demie cette masse.\nQuelle est la masse de la sixième personne si la moyenne des masses de ce groupe est de 70 kg ?",
+      "options": [
+        "30 kg",
+        "65 kg",
+        "70 kg",
+        "80 kg"
+      ],
+      "bonne": 0,
+      "explication": "Total : 6 × 70 = 420. Déjà connu : 2 × 60 + 3 × 90 = 390. Il reste 30 kg."
+    },
+    {
+      "id": "2022-25",
+      "n": 25,
+      "epreuve": "problemes",
+      "type": "multiples",
+      "enonce": "La somme de tous les entiers de 1 à 30 est égale à 465.\nQuelle est la somme de tous les entiers de 1 à 30 qui sont divisibles par 3 ?",
+      "options": [
+        "135",
+        "145",
+        "155",
+        "165"
+      ],
+      "bonne": 3,
+      "explication": "3 + 6 + … + 30 = 3 × (1 + 2 + … + 10) = 3 × 55 = 165."
+    },
+    {
+      "id": "2022-26",
+      "n": 26,
+      "epreuve": "problemes",
+      "type": "multiples",
+      "enonce": "La salle d'un théâtre comporte 26 rangées de 24 places chacune. Toutes les places sont numérotées, en commençant par le premier rang.\nDans quelle rangée se trouve le siège numéroté 377 ?",
+      "options": [
+        "13e",
+        "14e",
+        "15e",
+        "16e"
+      ],
+      "bonne": 3,
+      "explication": "24 × 15 = 360 : les 15 premières rangées finissent au siège 360. Le 377 est donc dans la 16e."
+    },
+    {
+      "id": "2022-27",
+      "n": 27,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Dans une petite ville du Cambodge vivent 3 333 familles qui ont chacune au moins une bicyclette. Aucune famille ne possède plus de trois bicyclettes. Il y a autant de familles propriétaires de trois bicyclettes que de familles qui n'en ont qu'une, et le nombre de familles qui possèdent deux bicyclettes est neuf fois plus grand que le nombre de celles qui en possèdent trois.\nCombien y a-t-il de bicyclettes dans cette ville ?",
+      "options": [
+        "5 555",
+        "6 666",
+        "7 777",
+        "8 888"
+      ],
+      "bonne": 1,
+      "explication": "Autant de familles à 1 qu'à 3 vélos : la moyenne est exactement 2 par famille. 3 333 × 2 = 6 666, sans équation."
+    },
+    {
+      "id": "2022-28",
+      "n": 28,
+      "epreuve": "problemes",
+      "type": "multiples",
+      "enonce": "Deux mécaniciens inspectent des voitures dans un centre de contrôle technique. Le premier met 20 minutes par véhicule, le second 18 minutes. Ils démarrent leur travail à 8 heures précises.\nQuand vont-ils, pour la première fois de la journée, terminer d'inspecter une voiture au même moment ?",
+      "options": [
+        "à 10 heures 36 minutes.",
+        "à 11 heures 00 minute.",
+        "Quand le premier terminera d'inspecter sa onzième voiture.",
+        "Lorsque vingt-deux voitures auront été au total vérifiées."
+      ],
+      "bonne": 1,
+      "explication": "PPCM de 20 et 18 = 180 minutes = 3 heures : 8 h + 3 h = 11 h. Le premier en est alors à 9 voitures, le second à 10."
+    },
+    {
+      "id": "2022-29",
+      "n": 29,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Hier, le taux de change était le même dans trois bureaux de change. Aujourd'hui, dans le premier bureau, le taux a augmenté de 5 % le matin et baissé de 5 % l'après-midi ; dans un deuxième bureau, le taux a baissé de 5 % le matin et augmenté de 5 % l'après-midi ; dans le troisième bureau, le taux n'a pas varié.\nÀ la fin de la journée, dans quel(s) bureau(x), le taux est le plus bas ?",
+      "options": [
+        "Le premier seulement.",
+        "Le deuxième seulement.",
+        "Le premier et le deuxième.",
+        "Le premier et le troisième."
+      ],
+      "bonne": 2,
+      "explication": "1,05 × 0,95 = 0,95 × 1,05 = 0,9975 : l'ordre ne change rien. Les deux premiers finissent au même niveau, sous le troisième."
+    },
+    {
+      "id": "2022-30",
+      "n": 30,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Quel est le nombre manquant ? Chaque carré porte quatre nombres aux coins et un nombre au centre.\nCarré 1 : en haut 8 et 2, en bas 9 et 3, au centre 6. Carré 2 : en haut 7 et 4, en bas 5 et 2, au centre 3. Carré 3 : en haut 7 et 6, en bas 4 et 3, au centre 1. Carré 4 : en haut 5 et 3, en bas 7 et 5, au centre ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "bonne": 1,
+      "explication": "Le centre est la différence gauche − droite, en haut comme en bas : 8 − 2 = 9 − 3 = 6 ; 7 − 4 = 5 − 2 = 3. Donc 5 − 3 = 7 − 5 = 2."
+    },
+    {
+      "id": "2022-31",
+      "n": 31,
+      "epreuve": "problemes",
+      "type": "ensembles",
+      "enonce": "14 élèves d'une classe jouent au tennis, 12 au volley et 8 pratiquent les deux sports. Sachant qu'il y a 28 élèves dans la classe, quel est le nombre d'élèves ne pratiquant aucun des deux sports ?",
+      "options": [
+        "6",
+        "10",
+        "12",
+        "18"
+      ],
+      "bonne": 1,
+      "explication": "Au moins un sport : 14 + 12 − 8 = 18. Aucun : 28 − 18 = 10."
+    },
+    {
+      "id": "2022-32",
+      "n": 32,
+      "epreuve": "problemes",
+      "type": "multiples",
+      "enonce": "On additionne trois entiers consécutifs s'écrivant chacun avec trois chiffres. Parmi les nombres suivants, déterminer celui qui ne peut pas représenter une telle somme.",
+      "options": [
+        "243",
+        "318",
+        "1245",
+        "1945"
+      ],
+      "bonne": 3,
+      "explication": "La somme de trois entiers consécutifs est toujours un multiple de 3. 1945 a pour somme de chiffres 19 : il n'est pas divisible par 3. En toute rigueur, 243 ne convient pas non plus, car 80 + 81 + 82 utilise des nombres à deux chiffres : le sujet admet deux réponses, mais 1945 est la seule impossible dans tous les cas.",
+      "reserve": true
+    },
+    {
+      "id": "2022-33",
+      "n": 33,
+      "epreuve": "problemes",
+      "type": "multiples",
+      "enonce": "On choisit un nombre, on le divise par 7, on trouve un reste égal à 5. On divise à nouveau le quotient obtenu par 7, on trouve un reste égal à 3 et un quotient égal à 12.\nQuel était le nombre de départ ?",
+      "options": [
+        "591",
+        "593",
+        "609",
+        "614"
+      ],
+      "bonne": 3,
+      "explication": "On remonte : premier quotient = 7 × 12 + 3 = 87, puis nombre = 7 × 87 + 5 = 614."
+    },
+    {
+      "id": "2022-34",
+      "n": 34,
+      "epreuve": "problemes",
+      "type": "intervalles",
+      "enonce": "On veut entourer une prairie rectangulaire d'un grillage en plantant un piquet tous les quatre mètres à partir d'un coin. La longueur du champ est de 56 m et sa largeur de 36 m.\nCombien de piquets sont nécessaires ?",
+      "options": [
+        "42",
+        "44",
+        "46",
+        "48"
+      ],
+      "bonne": 2,
+      "explication": "Périmètre : 2 × (56 + 36) = 184 m. Sur un contour fermé, il y a autant de piquets que d'intervalles : 184 ÷ 4 = 46."
+    },
+    {
+      "id": "2022-35",
+      "n": 35,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Un sac contient le même nombre de billes noires et rouges. Après avoir retiré la moitié des billes rouges du sac, on peut dire des billes restantes que :",
+      "options": [
+        "75 % sont noires.",
+        "50 % sont rouges.",
+        "2/3 sont noires.",
+        "Le quart est rouge."
+      ],
+      "bonne": 2,
+      "explication": "On prend 10 noires et 10 rouges. Il reste 10 noires et 5 rouges : 10 sur 15 = 2/3 de noires."
+    },
+    {
+      "id": "2022-36",
+      "n": 36,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Trouver le nombre qui manque, au croisement d'une ligne et d'une colonne.\nLigne : 1789 ; 3456 ; ? ; 9567 ; 6456. Colonne : ? ; 19 ; 3331 ; 514 ; 82.",
+      "options": [
+        "7012",
+        "4321",
+        "2134",
+        "1234"
+      ],
+      "bonne": 3,
+      "explication": "Colonne : la somme des chiffres vaut toujours 10. Ligne : les trois derniers chiffres se suivent (789, 456, 567, 456). 1234 respecte les deux règles. 7012 les respecte aussi : la question est ambiguë, et 1234, suite complète comme 3456, est la réponse la plus naturelle.",
+      "reserve": true
+    },
+    {
+      "id": "2022-37",
+      "n": 37,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Dans 12 ans, un père aura le triple de l'âge qu'il avait il y a 20 ans.\nQuel âge a-t-il maintenant ?",
+      "options": [
+        "32 ans",
+        "34 ans",
+        "36 ans",
+        "38 ans"
+      ],
+      "bonne": 2,
+      "explication": "On teste 36 : dans 12 ans, 48 ; il y a 20 ans, 16 ; et 48 = 3 × 16."
+    },
+    {
+      "id": "2022-38",
+      "n": 38,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "La réciproque du théorème suivant : « Si un nombre entier est multiple de 10 alors son chiffre des unités est 0 » est :",
+      "options": [
+        "Si un nombre n'est pas terminé par 0 alors il n'est pas multiple de 10.",
+        "Si un nombre entier est multiple de 10 alors son chiffre des unités est 0.",
+        "Si un nombre est terminé par 0 alors il est multiple de 10.",
+        "Si un nombre est terminé par 0 alors il n'est pas multiple de 10."
+      ],
+      "bonne": 2,
+      "explication": "Réciproque de « si P alors Q » : « si Q alors P ». Le piège est la contraposée, « si non Q alors non P »."
+    },
+    {
+      "id": "2022-39",
+      "n": 39,
+      "epreuve": "problemes",
+      "type": "suffisance",
+      "enonce": "A-t-on x > 0 ?\n(1) x³ < 0\n(2) 3x + 2 < 0\nLaquelle des propositions suivantes est vraie pour répondre à la question ci-dessus ?",
+      "options": [
+        "Si l'information (1) permet à elle seule de répondre à la question, et si l'information (2) à elle seule ne permet pas de répondre à la question.",
+        "Si l'information (2) permet à elle seule de répondre à la question, et si l'information (1) à elle seule ne permet pas de répondre à la question.",
+        "Si les deux informations (1) et (2) ensemble permettent de répondre à la question et aucune séparément le peut.",
+        "Si chaque information permet séparément de répondre à la question."
+      ],
+      "bonne": 3,
+      "explication": "x³ < 0 entraîne x < 0. 3x + 2 < 0 entraîne x < −2/3. Dans les deux cas on peut répondre « non » : une réponse négative certaine est une réponse."
+    },
+    {
+      "id": "2022-40",
+      "n": 40,
+      "epreuve": "problemes",
+      "type": "vitesse",
+      "enonce": "Ahmed se lève à 6 heures 45 minutes. Il met 20 minutes pour faire sa toilette et un quart d'heure pour déjeuner. Puis il part pour l'école où il arrive 5 minutes avant la rentrée fixée à 8 heures.\nSachant que son domicile se trouve à 2,1 km de l'école, combien de temps met-il pour se rendre à l'école ?",
+      "options": [
+        "25 minutes",
+        "30 minutes",
+        "35 minutes",
+        "40 minutes"
+      ],
+      "bonne": 2,
+      "explication": "Départ : 6 h 45 + 35 min = 7 h 20. Arrivée : 7 h 55. Trajet : 35 minutes. La distance de 2,1 km est une donnée inutile."
+    },
+    {
+      "id": "2022-41",
+      "n": 41,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Lequel de ces pays n'a pas de façade maritime avec la mer Noire ?",
+      "options": [
+        "L'Albanie",
+        "La Bulgarie",
+        "La Géorgie",
+        "L'Ukraine"
+      ],
+      "bonne": 0,
+      "explication": "L'Albanie donne sur l'Adriatique et la mer Ionienne. Autour de la mer Noire : Turquie, Bulgarie, Roumanie, Ukraine, Russie, Géorgie."
+    },
+    {
+      "id": "2022-42",
+      "n": 42,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Le nombre de pays qui participeront à la Coupe du monde de football 2026 est :",
+      "options": [
+        "36",
+        "44",
+        "40",
+        "48"
+      ],
+      "bonne": 3,
+      "explication": "Le Mondial est passé de 32 à 48 équipes en 2026."
+    },
+    {
+      "id": "2022-43",
+      "n": 43,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Quel est le nombre de régions au Maroc ?",
+      "options": [
+        "10 régions",
+        "12 régions",
+        "14 régions",
+        "16 régions"
+      ],
+      "bonne": 1,
+      "explication": "12 régions depuis le découpage de 2015, contre 16 auparavant. Le piège est l'ancien nombre."
+    },
+    {
+      "id": "2022-44",
+      "n": 44,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "La capitale de la Côte d'Ivoire est :",
+      "options": [
+        "Abidjan",
+        "Lagos",
+        "Ouagadougou",
+        "Yamoussoukro"
+      ],
+      "bonne": 3,
+      "explication": "Yamoussoukro est la capitale politique depuis 1983. Abidjan est la plus grande ville et le centre économique."
+    },
+    {
+      "id": "2022-45",
+      "n": 45,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "La journée mondiale du livre est célébrée le :",
+      "options": [
+        "23 mars",
+        "23 avril",
+        "23 mai",
+        "23 juin"
+      ],
+      "bonne": 1,
+      "explication": "Le 23 avril, date choisie par l'UNESCO en souvenir de la mort de Cervantès et de Shakespeare en 1616."
+    },
+    {
+      "id": "2022-46",
+      "n": 46,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Que signifie le « burn-out » ?",
+      "options": [
+        "Un accident de travail",
+        "Un état d'euphorie professionnelle",
+        "Un syndrome d'épuisement professionnel",
+        "Un élément de motivation"
+      ],
+      "bonne": 2,
+      "explication": "Burn-out : épuisement professionnel, littéralement « se consumer »."
+    },
+    {
+      "id": "2022-47",
+      "n": 47,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Que signifie « Cloud Computing » ?",
+      "options": [
+        "Informatique en nuage",
+        "Intranet",
+        "Réseau internet",
+        "Unité de stockage des données"
+      ],
+      "bonne": 0,
+      "explication": "« Cloud » : nuage. Il s'agit de services informatiques fournis à distance, par internet."
+    },
+    {
+      "id": "2022-48",
+      "n": 48,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Qui a remporté la Coupe du trône de futsal (saison 2020-2021) ?",
+      "options": [
+        "La Jeunesse de Khouribga",
+        "Le Chabab Mohammedia",
+        "Le Kac de Kénitra",
+        "Le Loukkous de Ksar El Kébir"
+      ],
+      "bonne": 3,
+      "explication": "Le Loukkous de Ksar El Kébir a battu le Chabab Mohammedia 5-3 après prolongation, en finale à Laâyoune."
+    },
+    {
+      "id": "2022-49",
+      "n": 49,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Quel est le pays qui assure la présidence actuelle de l'Union Africaine ?",
+      "options": [
+        "L'Afrique du Sud",
+        "L'Éthiopie",
+        "Le Nigéria",
+        "Le Sénégal"
+      ],
+      "bonne": 3,
+      "explication": "En 2022, la présidence tournante revenait au Sénégal (Macky Sall). Elle change chaque année en février : vérifier le pays de l'année du concours.",
+      "reserve": true
+    },
+    {
+      "id": "2022-50",
+      "n": 50,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "En quelle année, le Maroc a réintégré l'Union africaine ?",
+      "options": [
+        "30 janvier 2015",
+        "30 janvier 2016",
+        "30 janvier 2017",
+        "30 janvier 2018"
+      ],
+      "bonne": 2,
+      "explication": "Le retour du Maroc est acté au sommet d'Addis-Abeba, le 30 janvier 2017. Il avait quitté l'OUA en 1984."
+    },
+    {
+      "id": "2022-51",
+      "n": 51,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Quelle est la nationalité du président actuel de la FIFA ?",
+      "options": [
+        "belge",
+        "française",
+        "italienne",
+        "suisse"
+      ],
+      "bonne": 3,
+      "explication": "Gianni Infantino, élu en 2016, est né en Suisse. Il a aussi la nationalité italienne, mais il est présenté comme suisse par la FIFA."
+    },
+    {
+      "id": "2022-52",
+      "n": 52,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Quel est l'auteur du roman « Il était une fois un vieux couple heureux » ?",
+      "options": [
+        "Ahmed Sefrioui",
+        "Driss Chraïbi",
+        "Mohammed Khaïr-Eddine",
+        "Tahar Ben Jelloun"
+      ],
+      "bonne": 2,
+      "explication": "Roman de Mohammed Khaïr-Eddine, publié après sa mort, en 2002. Sefrioui : La Boîte à merveilles. Chraïbi : Le Passé simple."
+    },
+    {
+      "id": "2022-53",
+      "n": 53,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "À partir de quelle année, les moteurs thermiques ne seront plus admis dans les véhicules neufs en Europe :",
+      "options": [
+        "2035",
+        "2040",
+        "2045",
+        "2050"
+      ],
+      "bonne": 0,
+      "explication": "Le Parlement européen a voté cette échéance en juin 2022, quelques semaines avant le concours. L'objectif a été rediscuté depuis.",
+      "reserve": true
+    },
+    {
+      "id": "2022-54",
+      "n": 54,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Les « pays baltes » sont composés de :",
+      "options": [
+        "L'Estonie, la Lituanie, la Moldavie",
+        "La Lettonie, l'Estonie, la Russie",
+        "La Lettonie, la Lituanie, l'Estonie",
+        "La Lituanie, la Moldavie, la Russie"
+      ],
+      "bonne": 2,
+      "explication": "Du nord au sud, et dans l'ordre alphabétique : Estonie, Lettonie, Lituanie."
+    },
+    {
+      "id": "2022-55",
+      "n": 55,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Parmi ces villes marocaines, laquelle a été désignée capitale de la culture africaine pour 2022-2023 ?",
+      "options": [
+        "Fès",
+        "Khouribga",
+        "Marrakech",
+        "Rabat"
+      ],
+      "bonne": 3,
+      "explication": "Rabat a été capitale africaine de la culture en 2022-2023."
+    },
+    {
+      "id": "2022-56",
+      "n": 56,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Qui est le créateur / la créatrice de la célèbre série Harry Potter ?",
+      "options": [
+        "Joanne Kathleen Rowling",
+        "John Green",
+        "Phyllis Dorothy James",
+        "Roland Weasley"
+      ],
+      "bonne": 0,
+      "explication": "J. K. Rowling, romancière britannique. « Weasley » est le nom d'un personnage de la série."
+    },
+    {
+      "id": "2022-57",
+      "n": 57,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Dans quelle épreuve, l'athlète marocain Soufiane El Bakkali a remporté la médaille d'or aux Jeux olympiques de 2020 à Tokyo ?",
+      "options": [
+        "1 500 mètres",
+        "5 000 mètres",
+        "3 000 mètres steeple",
+        "10 000 mètres"
+      ],
+      "bonne": 2,
+      "explication": "Soufiane El Bakkali est champion olympique du 3 000 mètres steeple à Tokyo, titre conservé à Paris en 2024."
+    },
+    {
+      "id": "2022-58",
+      "n": 58,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "La tour Hassan a été construite au XIIe siècle durant le règne de :",
+      "options": [
+        "La dynastie des Almohades",
+        "La dynastie des Almoravides",
+        "La dynastie des Mérinides",
+        "La dynastie saâdienne"
+      ],
+      "bonne": 0,
+      "explication": "Monument almohade de Rabat, comme la Koutoubia à Marrakech. La question est revenue en 2023."
+    },
+    {
+      "id": "2022-59",
+      "n": 59,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Le Volt est l'unité de mesure :",
+      "options": [
+        "Du courant électrique",
+        "De la capacité d'une batterie",
+        "De la résistance électrique",
+        "De la tension électrique"
+      ],
+      "bonne": 3,
+      "explication": "Tension : volt. Courant : ampère. Résistance : ohm. Capacité d'une batterie : ampère-heure."
+    },
+    {
+      "id": "2022-60",
+      "n": 60,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Le personnage principal du roman « Le Père Goriot » est :",
+      "options": [
+        "Candide",
+        "Cosette",
+        "Eugène de Rastignac",
+        "Julien Sorel"
+      ],
+      "bonne": 2,
+      "explication": "Rastignac est le jeune héros du roman de Balzac. Candide : Voltaire. Cosette : Hugo. Julien Sorel : Stendhal."
+    },
+    {
+      "id": "2022-61",
+      "n": 61,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Que signifie l'acronyme CEDEAO ?",
+      "options": [
+        "Communauté Économique des États de l'Afrique de l'Ouest",
+        "Communauté Économique des États de l'Afrique Orientale",
+        "Conseil Économique des États de l'Afrique de l'Ouest",
+        "Conseil Économique des États de l'Afrique Orientale"
+      ],
+      "bonne": 0,
+      "explication": "Sigle déjà demandé en 2018. Le Maroc a déposé une demande d'adhésion à la CEDEAO en 2017."
+    },
+    {
+      "id": "2022-62",
+      "n": 62,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "S.M. le Roi Mohammed VI a présidé la cérémonie du lancement des travaux de réalisation de la grande usine de fabrication de vaccins anti-covid et autres vaccins à :",
+      "options": [
+        "Benslimane",
+        "Berrechid",
+        "Casablanca",
+        "Tanger"
+      ],
+      "bonne": 0,
+      "explication": "Cérémonie de janvier 2022, dans la province de Benslimane."
+    },
+    {
+      "id": "2022-63",
+      "n": 63,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Le BCG est un vaccin de lutte contre :",
+      "options": [
+        "La grippe",
+        "La rage",
+        "La tuberculose",
+        "Le tétanos"
+      ],
+      "bonne": 2,
+      "explication": "BCG : bacille de Calmette et Guérin, vaccin contre la tuberculose."
+    },
+    {
+      "id": "2022-64",
+      "n": 64,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Que signifie l'acronyme « MENA » ?",
+      "options": [
+        "Middle East and North Africa",
+        "Middle East and North America",
+        "Mediterranean Export for North Africa",
+        "Moroccan Export for North America"
+      ],
+      "bonne": 0,
+      "explication": "MENA : Moyen-Orient et Afrique du Nord, région dans laquelle les organisations internationales classent le Maroc."
+    },
+    {
+      "id": "2022-65",
+      "n": 65,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "En Californie, les géants du numérique (GAFA) se concentrent dans une région appelée :",
+      "options": [
+        "Silicon Valley",
+        "Botox Valley",
+        "Central Valley",
+        "Middle Valley"
+      ],
+      "bonne": 0,
+      "explication": "La Silicon Valley tire son nom du silicium des puces. Le livret écrit « Silicone », une confusion fréquente."
+    },
+    {
+      "id": "2022-66",
+      "n": 66,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "RAMED veut dire :",
+      "options": [
+        "Régime de l'Aide Médicale",
+        "Régime de l'Assistance Médicale",
+        "Réseau de l'Aide Médicale",
+        "Réseau de l'Assistance Médicale"
+      ],
+      "bonne": 1,
+      "explication": "Régime d'assistance médicale, destiné aux personnes démunies. Il a été remplacé par AMO Tadamon fin 2022."
+    },
+    {
+      "id": "2022-67",
+      "n": 67,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Au Maroc, quelle institution certifie les comptes de l'État :",
+      "options": [
+        "La cour de cassation",
+        "La cour des comptes",
+        "Le conseil constitutionnel",
+        "Le conseil des ministres"
+      ],
+      "bonne": 1,
+      "explication": "La Cour des comptes contrôle les finances publiques (Constitution, article 147)."
+    },
+    {
+      "id": "2022-68",
+      "n": 68,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Au Maroc, le Conseil Économique, Social et Environnemental (CESE) est un organe :",
+      "options": [
+        "Consultatif",
+        "Délibérant",
+        "Exécutif",
+        "Législatif"
+      ],
+      "bonne": 0,
+      "explication": "Le CESE donne des avis au gouvernement et aux deux chambres du Parlement : son rôle est consultatif."
+    },
+    {
+      "id": "2022-69",
+      "n": 69,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quelle ancienne colonie britannique a été rétrocédée à la Chine en 1997 :",
+      "options": [
+        "Hong Kong",
+        "Macao",
+        "Singapour",
+        "Taïwan"
+      ],
+      "bonne": 0,
+      "explication": "Hong Kong en 1997. Macao, ancienne possession portugaise, a suivi en 1999."
+    },
+    {
+      "id": "2022-70",
+      "n": 70,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Quelle agence internationale a en charge le contrôle des activités nucléaires dans le monde :",
+      "options": [
+        "A.I.E.A.",
+        "EURATOM",
+        "H.C.R.",
+        "OTAN"
+      ],
+      "bonne": 0,
+      "explication": "Agence internationale de l'énergie atomique, à Vienne. Le HCR s'occupe des réfugiés."
+    },
+    {
+      "id": "2022-71",
+      "n": 71,
+      "epreuve": "francais",
+      "type": "nombres",
+      "enonce": "Des … ont été installés aux … coins de la grande salle.",
+      "options": [
+        "haut-parleurs / quatre",
+        "haut-parleurs / quatres",
+        "hauts-parleurs / quatre",
+        "hauts-parleurs / quatres"
+      ],
+      "bonne": 0,
+      "explication": "Dans « haut-parleur », « haut » est adverbe : il reste invariable. « Quatre » ne prend jamais de s."
+    },
+    {
+      "id": "2022-72",
+      "n": 72,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Je … mes problèmes.",
+      "options": [
+        "résous",
+        "résoud",
+        "résoue",
+        "résouds"
+      ],
+      "bonne": 0,
+      "explication": "Les verbes en -soudre et -indre perdent le d au singulier : je résous, tu résous, il résout."
+    },
+    {
+      "id": "2022-73",
+      "n": 73,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Je prendrai ma décision après qu'il …",
+      "options": [
+        "m'aura répondu",
+        "m'ait répondu",
+        "me réponde",
+        "me répondra"
+      ],
+      "bonne": 0,
+      "explication": "« Après que » demande l'indicatif : l'action est réelle et achevée, d'où le futur antérieur. C'est « avant que » qui demande le subjonctif."
+    },
+    {
+      "id": "2022-74",
+      "n": 74,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Le professeur nous a dit : « il est urgent de … vos erreurs »",
+      "options": [
+        "palier",
+        "pallier",
+        "palier à",
+        "pallier de"
+      ],
+      "bonne": 1,
+      "explication": "« Pallier » est transitif direct : on pallie quelque chose, sans « à ». « Palier » est un nom."
+    },
+    {
+      "id": "2022-75",
+      "n": 75,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Malgré nos …, tu es quelqu'un de bien",
+      "options": [
+        "différands",
+        "différends",
+        "diférands",
+        "diférends"
+      ],
+      "bonne": 1,
+      "explication": "Un différend (avec un d) est un désaccord ; « différent » (avec un t) est l'adjectif."
+    },
+    {
+      "id": "2022-76",
+      "n": 76,
+      "epreuve": "francais",
+      "type": "nombres",
+      "enonce": "Elle voulait acheter des lunettes mais elle ne savait pas lesquelles choisir : les lunettes … ou les lunettes …",
+      "options": [
+        "bleu / marron",
+        "bleu / marrones",
+        "bleues / marron",
+        "bleues / marrones"
+      ],
+      "bonne": 2,
+      "explication": "« Bleu » s'accorde. « Marron » vient d'un nom : il reste invariable, comme « orange »."
+    },
+    {
+      "id": "2022-77",
+      "n": 77,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Les bons résultats que j'ai … m'ont … oublier tous mes ennuis.",
+      "options": [
+        "obtenus / faits",
+        "obtenus / fait",
+        "obtenu / faits",
+        "obtenu / fait"
+      ],
+      "bonne": 1,
+      "explication": "« Obtenus » s'accorde avec « que » (les résultats), COD placé avant. « Fait » suivi d'un infinitif est toujours invariable."
+    },
+    {
+      "id": "2022-78",
+      "n": 78,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "« Un goût factice et guindé qui n'est plus que l'ouvrage de la mode ». Quel est l'antonyme du mot « factice » ?",
+      "options": [
+        "imaginaire",
+        "imité",
+        "naturel",
+        "simulé"
+      ],
+      "bonne": 2,
+      "explication": "« Factice » : artificiel. Le contraire est « naturel » ; les trois autres vont dans le même sens que « factice »."
+    },
+    {
+      "id": "2022-79",
+      "n": 79,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "[début de la phrase coupé sur le livret] … perdu du poids, elle a un peu …",
+      "options": [
+        "aminsi",
+        "minci",
+        "aminsci",
+        "minsci"
+      ],
+      "bonne": 1,
+      "explication": "« Mincir » : elle a minci. Même famille que « mince », avec un c et sans s.",
+      "reserve": true
+    },
+    {
+      "id": "2022-80",
+      "n": 80,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Le prix de cet article est prohibitif. Prohibitif signifie :",
+      "options": [
+        "abordable",
+        "accessible",
+        "compétitif",
+        "inabordable"
+      ],
+      "bonne": 3,
+      "explication": "« Prohiber » : interdire. Un prix prohibitif est si élevé qu'il interdit l'achat."
+    },
+    {
+      "id": "2022-81",
+      "n": 81,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Un mammifère est un animal qui porte :",
+      "options": [
+        "des cornes",
+        "des poils",
+        "des mamelles",
+        "une queue"
+      ],
+      "bonne": 2,
+      "explication": "« Mammi- » (mamelle) et « -fère » (qui porte) : l'étymologie donne la réponse."
+    },
+    {
+      "id": "2022-82",
+      "n": 82,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "L'agoraphobie est la peur",
+      "options": [
+        "des lieux",
+        "des lieux clos",
+        "des lieux élevés",
+        "des lieux publics"
+      ],
+      "bonne": 3,
+      "explication": "« Agora » : la place publique dans la Grèce antique. Lieux clos : claustrophobie. Hauteurs : acrophobie."
+    },
+    {
+      "id": "2022-83",
+      "n": 83,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "Elle chercha à rompre la glace dès qu'il prit la parole. « Rompre la glace » veut dire :",
+      "options": [
+        "casser la vitre",
+        "briser le miroir",
+        "faire cesser la gêne",
+        "perturber"
+      ],
+      "bonne": 2,
+      "explication": "Expression figurée : mettre fin à la gêne d'une première rencontre. Les réponses prises au pied de la lettre sont des pièges."
+    },
+    {
+      "id": "2022-84",
+      "n": 84,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Quelle est la forme correcte ?",
+      "options": [
+        "Intercommunalité",
+        "Intercommunnalité",
+        "Intercomunalité",
+        "Intercomunallité"
+      ],
+      "bonne": 0,
+      "explication": "On construit le mot : inter + communal (deux m, un n) + ité."
+    },
+    {
+      "id": "2022-85",
+      "n": 85,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Quelle est la forme correcte ?",
+      "options": [
+        "Je souhaite qu'il conclue rapidement.",
+        "Je souhaite qu'il concluera rapidement.",
+        "Je souhaite qu'il conclut rapidement.",
+        "Je souhaite qu'il conclurait rapidement."
+      ],
+      "bonne": 0,
+      "explication": "« Souhaiter que » demande le subjonctif : qu'il conclue."
+    },
+    {
+      "id": "2022-86",
+      "n": 86,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Des mesures drastiques ont été prises pour endiguer le nouveau variant. « Endiguer » veut dire :",
+      "options": [
+        "alléger",
+        "écarter",
+        "emballer",
+        "freiner"
+      ],
+      "bonne": 3,
+      "explication": "« Endiguer » vient de « digue » : contenir, freiner la progression."
+    },
+    {
+      "id": "2022-87",
+      "n": 87,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Ce garçon a de grandes difficultés d'…",
+      "options": [
+        "allocution",
+        "alocution",
+        "élocution",
+        "ellocution"
+      ],
+      "bonne": 2,
+      "explication": "« Élocution » : la manière de parler. « Allocution » : un court discours."
+    },
+    {
+      "id": "2022-88",
+      "n": 88,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Je savais m'arrêter devant une toile inconnue, la parcourir longuement d'un œil attentif, … tel ou tel détail",
+      "options": [
+        "dévisager",
+        "épier",
+        "scruter",
+        "toiser"
+      ],
+      "bonne": 2,
+      "explication": "On scrute un détail. On dévisage ou on toise une personne, on épie quelqu'un en secret."
+    },
+    {
+      "id": "2022-89",
+      "n": 89,
+      "epreuve": "francais",
+      "type": "nombres",
+      "enonce": "Quelle est la forme correcte ?",
+      "options": [
+        "Huit cents millions deux cent quatre-vingt milles six cent dirhams.",
+        "Huit cent millions deux cent quatre-vingt mille six cents dirhams.",
+        "Huit cents millions deux cent quatre vingts mille six cents dirhams.",
+        "Huit cent millions deux cent quatre-vingt milles six cent dirhams."
+      ],
+      "bonne": 1,
+      "explication": "La forme exacte est « huit cents millions deux cent quatre-vingt mille six cents dirhams », car « million » est un nom. Elle n'est pas proposée. La réponse retenue ne comporte qu'une faute (« cent » sans s) ; toutes les autres en ont au moins deux.",
+      "reserve": true
+    },
+    {
+      "id": "2022-90",
+      "n": 90,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Quelle est la forme correcte ?",
+      "options": [
+        "Ces deux discours nous ont plus.",
+        "Ces deux discours nous ont plu.",
+        "Ces deux discours nous ont pluts.",
+        "Ces deux discours nous ont plut."
+      ],
+      "bonne": 1,
+      "explication": "Participe passé de « plaire » : plu, toujours invariable, car on plaît à quelqu'un."
+    },
+    {
+      "id": "2022-91",
+      "n": 91,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Ils doivent maintenant … les lieux pour que tout soit fonctionnel",
+      "options": [
+        "aménager",
+        "déménager",
+        "emménager",
+        "ménager"
+      ],
+      "bonne": 0,
+      "explication": "« Aménager » un lieu : l'organiser. « Emménager » : s'y installer."
+    },
+    {
+      "id": "2022-92",
+      "n": 92,
+      "epreuve": "francais",
+      "type": "nombres",
+      "enonce": "Parmi les mots suivants, lequel est de genre féminin ?",
+      "options": [
+        "Magazine",
+        "Atmosphère",
+        "Éloge",
+        "Planisphère"
+      ],
+      "bonne": 1,
+      "explication": "Une atmosphère, mais un magazine, un éloge, un planisphère."
+    },
+    {
+      "id": "2022-93",
+      "n": 93,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Nos vies ont été handicapées et presque guidées par la pandémie de Covid-19. Quelle est la forme active de cet énoncé ?",
+      "options": [
+        "La pandémie de Covid-19 handicape et guide presque nos vies.",
+        "La pandémie de Covid-19 a handicapé et guidé presque nos vies.",
+        "La pandémie de Covid-19 handicapa et guida presque nos vies.",
+        "La pandémie de Covid-19 handicapait et guidait presque nos vies."
+      ],
+      "bonne": 1,
+      "explication": "Le temps ne change pas : « ont été handicapées » est un passé composé passif, l'actif est « a handicapé »."
+    },
+    {
+      "id": "2022-94",
+      "n": 94,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Trouver la bonne orthographe.",
+      "options": [
+        "Il avait exaucé le vœu de réaliser un mariage empreint d'une grande solennité.",
+        "Il avait exaucé le vœu de réaliser un mariage emprunt d'une grande solennité.",
+        "Il avait exhaussé le vœu de réaliser un mariage empreint d'une grande solennité.",
+        "Il avait exhaussé le vœu de réaliser un mariage emprunt d'une grande solennité."
+      ],
+      "bonne": 0,
+      "explication": "Exaucer un vœu, exhausser un mur (le rendre plus haut). Empreint de : marqué par ; un emprunt : une somme empruntée."
+    },
+    {
+      "id": "2022-95",
+      "n": 95,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel mot répond à la définition suivante : « la manie de mentir » ?",
+      "options": [
+        "Cleptomanie",
+        "Mégalomanie",
+        "Mythomanie",
+        "Pyromanie"
+      ],
+      "bonne": 2,
+      "explication": "« Mytho- » : la fable. Cleptomanie : voler. Mégalomanie : se croire grand. Pyromanie : allumer des feux."
+    },
+    {
+      "id": "2022-96",
+      "n": 96,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Compléter correctement la phrase suivante : « Nous avons … l'eau que nous avions … ».",
+      "options": [
+        "bu / acheté",
+        "bu / achetée",
+        "bue / acheté",
+        "bue / achetée"
+      ],
+      "bonne": 1,
+      "explication": "« L'eau » est placée après « bu » : pas d'accord. « Que », mis pour l'eau, est placé avant « achetée » : accord."
+    },
+    {
+      "id": "2022-97",
+      "n": 97,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Parmi les propositions suivantes, indiquer celle dans laquelle « que » est un pronom relatif :",
+      "options": [
+        "Un commentateur annonce que la rencontre va commencer.",
+        "Ils ont l'espoir que le spectacle sera palpitant.",
+        "Les supporters souhaitent que leur équipe l'emporte.",
+        "Tout le stade résonne des cris que pousse la foule."
+      ],
+      "bonne": 3,
+      "explication": "« Que » est relatif s'il remplace un nom : la foule pousse les cris. Ailleurs, il relie seulement deux propositions : c'est une conjonction."
+    },
+    {
+      "id": "2022-98",
+      "n": 98,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Laquelle de ces propositions est correctement orthographiée ?",
+      "options": [
+        "Qu'elles qu'elles soient, les lois fiscales ne permettent pas l'éradication complète de la fraude.",
+        "Quelqu'elles soient, les lois fiscales ne permettent pas l'éradication complète de la fraude.",
+        "Quelles qu'elles soient, les lois fiscales ne permettent pas l'éradication complète de la fraude.",
+        "Quel qu'elles soient, les lois fiscales ne permettent pas l'éradication complète de la fraude."
+      ],
+      "bonne": 2,
+      "explication": "Devant « être » au subjonctif : « quel que » en deux mots, accordé avec le sujet « les lois », donc « quelles qu'elles soient »."
+    },
+    {
+      "id": "2022-99",
+      "n": 99,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Compléter la phrase suivante : « Il ne reviendra pas de … »",
+      "options": [
+        "si tôt",
+        "si tot",
+        "sitôt",
+        "sitot"
+      ],
+      "bonne": 2,
+      "explication": "L'expression figée est « pas de sitôt » : pas avant longtemps. « Si tôt » s'oppose à « si tard »."
+    },
+    {
+      "id": "2022-100",
+      "n": 100,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "Compléter le proverbe suivant : « À chaque jour suffit … »",
+      "options": [
+        "sa douleur",
+        "sa peine",
+        "sa souffrance",
+        "son travail"
+      ],
+      "bonne": 1,
+      "explication": "« À chaque jour suffit sa peine » : il ne faut pas se soucier d'avance des difficultés du lendemain."
+    }
+  ]
+}

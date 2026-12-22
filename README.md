@@ -19,10 +19,11 @@ site public le 24/09/2026 pour la demande AdSense ; `public/data/news.json` et l
 
 ## Design et sections : où toucher quoi
 
-- **Espaces** (`lib/espaces.js`) : un public = un espace (Bac, Licence FSJES — économie-gestion et
+- **Espaces** (`lib/espaces.js`) : un public = un espace (Bac, Post-bac (TAFEM), Licence FSJES — économie-gestion et
   droit —, Licence d'excellence, Master). Un onglet peut dépendre d'un contenu (`contenu`) : il n'apparaît qu'une
   fois ce contenu publié, calculé au build (`lib/contenusPublies.mjs` → `SC_CONTENUS`). Les espaces ENCG
-  et Taalim ont été supprimés le 2026-10-29 (anciennes adresses en 301). Le header,
+  et Taalim ont été supprimés le 2026-10-29 (anciennes adresses en 301) ; l'espace Post-bac a rouvert le
+  2026-12-22 pour le TAFEM seulement (`/tafem`, recette X2). Le header,
   la barre d'espace, le menu, la barre du bas, le pied de page et l'accueil se construisent depuis
   ce registre. Ajouter une section : recette X1 de `BANQUE_PROMPTS.md`.
 - **Couleurs et mise en page** : jetons en tête de `app/globals.css` (indigo de marque, rouge des

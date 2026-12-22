@@ -12,6 +12,8 @@ import { licenceSemestreLabel } from "../../lib/coursTaxonomy";
 import { fsjesModule, fsjesChapitreHref } from "../../lib/fsjesChapitres";
 import { PCGE, pcgeClasseHref, pcgeCompteHref, pcgeListe } from "../../lib/planComptable";
 import { notionsDuSujet } from "../../lib/rechercheTexte";
+import { EPREUVES, typesDe } from "../../lib/tafem";
+import { SUJETS as TAFEM_SUJETS } from "../../lib/tafemDonnees";
 import RechercheClient from "./RechercheClient";
 import { Icon } from "../_shared/icons";
 
@@ -33,7 +35,7 @@ export const metadata = {
 // Entrée d'index : k = famille, t = titre, s = sous-titre affiché, u = lien,
 // x = texte cherché en plus (non affiché), n = notions d'un sujet de concours.
 // Recherches proposées tant que le champ est vide.
-const SUGGESTIONS = ["CCA", "Finance", "Audit", "Marketing", "Agadir", "Casablanca", "Rabat", "Comptabilité générale", "Macroéconomie", "2025"];
+const SUGGESTIONS = ["TAFEM", "CCA", "Finance", "Audit", "Marketing", "Agadir", "Casablanca", "Rabat", "Comptabilité générale", "Macroéconomie", "2025"];
 
 function entree(k, t, s, u, x = "") {
   return { k, t, s, u, ...(x ? { x } : {}) };
@@ -98,6 +100,17 @@ export default async function RecherchePage() {
     for (const ch of m.chapitres) {
       index.push(entree("chapitre", ch.titre, `${m.court || m.nom} · 2ᵉ Bac · Chapitre ${ch.numero}`, bacChapitreHref(m, ch)));
     }
+  }
+  // TAFEM (/tafem) : le guide, les quatre épreuves, chaque fiche de méthode, les sujets.
+  if (contenuOuvert("tafem")) {
+    const mots = "tafem encg concours post-bac bac";
+    index.push(entree("cours", "TAFEM : guide et méthodes", "Post-bac · Accès aux ENCG", "/tafem", mots));
+    index.push(entree("qcm", "Générateur de tests TAFEM", "Post-bac · Test par épreuve ou complet", "/tafem/generateur", mots));
+    for (const e of EPREUVES) {
+      index.push(entree("cours", `TAFEM : ${e.label}`, `Post-bac · Épreuve ${e.n} · Méthode`, `/tafem/${e.slug}`, mots));
+      for (const t of typesDe(e.key)) index.push(entree("chapitre", t.label, `TAFEM · ${e.court} · Fiche de méthode`, `/tafem/${e.slug}#${t.key}`, mots));
+    }
+    for (const s of TAFEM_SUJETS) index.push(entree("concours", `Sujet TAFEM ${s.annee} corrigé`, `ENCG · ${s.annee} · Post-bac`, `/tafem/sujets/${s.annee}`, `${mots} ${s.themes}`));
   }
   for (const q of quiz.filter((x) => x.available)) {
     index.push(entree("qcm", q.title, evalCompteLibelle(q), `/evaluation/${encodeURIComponent(q.id)}`, q.module || ""));

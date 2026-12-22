@@ -5,6 +5,8 @@ import { BAC_NIVEAUX, BAC_GROUPES, bacNiveauInfo, bacMatieres, bacMatiereHref, b
 import { breadcrumbJsonLd, collectionJsonLd } from "../../_shared/listingSchema";
 import JsonLd from "../../_shared/JsonLd";
 import { clampDescription } from "../../_shared/seoText";
+import { Icon } from "../../_shared/icons";
+import { contenuOuvert } from "../../../lib/espaces";
 
 export const dynamic = "force-static";
 export const revalidate = false;
@@ -133,6 +135,18 @@ export default async function BacNiveauPage(props) {
               </section>
             );
           })}
+
+          {contenuOuvert("tafem") && (
+            <a className="gen-promo" href="/tafem" style={{ marginTop: 28 }}>
+              <span className="gen-promo-icon" aria-hidden="true">
+                <Icon name="trophy" size={24} />
+              </span>
+              <span className="gen-promo-text">
+                <strong>Après le Bac : préparer le TAFEM</strong>
+                <span>Le concours d&apos;accès aux ENCG : méthode par type de question, sujets corrigés et générateur de tests.</span>
+              </span>
+            </a>
+          )}
         </div>
       </div>
 

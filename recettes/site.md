@@ -47,13 +47,36 @@ ne nomme un espace : en ajouter un ne demande **aucune retouche du chrome**.
    des bannières partenaires (`PARTNER_SECTIONS`, `app/_shared/partnerAds.js`).
 7. `npm run check` (l'audit de contenu suit les liens du nouvel espace), puis P1.
 
-### X2 — Concours post-bac (TAFEM, ENCG) — supprimé
-**Espaces ENCG et Taalim supprimés le 2026-10-29** (« delete ENCG and Taalim section, they are unused,
-keep Droit — la FSJES, c'est l'économie-gestion et le droit »). Pages, console, données (`encg.json`, les
-4 sujets Taalim et leurs scans), niveaux `post_bac` / `taalim` et catégorie ENS retirés ; anciennes adresses en
-301 (`public/_redirects`). Les sujets de **Master** passés dans une ENCG restent des concours de Master (C1).
-Une demande « ajoute un cours ENCG », « ajoute un concours TAFEM » ou « ajoute un sujet Taalim » : **ne pas
-recréer l'espace**, le signaler et demander. Un sujet de Master d'une ENCG suit C1/C2.
+### X2 — TAFEM (concours d'accès aux ENCG) — `/tafem`
+**Rouvert le 2026-12-22** à la demande de Saad (« ajoute cette section… et aussi le générateur et pour chaque
+question les méthodes »). Le **concours seulement** : pas de cours ENCG (un seul cours par matière, règle 1.6).
+Plan, sources et niveaux de preuve : `PLAN_TAFEM.md`. L'espace Taalim reste supprimé (2026-10-29).
+
+**Où est quoi**
+- `lib/tafem.js` : les 4 épreuves, les durées officielles et les **33 types de questions**, chacun avec sa fiche
+  (reconnaître, étapes, exemple, pièges, réflexe). Une clé de type = une ancre `/tafem/<épreuve>#<clé>`.
+- `scripts/tafem/<année>.txt` : un vrai sujet (100 questions) ; `inedites.txt` : questions inédites ;
+  `textes.txt` : textes de mémorisation inventés, 10 questions chacun. **On n'édite jamais les JSON.**
+- `node scripts/tafem/construire.mjs` → `public/data/tafem/*.json` ; il refuse une question mal formée.
+- `lib/tafemProblemes.js` : problèmes à nombres variables ; `lib/tafemTirage.js` : tirage, barème, lien `#…`.
+- `node scripts/tafem/tester.mjs` : recalcule chaque modèle par une autre voie, 1 500 tirages. **Obligatoire** après
+  toute modification des deux fichiers ci-dessus ou de la banque.
+- Pages : `app/tafem/` (guide, `[epreuve]`, `sujets/[annee]`, `generateur`).
+
+**« ajoute le sujet TAFEM <année> »**
+1. Trouver le livret (tableau des annales de `PLAN_TAFEM.md` ; 2020 et 2024 à 2026 n'y sont pas), le lire page par
+   page. Un scan flou se zoome ; un mot illisible n'est jamais deviné.
+2. Écrire `scripts/tafem/<année>.txt` au format décrit en tête de `construire.mjs` : `@n type lettre`, énoncé,
+   quatre propositions, une explication qui **justifie** la réponse et écarte le piège. Refaire chaque calcul.
+3. `!` après la lettre si l'énoncé est fautif ou la réponse périmée : l'explication le dit en une phrase et donne la
+   réponse la plus défendable ; la question sort alors du générateur.
+4. Une réponse d'actualité porte sa date. Les articles de presse de la mémorisation **ne sont pas reproduits** :
+   journal, date et sujet seulement, plus les faits utiles dans les explications.
+5. Ajouter l'année dans `SUJETS` (`lib/tafemDonnees.js`), dans `DUREES` (`lib/tafem.js`) avec les durées du livret,
+   et celle des problèmes dans `construireTest` (`lib/tafemTirage.js`) si elle n'est pas de 60 minutes.
+
+**« ajoute des questions TAFEM »** : `inedites.txt` (bonne réponse **en premier**, le script mélange), faits stables,
+jamais une question d'un cahier payant. Vérifier qu'aucune autre proposition n'est défendable.
 
 ### X3 — Emplacements publicitaires (AdSense / Ezoic)
 Les emplacements sont listés dans `app/_shared/adPlacements.js` (clé, page, format, hauteur

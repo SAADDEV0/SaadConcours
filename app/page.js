@@ -10,6 +10,8 @@ import { BAC_MATIERES, bacMatiereHref } from "../lib/bacProgramme";
 import { LICENCE_SEMESTRES } from "../lib/coursTaxonomy";
 import { fsjesModule } from "../lib/fsjesChapitres";
 import { ESPACES_ACTIFS, espaceClass } from "../lib/espaces";
+import { EPREUVES, TYPES as TAFEM_TYPES } from "../lib/tafem";
+import { SUJETS as TAFEM_SUJETS } from "../lib/tafemDonnees";
 import HomeClient from "./HomeClient";
 import AdSlot from "./_shared/AdSlot";
 import BandeUniversites from "./_shared/BandeUniversites";
@@ -104,6 +106,7 @@ export default async function HomePage() {
   // Tuiles des niveaux : une ligne de chiffres sous le nom.
   const TUILES = {
     bac: { chiffres: `${matieresBac.length} matières · ${chapitresBac} chapitres · examens nationaux` },
+    postbac: { chiffres: `TAFEM : ${TAFEM_SUJETS.length * 100} questions réelles expliquées, générateur de tests` },
     prepa: { chiffres: "Sujets du CNAEM corrigés, cours de prépa" },
     licence: { chiffres: `${coursPublies.length + droitModules.length} modules · ${nombre(chapitresFsjes + chapitresDroit)} chapitres · ${licenceExc.length} sujets d'excellence` },
     master: { chiffres: `${nombre(master.length)} sujets réels · ${nombre(master.filter(aCorrige).length)} corrigés · ${etablissements} établissements` },
@@ -114,6 +117,7 @@ export default async function HomePage() {
   // d'ici affiche ses onglets.
   const CHIFFRES = {
     bac: [[matieresBac.length, "matières"], [chapitresBac, "chapitres"]],
+    postbac: [[TAFEM_SUJETS.length * 100, "questions réelles"], [TAFEM_TYPES.length, "fiches de méthode"]],
     licence: [[coursPublies.length + droitModules.length, "modules"], [chapitresFsjes + chapitresDroit, "chapitres"], [licenceExc.length, "sujets d'excellence"]],
     master: [[master.length, "sujets réels"], [master.filter(aCorrige).length, "corrigés"], [etablissements, "établissements"]],
   };
@@ -136,6 +140,13 @@ export default async function HomePage() {
         {matieresBac.map((m) =>
           carte({ href: bacMatiereHref(m), titre: m.nom, lang: m.lang, icone: "book-open", ligne: `${m.chapitres.length} chapitres${m.examen ? " · examen national" : ""}` })
         )}
+      </div>
+    ),
+    postbac: (
+      <div className="home-links">
+        {EPREUVES.map((e) => carte({ href: `/tafem/${e.slug}`, titre: e.label, icone: e.icon, ligne: `${e.nb} questions · méthode par type` }))}
+        {TAFEM_SUJETS.map((s) => carte({ href: `/tafem/sujets/${s.annee}`, titre: `Sujet TAFEM ${s.annee}`, icone: "file-pen", ligne: "100 réponses expliquées" }))}
+        {carte({ href: "/tafem/generateur", titre: "Générateur de tests", icone: "dice", ligne: "Par épreuve ou test complet" })}
       </div>
     ),
     licence: (
@@ -417,7 +428,8 @@ export default async function HomePage() {
           <h2>Une plateforme pour tout le parcours, de l&apos;économie au droit</h2>
           <p>
             Au <strong>lycée</strong>, les cours du Bac Sciences Économiques et Sciences de Gestion Comptable suivent le
-            programme officiel marocain, matière par matière et chapitre par chapitre, avec les examens nationaux. En{" "}
+            programme officiel marocain, matière par matière et chapitre par chapitre, avec les examens nationaux. Après
+            le Bac, la méthode et les sujets corrigés du <strong>TAFEM</strong> préparent l&apos;entrée dans les ENCG. En{" "}
             <strong>classe prépa</strong>, les sujets du CNAEM préparent l&apos;accès aux ENCG. À l&apos;<strong>université</strong>, les
             cours de Licence FSJES en économie et gestion couvrent les modules du tronc commun (S1 à S4) et des filières de
             spécialisation (S5-S6).

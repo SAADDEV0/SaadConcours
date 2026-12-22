@@ -69,6 +69,7 @@ redemander ce qui est déjà défini ici.** Ne pose une question que si la recet
 | `on commence une vidéo sur …` · `voilà l'audio` · `idées de vidéos` · propriétés d'une vidéo | voir [`promo-video/BANQUE_PROMPTS_VIDEO.md`](promo-video/BANQUE_PROMPTS_VIDEO.md) (script ElevenLabs puis stop ; vidéo à l'arrivée de l'audio) |
 | `supprime X` (sans préciser le type) | [S1](recettes/site.md#s1--suppression-générique) |
 | `ajoute une section <public>` | [X1](recettes/site.md#x1--ajouter-une-section-un-espace) |
+| `ajoute le sujet TAFEM <année>` · `ajoute des questions TAFEM` | [X2](recettes/site.md#x2--tafem-concours-daccès-aux-encg--tafem) |
 | `ajoute un emplacement de pub` · `déplace la pub de X` | [X3](recettes/site.md#x3--emplacements-publicitaires-adsense) |
 | `ajoute le compte X au plan comptable` · `explique le compte X` · `corrige l'intitulé du compte X` | [X5](recettes/site.md#x5--plan-comptable-marocain-plan-comptable) |
 | `mets la chaîne WhatsApp sur X` · `change le lien de la chaîne` | [X4](recettes/site.md#x4--chaîne-whatsapp-sur-le-site) |

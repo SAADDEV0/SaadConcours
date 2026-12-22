@@ -1,0 +1,1512 @@
+{
+  "annee": 2018,
+  "questions": [
+    {
+      "id": "2018-1",
+      "n": 1,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "L'approbation par les États-Unis d'une réforme fiscale entraînerait d'ici 2023 une augmentation de leur dette de :",
+      "options": [
+        "12,9 % du PIB.",
+        "80,9 % du PIB.",
+        "106,9 % du PIB.",
+        "116,9 % du PIB."
+      ],
+      "bonne": 3,
+      "explication": "Le texte dit que la dette atteindrait 116,9 % du PIB d'ici 2023. 80,9 % est un chiffre marocain, 106 % la moyenne des pays avancés."
+    },
+    {
+      "id": "2018-2",
+      "n": 2,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Selon le texte, la dette des pays avancés atteint en moyenne :",
+      "options": [
+        "40 % du PIB.",
+        "50 % du PIB.",
+        "86 % du PIB.",
+        "106 % du PIB."
+      ],
+      "bonne": 3,
+      "explication": "Trois groupes, trois taux : pays avancés 106 %, émergents 50 %, faible revenu 40 %."
+    },
+    {
+      "id": "2018-3",
+      "n": 3,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Selon le texte, que signifie « IIF » ?",
+      "options": [
+        "Institut de la Finance Internationale.",
+        "Indicateurs de la Finance Internationale.",
+        "Institut de la Fiscalité Internationale.",
+        "Indicateurs de la Fiscalité Internationale."
+      ],
+      "bonne": 0,
+      "explication": "Les sigles du premier paragraphe (BRI, IIF, OCDE) reviennent dans deux questions : les retenir dès la première lecture."
+    },
+    {
+      "id": "2018-4",
+      "n": 4,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "Avant 2016, en quelle année la dette mondiale a atteint son point culminant ?",
+      "options": [
+        "2007.",
+        "2009.",
+        "2014.",
+        "2016."
+      ],
+      "bonne": 1,
+      "explication": "Dernier sommet avant 2016 : 2009. 2007 sert de point de départ pour la part de la Chine, 2014 pour la chute des prix."
+    },
+    {
+      "id": "2018-5",
+      "n": 5,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Selon le HCP, la dette publique globale au Maroc passerait, en 2018, à :",
+      "options": [
+        "80,9 % du PIB.",
+        "81,6 % du PIB.",
+        "82,3 % du PIB.",
+        "82,9 % du PIB."
+      ],
+      "bonne": 2,
+      "explication": "Trois années, trois taux : 80,9 % en 2016, 81,6 % en 2017, 82,3 % en 2018. Une suite croissante se retient avec ses années."
+    },
+    {
+      "id": "2018-6",
+      "n": 6,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En 2016, combien représente, en pourcentage, la dette mondiale par rapport au PIB ?",
+      "options": [
+        "25 % du PIB mondial.",
+        "43 % du PIB mondial.",
+        "125 % du PIB mondial.",
+        "225 % du PIB mondial."
+      ],
+      "bonne": 3,
+      "explication": "Deux données vont ensemble : 164 000 milliards de dollars, soit 225 % du PIB mondial."
+    },
+    {
+      "id": "2018-7",
+      "n": 7,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En 2016, la dette mondiale a atteint un sommet historique de :",
+      "options": [
+        "106 000 milliards de dollars.",
+        "116 000 milliards de dollars.",
+        "164 000 milliards de dollars.",
+        "225 000 milliards de dollars."
+      ],
+      "bonne": 2,
+      "explication": "Les pièges reprennent les nombres du texte (106, 116, 225) avec une autre unité."
+    },
+    {
+      "id": "2018-8",
+      "n": 8,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Quel est le nom du rapport publié à Washington par le FMI en avril 2018 ?",
+      "options": [
+        "Moniteur des finances publiques.",
+        "Moniteur de la dette publique.",
+        "Moniteur des politiques budgétaires.",
+        "Moniteur des manœuvres budgétaires."
+      ],
+      "bonne": 0,
+      "explication": "Un titre entre guillemets dans le texte est à retenir exactement."
+    },
+    {
+      "id": "2018-9",
+      "n": 9,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Selon le texte que signifie « BRI » ?",
+      "options": [
+        "Banque des Recouvrements Internationaux.",
+        "Banque des Règlements Internationaux.",
+        "Banque des Retraitements Internationaux.",
+        "Banque des Recouvrements Institutionnels."
+      ],
+      "bonne": 1,
+      "explication": "La Banque des règlements internationaux, à Bâle, est « la banque des banques centrales »."
+    },
+    {
+      "id": "2018-10",
+      "n": 10,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En 2017, le ratio moyen de la dette au PIB dans les pays en développement à faible revenu a franchi la barre de :",
+      "options": [
+        "40 %.",
+        "50 %.",
+        "80 %.",
+        "106 %."
+      ],
+      "bonne": 0,
+      "explication": "Faible revenu : 40 %. Émergents : 50 %. Avancés : 106 %."
+    },
+    {
+      "id": "2018-11",
+      "n": 11,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Dans la catégorie des personnes qui comprennent la flexibilisation du dirham, quel est le pourcentage de ceux qui y sont favorables ?",
+      "options": [
+        "8 %.",
+        "11 %.",
+        "18 %.",
+        "20 %."
+      ],
+      "bonne": 2,
+      "explication": "18 % favorables, 20 % défavorables, 11 % sans avis : retenir les trois ensemble évite de les échanger."
+    },
+    {
+      "id": "2018-12",
+      "n": 12,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "D'après le texte, la dette financière des ménages totalisait à fin 2016 :",
+      "options": [
+        "199 milliards de DH.",
+        "299 milliards de DH.",
+        "309 milliards de DH.",
+        "399 milliards de DH."
+      ],
+      "bonne": 2,
+      "explication": "Total : 309 milliards, dont 199 de crédits immobiliers. La question 15 demande l'autre chiffre."
+    },
+    {
+      "id": "2018-13",
+      "n": 13,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Dans la conscience du public, la flexibilisation du dirham est assimilée à :",
+      "options": [
+        "une dépréciation de la monnaie.",
+        "une augmentation du salaire",
+        "une baisse du prix à la consommation",
+        "un encouragement à l'export"
+      ],
+      "bonne": 0,
+      "explication": "Le texte cite deux craintes : la dépréciation et la hausse des prix. La proposition « baisse du prix » inverse la seconde."
+    },
+    {
+      "id": "2018-14",
+      "n": 14,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "L'enquête sur la flexibilisation du dirham a été réalisée par l'organisme :",
+      "options": [
+        "Capgemini.",
+        "Deloitte.",
+        "McKinsey.",
+        "Sunergia Etudes."
+      ],
+      "bonne": 3,
+      "explication": "La source d'une enquête est toujours une question possible : la noter dès le premier paragraphe."
+    },
+    {
+      "id": "2018-15",
+      "n": 15,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Dans la dette financière des ménages, le montant de crédit immobilier à fin 2016 s'élève à :",
+      "options": [
+        "199 milliards de DH.",
+        "299 milliards de DH.",
+        "309 milliards de DH.",
+        "399 milliards de DH."
+      ],
+      "bonne": 0,
+      "explication": "La partie est plus petite que le tout : 199 milliards de crédits immobiliers sur 309."
+    },
+    {
+      "id": "2018-16",
+      "n": 16,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Dans combien d'années, le Maroc pourrait arriver à un système dans lequel la valeur du dirham sera déterminée par le marché ?",
+      "options": [
+        "5 ans.",
+        "10 ans.",
+        "15 ans.",
+        "20 ans."
+      ],
+      "bonne": 1,
+      "explication": "Au moins dix ans pour la réforme. Les vingt ans du texte sont la durée des crédits à l'habitat."
+    },
+    {
+      "id": "2018-17",
+      "n": 17,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Plus de trois mois après l'élargissement de la bande de fluctuation du dirham, le taux d'inflation s'est établi à :",
+      "options": [
+        "1 %.",
+        "1,5 %.",
+        "2 %.",
+        "2,5 %."
+      ],
+      "bonne": 2,
+      "explication": "2 % en moyenne, « proche de la cible de Bank Al-Maghrib »."
+    },
+    {
+      "id": "2018-18",
+      "n": 18,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "La communication autour de la réforme sur la flexibilisation du dirham a beaucoup ciblé :",
+      "options": [
+        "les entreprises.",
+        "les jeunes de moins de 27 ans.",
+        "les séniors de plus de 65 ans.",
+        "les universitaires."
+      ],
+      "bonne": 0,
+      "explication": "La communication a visé les entreprises et peu touché le grand public : c'est l'idée centrale du texte, annoncée par son titre."
+    },
+    {
+      "id": "2018-19",
+      "n": 19,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "La part des personnes sondées qui n'ont aucune idée de ce qu'est la flexibilisation du dirham représente :",
+      "options": [
+        "la moitié.",
+        "le tiers.",
+        "le quart.",
+        "le cinquième."
+      ],
+      "bonne": 0,
+      "explication": "Premier résultat de l'enquête : la moitié. Le cinquième (20 %) correspond aux avis défavorables."
+    },
+    {
+      "id": "2018-20",
+      "n": 20,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le pourcentage des personnes sans qualification qui ignorent la réforme sur la flexibilisation du dirham est de :",
+      "options": [
+        "36 %.",
+        "63 %.",
+        "78 %.",
+        "87 %."
+      ],
+      "bonne": 2,
+      "explication": "78 % sans qualification, 36 % chez les universitaires. Les pièges 87 et 63 inversent les chiffres."
+    },
+    {
+      "id": "2018-21",
+      "n": 21,
+      "epreuve": "problemes",
+      "type": "vitesse",
+      "enonce": "Ahmed et Karim participent à une course de motos qui consiste à parcourir plusieurs fois le même circuit. Ahmed parcourt le circuit en 25 min, alors que Karim ne le parcourt qu'en 30 min. En supposant que les 2 conducteurs partent au même instant, au bout de combien de temps Ahmed rattrapera-t-il Karim ?",
+      "options": [
+        "118 min",
+        "123 min",
+        "130 min",
+        "150 min"
+      ],
+      "bonne": 3,
+      "explication": "Ahmed rattrape Karim quand il a un tour d'avance. PPCM de 25 et 30 = 150 min : 6 tours contre 5."
+    },
+    {
+      "id": "2018-22",
+      "n": 22,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "On cherche un code secret de quatre chiffres. Cinq tentatives ont donné les résultats suivants.\n4381 : 1 chiffre bien placé.\n4382 : 1 chiffre exact mais mal placé.\n5316 : 1 bien placé et 1 mal placé.\n6597 : 2 exacts mais mal placés.\n6794 : 1 bien placé.\nQuel est donc le code recherché ?",
+      "options": [
+        "3691",
+        "3748",
+        "5649",
+        "5721"
+      ],
+      "bonne": 3,
+      "explication": "On teste les quatre codes sur les indices. 5721 : avec 4381, le 1 est bien placé ; avec 4382, le 2 est mal placé ; avec 5316, le 5 est bien placé et le 1 mal placé ; avec 6597, 5 et 7 sont mal placés ; avec 6794, le 7 est bien placé. Tout concorde."
+    },
+    {
+      "id": "2018-23",
+      "n": 23,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Un partage d'une somme S entre 2 amis devait se faire proportionnellement à 3 et 5. La décision prise précédemment a été modifiée et le partage s'est fait proportionnellement à 1 et 3. L'un d'eux a ainsi perdu 1 000 DH. Quelle était la somme à partager ?",
+      "options": [
+        "7 500 DH",
+        "8 000 DH",
+        "8 500 DH",
+        "9 000 DH"
+      ],
+      "bonne": 1,
+      "explication": "Le premier passe de 3/8 à 1/4 = 2/8 : il perd 1/8 de S, soit 1 000 DH. Donc S = 8 000 DH."
+    },
+    {
+      "id": "2018-24",
+      "n": 24,
+      "epreuve": "problemes",
+      "type": "intervalles",
+      "enonce": "Un tournoi de tennis entre N joueurs est organisé. Le principe est l'élimination directe : un joueur qui a perdu un match ne peut participer à d'autres matchs. Quel est le nombre de parties jouées (finale comprise) en fonction du nombre de joueurs (N) ?",
+      "options": [
+        "N − 2",
+        "N − 1",
+        "2 (N − 1)",
+        "2 N"
+      ],
+      "bonne": 1,
+      "explication": "Chaque match élimine un joueur, et tous sauf le vainqueur sont éliminés : N − 1 matchs."
+    },
+    {
+      "id": "2018-25",
+      "n": 25,
+      "epreuve": "problemes",
+      "type": "vitesse",
+      "enonce": "Deux villes distantes de 1 000 km sont reliées par une double voie de chemin de fer. À un moment donné, deux trains roulant à 100 km/h quittent chacune des deux villes en direction de l'autre. Une mouche-espion dont la vitesse est de 150 km/h commence alors un aller-retour ininterrompu entre ces deux trains. Quelle distance aura parcouru la mouche au moment où les deux trains se croisent ?",
+      "options": [
+        "450 km",
+        "600 km",
+        "750 km",
+        "900 km"
+      ],
+      "bonne": 2,
+      "explication": "Il ne faut pas suivre les allers-retours : les trains se rapprochent à 200 km/h et se croisent après 5 h. La mouche vole 5 h à 150 km/h : 750 km."
+    },
+    {
+      "id": "2018-26",
+      "n": 26,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "J'ai quatre fois l'âge que vous aviez, quand j'avais l'âge que vous avez. J'ai quarante ans, quel âge avez-vous ?",
+      "options": [
+        "15 ans",
+        "20 ans",
+        "25 ans",
+        "30 ans"
+      ],
+      "bonne": 2,
+      "explication": "Vous aviez 40 ÷ 4 = 10 ans quand j'avais votre âge x. L'écart est constant : 40 − x = x − 10, donc x = 25."
+    },
+    {
+      "id": "2018-27",
+      "n": 27,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Une personne a dépensé tout ce qu'elle avait en poche dans cinq magasins. Dans chacun, elle a dépensé dix DH de plus que la moitié de ce qu'elle avait en entrant. Combien avait-elle en poche au départ ?",
+      "options": [
+        "480 DH",
+        "550 DH",
+        "620 DH",
+        "690 DH"
+      ],
+      "bonne": 2,
+      "explication": "On remonte depuis 0 : avant chaque magasin, elle avait 2 × (reste + 10). On trouve 20, 60, 140, 300, 620."
+    },
+    {
+      "id": "2018-28",
+      "n": 28,
+      "epreuve": "problemes",
+      "type": "suffisance",
+      "enonce": "La somme de 5 entiers consécutifs est-elle impaire ?\n(1) Le premier de ces entiers est pair\n(2) La moyenne arithmétique des 5 nombres est impaire\nLaquelle des propositions suivantes est vraie pour répondre à la question ci-dessus ?",
+      "options": [
+        "Si l'information (1) permet à elle seule de répondre à la question, et si l'information (2) à elle seule ne permet pas de répondre à la question",
+        "Si l'information (2) permet à elle seule de répondre à la question, et si l'information (1) à elle seule ne permet pas de répondre à la question",
+        "Si les deux informations (1) et (2) ensemble permettent de répondre à la question et aucune séparément le peut",
+        "Si chaque information permet séparément de répondre à la question"
+      ],
+      "bonne": 3,
+      "explication": "La somme vaut 5 fois l'entier du milieu. (1) Premier pair, donc milieu pair et somme paire : on répond « non ». (2) Milieu impair, donc somme impaire : on répond « oui ». Chacune suffit."
+    },
+    {
+      "id": "2018-29",
+      "n": 29,
+      "epreuve": "problemes",
+      "type": "multiples",
+      "enonce": "La somme de trois entiers naturels m, n et p consécutifs est égale à 72. Quelle est la valeur de m + p ?",
+      "options": [
+        "48",
+        "50",
+        "52",
+        "54"
+      ],
+      "bonne": 0,
+      "explication": "Le nombre du milieu est 72 ÷ 3 = 24, et m + p = 2 × 24 = 48."
+    },
+    {
+      "id": "2018-30",
+      "n": 30,
+      "epreuve": "problemes",
+      "type": "ensembles",
+      "enonce": "Dans une classe de 38 élèves, 26 apprennent l'espagnol, 15 l'allemand dont 8 également l'espagnol. Quel est le nombre d'élèves qui n'apprennent aucune de ces langues ?",
+      "options": [
+        "5",
+        "7",
+        "11",
+        "25"
+      ],
+      "bonne": 0,
+      "explication": "Au moins une langue : 26 + 15 − 8 = 33. Aucune : 38 − 33 = 5."
+    },
+    {
+      "id": "2018-31",
+      "n": 31,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Dans une entreprise de matériel Hi-Fi, la production de l'année 2013 a été de 25 % supérieure à celle de 2012. En revanche, la production de l'année 2014 a été de 10 % inférieure à celle de 2013. Quel pourcentage de la production de 2012 a été réalisé en 2014 ?",
+      "options": [
+        "98 %",
+        "112,5 %",
+        "117,5 %",
+        "125 %"
+      ],
+      "bonne": 1,
+      "explication": "1,25 × 0,90 = 1,125, soit 112,5 %. On ne fait jamais 25 − 10 = 15."
+    },
+    {
+      "id": "2018-32",
+      "n": 32,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Une bouteille est pleine ; si on en vide le quart, la quantité de liquide restant est de 54 cl. Quelle quantité de liquide en centilitres, contient-elle lorsqu'elle est remplie au tiers de sa capacité totale ?",
+      "options": [
+        "18",
+        "24",
+        "48",
+        "60"
+      ],
+      "bonne": 1,
+      "explication": "54 cl représentent les 3/4 : la bouteille contient 72 cl, et le tiers fait 24 cl."
+    },
+    {
+      "id": "2018-33",
+      "n": 33,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Pour assurer son fonctionnement, une usine de traitement des ordures ménagères reçoit une subvention globale mensuelle décomposée ainsi :\n8/17 de la subvention globale provient de la commune,\n4/9 de la subvention globale provient de l'État,\n7 150 DH provient de la région.\nQuel est le montant de la participation de l'État ?",
+      "options": [
+        "37 400 DH",
+        "57 400 DH",
+        "67 400 DH",
+        "77 400 DH"
+      ],
+      "bonne": 0,
+      "explication": "8/17 + 4/9 = 140/153. Il reste 13/153 = 7 150 DH, donc 1/153 = 550 DH. L'État : 4/9 = 68/153, soit 68 × 550 = 37 400 DH."
+    },
+    {
+      "id": "2018-34",
+      "n": 34,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Trouver le nombre qui manque, au croisement d'une ligne et d'une colonne.\nLigne : 666 ; 783 ; 918 ; ? ; 558. Colonne : 878 ; 454 ; ? ; 626 ; 515.",
+      "options": [
+        "486",
+        "676",
+        "737",
+        "909"
+      ],
+      "bonne": 3,
+      "explication": "Ligne : la somme des chiffres vaut 18. Colonne : chaque nombre se lit dans les deux sens (palindrome). Seul 909 a les deux propriétés."
+    },
+    {
+      "id": "2018-35",
+      "n": 35,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Un capital de 96 000 DH placé pendant 85 jours devient capital et intérêts réunis 96 680 DH. Quel est le taux de ce placement ? (L'année financière adoptée correspond à 360 jours)",
+      "options": [
+        "2 %",
+        "3 %",
+        "4 %",
+        "5 %"
+      ],
+      "bonne": 1,
+      "explication": "Intérêt : 680 DH en 85 jours, soit 8 DH par jour et 2 880 DH par an. 2 880 ÷ 96 000 = 3 %."
+    },
+    {
+      "id": "2018-36",
+      "n": 36,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Dans un élevage, la progression du nombre de bêtes est de 25 % par an. En 1993, l'élevage comprenait 3 369 bêtes. En quelle année l'élevage comprenait-il 1 725 bêtes ?",
+      "options": [
+        "1988",
+        "1989",
+        "1990",
+        "1991"
+      ],
+      "bonne": 2,
+      "explication": "Remonter d'un an, c'est diviser par 1,25 : 3 369 → 2 695 → 2 156 → 1 725. Trois ans avant 1993 : 1990."
+    },
+    {
+      "id": "2018-37",
+      "n": 37,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Si huit cents poules pondent en moyenne huit cents œufs en huit jours, combien d'œufs pondent quatre cents poules en quatre jours ?",
+      "options": [
+        "50",
+        "100",
+        "200",
+        "400"
+      ],
+      "bonne": 2,
+      "explication": "Moitié moins de poules, moitié moins de jours : 800 ÷ 2 ÷ 2 = 200."
+    },
+    {
+      "id": "2018-38",
+      "n": 38,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Au cours d'une journée de soldes, une consommatrice dépense dans la matinée la moitié de son avoir du jour. À midi, le restaurant lui coûte 20 DH. Au début de l'après-midi, elle marchande une veste de 200 DH soldée à 50 % et obtient un rabais de 10 % sur le prix demandé. Elle dépense encore le quart de ce qu'elle avait au départ.\nÀ vrai dire, si elle n'avait pas marchandé, il ne lui resterait plus rien. Combien cette consommatrice a-t-elle dépensé l'après-midi (restaurant NON compris) ?",
+      "options": [
+        "170 DH",
+        "180 DH",
+        "190 DH",
+        "200 DH"
+      ],
+      "bonne": 3,
+      "explication": "Sans marchander : X/2 + 20 + 100 + X/4 = X, donc X = 480 et le quart vaut 120 DH. Le « prix demandé » est le prix affiché de 200 DH : rabais de 20 DH, veste à 80 DH, et 80 + 120 = 200 DH. Si l'on calculait le rabais sur 100 DH, on obtiendrait 210 DH, qui n'est pas proposé : l'énoncé est imprécis.",
+      "reserve": true
+    },
+    {
+      "id": "2018-39",
+      "n": 39,
+      "epreuve": "problemes",
+      "type": "intervalles",
+      "enonce": "Un menuisier construit une échelle dont les montants latéraux mesurent 3 m de longueur. Les échelons extrêmes se trouvent à 13,5 cm des extrémités des montants. Le menuisier veut placer 15 échelons. Quel sera l'écartement entre deux échelons consécutifs ?",
+      "options": [
+        "13,5 cm",
+        "13,5 cm",
+        "19,5 cm",
+        "20,5 cm"
+      ],
+      "bonne": 2,
+      "explication": "Longueur utile : 300 − 2 × 13,5 = 273 cm. 15 échelons font 14 intervalles : 273 ÷ 14 = 19,5 cm. Le livret répète deux fois la proposition 13,5 cm."
+    },
+    {
+      "id": "2018-40",
+      "n": 40,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Un producteur vend, le premier mois, 5 % de sa production. Le deuxième mois, il vend 12 % de sa production. Il lui reste alors 17 430 kg. Quelle est la quantité totale de sa production en kg ?",
+      "options": [
+        "20 000 kg",
+        "21 000 kg",
+        "21 500 kg",
+        "22 000 kg"
+      ],
+      "bonne": 1,
+      "explication": "Les deux taux portent sur la production totale : il reste 83 %. 17 430 ÷ 0,83 = 21 000 kg."
+    },
+    {
+      "id": "2018-41",
+      "n": 41,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Que signifie CEDEAO ?",
+      "options": [
+        "Communauté Économique des États de l'Afrique de l'Ouest",
+        "Confédération Économique des États de l'Afrique de l'Ouest",
+        "Confédération Étatique des Économies de l'Afrique de l'Ouest",
+        "Communauté des États et des Économies de l'Afrique de l'Ouest"
+      ],
+      "bonne": 0,
+      "explication": "Un sigle se retient mot par mot : le même est revenu au TAFEM 2022."
+    },
+    {
+      "id": "2018-42",
+      "n": 42,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "L'Hégire commence en… après J.-C. ?",
+      "options": [
+        "622",
+        "632",
+        "642",
+        "652"
+      ],
+      "bonne": 0,
+      "explication": "622 : départ du Prophète de La Mecque vers Médine, an 1 du calendrier hégirien. 632 est l'année de sa mort."
+    },
+    {
+      "id": "2018-43",
+      "n": 43,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Dans quelle ville marocaine sera installée l'usine du groupe PSA Peugeot ?",
+      "options": [
+        "Bouskoura",
+        "Kénitra",
+        "Meknès",
+        "Tanger"
+      ],
+      "bonne": 1,
+      "explication": "L'usine PSA (groupe Stellantis aujourd'hui) a ouvert à Kénitra en 2019. Renault est à Tanger et à Casablanca."
+    },
+    {
+      "id": "2018-44",
+      "n": 44,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Quel est l'actuel président de la CGEM ?",
+      "options": [
+        "Fathallah Oualalou",
+        "Miriem Bensalah",
+        "Omar Azziman",
+        "Salaheddine Mezouar"
+      ],
+      "bonne": 3,
+      "explication": "Salaheddine Mezouar venait d'être élu en mai 2018, après Miriem Bensalah. Le nom a changé depuis : vérifier celui de l'année du concours.",
+      "reserve": true
+    },
+    {
+      "id": "2018-45",
+      "n": 45,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Parmi ces livres, lequel appartient à Tahar Ben Jelloun ?",
+      "options": [
+        "Au-delà de toute pudeur",
+        "Au bonheur des dames",
+        "L'enfant de sable",
+        "Le passé simple"
+      ],
+      "bonne": 2,
+      "explication": "L'Enfant de sable (1985). Au-delà de toute pudeur : Soumaya Naamane Guessous. Au Bonheur des Dames : Zola. Le Passé simple : Driss Chraïbi."
+    },
+    {
+      "id": "2018-46",
+      "n": 46,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "« Être ou ne pas être » : cette phrase célèbre est de :",
+      "options": [
+        "Émile Zola",
+        "Honoré de Balzac",
+        "Victor Hugo",
+        "William Shakespeare"
+      ],
+      "bonne": 3,
+      "explication": "Réplique de Hamlet, tragédie de Shakespeare."
+    },
+    {
+      "id": "2018-47",
+      "n": 47,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "En quelle année, fut inaugurée la Grande mosquée Hassan II ?",
+      "options": [
+        "1983",
+        "1989",
+        "1993",
+        "1998"
+      ],
+      "bonne": 2,
+      "explication": "Inaugurée à Casablanca le 30 août 1993."
+    },
+    {
+      "id": "2018-48",
+      "n": 48,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Le Maroc a présenté sa candidature pour l'organisation de la Coupe du monde :",
+      "options": [
+        "2 fois",
+        "3 fois",
+        "4 fois",
+        "5 fois"
+      ],
+      "bonne": 3,
+      "explication": "En 2018, cinq candidatures : 1994, 1998, 2006, 2010 et 2026. La sixième a été la bonne : 2030, avec l'Espagne et le Portugal."
+    },
+    {
+      "id": "2018-49",
+      "n": 49,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Le protocole de Kyoto a pour but :",
+      "options": [
+        "La protection de l'enfance",
+        "La lutte contre la pauvreté",
+        "La protection de l'environnement",
+        "La lutte contre le sida"
+      ],
+      "bonne": 2,
+      "explication": "Signé en 1997, il vise la réduction des gaz à effet de serre. L'accord de Paris (2015) lui a succédé."
+    },
+    {
+      "id": "2018-50",
+      "n": 50,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "La bataille des trois rois entre le Maroc et le Portugal est aussi nommée :",
+      "options": [
+        "La bataille d'Isly",
+        "La guerre de Tétouan",
+        "La bataille de Oued El-Makhazine",
+        "La bataille de Zallaqa"
+      ],
+      "bonne": 2,
+      "explication": "Oued El-Makhazine, 4 août 1578. Zallaqa : 1086, Almoravides. Isly : 1844, contre la France. Tétouan : 1859-1860, contre l'Espagne."
+    },
+    {
+      "id": "2018-51",
+      "n": 51,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "La flexibilité du dirham est entrée en vigueur en 2018 le mois de :",
+      "options": [
+        "Janvier",
+        "Février",
+        "Mars",
+        "Avril"
+      ],
+      "bonne": 0,
+      "explication": "Le 15 janvier 2018, la bande de fluctuation passe de ±0,3 % à ±2,5 %. Elle est portée à ±5 % en mars 2020."
+    },
+    {
+      "id": "2018-52",
+      "n": 52,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Dans quel pays ont été organisés les Jeux olympiques d'hiver 2018 ?",
+      "options": [
+        "Canada",
+        "Norvège",
+        "Corée du Sud",
+        "USA"
+      ],
+      "bonne": 2,
+      "explication": "À Pyeongchang, en Corée du Sud. Les suivants ont eu lieu à Pékin (2022)."
+    },
+    {
+      "id": "2018-53",
+      "n": 53,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Dans l'histoire de la participation du Maroc en phase finale de la Coupe du monde, le premier but a été réalisé par :",
+      "options": [
+        "Assila",
+        "Bamous",
+        "Faras",
+        "Houmane"
+      ],
+      "bonne": 3,
+      "explication": "Houmane Jarir, contre l'Allemagne de l'Ouest, au Mondial de 1970 au Mexique."
+    },
+    {
+      "id": "2018-54",
+      "n": 54,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Le WAC a remporté la Ligue des Champions d'Afrique 2017 en battant :",
+      "options": [
+        "Al Ahly du Caire",
+        "Espérance Sportive de Tunis",
+        "TP Mazembe",
+        "Zamalek"
+      ],
+      "bonne": 0,
+      "explication": "Le Wydad a battu Al Ahly en finale (1-1, puis 1-0 à Casablanca)."
+    },
+    {
+      "id": "2018-55",
+      "n": 55,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Parmi les quatre villes marocaines suivantes, laquelle est la capitale de la culture arabe pour 2018 ?",
+      "options": [
+        "Fès",
+        "Marrakech",
+        "Meknès",
+        "Oujda"
+      ],
+      "bonne": 3,
+      "explication": "Oujda a été capitale de la culture arabe en 2018."
+    },
+    {
+      "id": "2018-56",
+      "n": 56,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Quel est le titre du film japonais qui a remporté la palme d'or lors du festival de Cannes 2018 ?",
+      "options": [
+        "Les filles du soleil",
+        "Everybody knows",
+        "Burning",
+        "Une affaire de famille"
+      ],
+      "bonne": 3,
+      "explication": "Une affaire de famille, de Hirokazu Kore-eda."
+    },
+    {
+      "id": "2018-57",
+      "n": 57,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Une adresse IP version 6 est une série de :",
+      "options": [
+        "32 bits",
+        "64 bits",
+        "96 bits",
+        "128 bits"
+      ],
+      "bonne": 3,
+      "explication": "IPv4 : 32 bits. IPv6 : 128 bits."
+    },
+    {
+      "id": "2018-58",
+      "n": 58,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "MASEN est une agence marocaine opérant dans le secteur :",
+      "options": [
+        "des énergies renouvelables",
+        "de l'industrie aéronautique",
+        "de l'industrie automobile",
+        "agro-alimentaire"
+      ],
+      "bonne": 0,
+      "explication": "MASEN pilote les projets solaires et éoliens, dont le complexe Noor à Ouarzazate."
+    },
+    {
+      "id": "2018-59",
+      "n": 59,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Quelle est la nationalité de l'actuel SG des Nations Unies :",
+      "options": [
+        "Coréenne",
+        "Mexicaine",
+        "Portugaise",
+        "Suisse"
+      ],
+      "bonne": 2,
+      "explication": "António Guterres, portugais, secrétaire général depuis janvier 2017, après le Coréen Ban Ki-moon."
+    },
+    {
+      "id": "2018-60",
+      "n": 60,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "En 2017, qui a été élu meilleur sportif au Maroc ?",
+      "options": [
+        "Issam Erraki",
+        "Mehdi Benatia",
+        "Mohamed Rabii",
+        "Tarik Sektioui"
+      ],
+      "bonne": 2,
+      "explication": "Le boxeur Mohamed Rabii, médaillé de bronze à Rio, est désigné meilleur sportif aux Mars d'Or remis en mars 2017. La question ne dit pas de quel prix il s'agit : plusieurs récompenses existent chaque année.",
+      "reserve": true
+    },
+    {
+      "id": "2018-61",
+      "n": 61,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "La peur des hauteurs et des lieux élevés s'appelle :",
+      "options": [
+        "Aérophobie",
+        "Apiphobie",
+        "Aérodromophobie",
+        "Acrophobie [proposition coupée sur le livret, rétablie]"
+      ],
+      "bonne": 3,
+      "explication": "« Acro- » : élevé, comme dans « acropole ». L'apiphobie est la peur des abeilles, l'aérodromophobie la peur de voyager en avion.",
+      "reserve": true
+    },
+    {
+      "id": "2018-62",
+      "n": 62,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Quel est le plus petit élément de la matière connu à l'heure actuelle ?",
+      "options": [
+        "L'atome",
+        "L'électron",
+        "Le neutron",
+        "Le quark"
+      ],
+      "bonne": 3,
+      "explication": "Réponse attendue : le quark, qui compose les protons et les neutrons. L'électron est lui aussi considéré comme une particule élémentaire."
+    },
+    {
+      "id": "2018-63",
+      "n": 63,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Le siège de l'OTAN se trouve à :",
+      "options": [
+        "Berlin",
+        "Bruxelles",
+        "Luxembourg",
+        "Strasbourg"
+      ],
+      "bonne": 1,
+      "explication": "L'OTAN siège à Bruxelles, comme la Commission européenne. Strasbourg accueille le Parlement européen."
+    },
+    {
+      "id": "2018-64",
+      "n": 64,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Quelle est la date officielle prévue pour la sortie du Royaume-Uni de l'UE (BREXIT) ?",
+      "options": [
+        "Septembre 2018",
+        "Décembre 2018",
+        "Mars 2019",
+        "Juin 2019"
+      ],
+      "bonne": 2,
+      "explication": "Prévue au 29 mars 2019 à l'époque, la sortie a finalement eu lieu le 31 janvier 2020.",
+      "reserve": true
+    },
+    {
+      "id": "2018-65",
+      "n": 65,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "La Péninsule Ibérique :",
+      "options": [
+        "désigne l'ensemble de la botte italienne",
+        "comprend l'Espagne et le Portugal",
+        "est un autre nom pour désigner la Bretagne",
+        "est un autre nom pour désigner l'Espagne"
+      ],
+      "bonne": 1,
+      "explication": "L'Espagne et le Portugal, ainsi qu'Andorre et Gibraltar."
+    },
+    {
+      "id": "2018-66",
+      "n": 66,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Après sa réintégration à l'UA, le Maroc a présenté sa candidature d'adhésion à :",
+      "options": [
+        "OAPI",
+        "CEMAC",
+        "CEDEAO",
+        "UMA"
+      ],
+      "bonne": 2,
+      "explication": "Demande déposée en février 2017. Le Maroc est déjà membre de l'UMA, dont il est l'un des cinq fondateurs."
+    },
+    {
+      "id": "2018-67",
+      "n": 67,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quelle est la capitale de l'Australie ?",
+      "options": [
+        "Adélaïde",
+        "Canberra",
+        "Melbourne",
+        "Sydney"
+      ],
+      "bonne": 1,
+      "explication": "Canberra. La plus grande ville, Sydney, est le piège habituel, comme Abidjan, New York ou Istanbul."
+    },
+    {
+      "id": "2018-68",
+      "n": 68,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "La première destination mondiale de vacances est :",
+      "options": [
+        "le Canada",
+        "l'Espagne",
+        "la France",
+        "les USA"
+      ],
+      "bonne": 2,
+      "explication": "La France est le pays qui reçoit le plus de touristes internationaux, devant l'Espagne."
+    },
+    {
+      "id": "2018-69",
+      "n": 69,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "La 22e édition du Printemps du livre et des arts tenue du 19 au 22 avril 2018 a eu lieu à :",
+      "options": [
+        "Fès",
+        "Marrakech",
+        "Meknès",
+        "Tanger"
+      ],
+      "bonne": 3,
+      "explication": "Le Printemps du livre et des arts est un rendez-vous annuel de Tanger. Le Salon international de l'édition et du livre se tient à Rabat."
+    },
+    {
+      "id": "2018-70",
+      "n": 70,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quel est le plus petit État du monde ?",
+      "options": [
+        "Le Vatican",
+        "Monaco",
+        "Tuvalu",
+        "Nauru"
+      ],
+      "bonne": 0,
+      "explication": "Le Vatican (0,44 km²), devant Monaco (environ 2 km²)."
+    },
+    {
+      "id": "2018-71",
+      "n": 71,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Choisissez la phrase correctement orthographiée :",
+      "options": [
+        "Les touristes ont toujours apprécié l'hospitalité Marocaine",
+        "Les Touristes ont toujours apprécié l'hospitalité marocaine",
+        "Les touristes ont toujours apprécié l'hospitalité marocaine",
+        "Les Touristes ont toujours apprécié l'hospitalité Marocaine"
+      ],
+      "bonne": 2,
+      "explication": "La majuscule est réservée au nom d'habitant (un Marocain). L'adjectif prend une minuscule : l'hospitalité marocaine."
+    },
+    {
+      "id": "2018-72",
+      "n": 72,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Les employés ont accueilli la nouvelle de leur licenciement avec effarement. « Effarement » signifie :",
+      "options": [
+        "colère",
+        "doute",
+        "étonnement",
+        "tristesse"
+      ],
+      "bonne": 2,
+      "explication": "L'effarement est une stupeur mêlée d'inquiétude : « étonnement » est le terme le plus proche."
+    },
+    {
+      "id": "2018-73",
+      "n": 73,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Parmi les phrases suivantes, laquelle contient un participe passé mal accordé ?",
+      "options": [
+        "Les pièces que j'ai vu jouer",
+        "Combien avez-vous rencontré de personnes ?",
+        "Elle s'est construit une maison",
+        "Elles se sont lavées les mains"
+      ],
+      "bonne": 3,
+      "explication": "Le COD « les mains » est placé après : il faut « elles se sont lavé les mains ». Dans « les pièces que j'ai vu jouer », les pièces ne jouent pas, elles sont jouées : pas d'accord."
+    },
+    {
+      "id": "2018-74",
+      "n": 74,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Cette personne sans emploi a réitéré sa demande d'inscription dans diverses agences d'intérim. « Réitéré » signifie :",
+      "options": [
+        "expliqué",
+        "répété",
+        "exprimé",
+        "annulé"
+      ],
+      "bonne": 1,
+      "explication": "« Réitérer » : faire de nouveau, répéter. Le préfixe « ré- » donne la réponse."
+    },
+    {
+      "id": "2018-75",
+      "n": 75,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Choisissez la phrase correctement orthographiée :",
+      "options": [
+        "Le héro de cette histoire a gentillement aidé son voisin.",
+        "Le héro de cette histoire a gentiment aidé son voisin.",
+        "Le héros de cette histoire a gentillement aidé son voisin.",
+        "Le héros de cette histoire a gentiment aidé son voisin."
+      ],
+      "bonne": 3,
+      "explication": "« Héros » garde son s au singulier. L'adverbe de « gentil » est « gentiment »."
+    },
+    {
+      "id": "2018-76",
+      "n": 76,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Complétez la phrase suivante avec le mot qui convient : Ce sont des choses futiles … personne n'attache d'importance.",
+      "options": [
+        "dont",
+        "auxquelles",
+        "que",
+        "où"
+      ],
+      "bonne": 1,
+      "explication": "On attache de l'importance à quelque chose : « à » + lesquelles = auxquelles."
+    },
+    {
+      "id": "2018-77",
+      "n": 77,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Cet homme … les habits sont déchirés mendie au coin de la rue.",
+      "options": [
+        "que",
+        "dont",
+        "auquel",
+        "à qui"
+      ],
+      "bonne": 1,
+      "explication": "Les habits de cet homme : « dont » remplace un complément du nom introduit par « de »."
+    },
+    {
+      "id": "2018-78",
+      "n": 78,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Au cours de cette audience, vous et moi … intérêt à répondre honnêtement aux questions du juge.",
+      "options": [
+        "avais",
+        "avons",
+        "ai",
+        "ont"
+      ],
+      "bonne": 1,
+      "explication": "Vous et moi = nous : la première personne l'emporte. Nous avons."
+    },
+    {
+      "id": "2018-79",
+      "n": 79,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Le metteur en scène … les rôles entre les acteurs lorsqu'il … un bruit sourd venant des coulisses.",
+      "options": [
+        "répartissait / entendait",
+        "répartit / entendit",
+        "répartissait / entendit",
+        "répartit / entendait"
+      ],
+      "bonne": 2,
+      "explication": "Action en cours à l'imparfait, événement soudain au passé simple. « Répartir » (distribuer) se conjugue comme « finir »."
+    },
+    {
+      "id": "2018-80",
+      "n": 80,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Quand vous étudierez la conjugaison, vous devrez apprendre à … les … active et passive ou encore le passé simple et le subjonctif imparfait.",
+      "options": [
+        "différencier / voies",
+        "différentier / voies",
+        "différencier / voix",
+        "différentier / voix"
+      ],
+      "bonne": 2,
+      "explication": "« Différencier » : distinguer ; « différentier » est un terme de mathématiques. On parle de la voix active, comme la voix qui parle."
+    },
+    {
+      "id": "2018-81",
+      "n": 81,
+      "epreuve": "francais",
+      "type": "nombres",
+      "enonce": "… arbre-là, au fond du jardin, a plus de deux … ans.",
+      "options": [
+        "cet / cent",
+        "cet / cents",
+        "ce / cent",
+        "cette / cents"
+      ],
+      "bonne": 1,
+      "explication": "« Arbre » est masculin et commence par une voyelle : cet. « Cent » multiplié et suivi d'un nom prend un s : deux cents ans."
+    },
+    {
+      "id": "2018-82",
+      "n": 82,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "… plus fort pour que je … t'entendre.",
+      "options": [
+        "parlez / puisse",
+        "parles / puisses",
+        "parle / puisse",
+        "parle / peux"
+      ],
+      "bonne": 2,
+      "explication": "« T'entendre » : on tutoie, et l'impératif des verbes en -er n'a pas de s : parle. « Pour que » demande le subjonctif : je puisse."
+    },
+    {
+      "id": "2018-83",
+      "n": 83,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Extraire quelque chose de la terre, c'est :",
+      "options": [
+        "Exhorter.",
+        "Exhumer.",
+        "Exhiber.",
+        "Exhaler."
+      ],
+      "bonne": 1,
+      "explication": "« Humus » : la terre. Inhumer, mettre en terre ; exhumer, en sortir."
+    },
+    {
+      "id": "2018-84",
+      "n": 84,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "La fonction de « m' » dans la phrase « Mon père m'a remis les clefs de la voiture » est :",
+      "options": [
+        "Pronom personnel.",
+        "COI de « a remis les clefs ».",
+        "COD de « a remis les clefs ».",
+        "Complément circonstanciel."
+      ],
+      "bonne": 1,
+      "explication": "Remettre les clefs à qui ? À moi : COI. « Pronom personnel » est une nature, pas une fonction : c'est le piège."
+    },
+    {
+      "id": "2018-85",
+      "n": 85,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "En fin de réunion, la discussion est devenue oiseuse ; je suis alors parti. « Oiseuse » signifie :",
+      "options": [
+        "Utile.",
+        "Vaine.",
+        "Importante.",
+        "Intéressante."
+      ],
+      "bonne": 1,
+      "explication": "« Oiseux » : inutile, qui ne mène à rien. Même famille qu'« oisif ». Le contexte (« je suis parti ») oriente."
+    },
+    {
+      "id": "2018-86",
+      "n": 86,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "Complétez le proverbe suivant : Pierre qui roule n'amasse pas …",
+      "options": [
+        "Sable",
+        "Déchets",
+        "Mousse",
+        "Débris"
+      ],
+      "bonne": 2,
+      "explication": "« Pierre qui roule n'amasse pas mousse » : à changer sans cesse de situation, on ne s'enrichit pas."
+    },
+    {
+      "id": "2018-87",
+      "n": 87,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "Quelle est la phrase qui se rapporte le mieux au proverbe « Les absents ont toujours tort » ?",
+      "options": [
+        "Qui va à la chasse perd sa place",
+        "Un homme averti en vaut deux",
+        "Qui n'avance pas recule",
+        "Pierre qui roule n'amasse pas mousse"
+      ],
+      "bonne": 0,
+      "explication": "Les deux proverbes disent ce que l'on perd en étant absent."
+    },
+    {
+      "id": "2018-88",
+      "n": 88,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Choisissez l'expression à laquelle renvoie le pronom « en » dans la phrase suivante : Tout problème complexe est vécu comme une énigme tant qu'on ne s'en est pas fait une représentation précise : il faut que l'élève y recherche des indices significatifs.",
+      "options": [
+        "du problème.",
+        "de l'énigme.",
+        "des indices.",
+        "de la représentation."
+      ],
+      "bonne": 0,
+      "explication": "On se fait une représentation précise du problème. Pour vérifier, on remplace « en » par chaque proposition."
+    },
+    {
+      "id": "2018-89",
+      "n": 89,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Choisissez la phrase correcte du point de vue de la syntaxe et de la ponctuation",
+      "options": [
+        "Le livre L'épreuve de français est un excellent outil : on y trouve dans ce guide toutes les explications nécessaires à une bonne préparation à l'examen.",
+        "Le livre L'épreuve de français est un excellent outil car on y trouve dans ce guide toutes les explications nécessaires à une bonne préparation à l'examen.",
+        "Le livre L'épreuve de français est un excellent outil : on trouve dans ce guide toutes les explications nécessaires à une bonne préparation à l'examen.",
+        "Le livre L'épreuve de français est un excellent outil où on y trouve toutes les explications nécessaires à une bonne préparation à l'examen."
+      ],
+      "bonne": 2,
+      "explication": "« Y » et « dans ce guide » disent la même chose, comme « où » et « y » : il ne faut garder qu'un seul complément de lieu."
+    },
+    {
+      "id": "2018-90",
+      "n": 90,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Malika a interrogé son fils : « As-tu bien dormi hier ». Au style indirect, la phrase sera :",
+      "options": [
+        "Malika a interrogé son fils s'il avait bien dormi hier.",
+        "Malika a interrogé son fils s'il a bien dormi la veille.",
+        "Malika a interrogé son fils s'il a bien dormi hier.",
+        "Malika a interrogé son fils s'il avait bien dormi la veille."
+      ],
+      "bonne": 3,
+      "explication": "Deux changements au passé : le passé composé devient plus-que-parfait, « hier » devient « la veille »."
+    },
+    {
+      "id": "2018-91",
+      "n": 91,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "Quelle est l'expression correcte :",
+      "options": [
+        "Je vous serai gré de bien vouloir",
+        "Je vous serais gré de bien vouloir",
+        "Je vous saurai gré de bien vouloir",
+        "Je vous saurais gré de bien vouloir"
+      ],
+      "bonne": 3,
+      "explication": "« Savoir gré », jamais « être gré ». La formule de politesse se met au conditionnel : je vous saurais gré."
+    },
+    {
+      "id": "2018-92",
+      "n": 92,
+      "epreuve": "francais",
+      "type": "nombres",
+      "enonce": "Quel est le pluriel de « soupirail » ?",
+      "options": [
+        "Soupiraux",
+        "soupireaux",
+        "soupirails",
+        "soupirailles"
+      ],
+      "bonne": 0,
+      "explication": "Quelques noms en -ail font -aux : travail, corail, émail, bail, vitrail, soupirail, vantail."
+    },
+    {
+      "id": "2018-93",
+      "n": 93,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel est l'intrus :",
+      "options": [
+        "Festival.",
+        "Carnaval.",
+        "Narval.",
+        "Régal."
+      ],
+      "bonne": 2,
+      "explication": "Tous ces noms font leur pluriel en -als. Par le sens, le narval est un animal marin, les trois autres évoquent la fête ou le plaisir. Le critère n'est pas donné par l'énoncé.",
+      "reserve": true
+    },
+    {
+      "id": "2018-94",
+      "n": 94,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Lequel de ces mots prend deux « m » ?",
+      "options": [
+        "Rapidement",
+        "Allègrement",
+        "Méchament",
+        "Alarmant"
+      ],
+      "bonne": 2,
+      "explication": "Adjectif en -ant : adverbe en -amment. Méchant donne « méchamment », comme constant, « constamment »."
+    },
+    {
+      "id": "2018-95",
+      "n": 95,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "« Dans son sac, il y a au moins cent billes ». Dans cette phrase les mots « son » et « cent » sont :",
+      "options": [
+        "synonymes",
+        "homographes",
+        "antonymes",
+        "homonymes"
+      ],
+      "bonne": 3,
+      "explication": "Réponse attendue : homonymes. L'exemple est mal choisi, car « son » et « cent » ne se prononcent pas exactement de la même façon ; les vrais homonymes de « cent » sont « sang », « sans » et « sent ».",
+      "reserve": true
+    },
+    {
+      "id": "2018-96",
+      "n": 96,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "« Après le traitement, l'eau retourne à la rivière ». La voix passive de la phrase sera :",
+      "options": [
+        "L'eau retourna à la rivière après le traitement",
+        "Après le traitement, l'eau sera retournée à la rivière",
+        "Après le traitement, l'eau est retournée à la rivière",
+        "Transformation impossible"
+      ],
+      "bonne": 3,
+      "explication": "Seul un verbe avec COD se met au passif. « À la rivière » est un complément de lieu : la transformation est impossible."
+    },
+    {
+      "id": "2018-97",
+      "n": 97,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "Je me demande ce qui se passe avec toi, tu sembles avoir le diable au corps. Tu as beaucoup d'entrain. « Avoir le diable au corps » signifie :",
+      "options": [
+        "avoir peur",
+        "manifester une grande énergie",
+        "être perturbé",
+        "être stressé"
+      ],
+      "bonne": 1,
+      "explication": "La phrase suivante donne la réponse : « beaucoup d'entrain »."
+    },
+    {
+      "id": "2018-98",
+      "n": 98,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Qu'il ait obtenu les félicitations du jury, je n'arrive pas à … croire.",
+      "options": [
+        "en",
+        "me",
+        "y",
+        "les"
+      ],
+      "bonne": 2,
+      "explication": "Croire à quelque chose : « à cela » est repris par « y ». Je n'arrive pas à y croire."
+    },
+    {
+      "id": "2018-99",
+      "n": 99,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Je vous … quand j'… ma décision.",
+      "options": [
+        "aurais prévenu / avais pris",
+        "aurai prévenu / ai pris",
+        "préviendrais / aurais pris",
+        "préviendrai / aurai pris"
+      ],
+      "bonne": 3,
+      "explication": "Futur simple, puis futur antérieur pour l'action achevée avant. La même question est revenue en 2023."
+    },
+    {
+      "id": "2018-100",
+      "n": 100,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Étant … à l'aube, les alpinistes ont … le sommet à 9 h.",
+      "options": [
+        "parti / atteint",
+        "partis / atteinds",
+        "partit / atteind",
+        "partis / atteint"
+      ],
+      "bonne": 3,
+      "explication": "« Partis » s'accorde avec « les alpinistes » (auxiliaire être). « Atteint » : avec avoir, le COD est après, donc pas d'accord."
+    }
+  ]
+}

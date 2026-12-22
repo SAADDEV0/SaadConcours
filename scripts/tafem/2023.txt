@@ -1,0 +1,404 @@
+=memorisation
+@1 chiffres B
+En dessous de quelle disponibilité en eau douce, l'on peut dire qu'une région souffre du stress hydrique ?
+500 m³ | 1 000 m³ | 1 100 m³ | 1 500 m³
+Le texte donne deux chiffres voisins : 500 m³, la situation du Maroc, et 1 000 m³, le seuil du stress hydrique. La question porte sur le seuil.
+@2 chiffres A
+Quel est le pourcentage du déficit en eau des grands barrages enregistré durant la période septembre 2022–mars 2023 par rapport aux apports moyens ?
+62 % | 66 % | 72 % | 76 %
+Étiquette à retenir : « apports des barrages, déficit de 62 % ».
+@3 noms A
+Que signifie l'acronyme PNAEPI ?
+Programme National pour l'Eau Potable et l'Irrigation. | Programme National Appliqué à l'Eau Potable et l'Irrigation. | Programme National d'Aménagement en Eau Potable et l'Irrigation. | Programme National Assisté en Eau Potable et en Irrigation.
+Un sigle développé dans le texte est presque toujours demandé : le « A » ne correspond ici à aucun mot du nom officiel cité.
+@4 chiffres A
+Dans sa première version, à combien s'élève en milliards de dirhams le coût de la mise en œuvre du PNAEPI ?
+115,4 | 115,5 | 116,4 | 116,5
+Le programme est passé de 115,4 à 150 milliards. « Première version » désigne le montant de départ, celui de 2020.
+@5 dates C
+Pour quelle période, le Maroc met-il en place le plan de l'eau en vue de faire face aux conséquences climatiques ?
+2020–2030. | 2020–2040. | 2020–2050. | 2020–2060.
+Deux périodes se ressemblent dans le texte : le PNAEPI (2020–2027) et le Plan de l'eau (2020–2050).
+@6 chiffres C
+Quelle est la capacité en m³/jour de la première station de dessalement déjà installée à Laâyoune ?
+10 000 | 15 000 | 26 000 | 62 000
+26 000 (première station) + 26 000 (extension) + 10 000 (eaux souterraines) = 62 000. Les trois nombres du texte servent de pièges.
+@7 chiffres C
+À l'horizon 2030, le Maroc ambitionne de disposer de :
+Une dizaine de stations de dessalement. | Une douzaine de stations de dessalement. | Une vingtaine de stations de dessalement. | Une trentaine de stations de dessalement.
+Objectif 2030 : une vingtaine de stations. À ne pas confondre avec le nombre actuel, 9.
+@8 chiffres D
+De combien de stations de dessalement le Maroc dispose-t-il aujourd'hui ?
+6 stations | 7 stations | 8 stations | 9 stations
+« Aujourd'hui, neuf stations » : le chiffre actuel s'oppose à l'objectif de 2030.
+@9 chiffres B
+Quelle sera la capacité annuelle en m³ de la station de dessalement de Chtouka Aït Baha, suite à son extension ?
+135 millions | 140 millions | 145 millions | 150 millions
+La station produit 275 000 m³ par jour et atteindra 140 millions de m³ par an après extension. Bien distinguer « par jour » et « par an ».
+@10 dates C
+En quelle année s'achèveront les travaux de construction de la station de dessalement de l'eau de mer à Dakhla ?
+2023 | 2024 | 2025 | 2026
+Étiquette à retenir : « Dakhla, fin des travaux, 2025 ».
+@11 chiffres C
+Selon le Forum Économique Mondial, combien d'emplois sont appelés à disparaître d'ici cinq ans ?
+10 millions. | 12 millions. | 14 millions. | 16 millions.
+C'est le chiffre du titre, et il se retrouve par calcul : 83 millions d'emplois détruits − 69 millions créés = 14 millions.
+@12 dates C
+La quatrième édition du rapport du WEF vise à analyser comment les macro-tendances et l'adoption de technologies sont susceptibles de reconfigurer les marchés du travail au cours de la période :
+2023–2025. | 2023–2026. | 2023–2027. | 2023–2028.
+Rapport de 2023, période de cinq années : 2023 à 2027.
+@13 dates C
+La quatrième édition du rapport « Future of jobs » du WEF a été publiée :
+Le premier mars 2023. | Le premier avril 2023. | Le premier mai 2023. | Le premier juin 2023.
+La date tombe le jour de la fête du Travail, un bon repère pour un rapport sur l'emploi.
+@14 noms B
+En 2023, le sommet sur la croissance a eu lieu à :
+Bruxelles. | Genève. | Londres. | Paris.
+Le Forum économique mondial a son siège près de Genève : l'association aide à retenir.
+@15 chiffres D
+Pour réaliser le rapport sur l'avenir du travail, combien d'entreprises de 45 pays ont été interrogées ?
+700 | 703 | 800 | 803
+Retenir le nombre exact, pas l'arrondi : 803 entreprises, 45 pays.
+@16 chiffres C
+Au cours des cinq prochaines années, la prévision de taux de croissance des spécialistes des véhicules autonomes et électriques est de plus de :
+20 % | 35 % | 40 % | 50 %
+Le texte classe : véhicules autonomes 40 %, protection de l'environnement 35 %, autres métiers 30 %.
+@17 faits A
+Juste derrière les spécialistes des véhicules autonomes et électriques, quels sont les employés les plus recherchés ?
+Les experts en IA et apprentissage automatique. | Les professionnels de la protection de l'environnement. | Les spécialistes du développement durable. | Les ingénieurs Fintech.
+Une liste ordonnée se retient avec son ordre : véhicules, IA, environnement.
+@18 faits A
+Avant la fin de la décennie, quels sont les emplois qui devraient connaître le taux de déclin le plus rapide ?
+Emplois de caissiers de banque et de commis connexes. | Les conducteurs de camions lourds. | Les conducteurs d'autobus. | Les mécaniciens et réparateurs de machines.
+Les trois autres métiers sont cités dans le texte, mais parmi ceux qui créent le plus d'emplois.
+@19 chiffres D
+Quelle est la proportion des entreprises qui ont participé à l'élaboration du rapport sur l'avenir du travail et qui envisagent d'adopter l'IA, le big data et le cloud computing ?
+Plus de 1/4. | Plus de 1/2. | Plus de 2/3. | Plus de 3/4.
+Une fraction écrite dans le texte est une donnée comme une autre : la noter pendant la lecture.
+@20 chiffres C
+D'après le rapport sur l'avenir du travail, quel est le pourcentage des emplois qui devrait être perturbé au cours des cinq prochaines années ?
+20 % | 22 % | 23 % | 25 %
+« Près d'un quart » est précisé entre parenthèses : 23 %. Le 25 % du texte concerne les pertes d'emplois liées à l'IA.
+=problemes
+@21 intervalles B!
+Un escargot veut grimper au sommet d'un mur de 10 mètres de haut. Il se trouve qu'il se déplace d'une façon très particulière : pendant la journée il monte 3 mètres et durant la nuit il redescend de 2 mètres. // En partant de l'évidence qu'il débute son ascension un matin, combien de jours lui faudra-t-il pour accéder au sommet de ce mur ?
+9 jours | 10 jours | 11 jours | 12 jours
+Le calcul juste donne 8 jours : après 7 jours et 7 nuits, il est à 7 m ; le 8e jour, il monte 3 m et atteint 10 m. Cette réponse n'est pas proposée, le sujet contient donc une erreur. La réponse la plus proche de l'intention du sujet est 10 (1 m gagné par jour), mais ce raisonnement oublie que l'escargot ne redescend plus une fois arrivé.
+@22 suites C
+Compléter cette suite logique : 89 ; 87 ; 83 ; 77 ; 69 ; …
+47 | 53 | 59 | 62
+On écrit les écarts : −2, −4, −6, −8. Le suivant est −10, donc 69 − 10 = 59.
+@23 equations B
+Si je permute les chiffres de mon âge, j'obtiens l'âge de ma fille. Quand cette dernière est née, j'avais entre 20 et 30 ans. Quel était mon âge à sa naissance ?
+26 | 27 | 28 | 29
+L'écart entre un nombre de deux chiffres et le nombre permuté est toujours un multiple de 9. Entre 20 et 30, le seul multiple de 9 est 27.
+@24 equations B
+Aicha sort d'une salle de mariage et voit des enfants entourés de chats. Elle s'amuse à compter les têtes, les jambes et les pattes de ce drôle d'ensemble. Elle trouve 22 têtes et un total de 68 jambes et pattes. À votre avis, combien y a-t-il d'enfants et de chats ?
+(10 et 11) | (10 et 12) | (11 et 10) | (12 et 10)
+22 têtes à 2 pattes = 44. Il en manque 68 − 44 = 24, soit 24 ÷ 2 = 12 chats, donc 10 enfants. L'ordre de la question est « enfants et chats » : (10 et 12).
+@25 equations C
+Je suis un garçon. La dernière fois, au parc, lorsque je regardais autour de moi, je voyais autant de filles que de garçons. Mais si une fille regardait autour d'elle, elle aurait vu deux fois plus de garçons que de filles. Combien de personnes étaient au parc ?
+5 | 6 | 7 | 8
+Celui qui regarde ne se compte pas. G − 1 = F et G = 2(F − 1). Donc F + 1 = 2F − 2, F = 3 et G = 4 : 7 personnes.
+@26 equations B
+Un petit garçon raconte ses vacances : « il y a eu 11 jours de pluie ; pendant ces 11 jours, quand il pleuvait le matin, il faisait beau l'après-midi et s'il pleuvait l'après-midi, il avait fait beau le matin. » // Au total, ce petit garçon a eu 9 matinées et 12 après-midis sans pluie. Combien de jours de vacances a eu ce petit garçon ?
+10 | 16 | 21 | 32
+On compte les demi-journées : 9 + 12 = 21 sans pluie, et 11 avec pluie (une par jour de pluie). 21 + 11 = 32 demi-journées, soit 16 jours.
+@27 vitesse B
+Achraf peint une maison en 6 jours ; son collègue Brahim, lui, peut faire le même travail en 3 jours seulement. Combien de temps faudrait-il pour repeindre cette maison s'ils unissaient leurs forces ?
+1 jour et demi | 2 jours | 2 jours et demi | 3 jours
+On additionne les parts faites en un jour, jamais les durées : 1/6 + 1/3 = 1/2 maison par jour, donc 2 jours.
+@28 ensembles B
+Dans une classe de 30 élèves ayant soit dix ans, soit six ans, 16 d'entre eux sont des garçons, 13 ont six ans et 6 sont des filles qui n'ont pas dix ans. Combien d'élèves de cette classe sont des garçons de dix ans ?
+8 | 9 | 10 | 15
+Tableau à double entrée : 13 élèves de six ans dont 6 filles, donc 7 garçons de six ans. Garçons de dix ans : 16 − 7 = 9.
+@29 ensembles A
+Durant un test de mathématiques, 18 étudiants répondent correctement à la première question, 23 répondent correctement à la seconde question, 8 répondent correctement aux deux questions et 11 répondent incorrectement aux deux questions. // Combien d'étudiants participent au test ?
+44 | 49 | 52 | 60
+Au moins une bonne réponse : 18 + 23 − 8 = 33. On ajoute les 11 qui n'en ont aucune : 44.
+@30 pourcentages C
+Amine dépense 30 % de son revenu pour payer ses impôts et 30 % du reste pour payer ses dépenses personnelles. // Quel pourcentage de son revenu dépense-t-il pour ses dépenses personnelles ?
+9 % | 17 % | 21 % | 30 %
+Il reste 70 % après l'impôt, et 30 % de 70 % = 21 %.
+@31 suites A
+Trouver le nombre manquant, au croisement d'une colonne et d'une ligne. // Colonne : 36 ; 81 ; 121 ; ? ; 64. Ligne : 28 ; 84 ; ? ; 98 ; 21.
+49 | 91 | 144 | 289
+La colonne ne contient que des carrés (6², 9², 11², 8²), la ligne que des multiples de 7. Un carré multiple de 7 : 49.
+@32 moyennes A
+La moyenne des âges des parents de Samir est 49 ans. Le père a huit ans de plus que la mère. Si la moyenne de l'âge de Samir et de celui de son père est 27 ans, quel est l'âge de Samir ?
+1 an | 5 ans | 9 ans | Les informations fournies ne permettent pas de répondre à la question.
+Moyenne 49 et écart 8 : le père a 49 + 4 = 53 ans. Samir + 53 = 2 × 27 = 54, donc Samir a 1 an.
+@33 suffisance D
+Dans un lycée, quelle proportion de garçons y a-t-il dans les classes de la 2e année Bac ? // (1) 60 % des élèves du lycée sont des filles. // (2) 25 % des élèves du lycée sont en 2e année Bac.
+L'information (1) permet à elle seule de répondre à la question, et l'information (2) à elle seule ne permet pas de répondre à la question. | L'information (2) permet à elle seule de répondre à la question, et l'information (1) à elle seule ne permet pas de répondre à la question. | Les deux informations (1) et (2) ensemble permettent de répondre à la question et aucune séparément ne le peut. | Les deux informations ensemble ne permettent pas de répondre à la question.
+On connaît la part des filles dans tout le lycée, pas dans les classes de 2e année Bac. Rien ne dit que la répartition y est la même : même ensemble, les informations ne suffisent pas.
+@34 pourcentages D
+Le prix d'un fauteuil a augmenté une première fois de 25 %, puis encore de 25 %, et enfin, pendant les soldes, ce même fauteuil avait un rabais de 40 %. Quelle est l'affirmation vraie ?
+Le prix soldé est égal au prix initial. | Le prix soldé est supérieur de plus de 5 % au prix initial. | Le prix soldé est supérieur de moins de 5 % au prix initial. | Le prix soldé est inférieur de plus de 5 % au prix initial.
+On multiplie les coefficients : 1,25 × 1,25 × 0,60 = 0,9375. Le prix final est inférieur de 6,25 % au prix de départ.
+@35 equations C
+Aymen a acheté une voiture qui consomme 1 litre tous les 6 km en ville et 1 litre tous les 10 km en autoroute. Pendant un voyage, Aymen a utilisé 200 litres pour parcourir une distance totale de 1 800 km. // Combien de km Aymen a-t-il roulé en ville ?
+150 km | 175 km | 300 km | 1 500 km
+En testant 300 km : 300 ÷ 6 = 50 litres en ville et 1 500 ÷ 10 = 150 litres sur autoroute, soit 200 litres. Partir des réponses est plus rapide que l'équation.
+@36 logique D
+Laquelle des expressions suivantes est la plus petite sachant que le réel Q est strictement supérieur à 5 ?
+(Q+1)/5 | Q/5 | 5/Q | 5/(Q+1)
+On prend une valeur simple, Q = 10 : 2,2 ; 2 ; 0,5 ; 5/11 ≈ 0,45. La plus petite est 5/(Q+1), car son dénominateur est le plus grand.
+@37 logique B
+On considère la proposition suivante : « Je passerai mes vacances d'été en Égypte ou en Turquie ». // La négation de cette proposition est :
+Je ne passerai pas mes vacances d'été en Égypte ou en Turquie. | Je ne passerai pas mes vacances d'été en Égypte ni en Turquie. | Je ne partirai pas pendant les vacances d'été. | Je ne passerai pas mes vacances d'hiver en Égypte ou en Turquie.
+La négation de « A ou B » est « ni A ni B » : les deux destinations sont exclues.
+@38 equations D
+Un groupe d'étudiants décide d'acheter un cadeau d'anniversaire à leur ami. Cela leur coûtera 44 dirhams chacun. Cependant, si deux d'entre eux décident de ne pas payer, cela coûtera 52 dirhams aux payeurs. Combien coûte le cadeau ?
+410 DH | 468 DH | 518 DH | 572 DH
+44n = 52(n − 2), donc 8n = 104 et n = 13. Le cadeau coûte 44 × 13 = 572 DH. Raccourci : le prix doit être divisible par 44 et par 52, seul 572 convient.
+@39 partages A
+La production totale des récoltes de 3 exploitations est de 65 800 tonnes. Le triple de la production de la 2e est égal aux 7/5 de celle de la 1re et aux 9/4 de celle de la 3e. // Quelle est la production de chaque exploitation ?
+Prod1 = 31 500 tonnes ; Prod2 = 14 700 tonnes ; Prod3 = 19 600 tonnes | Prod1 = 14 700 tonnes ; Prod2 = 19 600 tonnes ; Prod3 = 31 500 tonnes | Prod1 = 31 500 tonnes ; Prod2 = 19 600 tonnes ; Prod3 = 14 700 tonnes | Prod1 = 19 600 tonnes ; Prod2 = 14 700 tonnes ; Prod3 = 31 500 tonnes
+On teste : 3 × 14 700 = 44 100 ; 7/5 × 31 500 = 44 100 ; 9/4 × 19 600 = 44 100. Les trois sont égaux. Autre raccourci : 7/5 < 9/4 < 3, donc la 1re produit le plus et la 2e le moins.
+@40 suites D
+Quatre cases se suivent. Case 1 : le nombre 12 et un triangle dans un carré. Case 2 : le nombre 24 et un carré dans un hexagone. Case 3 : le nombre 15 et un triangle dans un pentagone. // Quelle case peut compléter la série ?
+Le nombre 6 et un triangle dans un triangle | Le nombre 4 et un cercle dans un trapèze | Le nombre 16 et un triangle dans un pentagone | Le nombre 16 et un carré dans un carré
+Le nombre est le produit des nombres de côtés : 4 × 3 = 12, 6 × 4 = 24, 5 × 3 = 15. Seul le carré dans le carré est juste : 4 × 4 = 16.
+=culture
+@41 institutions C
+Le Roi du Maroc Mohammed VI a décidé d'instaurer le Nouvel An amazigh comme jour férié national officiel payé. En quel mois du calendrier grégorien fête-t-on le Nouvel An amazigh ?
+Novembre | Décembre | Janvier | Février
+Le Nouvel An amazigh (Id Yennayer) est un jour férié officiel fixé au 14 janvier, décision annoncée en mai 2023.
+@42 arts C
+Lequel de ces romans est une œuvre de Victor Hugo ?
+Germinal | L'Assommoir | Les Misérables | Le Père Goriot
+Les Misérables (1862) est de Victor Hugo. Germinal et L'Assommoir sont de Zola, Le Père Goriot de Balzac.
+@43 geographie D
+Quel est le plus grand pays du monde en termes de superficie ?
+Le Canada | La Chine | Les États-Unis | La Russie
+La Russie couvre environ 17 millions de km², loin devant le Canada (près de 10 millions).
+@44 sciences A
+Qui a inventé le téléphone ?
+Alexander Graham Bell | Guglielmo Marconi | Nikola Tesla | Thomas Edison
+Bell dépose le brevet du téléphone en 1876. Marconi est associé à la radio, Edison à l'ampoule et au phonographe.
+@45 sport A!
+Où auront lieu les Jeux olympiques de 2024 ?
+Paris | Madrid | Londres | Amsterdam
+Paris a accueilli les Jeux d'été de 2024, après Tokyo et avant Los Angeles (2028).
+@46 arts B
+Qui a peint la Joconde ?
+Claude Monet | Léonard de Vinci | Pablo Picasso | Vincent van Gogh
+La Joconde, peinte par Léonard de Vinci au début du XVIe siècle, est exposée au musée du Louvre.
+@47 arts C
+L'Alhambra est l'un des monuments les plus connus de l'architecture arabo-musulmane. Il est situé à :
+Almeria | Cordoue | Grenade | Séville
+L'Alhambra domine Grenade. À Cordoue se trouve la Grande Mosquée, à Séville la Giralda.
+@48 geographie D
+Quel est le plus grand pays d'Afrique en termes de population ?
+L'Afrique du Sud | L'Égypte | L'Éthiopie | Le Nigéria
+Le Nigéria dépasse 200 millions d'habitants. En superficie, le plus grand pays d'Afrique est l'Algérie.
+@49 sport C
+Parmi ces équipes, laquelle n'a pas été qualifiée pour la Coupe du monde U-17 édition FIFA 2023 ?
+Le Mali | Le Maroc | Le Nigéria | Le Sénégal
+Les qualifiés africains étaient le Sénégal, le Maroc, le Mali et le Burkina Faso.
+@50 economie D
+La nouvelle marque automobile 100 % marocaine « Namx » fonctionne :
+à l'électrique | à l'essence | au gasoil | à l'hydrogène vert
+Namx a présenté un véhicule alimenté à l'hydrogène, avec des capsules amovibles.
+@51 sport A
+La finale de la Coupe d'Afrique des nations de football féminin, édition 2022, a opposé le Maroc :
+à l'Afrique du Sud | au Nigéria | au Sénégal | à la Zambie
+L'Afrique du Sud a battu le Maroc 2-1 en finale, à Rabat.
+@52 economie B
+Quel est le principal partenaire commercial du Maroc ?
+L'Allemagne | L'Espagne | Les États-Unis | La France
+L'Espagne est le premier partenaire commercial du Maroc, devant la France.
+@53 economie A!
+Quel est le principal secteur économique au Maroc ?
+L'agriculture | L'industrie automobile | Les services financiers | Le tourisme
+Parmi les quatre propositions, l'agriculture est celle qui pèse le plus dans l'emploi. En valeur, l'ensemble des services représente plus de la moitié du PIB, mais il n'est pas proposé.
+@54 arts D
+Dans quelle ville se trouve la célèbre tour penchée ?
+Barcelone | Munich | Rome | Pise
+La tour de Pise, en Toscane (Italie), est le clocher de la cathédrale de la ville.
+@55 geographie B!
+Quelle est la plus grande chaîne de montagnes du monde ?
+Les Alpes | Les Andes | L'Himalaya | Les Rocheuses
+Les Andes sont la plus longue chaîne continentale (environ 7 000 km). L'Himalaya est la plus haute (Everest, 8 849 m). « La plus grande » est imprécis : l'étendue désigne les Andes.
+@56 economie B
+Quel pays est actuellement le plus grand exportateur mondial ?
+L'Allemagne | La Chine | Les États-Unis | Le Japon
+La Chine est le premier exportateur mondial de marchandises, devant les États-Unis et l'Allemagne.
+@57 economie B
+Quel pays est le plus grand producteur de pétrole au monde ?
+L'Arabie saoudite | Les États-Unis | L'Iran | La Russie
+Les États-Unis sont les premiers producteurs depuis la fin des années 2010, grâce au pétrole de schiste.
+@58 organisations B!
+Quel est le dernier pays à avoir adhéré à l'OTAN ?
+La Bosnie-Herzégovine | La Finlande | La Géorgie | La Suède
+En juillet 2023, c'était la Finlande (4 avril 2023). Depuis, la Suède a adhéré à son tour, en mars 2024.
+@59 economie B
+Quelle est la plus grande économie d'Amérique du Sud ?
+L'Argentine | Le Brésil | Le Chili | La Colombie
+Le Brésil a de loin le PIB le plus élevé d'Amérique du Sud ; il est membre du G20 et des BRICS.
+@60 organisations A
+Quelle est l'organisation internationale responsable de la réglementation du commerce mondial ?
+OMC | OMS | OPEP | UNESCO
+L'Organisation mondiale du commerce (OMC) a été créée par l'accord de Marrakech, signé en avril 1994.
+@61 sciences A
+Quelle est la plus grande planète du système solaire ?
+Jupiter | Mars | Mercure | Saturne
+Jupiter est la plus grande, Mercure la plus petite.
+@62 sciences D
+Quelle est l'unité de mesure de la force ?
+Le Kelvin | Le Kilogramme | Le Mètre | Le Newton
+Force : newton. Température : kelvin. Masse : kilogramme. Longueur : mètre.
+@63 organisations D
+Quelle est l'organisation internationale créée en 1945 pour promouvoir la paix et la coopération entre les nations ?
+OCDE | OIT | OMS | ONU
+L'ONU naît en 1945 (charte de San Francisco). L'OIT date de 1919, l'OMS de 1948, l'OCDE de 1961.
+@64 institutions A
+Quelle est l'organisation chargée de la régulation du secteur des télécommunications au Maroc ?
+L'ANRT | La HACA | Maroc Télécom | L'ONDA
+ANRT : télécommunications. HACA : audiovisuel. ONDA : aéroports. Maroc Télécom est un opérateur, pas un régulateur.
+@65 institutions B
+En quelle année a eu lieu la dernière révision constitutionnelle majeure au Maroc ?
+2010 | 2011 | 2013 | 2014
+La Constitution actuelle a été adoptée par référendum le 1er juillet 2011.
+@66 histoire A
+Sous quel règne, la Tour Hassan a-t-elle été construite au 12e siècle ?
+Les Almohades | Les Almoravides | Les Idrissides | Les Saadiens
+Le sultan almohade Yacoub El Mansour lance le chantier à la fin du XIIe siècle. Même question qu'en 2022.
+@67 histoire A
+L'université, considérée par l'UNESCO comme étant la plus ancienne dans le monde, construite en 859 et encore en activité est :
+Université Al Quaraouiyine | Université de Bologne | Université de Salamanque | Université Al-Azhar
+Al Quaraouiyine a été fondée à Fès en 859 par Fatima al-Fihriya.
+@68 sport A!
+La prochaine Coupe du monde FIFA 2026 sera organisée par les trois nations suivantes :
+États-Unis / Mexique / Canada | États-Unis / Mexique / Argentine | États-Unis / Brésil / Argentine | Mexique / Argentine / Brésil
+Le Mondial 2026 a été organisé par les États-Unis, le Mexique et le Canada. Celui de 2030 revient au Maroc, à l'Espagne et au Portugal.
+@69 actualite A
+Quelle est l'équipe nationale qui a remporté l'édition 2023 des Olympiades panafricaines des mathématiques ?
+Marocaine | Nigérienne | Sud-Africaine | Tunisienne
+Le Maroc a terminé premier à Kigali, en mai 2023, devant l'Algérie et l'Afrique du Sud.
+@70 histoire D
+Quelle est la fête nationale marocaine, célébrée le 20 août de chaque année ?
+La fête de la jeunesse | La fête de l'indépendance | La fête du Trône | La révolution du Roi et du peuple
+20 août : Révolution du Roi et du Peuple (1953). 21 août : fête de la Jeunesse. 30 juillet : fête du Trône. 18 novembre : fête de l'Indépendance.
+=francais
+@71 syntaxe B
+Quelle est la forme passive de la phrase : « La tempête déracina plusieurs arbres » ?
+Plusieurs arbres déracinèrent la tempête | Plusieurs arbres furent déracinés par la tempête | Plusieurs arbres seront déracinés par la tempête | Plusieurs arbres étaient déracinés par la tempête
+Le verbe est au passé simple : au passif, « être » se met au passé simple, « furent », suivi du participe accordé avec « arbres ».
+@72 vocabulaire C
+« Le thym est une plante médicinale qui a des vertus curatives. » Le sens de cette phrase est :
+Le thym est une plante qui a des vertus calmantes | Le thym agit comme un somnifère | Le thym est une plante qui guérit | Le thym a des vertus qui permettent de maigrir
+« Curatif » vient de « cure » : qui sert à guérir. Le contraire dans le temps est « préventif ».
+@73 vocabulaire A
+« Des bénévoles étaient à pied d'œuvre pour achalander la boutique. » Quel est le sens du verbe « achalander » ?
+approvisionner | consumer | déposséder | épuiser
+Dans l'usage courant, une boutique bien achalandée est bien approvisionnée. Au sens premier, « achalandé » veut dire « qui a beaucoup de clients ».
+@74 conjugaison C
+De ces verbes, lequel est du 3e groupe ?
+Finir | Fournir | Courir | Polir
+Test : le participe présent. « Finissant, fournissant, polissant » (2e groupe), mais « courant » : 3e groupe.
+@75 nombres D
+Lequel de ces noms est féminin ?
+Agrume | Arcane | Auspices | Offre
+On dit un agrume, un arcane, d'heureux auspices, mais une offre.
+@76 syntaxe D
+« Les jeunes candidats sont animés par leur motivation pour passer le concours. » Quelle est la fonction grammaticale de « par leur motivation » ?
+Complément d'adjectif | COI | COD | Complément d'agent
+La phrase est au passif. À l'actif : « leur motivation anime les candidats ». Le groupe introduit par « par » fait l'action : complément d'agent.
+@77 vocabulaire B
+Quel est l'antonyme de « précaire » ?
+Instable | Durable | Séculaire | Éphémère
+« Précaire » signifie fragile, qui peut cesser à tout moment. « Instable » et « éphémère » sont des synonymes : le piège est de lire trop vite « antonyme ».
+@78 homophones A
+C'est un témoin digne de …
+foi | foie | fois | foix
+« Digne de foi » : à qui l'on peut faire confiance. Le foie est l'organe, une fois marque la répétition.
+@79 accords A
+Tu ne peux imaginer les choses que je me suis …
+dites | dit | dis | dite
+Verbe pronominal : on cherche le COD. Je me suis dit quoi ? « que », mis pour « les choses », placé avant : accord au féminin pluriel.
+@80 syntaxe A
+C'est le monsieur … je t'ai parlé hier … m'a tout raconté
+dont / qui | dont / laquelle | que / qui | que / lequel
+Parler de quelqu'un : « dont ». Puis le pronom est sujet de « a raconté » : « qui ».
+@81 vocabulaire D
+Une argumentation fallacieuse est une argumentation …
+interdite | sincère | structurée | trompeuse
+« Fallacieux » : qui cherche à tromper. Même famille que « fallace ».
+@82 nombres B
+Quel est le nombre mal orthographié ?
+six mille huit cents | deux cent | quatre-vingt-dix | deux cent trente-deux
+« Cent » multiplié et placé en fin de nombre prend un s : deux cents. Il le perd s'il est suivi d'un autre nombre : deux cent trente-deux.
+@83 conjugaison A
+Avec les Soft Skills, les étudiants … des compétences relatives à la manière de se comporter ou d'agir
+acquerront | acquereront | aquerront | aquereront
+Futur de « acquérir » : j'acquerrai, avec deux r et sans e entre eux, comme « courir » et « mourir ». Le verbe s'écrit avec « acq- ».
+@84 homophones C
+Il faut bien … dire que … n'est pas par l'oisiveté que … construit une carrière
+se, se, se | se, ce, ce | se, ce, se | ce, ce, se
+« Se » devant un verbe pronominal (se dire, se construire), « ce » devant « est ».
+@85 syntaxe B
+Elle cassa la noix de cola … mangea une partie
+et | et en | et y | et la
+Une partie de la noix : le complément introduit par « de » est repris par « en ».
+@86 syntaxe B
+Depuis que mon fils est au collège, on … beaucoup de travail
+exige | exige de lui | en exige | l'exige
+On exige quelque chose de quelqu'un : « on exige de lui beaucoup de travail ». « En » ferait double emploi avec « de travail ».
+@87 vocabulaire B
+La glossophobie est la peur :
+des lieux publics | de parler en public | d'être victime des moqueries | des lieux clos
+« Glosso- » : la langue, la parole. Lieux publics : agoraphobie. Lieux clos : claustrophobie.
+@88 syntaxe B
+On risque de tomber dans un piège … on ne pourrait pas sortir
+qu' | dont | de quoi | dans lequel
+On sort d'un piège : le pronom relatif qui remplace « de » est « dont ».
+@89 syntaxe C!
+Il s'est demandé … faisait le service des …
+que … eaux ? | que … eaux. | ce que … eaux ? | ce que … eau.
+À l'interrogation indirecte, « que » devient « ce que » et la phrase se termine par un point : « ce que faisait le service des eaux. » Aucune proposition n'est entièrement juste ; la seule qui garde « ce que » et « eaux » comporte seulement une erreur de ponctuation.
+@90 coherence D
+« La culture est l'un des concepts les plus importants de la sociologie. … l'impression … au sein du public, selon laquelle la culture est le sujet … de la sociologie … »
+Donc / existant / unique / est vraie | C'est pourquoi / qui s'est créée / premier / est fausse | Toutefois / qui s'est répandue / marginal / est trompeuse | Cependant / qui s'est ancrée / unique / est fausse
+La première phrase dit « l'un des concepts » : la suite corrige l'idée qu'il serait le seul. Il faut donc une opposition (cependant), « unique » et « fausse ».
+@91 syntaxe A
+Dans la phrase suivante, quelle est la préposition adéquate ? // « Il est difficile de concilier les études … les hobbies »
+avec | dans | par | sans
+On concilie une chose avec une autre (ou une chose et une autre).
+@92 coherence C
+… deux systèmes est que le premier se base sur … alors que le second se base sur la logique.
+La ressemblance entre les / le sentiment | L'élément commun aux / l'impression | La différence entre les / l'imagination | Ce qui distingue les / l'appréciation
+« Alors que » annonce une opposition : il faut « la différence », et un terme qui s'oppose nettement à la logique, « l'imagination ».
+@93 vocabulaire A
+La signification contraire du mot « préjudiciable » est :
+Salutaire | Sectaire | Dommageable | Nuisible
+« Préjudiciable » : qui cause un tort. « Dommageable » et « nuisible » sont des synonymes ; le contraire est « salutaire », bénéfique.
+@94 expressions A
+C'est vraiment un temps à ne pas mettre un … dehors.
+chien | chat | nez | doigt
+L'expression figée est « un temps à ne pas mettre un chien dehors » : un très mauvais temps.
+@95 coherence D
+Lorsque l'on dit que la persuasion est … mais qu'au contraire l'explication est …, on ne prétend pas dire qu'il n'y a pas de place dans la persuasion pour … . Bien au contraire, les choses deviendraient plus persuasives si elles se basaient sur une analyse …
+objective / subjective / la subjectivité / objective | subjective / objective / la subjectivité / objective | objective / subjective / l'objectivité / objective | subjective / objective / l'objectivité / objective
+Persuader touche aux sentiments (subjectif), expliquer s'appuie sur les faits (objectif). La suite nuance : la persuasion garde une place pour l'objectivité.
+@96 conjugaison D
+Je vous … quand j'… ma décision.
+aurais prévenu / avais pris | aurais prévenu / ai pris | préviendrais / aurai pris | préviendrai / aurai pris
+Futur simple pour l'action principale, futur antérieur pour celle qui sera terminée avant. Question déjà posée en 2018.
+@97 vocabulaire C
+Choisissez le terme dont le sens se rapproche le plus du terme « incurie ». // « Cette affaire a mis au jour l'incurie de certains des soignants. »
+l'attention | la sollicitude | la négligence | la vélocité
+« In- » (sans) et « -curie » (soin, comme dans « cure ») : manque de soin, négligence.
+@98 coherence D
+Complétez les phrases suivantes avec les groupes de mots qui vous semblent assurer la meilleure cohérence textuelle : // Il choisira l'école dans laquelle il fera ses études … il aura recueilli tous les renseignements voulus. … il va devoir faire un choix entre neuf écoles, … dix.
+quand / Mais / vraisemblablement | lorsque / Après tout / et même | pendant qu' / A fortiori / peut-être | après qu' / A priori / voire
+« Après que » se construit avec le futur antérieur, « a priori » annonce une estimation, et « voire » renchérit : neuf, voire dix.
+@99 vocabulaire D!
+Parmi les propositions suivantes, laquelle fait figure d'intruse ?
+La mer est sans route, la mer est sans explication | Tout son labeur ne représente en réalité qu'une goutte d'eau dans l'océan du travail qu'il reste à accomplir | Son explication était claire comme de l'eau de roche | Il y a un véritable gouffre entre le champion du monde et ses rivaux
+Les trois premières phrases emploient le vocabulaire de l'eau (mer, goutte d'eau, océan, eau de roche). La dernière parle d'un gouffre, sans eau. L'énoncé ne précise pas le critère : le champ lexical est le plus solide.
+@100 accords C
+Elles se sont … et se sont … pendant une heure.
+téléphonées / parlées | téléphonées / parlé | téléphoné / parlé | téléphoné / parlées
+On téléphone à quelqu'un, on parle à quelqu'un : « se » est COI, il n'y a pas de COD, donc aucun accord.
