@@ -224,7 +224,8 @@ ECT économie-droit 2015.
    `formatQCM` les prend pour des options de QCM (cases) dès 5 séries. Pas de `$` hors formule, même dans du
    code (`protectMath` le prend pour du LaTeX) : formules de tableur sans références `$A$1`, expliquées en
    phrase. Chaque résultat recalculé en Node ; signaler toute erreur d'énoncé (précédent : 3ᵉ ligne de $A^k$
-   fausse en maths 2017).
+   fausse en maths 2017 ; colonnes 2007 et 2011 inversées en gestion 2013 ; résultat non courant faux en gestion
+   2012). Les corrigés de la source contiennent des erreurs de calcul : ne jamais les recopier.
 5. **Corrigés** : note de synthèse = problématique, introduction rédigée, plan à deux parties avec renvois
    « (doc. N) », conclusion de 2-3 lignes, sans connaissance extérieure ; réflexion argumentée = plan détaillé avec
    auteurs et exemples marocains ; droit = faits, problème, règles avec articles vérifiés sur le texte officiel
@@ -235,5 +236,5 @@ ECT économie-droit 2015.
 6. Écriture par script (fiches en fin de tableau + miroirs `extraits/` et `corriges/`), contrôles de C1
    (rendu `marked`, `$` appariés, `formatQCM` sans `<!--c-->`, `git diff --numstat` = ajouts seuls), puis
    `npm run check`. Mettre à jour la ligne CNAEM de `public/llms.txt` (sessions et épreuves couvertes).
-   Sujets disponibles à la source, pas encore en ligne (relevé du 2026-12-22) : ECT gestion
-   2012 à 2016, ECS maths 2013, 2016 et 2019 (scans), maths ECT 2018 (scan), anglais 2014, 2015 et 2019.
+   Sujets disponibles à la source, pas encore en ligne (relevé du 2026-12-22) : ECS maths
+   2013, 2016 et 2019 (scans), maths ECT 2018 (scan), anglais 2014, 2015 et 2019.
