@@ -197,9 +197,9 @@ ECT économie-droit 2015.
    même jour avec des 301 vers `/prepa/ect/…` (`public/_redirects`). Dans les gabarits md`…` de compléments,
    aucun backtick : code en blocs `~~~`, formules de tableur en `<code>`, références absolues de tableur
    décrites en phrase (« touche F4 »), jamais avec `$`. Ajoutés le 2026-12-21 : `probabilites-ect` (5 chapitres) et
-   `algebre-ecs` (4 chapitres, premier cours ECS) ; le 2026-12-22 : `algebre-ect` (4 chapitres) et `gestion-ect` (11 chapitres : stratégie, comptabilité CGNC, ESG et CAF, équilibre financier, coûts, investissement, marketing, RH ; fil rouge fictif Boughaz Céramique ; aucun programme ECT marocain en ligne, donc plan tiré des sujets 2012 à 2020). Chaque nouveau cours reçoit son motif dans `MOTIFS_PREPA`.
+   `algebre-ecs` (4 chapitres, premier cours ECS) ; le 2026-12-22 : `algebre-ect` (4 chapitres) et `gestion-ect` (11 chapitres : stratégie, comptabilité CGNC, ESG et CAF, équilibre financier, coûts, investissement, marketing, RH ; fil rouge fictif Boughaz Céramique ; aucun programme ECT marocain en ligne, donc plan tiré des sujets 2012 à 2020) et `economie-ect` (12 chapitres, le 12e pour la méthode : note de synthèse de 500 mots et réflexion argumentée ; chiffres du Maroc de 2025, à actualiser chaque année avec les comptes du HCP, l'Office des changes, BAM et la loi de finances : tableau « Le Maroc en vingt chiffres » du mémo, puis chapitres). Chaque nouveau cours reçoit son motif dans `MOTIFS_PREPA`.
    Programme officiel : Python (plus Scilab), et pas de fonctions de plusieurs variables en maths ECT (le chapitre 2
-   d'`analyse-ect` le signale). Restent à faire, en cours de prépa : économie, droit, épreuves
+   d'`analyse-ect` le signale). Restent à faire, en cours de prépa : droit, épreuves
    communes (culture générale, résumé, anglais, arabe), puis, en ECS, analyse, probabilités, informatique, entreprise
    et HGGMC. Les chapitres « prépa » d'`algebre_cours`
    (FSJES S2, chapitres 8 et 9, ajoutés le 2026-11-16) mélangent encore les deux : à traiter sur décision de Saad.
