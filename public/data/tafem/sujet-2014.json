@@ -1,5 +1,27 @@
 {
   "annee": 2014,
+  "lectures": [
+    {
+      "id": "t2014-1",
+      "titre": "L'agriculture familiale à l'honneur à Meknès",
+      "paragraphes": [
+        "La 9e édition du Salon International de l'Agriculture au Maroc (SIAM) s'est tenue à Meknès en avril 2014. Son thème était l'agriculture familiale. Le choix n'est pas un hasard : les Nations unies ont fait de 2014 l'Année internationale de l'agriculture familiale.",
+        "Le Salon a permis de faire le point sur le Plan Maroc Vert (PMV), lancé en 2008. Il repose sur deux piliers : une agriculture moderne et une agriculture solidaire, tournée vers les petites exploitations. Pour cette dernière, pas moins de 80 % des projets ont été programmés et lancés. Ils touchent 56 % des populations ciblées.",
+        "Les résultats sont visibles. Le PIB agricole de la période 2008-2012 dépasse de près de 32 % celui des années 2005-2007. Cette croissance a mobilisé 53 milliards de DH d'investissement en cinq ans.",
+        "La fiscalité change aussi. À partir de 2014, les grandes exploitations commencent à payer l'impôt. L'exonération est prolongée pour les petits agriculteurs."
+      ]
+    },
+    {
+      "id": "t2014-2",
+      "titre": "Le Maroc cherche son pétrole",
+      "paragraphes": [
+        "Le Maroc possède 900 000 km² de bassins sédimentaires, à terre et en mer, mais il a été peu exploré. La densité des forages y est de 0,04 puits par 100 km². La moyenne mondiale dépasse 10 puits par 100 km².",
+        "L'intérêt des compagnies augmente. Selon l'ONHYM, 34 sociétés explorent le sous-sol marocain. Quatre forages ont été réalisés en 2013 ; 27 sont programmés pour 2014. En mai 2014, l'irlandais Fastnet Oil & Gas a annoncé avoir trouvé du pétrole à Foum Assaka.",
+        "Chercher coûte cher. À terre (onshore), un forage revient à une somme comprise entre 50 et 150 MDH. S'il faut ensuite produire, l'investissement dans les installations peut atteindre 5 milliards de DH à terre et jusqu'à 20 milliards de DH en mer (offshore).",
+        "Pour attirer les investisseurs, le pays a révisé son code des hydrocarbures. Avant, l'État exigeait une participation de 51 % dans les opérations d'exploration. Il la limite maintenant à 25 %."
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "2014-1",

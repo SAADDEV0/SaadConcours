@@ -56,12 +56,14 @@ Plan, sources et niveaux de preuve : `PLAN_TAFEM.md`. L'espace Taalim reste supp
 - `lib/tafem.js` : les 4 épreuves, les durées officielles et les **33 types de questions**, chacun avec sa fiche
   (reconnaître, étapes, exemple, pièges, réflexe). Une clé de type = une ancre `/tafem/<épreuve>#<clé>`.
 - `scripts/tafem/<année>.txt` : un vrai sujet (100 questions) ; `inedites.txt` : questions inédites ;
-  `textes.txt` : textes de mémorisation inventés, 10 questions chacun. **On n'édite jamais les JSON.**
+  `textes.txt` : textes de mémorisation inventés, 10 questions chacun ; `lectures.txt` : les **deux textes à lire de
+  chaque vrai sujet**, rédigés par nous. **On n'édite jamais les JSON.**
 - `node scripts/tafem/construire.mjs` → `public/data/tafem/*.json` ; il refuse une question mal formée.
 - `lib/tafemProblemes.js` : problèmes à nombres variables ; `lib/tafemTirage.js` : tirage, barème, lien `#…`.
 - `node scripts/tafem/tester.mjs` : recalcule chaque modèle par une autre voie, 1 500 tirages. **Obligatoire** après
   toute modification des deux fichiers ci-dessus ou de la banque.
-- Pages : `app/tafem/` (guide, `[epreuve]`, `sujets/[annee]`, `generateur`).
+- Pages : `app/tafem/` (guide, `[epreuve]`, `sujets/[annee]`, `generateur`). PDF d'un sujet ou d'un test :
+  `app/tafem/pdfTafem.js`, bouton `BoutonPdf.js` (fabriqué dans le navigateur, rien à déposer).
 
 **« ajoute le sujet TAFEM <année> »**
 1. Trouver le livret (17 sujets sont déjà en ligne ; il manque 2020, 2025 et 2026), le lire page par
@@ -72,7 +74,10 @@ Plan, sources et niveaux de preuve : `PLAN_TAFEM.md`. L'espace Taalim reste supp
    réponse la plus défendable ; la question sort alors du générateur. `?` à la place de la lettre si aucune réponse
    n'est sûre (plusieurs justes, aucune juste, sources qui se contredisent) : la question est neutralisée.
 4. Une réponse d'actualité porte sa date. Les articles de presse de la mémorisation **ne sont pas reproduits** :
-   journal, date et sujet seulement, plus les faits utiles dans les explications.
+   journal, date et sujet seulement. Mais **jamais de questions sans texte à lire** (demande de Saad, 2026-12-22) :
+   écrire dans `lectures.txt` deux textes `#<année>-1` et `#<année>-2`, 150 à 250 mots, avec nos phrases et notre plan,
+   qui contiennent la réponse des 10 questions et les chiffres pièges connus, sans rien inventer. `construire.mjs`
+   refuse un sujet sans ses deux textes ou un texte où manque le nombre d'une bonne réponse.
 5. Ajouter l'année dans `SUJETS` (`lib/tafemDonnees.js`) et dans `DUREES` (`lib/tafem.js`) avec les durées du livret :
    le générateur les lit là, `tester.mjs` les contrôle. Les années et les totaux affichés se calculent tout seuls.
    Restent à la main : `public/llms.txt` et le tableau d'état de `PLAN_TAFEM.md`.

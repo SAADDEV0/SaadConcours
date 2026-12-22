@@ -1,5 +1,29 @@
 {
   "annee": 2010,
+  "lectures": [
+    {
+      "id": "t2010-1",
+      "titre": "Nouveau code de la route : le prix des fautes",
+      "paragraphes": [
+        "Le nouveau code de la route crée des amendes transactionnelles forfaitaires (ATF), en trois catégories : 300, 500 et 700 DH. Elles sont doublées en cas de faute grave. Le conducteur paie tout de suite, ou dans un délai de 15 jours à partir de l'infraction.",
+        "L'agent peut aussi retirer un document. Le retrait du permis sanctionne le comportement du conducteur. Le retrait de la carte grise est lié à l'état du véhicule.",
+        "Conduire sans permis, ou avec un permis non adapté, coûte de 2 000 à 4 000 DH, et prive du permis de conduire pendant 3 mois. Tricher à l'examen du permis entraîne une amende et l'interdiction de le repasser pendant une période de 1 à 3 ans.",
+        "Les accidents sont punis de prison. Si la victime subit une Interruption temporaire de travail (ITT) de plus de 21 jours, le responsable risque de 1 mois à 2 ans. En cas d'homicide involontaire, la peine va de 3 mois à 5 ans.",
+        "Les personnes morales, c'est-à-dire les sociétés et les associations, risquent des amendes de 20 000 à 100 000 DH."
+      ]
+    },
+    {
+      "id": "t2010-2",
+      "titre": "Une crise en cinq étapes",
+      "paragraphes": [
+        "Dans les années 1980, la finance a été libérée des règles au nom d'un principe : « à crise de marché, remède du marché ». En 2000, la « bulle Internet » éclatait déjà. La crise actuelle, elle, avance par étapes.",
+        "Première étape, en 2007 : la crise des subprimes, ces prêts immobiliers américains à risque. Deuxième étape, en septembre 2008 : avec la chute de Lehman Brothers, elle dégénère en crise bancaire.",
+        "Troisième étape, de la fin de 2008 au milieu de 2009 : les États s'endettent pour sauver les banques, et le chômage monte. La crise de la finance privée devient gonflement de la dette publique et crise sociale.",
+        "Quatrième étape : la Grèce. Ses déficits avaient été maquillés avec l'aide de la banque d'affaires Goldman Sachs. Or les articles 123 et 125 du traité de fonctionnement de l'Union européenne interdisent la solidarité financière avec un État membre. Un plan d'aide est tout de même entériné le 11 avril 2010 : 45 milliards d'euros, dont 15 du FMI. Le 27 avril, l'agence Standard & Poor's dégrade la dette de la Grèce, puis celle du Portugal et de l'Espagne.",
+        "Cinquième étape : la rigueur. Elle appauvrit les ménages et obscurcit les perspectives économiques, ce qui pousse les agences à dégrader encore la dette des États. C'est un cercle vicieux."
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "2010-1",

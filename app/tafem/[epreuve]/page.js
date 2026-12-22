@@ -218,8 +218,8 @@ export default async function EpreuvePage(props) {
                   <h2>S&apos;entraîner sur un texte</h2>
                   <p>
                     Lis ce texte en 7 minutes, fais défiler jusqu&apos;aux questions et n&apos;y reviens plus. Les personnes, les
-                    organismes et les chiffres sont inventés pour l&apos;exercice. Le générateur en propose cinq autres, qui
-                    disparaissent à la fin du temps de lecture.
+                    organismes et les chiffres sont inventés pour l&apos;exercice. Le générateur en propose {lireTextes().length - 1} autres, la plupart avec les
+                    questions d&apos;un vrai sujet : ils disparaissent à la fin du temps de lecture.
                   </p>
                   <h3>{texte.titre}</h3>
                   {texte.paragraphes.map((p) => (

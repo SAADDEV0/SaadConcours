@@ -85,12 +85,18 @@ for (const e of EPREUVES.slice(1)) for (const ty of [null, ...typesDe(e.key).map
   verifier(new Set(q.map((x) => x.id)).size === q.length, `${e.key} ${ty} doublon`);
   if (q.length < 10) mini.push(`${ty}/${origine}:${q.length}`);
 }
+for (const origine of ["tout", "reel", "inedit"]) for (const nombre of [10, 20]) for (let g = 1; g <= 50; g++) {
+  const [a, b] = construireTest({ mode: "epreuve", epreuve: "memorisation", nombre, origine, graine: g }, { textes });
+  verifier(a.lecture.length === nombre / 10 && b.questions.length === nombre, `mémorisation ${origine} ${nombre}`);
+  verifier(origine === "tout" || a.lecture.every((t) => !!t.annee === (origine === "reel")), `mémorisation, origine ${origine}`);
+}
 for (const f of fs.readdirSync(D).filter((x) => /^sujet-\d{4}\.json$/.test(x))) {
   const sujet = lire(f);
   const s = construireTest({ mode: "sujet", annee: sujet.annee, graine: 1 }, { sujet });
-  verifier(s.flatMap((e) => e.questions).length === 80 - (sujet.manquantes?.length || 0), `sujet ${sujet.annee}`);
+  verifier(s[0].lecture?.length === 2 && s[0].lecture.every((t) => t.paragraphes.length >= 4), `textes ${sujet.annee}`);
+  verifier(s.flatMap((e) => e.questions || []).length === 100 - (sujet.manquantes?.length || 0), `sujet ${sujet.annee}`);
   const d = DUREES.find((x) => x.annee === sujet.annee);
-  verifier(d && s.every((e) => e.minutes === d[e.epreuve]), `durées ${sujet.annee}`);
+  verifier(d && `${s[0].minutes} + ${s[1].minutes}` === d.memo && s.slice(2).every((e) => e.minutes === d[e.epreuve]), `durées ${sujet.annee}`);
 }
 const reg = { mode: "epreuve", epreuve: "francais", types: ["accords", "syntaxe"], nombre: 30, origine: "reel", chrono: false, graine: 99 };
 verifier(JSON.stringify(depuisHash(versHash(reg))) === JSON.stringify(reg), `lien : ${versHash(reg)}`);

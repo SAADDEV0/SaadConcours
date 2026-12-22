@@ -1,0 +1,230 @@
+#2024-1 | Vingt-six jours de chaleur en trop
+En moyenne mondiale, le changement climatique a ajouté 26 jours de chaleur extrême en un an. C'est le résultat d'un rapport du centre climatique de la Croix-Rouge internationale, établi avec le réseau scientifique WWA et l'ONG Climate Central. Le Figaro en rend compte le 28 mai 2024.
+Les chercheurs ont compté, du 15 mai 2023 au 15 mai 2024, les jours où une région a connu des températures supérieures à 90 % de celles enregistrées sur la période 1991-2020. Ils ont ensuite estimé ce que ce nombre aurait été sans réchauffement. Les 26 journées d'écart sont celles que le réchauffement a rendues au moins deux fois plus probables.
+Sur l'année écoulée, 6,3 milliards de personnes, soit environ 78 % de l'humanité, ont vécu au moins 31 jours de chaleur extrême. Au total, 76 vagues de chaleur extrêmes ont été relevées dans 90 pays, sur tous les continents sauf l'Antarctique.
+L'Amérique latine est très touchée. Le Suriname aurait connu 24 jours de chaleur extrême sans changement climatique, bien moins que le nombre observé. En Équateur, on en a compté 180 au lieu de 10 ; au Guyana, 174 au lieu de 33 ; au Salvador, 163 au lieu de 15 ; au Panama, 149 au lieu de 12.
+La chaleur tue. Une étude de référence attribue 61 672 décès en Europe aux canicules de l'été 2022.
+
+#2024-2 | Data centers : garder les données au Maroc
+Où sont stockées les données sensibles d'un pays ? Pour le Maroc, la question touche à la souveraineté. Les câbles sous-marins, les data centers souverains et les solutions de cybersécurité forment ce que l'on appelle les Actifs Numériques d'Importance Vitale (ANIV).
+Le droit marocain a déjà posé une règle. La loi 05-20 relative à la cybersécurité impose que les données sensibles soient exclusivement hébergées sur le territoire national.
+Le marché suit. En 2022, les data centers du Maroc ont attiré 27 millions de dollars d'investissements directs étrangers. Le montant attendu en 2028 est de 51 millions de dollars. Le marché devrait donc croître de plus de 80 % d'ici 2028, au rythme de 11,18 % par an.
+Les annonces se multiplient. En décembre 2023, N+ONE a présenté un nouveau data center de 2 000 m² à Nouaceur. L'américain Oracle compte mobiliser 1,4 milliard de dirhams pour ouvrir deux régions de cloud public, à Casablanca et à Settat.
+Le Royaume part avec une avance : il compte 23 data centers certifiés Tier, ce qui le place au premier rang en Afrique, devant l'Afrique du Sud, qui en a 21. L'Opinion a consacré un article à ce sujet le 1er juin 2024.
+
+#2023-1 | L'eau manque, le Maroc dessale
+On parle de stress hydrique quand une région dispose de moins de 1 000 m³ d'eau douce par habitant et par an. Le Maroc est tombé autour de 500 m³. De septembre 2022 à mars 2023, les apports en eau des grands barrages ont affiché un déficit de 62 % par rapport à la moyenne.
+Le principal outil est le Programme National pour l'Eau Potable et l'Irrigation (PNAEPI), qui couvre les années 2020 à 2027. Son coût, fixé à 115,4 milliards de dirhams dans la première version, a été porté à 150 milliards. À plus long terme, le Plan de l'eau couvre la période 2020–2050 pour faire face aux conséquences du climat.
+Le dessalement de l'eau de mer prend une place croissante. Le Maroc dispose aujourd'hui de 9 stations ; il en veut une vingtaine à l'horizon 2030.
+À Laâyoune, la première station produit 26 000 m³ par jour. Une extension en ajoute 26 000 et les eaux souterraines 10 000, soit 62 000 m³ par jour en tout. À Chtouka Aït Baha, la station fournit 275 000 m³ par jour ; après son extension, elle atteindra 140 millions de m³ par an. À Dakhla, les travaux de la station doivent s'achever en 2025.
+
+#2023-2 | Quatorze millions d'emplois en moins ?
+D'ici cinq ans, 83 millions d'emplois seraient détruits et 69 millions créés dans le monde. La différence, 14 millions d'emplois, est appelée à disparaître. Ces prévisions viennent de la quatrième édition du rapport « Future of jobs » du Forum économique mondial (WEF), publiée le premier mai 2023, à l'occasion du sommet sur la croissance tenu à Genève.
+Le rapport cherche à savoir comment les macro-tendances et les nouvelles technologies peuvent transformer les marchés du travail sur la période 2023–2027. Il s'appuie sur les réponses de 803 entreprises, installées dans 45 pays. Au total, 23 % des emplois, près d'un quart, devraient être perturbés au cours de ces cinq années.
+Plus de 3/4 des entreprises interrogées envisagent d'adopter l'intelligence artificielle, le big data et le cloud computing. Un quart d'entre elles, 25 %, s'attendent à des pertes d'emplois liées à l'IA.
+Les métiers les plus recherchés sont, dans l'ordre, les spécialistes des véhicules autonomes et électriques, avec une croissance de plus de 40 %, puis les experts en IA et apprentissage automatique, puis les professionnels de la protection de l'environnement, avec 35 %.
+D'autres métiers gagneront beaucoup de postes : conducteurs de camions lourds, conducteurs d'autobus, mécaniciens et réparateurs de machines. À l'inverse, le déclin le plus rapide touchera les emplois de caissiers de banque et de commis connexes.
+
+#2022-1 | Croissance en panne, prix en hausse
+Mardi 22 mars 2022, à Rabat, le gouverneur de Bank Al-Maghrib (BAM) a annoncé une année difficile. Après un rebond de 7,3 % en 2021, la croissance marocaine ne dépassera pas 0,7 % en 2022. Elle remonterait à 4,6 % en 2023.
+L'inflation, elle, s'accélère. Elle était de 1,4 % en 2021. BAM prévoyait au départ 1,8 % pour 2022 ; elle annonce maintenant 4,7 %.
+La sécheresse pèse lourd. La récolte de céréales est attendue à 25 millions de quintaux, contre 103,2 millions l'année précédente. Une année agricole moyenne donne 75 millions de quintaux. Si la pluie revenait, le gouverneur juge possible une croissance de 2 %.
+Du côté des finances publiques, deux leviers aideront l'État. Le premier est celui des financements innovants : la loi de finances en attendait 12 milliards de dirhams, et l'exécutif en espère maintenant 20, soit 8 de plus. Le second vient des recettes de monopole : les résultats du groupe OCP rapporteraient 4,5 milliards de dirhams supplémentaires.
+Les transferts des Marocains résidant à l'étranger (MRE) ont atteint le record de 93,3 milliards de dirhams en 2021 ; ils reviendraient à 79,3 milliards en 2022. Le déficit du compte courant serait de 3,7 % en 2023. En cas de besoin, le pays pourrait se tourner vers la Ligne de Précaution et de Liquidité (LPL) du FMI.
+
+#2022-2 | Quatre axes contre le manque d'eau
+Face au stress hydrique, le ministre de l'Équipement et de l'Eau a présenté au Parlement une feuille de route en quatre axes : construire des barrages, dessaler l'eau de mer, réutiliser les eaux usées et lutter contre le gaspillage.
+La situation est grave. En 2022, les barrages ne sont remplis qu'à 33 %. Les apports en eau de la saison vont baisser de 80 %. Ce taux de remplissage de 33 % explique l'urgence.
+Premier axe, les barrages. Seize sont déjà lancés, et le programme en prévoit 20 à l'horizon 2027. La capacité totale de stockage du pays passera alors de 19 à 24 milliards de mètres cubes.
+Deuxième axe, le dessalement. Le programme prévoit une vingtaine de stations. Celles de Dakhla et d'Agadir ont été lancées. D'autres projets concernent Casablanca, Safi et El Jadida, avec le site de Jorf Lasfar.
+Le ministère protège aussi les nappes phréatiques : 6 nouveaux contrats de nappe sont mis en place en 2022. Enfin, 120 barrages collinaires, de petite taille, sont prévus d'ici à 2023.
+
+#2021-1 | Le Nouveau Modèle de Développement présenté au Roi
+Mardi 25 mai 2021, au Palais Royal de Fès, Chakib Benmoussa a présenté au Roi Mohammed VI le rapport de la Commission Spéciale sur le Modèle de Développement (CSMD), qu'il préside. Le journal Aujourd'hui le Maroc en a publié les grandes lignes deux jours plus tard, le 27 mai.
+Le document propose un Nouveau Modèle de Développement (NMD) avec des objectifs chiffrés à l'horizon 2035. La part de l'emploi informel serait ramenée à 20 %. Le taux d'activité des femmes atteindrait 45 %, contre 22 % en 2019. À la fin du primaire, 90 % des élèves maîtriseraient les apprentissages de base. Plus de 80 % des citoyens seraient satisfaits de l'administration et des services publics.
+Pour y parvenir, la CSMD veut une administration renouvelée dans ses compétences et ses méthodes. Le levier à utiliser au maximum est celui du numérique, qui peut la transformer rapidement.
+La commission sépare trois niveaux dans les politiques publiques. Le niveau stratégique relève du champ politique. La régulation revient à l'administration permanente. Le niveau opérationnel est confié à des acteurs publics ou privés, dans les territoires.
+Enfin, un mécanisme de suivi garantirait la mise en œuvre du modèle. Il serait placé sous l'autorité de Sa Majesté le Roi, à qui il rendrait compte.
+
+#2021-2 | Le Maroc, investisseur en Afrique
+L'Agence Marocaine de Développement des Investissements et des Exportations (AMDIE) et le cabinet Mazars ont publié ensemble une « Analyse de l'investissement en Afrique en 2020 ». Le Maroc y figure parmi les premiers investisseurs du continent.
+Sur le plan commercial, le Royaume avait conclu près de 1 000 accords avec 28 pays amis. Ses investissements directs, eux, touchent 30 pays. Entre 2003 et 2017, il a injecté en Afrique un stock de 37 milliards de dirhams. Sur cette période, le continent a reçu en moyenne 60 % des investissements directs (IDE) sortant du Maroc. L'Afrique de l'Ouest en a accueilli plus de la moitié en valeur : c'est là que se trouvent les principaux partenaires économiques du pays.
+Le climat des affaires compte aussi. Au classement Doing Business 2020, les îles Maurice sont premières en Afrique, au 13e rang mondial. Le Rwanda est 38e et le Maroc 53e.
+Le rapport s'intéresse enfin au Partenariat Public-Privé (PPP). De 2008 à 2018, cinq économies ont réuni plus de 50 % des projets réussis selon ce modèle : l'Afrique du Sud, le Maroc, le Nigeria, l'Égypte et le Ghana. La zone de libre-échange continentale africaine, la Zlecaf, devrait ouvrir de nouvelles occasions d'investir.
+
+#2019-1 | Régions : la marche vers l'équité
+Les Plans de Développement Régional (PDR) sont au cœur de la régionalisation avancée. Celle-ci vise un développement socio-économique équitable entre les territoires.
+L'article du livret situe le référendum qui a lancé ce processus au 31 juillet 2011, et cite l'article 9 de la Constitution de 2011 comme base de la régionalisation élargie. Des élections parlementaires ont suivi en novembre 2011. La mise en place a pris du temps : les décrets d'application de la loi organique sur les régions n'ont tous été adoptés qu'en juin 2018.
+La réforme permettra d'élaborer des schémas régionaux d'aménagement du territoire. La charte de la déconcentration, elle, restait à écrire en mai 2019.
+L'argent suit peu à peu. La loi de finances 2019 a relevé la part des régions dans les recettes de l'impôt sur les sociétés (IS) et de l'impôt sur le revenu (IR) de 4 à 5 %. Le budget prévu pour les régions est de 4,8 milliards de DH en 2019. À l'horizon 2021, celui des douze régions devrait atteindre 10 milliards de DH, ce qui suppose des ressources durables.
+
+#2019-2 | La Zlec entre en vigueur
+La Zone de libre-échange continentale (Zlec) est entrée en vigueur le 30 mai 2019. Le seuil de 22 ratifications avait été atteint le 29 avril. Le lancement officiel est prévu le 7 juillet à Niamey.
+Depuis mars 2018, 52 des 55 États membres de l'Union africaine (UA) ont signé l'accord. Le Nigeria ne l'avait pas encore fait au 3 juin 2019 : il attendait les résultats d'une étude d'impact. Si tous les membres signent, la zone ouvrira un marché de 1,2 milliard de personnes, avec un PIB cumulé de 2 500 milliards de dollars.
+Le principe est l'élimination progressive des droits de douane entre pays membres. Le chemin à faire est long : le commerce intra-africain ne représente que 16 % des échanges des pays du continent, et l'Afrique ne pèse que 2 % du commerce mondial.
+Les prévisions sont encourageantes. L'UA estime que la Zlec augmentera le commerce intra-africain de près de 60 % d'ici à 2022. Pour la Banque africaine de développement (BAD), elle ajoutera plus de 35 milliards de dollars au PIB du continent durant les cinq prochaines années. Certains experts calculent aussi une baisse des importations africaines de 10,2 milliards de dollars.
+
+#2018-1 | La dette mondiale bat son record
+La dette mondiale n'a jamais été aussi haute. En 2016, elle a atteint 164 000 milliards de dollars, soit 225 % du PIB mondial. Son précédent sommet datait de 2009. Le FMI donne l'alerte dans son rapport d'avril 2018, le « Moniteur des finances publiques », publié à Washington. La Banque des Règlements Internationaux (BRI), l'Institut de la Finance Internationale (IIF) et l'OCDE suivent aussi la question.
+La Chine explique une grande partie de la hausse depuis 2007. La chute des prix des matières premières, en 2014, a aussi fragilisé les pays exportateurs.
+Tous les pays n'ont pas le même niveau d'endettement public. La dette des pays avancés atteint en moyenne 106 % du PIB, celle des pays émergents 50 %. Dans les pays en développement à faible revenu, le ratio moyen a franchi la barre de 40 % en 2017.
+Les États-Unis inquiètent le FMI : avec la réforme fiscale approuvée, leur dette atteindrait 116,9 % du PIB d'ici 2023.
+Au Maroc, le Haut-Commissariat au Plan (HCP) suit la dette publique globale. Elle est passée de 80,9 % du PIB en 2016 à 81,6 % en 2017, et atteindrait 82,3 % en 2018.
+
+#2018-2 | Le dirham flexible, une réforme mal comprise
+Que savent les Marocains de la flexibilisation du dirham ? Sunergia Etudes leur a posé la question. Premier résultat : la moitié des personnes sondées n'a aucune idée de ce que c'est. L'ignorance atteint 78 % chez les personnes sans qualification ; elle est encore de 36 % chez les universitaires.
+Parmi ceux qui comprennent la réforme, 18 % y sont favorables, 20 % y sont défavorables et 11 % n'ont pas d'avis. Dans l'esprit du public, elle est assimilée à une dépréciation de la monnaie et à une hausse des prix.
+Ces craintes ne se sont pas vérifiées. Plus de trois mois après l'élargissement de la bande de fluctuation, l'inflation est de 2 % en moyenne, proche de la cible de Bank Al-Maghrib.
+Le problème vient de la communication : elle a beaucoup ciblé les entreprises et peu touché le grand public. Or les ménages sont concernés. À fin 2016, leur dette financière totalisait 309 milliards de DH, dont 199 milliards de crédits immobiliers, souvent pris sur vingt ans.
+La réforme sera progressive. Il faudrait au moins 10 ans pour arriver à un système où le marché fixe la valeur du dirham.
+
+#2017-1 | Le digital ; une arme à double tranchant
+Ce titre est celui de l'article du magazine Économie Entreprises de janvier 2017. Le digital y apparaît comme une chance et comme une menace pour l'emploi et le commerce.
+Côté chance, l'intelligence artificielle et les algorithmes permettent de gagner en maîtrise de gestion. Quel que soit le secteur, l'innovation de rupture passe par la numérisation. Dans les marchés de renouvellement, le digital sert à améliorer la perception du produit ou du service, et à le rendre plus accessible.
+Aucun secteur n'y échappe. Le tourisme est concerné, avec les Tours Opérateurs (TO). L'industrie du luxe, elle, doit être présente sur internet pour parer à la contrefaçon.
+Deux professionnels sont cités. Mounir Jazouli est président du Groupement des Annonceurs du Maroc (GAM). Smael Sebti est PDG de WB&C Digital Marketing and Technology.
+Une condition revient : l'implication des TPE, des PME et des agences digitales. C'est elle qui permettra le développement du « web as a service » et du « web as an entertainment », c'est-à-dire du web utilisé comme service et comme loisir.
+
+#2017-2 | Maroc-Afrique subsaharienne : un modèle réussi du partenariat Sud-Sud
+Ce titre est celui de l'article publié par Bamada.net. En 1984, le Maroc s'est retiré de l'Organisation de l'Unité Africaine. Ses relations avec le continent n'ont pas cessé pour autant. Depuis une dizaine d'années, leur intensification est même une priorité stratégique de la politique étrangère.
+Les échanges le montrent. En 2014, le commerce entre le Maroc et les pays africains s'est élevé à 38 milliards de dirhams, soit 4 milliards de dollars, après une hausse de 14 % par an. Il représente 6 % du total des échanges extérieurs du Maroc, contre 4 % en 2004. Les pays subsahariens en font 40 %.
+Les exportations vers l'Afrique subsaharienne ont progressé encore plus vite : 19 % par an entre 2004 et 2014, de 2 à 13 milliards de dirhams.
+Les Investissements Directs à l'Étranger (IDE) suivent le même chemin. Le Maroc est le deuxième exportateur intracontinental après l'Afrique du Sud. Parmi les groupes présents figurent l'OCP, Addoha et la Société Nationale d'Investissement (SNI).
+Des secteurs restent à développer davantage : l'éducation, l'énergie et la grande distribution.
+
+#2016-1 | Marrakech prépare la COP 22
+La COP 22 se tiendra à Marrakech du 7 au 18 novembre 2016, sur le site de Bab Ighli. Le village s'étendra sur 25 hectares. Son aménagement représente un marché de 700 millions de dirhams, soit 64 millions d'euros.
+Deux partenaires participent aux frais d'organisation : l'Union européenne, avec 7 millions d'euros, et le PNUD, avec 2 millions de dollars.
+Le Maroc est engagé depuis longtemps. Dès juin 2015, il a promis de réduire ses émissions de gaz à effet de serre d'au moins 13 % à l'horizon 2030, par rapport à 2010. Le 20 septembre 2015, le Roi et le président français ont signé « l'appel de Tanger » en faveur d'un accord sur le climat.
+Tanger reste au centre de l'actualité : la XXIIe Med Cop, réunion des pays de la Méditerranée, y aura lieu les 18 et 19 juillet.
+Les entreprises se mobilisent aussi. La CGEM a annoncé quatre rencontres thématiques régionales, à Casablanca, Marrakech, Agadir et Tanger.
+
+#2016-2 | La Chine et le Maroc se rapprochent
+Le mercredi 11 mai 2016, le Roi Mohammed VI a commencé une visite officielle à Pékin. Seize conventions et mémorandums y ont été signés. Le premier de ces 16 accords est militaire ; les autres touchent notamment à l'énergie et à l'industrie.
+La Chine investit chaque année 75 milliards de dollars en dehors de ses frontières, dont 11 milliards sur le continent africain. Pékin a promis de réserver 60 milliards de dollars à l'Afrique.
+Au Maroc, les montants sont plus modestes : 200 millions de dollars, investis par une trentaine d'entreprises. La majorité opère dans l'informatique et les télécommunications, comme Huawei et ZTE.
+La pêche côtière est un autre secteur, plus ancien. La société CNFC (China National Fisheries Corporation) est basée à Agadir depuis 1988.
+Le rapprochement entre patrons des deux pays n'est pas nouveau : la CGEM avait organisé un forum maroco-chinois en novembre 2014.
+
+#2015-1 | L'Afrique de l'Ouest et du Centre, pays par pays
+Le Forum Afrique Développement a été co-organisé par Attijariwafa bank et Maroc Export. L'Économiste du 19 février 2015 en profite pour présenter les partenaires du Maroc, un par un.
+Le Gabon est le 5e producteur de pétrole d'Afrique subsaharienne et le 2e producteur de bois du continent. Depuis 2008, il réduit son endettement par un remboursement anticipé au Club de Paris. Le Mali et le Sénégal, eux, ont profité des programmes d'allègement de la dette, les initiatives PPTE et IADM.
+Le Mali est le 3e producteur d'or du continent. Le Burkina Faso est connu pour son coton. Entre 2003 et 2013, il a reçu 8 % de l'ensemble des IDE marocains en Afrique. Ces deux pays ont connu une période d'instabilité. La Côte d'Ivoire est le premier producteur mondial de cacao.
+Le Bénin est présenté comme l'une des démocraties les plus stables de la région. Son port, le port autonome de Cotonou, dessert les pays enclavés de l'Hinterland : le Niger, le Burkina Faso et le Mali. Il donne ainsi accès à un marché de 200 millions de consommateurs.
+
+#2015-2 | G7 : ce que les sept pays ont promis
+Le sommet du G7 de juin 2015 s'est réuni en Allemagne, autour d'Angela Merkel. Le communiqué final traite six sujets.
+Ukraine : le G7 demande le respect du cessez-le-feu et le retrait des armes lourdes, prévus par les accords négociés à Minsk en février.
+Terrorisme : il est solidaire de tous les pays touchés, notamment l'Irak, la Tunisie et le Nigeria. Il appelle aussi à une solution politique en Syrie.
+Économie et commerce : il s'engage à soutenir les investissements dans l'éducation et les infrastructures, à réduire l'endettement et à poursuivre les réformes structurelles. Il est favorable à un fonds mondial pour la prévention des accidents du travail.
+Climat : il vise une baisse mondiale des gaz à effet de serre dans le haut de la fourchette de 40 % à 70 % d'ici 2050, par rapport à 2010. Il veut développer les énergies renouvelables. Il confirme les 100 milliards de dollars par an à mobiliser pour le climat d'ici 2020, avec de l'argent public et privé.
+Santé : au moins 60 pays seront aidés pendant les cinq années à venir.
+Femmes : il veut réduire de 25 % d'ici à 2025 l'écart de taux d'activité entre les hommes et les femmes.
+
+#2014-1 | L'agriculture familiale à l'honneur à Meknès
+La 9e édition du Salon International de l'Agriculture au Maroc (SIAM) s'est tenue à Meknès en avril 2014. Son thème était l'agriculture familiale. Le choix n'est pas un hasard : les Nations unies ont fait de 2014 l'Année internationale de l'agriculture familiale.
+Le Salon a permis de faire le point sur le Plan Maroc Vert (PMV), lancé en 2008. Il repose sur deux piliers : une agriculture moderne et une agriculture solidaire, tournée vers les petites exploitations. Pour cette dernière, pas moins de 80 % des projets ont été programmés et lancés. Ils touchent 56 % des populations ciblées.
+Les résultats sont visibles. Le PIB agricole de la période 2008-2012 dépasse de près de 32 % celui des années 2005-2007. Cette croissance a mobilisé 53 milliards de DH d'investissement en cinq ans.
+La fiscalité change aussi. À partir de 2014, les grandes exploitations commencent à payer l'impôt. L'exonération est prolongée pour les petits agriculteurs.
+
+#2014-2 | Le Maroc cherche son pétrole
+Le Maroc possède 900 000 km² de bassins sédimentaires, à terre et en mer, mais il a été peu exploré. La densité des forages y est de 0,04 puits par 100 km². La moyenne mondiale dépasse 10 puits par 100 km².
+L'intérêt des compagnies augmente. Selon l'ONHYM, 34 sociétés explorent le sous-sol marocain. Quatre forages ont été réalisés en 2013 ; 27 sont programmés pour 2014. En mai 2014, l'irlandais Fastnet Oil & Gas a annoncé avoir trouvé du pétrole à Foum Assaka.
+Chercher coûte cher. À terre (onshore), un forage revient à une somme comprise entre 50 et 150 MDH. S'il faut ensuite produire, l'investissement dans les installations peut atteindre 5 milliards de DH à terre et jusqu'à 20 milliards de DH en mer (offshore).
+Pour attirer les investisseurs, le pays a révisé son code des hydrocarbures. Avant, l'État exigeait une participation de 51 % dans les opérations d'exploration. Il la limite maintenant à 25 %.
+
+#2013-1 | Les investisseurs du Golfe à Tanger
+Gulfinvest a tenu sa troisième édition à Tanger, avec environ 150 hommes d'affaires arabes. L'Économiste y consacre un article le 8 mai 2013.
+Que cherchent les investisseurs du Golfe ? L'alimentaire vient en premier, puis l'énergie. L'immobilier et le tourisme passent après.
+L'Agence de Développement de l'Agriculture a donc présenté les possibilités du Maroc dans son domaine. Selon son directeur, la location des terrains agricoles de l'État porte déjà sur 100 000 hectares, avec plus de 2,6 milliards de dirhams d'investissements. Un nouvel appel d'offres concerne 6 138 terrains.
+Les Émirats sont déjà bien placés. Selon les chiffres du ministère des Finances pour 2011, ils sont la deuxième source d'Investissements Directs Étrangers (IDE) au Maroc, avec 4,5 milliards de dirhams, derrière la France.
+Le tourisme garde ses fidèles : le groupe CMKD accompagne le secteur hôtelier marocain depuis plusieurs décennies. Un hôtel de 150 millions de dirhams est aussi cité.
+
+#2013-2 | Produire sans polluer
+La Société financière internationale (SFI), membre du Groupe de la Banque mondiale, et le Centre marocain de production propre (CMPP) ont signé une convention de partenariat. Le but est d'encourager les entreprises à respecter l'environnement.
+Trois projets sont prévus : une étude, un projet pilote dans l'industrie et un autre dans une zone industrielle. Leur budget total est de 955 000 dollars. Les premiers à en profiter seront les producteurs et conserveries de poisson, ainsi que les entreprises d'un parc industriel de Casablanca.
+Quatre personnes représentent les partenaires. Saïd Mouline est président du CMPP et Hanan Hanzaz en est la directrice. Joumana Cobein représente la SFI au Maroc. M'Hamed Younes Lahlou représente l'association Izdihar, qui réunit les industriels de Sidi Bernoussi. Les zones industrielles de ce quartier réalisent un chiffre d'affaires de 63 milliards de DH.
+Le CMPP encourage les technologies propres depuis 10 ans. Il fait partie du réseau international créé par l'Organisation des Nations Unies pour le Développement Industriel (ONUDI) et le Programme des Nations unies pour l'environnement (PNUE).
+
+#2012-1 | Coopératives : une stratégie jusqu'en 2020
+Au Maroc, l'économie sociale est confiée au ministère des Affaires Générales et de la Gouvernance. Sa stratégie nationale couvre la période 2010-2020. Elle s'applique dans les territoires grâce aux Plans Régionaux pour le Développement de l'Économie Sociale et Solidaire (PRDESS).
+Le programme d'accompagnement des coopératives s'appelle Mourafaka. De 2011 à 2015, il doit appuyer 2 500 nouvelles coopératives après leur création. Son enveloppe est de 105 MDH : l'État en paie 100, à raison de 20 par an, et l'Office de Développement de la Coopération (ODECO) les 5 autres.
+Les petites coopératives recevront un guide de gestion. Pour le faire connaître, 100 formateurs seront formés en entrepreneuriat coopératif.
+Le droit évolue également. Une nouvelle loi sur les coopératives a été approuvée par le Conseil du gouvernement le 7 septembre 2011.
+Reste à mieux informer. Un Observatoire de l'Économie Sociale et Solidaire est mis en place, avec un portail web. Le Matin a présenté ce programme le 26 avril 2012.
+
+#2012-2 | Les quatre modernisations dont la Chine a besoin
+Depuis les années 1980, la Chine a sorti 600 millions de personnes de la pauvreté. Deuxième puissance économique de la planète, elle concentre 1/4 de la croissance mondiale. Pour Le Monde du 16 avril 2012, son modèle doit pourtant changer, par quatre modernisations radicales.
+La première concerne le mode de développement. Le pays dépend trop de ses exportations et doit consommer davantage. La spéculation immobilière a aussi laissé des traces : 65 millions de logements seraient vacants.
+La deuxième concerne la société chinoise.
+La troisième concerne la politique. Selon un sondage, 63 % des Chinois préfèrent une démocratie à l'occidentale. Le souvenir du « printemps de Pékin » de 1989, sur la place Tian'anmen, reste présent.
+La quatrième concerne la relation de la Chine avec le monde. Sa montée en puissance inquiète ses voisins. En 2010, elle a connu des incidents maritimes avec le Japon et le Vietnam.
+
+#2011-1 | Régionalisation avancée : ce qui va changer
+Deux visions s'opposaient. La première était une régionalisation administrative, mise en place par simple voie réglementaire. La seconde était une régionalisation politique, inscrite dans la Constitution. Le Roi a choisi la voie politique. Le nouveau statut devrait être adopté en juin 2011.
+Le projet de la commission consultative prévoit 12 régions, 12 préfectures et 63 provinces. Le conseil régional sera élu au suffrage direct, ce qui est une rupture avec le passé. Le mode de scrutin n'est pas fixé : il sera proposé par le gouvernement et les partis politiques.
+Le président du conseil devient l'ordonnateur des recettes et des dépenses de fonctionnement, un rôle que la tutelle des walis limitait jusque-là. Une Agence Régionale d'Exécution des Projets (AREP) assurera l'exécution des projets et programmes de développement décidés par le conseil. La participation des femmes à la gestion locale sera consacrée par la Constitution.
+Tout cela a un prix. La commission estime le coût entre 128 et 215 milliards de DH, à débloquer sur 2 mandatures.
+
+#2011-2 | Dialogue social : le SMIG augmente, le textile s'inquiète
+Le dernier round du dialogue social s'est déroulé du 6 avril au 26 avril 2011. Il se termine par un accord que Le Matin détaille le lendemain.
+Le SMIG augmentera de 15 % dans l'industrie, le commerce et les services, en deux phases : 10 % au 1er juillet 2011, puis 5 % au 1er juillet 2012.
+Les retraités du privé sont aussi concernés. La pension minimale versée par la CNSS passe de 600 à 1 000 DH à partir du 1er juillet 2011. La mesure profite à 111 380 retraités, en plus des ayants droit. Elle coûte 1 milliard 44 millions de DH par an.
+Pour la promotion, le quota des bénéficiaires était de 28 % avant l'accord. Il passera à 30 % en juillet 2011, puis à 33 % en janvier 2012. Un « Programme national d'habitat social », destiné aux employés à faible revenu, sera préparé avec la CDG.
+Les industriels du textile et de l'habillement craignent pour leur compétitivité. Le SMIG marocain est désormais plus élevé que celui de la Roumanie et de la Bulgarie, et proche de celui de la Russie.
+
+#2010-1 | Nouveau code de la route : le prix des fautes
+Le nouveau code de la route crée des amendes transactionnelles forfaitaires (ATF), en trois catégories : 300, 500 et 700 DH. Elles sont doublées en cas de faute grave. Le conducteur paie tout de suite, ou dans un délai de 15 jours à partir de l'infraction.
+L'agent peut aussi retirer un document. Le retrait du permis sanctionne le comportement du conducteur. Le retrait de la carte grise est lié à l'état du véhicule.
+Conduire sans permis, ou avec un permis non adapté, coûte de 2 000 à 4 000 DH, et prive du permis de conduire pendant 3 mois. Tricher à l'examen du permis entraîne une amende et l'interdiction de le repasser pendant une période de 1 à 3 ans.
+Les accidents sont punis de prison. Si la victime subit une Interruption temporaire de travail (ITT) de plus de 21 jours, le responsable risque de 1 mois à 2 ans. En cas d'homicide involontaire, la peine va de 3 mois à 5 ans.
+Les personnes morales, c'est-à-dire les sociétés et les associations, risquent des amendes de 20 000 à 100 000 DH.
+
+#2010-2 | Une crise en cinq étapes
+Dans les années 1980, la finance a été libérée des règles au nom d'un principe : « à crise de marché, remède du marché ». En 2000, la « bulle Internet » éclatait déjà. La crise actuelle, elle, avance par étapes.
+Première étape, en 2007 : la crise des subprimes, ces prêts immobiliers américains à risque. Deuxième étape, en septembre 2008 : avec la chute de Lehman Brothers, elle dégénère en crise bancaire.
+Troisième étape, de la fin de 2008 au milieu de 2009 : les États s'endettent pour sauver les banques, et le chômage monte. La crise de la finance privée devient gonflement de la dette publique et crise sociale.
+Quatrième étape : la Grèce. Ses déficits avaient été maquillés avec l'aide de la banque d'affaires Goldman Sachs. Or les articles 123 et 125 du traité de fonctionnement de l'Union européenne interdisent la solidarité financière avec un État membre. Un plan d'aide est tout de même entériné le 11 avril 2010 : 45 milliards d'euros, dont 15 du FMI. Le 27 avril, l'agence Standard & Poor's dégrade la dette de la Grèce, puis celle du Portugal et de l'Espagne.
+Cinquième étape : la rigueur. Elle appauvrit les ménages et obscurcit les perspectives économiques, ce qui pousse les agences à dégrader encore la dette des États. C'est un cercle vicieux.
+
+#2009-1 | Compétitivité : le Maroc recule de neuf places
+Le Forum économique mondial a comparé la compétitivité de 134 pays pour la période 2008-2009, à partir de 12 piliers. Le premier est celui des institutions, le douzième celui de l'innovation. Le Maroc passe du 64e au 73e rang et perd donc 9 places.
+Deux points expliquent cette chute : le système éducatif et l'environnement sécuritaire. Le marché du travail reste faible aussi, au 128e rang. En revanche, la création d'entreprise est simple et rapide, et l'environnement macroéconomique est bon. Les patrons interrogés citent dans l'ordre quatre freins aux affaires : la corruption, la réglementation fiscale, l'accès au financement, puis le taux d'imposition.
+La Tunisie est première en Afrique du Nord, à la 36e place. Elle a pour atouts ses dépenses publiques bien gérées, la transparence de ses politiques et ses écoles. Il lui reste à travailler la rationalisation du management macroéconomique.
+La Libye est 91e. Grâce aux hydrocarbures et à une faible dette extérieure, son environnement macroéconomique est pourtant le 6e du monde.
+L'Algérie est 99e. Son système financier est jugé inefficace et instable ; sa capacité d'innovation et son marché du travail sont aussi critiqués.
+
+#2009-2 | Les grands noms analysent la crise : le fardeau de la récession doit être partagé
+Ce titre est celui de l'article de L'Économiste du 5 janvier 2009. Son auteur défend l'aide aux pays pauvres en pleine récession.
+Il part d'un progrès. Aujourd'hui, moins de 25 % de la population mondiale vit dans l'extrême pauvreté au sens de la Banque mondiale, contre 40 % en 1981. Le nombre de personnes concernées est passé de 1,9 milliard à 1,4 milliard. Le recul est spectaculaire en Chine et en Inde.
+La pauvreté est aussi relative. Aux États-Unis, 97 % des personnes officiellement pauvres possèdent une télévision en couleur et une voiture.
+Dans les pays en développement, une partie de l'opinion accuse la mondialisation : sans commerce avec les pays riches, dit-elle, la récession ne les aurait pas touchés. L'auteur discute cette idée.
+Il craint surtout que les pays riches prennent la crise actuelle comme prétexte pour réduire leur aide. Barack Obama veut déjà reporter son engagement à cause de la récession. Pourtant, même doublée, l'aide américaine n'atteindrait pas 50 milliards de dollars par an. Le budget de la défense des États-Unis, lui, est de 685 milliards de dollars en 2008.
+
+#2008-1 | Énergie : le Maroc dépend de l'extérieur
+Le Maroc importe 96 % de son énergie. Et ses besoins augmentent : en 2006, la demande d'électricité a atteint 21,1 TWh, en hausse de 8,1 %. Le Programme d'électrification rurale généralisée (PERG) y contribue en raccordant les villages.
+Cette dépendance coûte cher au budget. Pour 2007, l'État avait prévu 8 milliards de dirhams de compensation sur les produits pétroliers ; des sources proches du dossier parlent de plus de 10 milliards.
+Première réponse, les énergies renouvelables, suivies par le Centre de développement des énergies renouvelables (Cred). Leur part dans la production passerait à 12 % en 2011, 19 % en 2020 et plus de 25 % en 2030. L'éolien devient intéressant : à l'horizon 2010, le kWh coûterait 0,22 DH, soit 0,02 euro.
+Deuxième réponse, le sous-sol. L'Office national des hydrocarbures et des mines (Onhym) étudie les schistes bitumineux. Leur potentiel est estimé à 50 milliards de barils, répartis sur trois sites, ce qui met le Maroc au 6e rang mondial.
+Un terminal gazier est aussi à l'étude. Pour comparer pétrole, gaz et électricité, on utilise une unité commune, la Tonne équivalent pétrole (TEP).
+
+#2008-2 | La course à l'Afrique
+Ce titre est celui de l'article du Monde diplomatique du 31 mai 2008. Trois puissances d'Asie se disputent les faveurs du continent.
+La Chine a pris de l'avance. En novembre 2006, Pékin a réuni 48 dirigeants d'États africains.
+L'Inde a tenu son premier sommet africain du 4 au 8 avril 2008. Ses échanges avec l'Afrique sont deux fois moins importants que ceux de la Chine. Les deux géants visent les mêmes pays : l'Afrique du Sud, l'Angola, le Mozambique, la Zambie et le Zimbabwe.
+Le Japon réagit. Fin mai 2008, il a accueilli 52 pays africains à Yokohama pour la Ticad, la Tokyo International Conference on African Development. Il veut doubler son aide publique, qui atteindra 1,2 milliard d'euros à l'horizon 2012. Il crée aussi un fonds de 5 milliards d'euros sur 5 ans, pour les entreprises japonaises qui veulent investir en Afrique.
+L'accueil n'est pas toujours bon. En 2005, un accident minier a tué cinquante personnes en Zambie et provoqué de vives réactions antichinoises. Michel Beuret et Serge Michel racontent cette présence chinoise dans leur livre de 2008, « La Chinafrique ».
+
+#2007-1 | Le climat au programme à Casablanca
+Le Groupe d'experts intergouvernemental sur l'évolution du climat (GIEC) et la Direction de la météorologie nationale ont organisé une rencontre internationale à Casablanca. Le but était de restituer les synthèses des rapports des trois groupes de travail du GIEC. La journée a été demandée par le président du GIEC, Rajendra Pachauri. Elle fait partie, dit-il, de la stratégie de communication du GIEC.
+Les chiffres sont inquiétants. D'ici 2100, la température moyenne mondiale augmenterait probablement de 2 à 4 °C, et jusqu'à 6,4 °C dans le pire des scénarios. Au cours du siècle à venir, le niveau de la mer monterait de 20 à 50 cm.
+Le GIEC a été créé par deux institutions : l'Organisation météorologique mondiale (OMM) et le Programme des Nations unies pour l'environnement (PNUE). L'OMM a tenu son XVe congrès en mai dernier à Genève.
+Les réunions du GIEC se sont succédé à Paris puis à Bangkok. La synthèse finale sera présentée à Valence.
+L'alerte n'est pas nouvelle : la communauté scientifique tire la sonnette d'alarme sur le réchauffement depuis plus de 1/4 de siècle.
+
+#2007-2 | L'Afrique avance, le Maroc cherche sa place
+L'Afrique a enregistré une croissance de 5,5 %, et 6,2 % sont attendus pour 2007. Mais est-elle compétitive ? Le Forum économique mondial (WEF, en anglais World Economic Forum) répond dans un rapport que L'Économiste résume le 18 juin 2007.
+La Tunisie est première du continent avec 4,72 points et le 29e rang mondial ; elle est même 28e pour l'innovation. L'Afrique du Sud suit avec 4,42 points, puis la Mauritanie, au 3e rang africain, avec 4,22 points. L'Égypte est 65e au classement mondial, le Maroc 72e et l'Algérie 76e.
+Pour les entreprises africaines, le principal obstacle est la difficulté d'accéder aux services financiers. S'y ajoutent des infrastructures déficientes, la corruption et la faiblesse des institutions.
+Au Maroc, le volet le plus mal classé est celui de la santé et de l'éducation primaire, au 89e rang. L'enseignement supérieur est 87e.
+Les entrepreneurs marocains ont dit ce qui les gêne : le financement pour 80 % d'entre eux, les taxes pour 60 %, l'acquisition des terrains pour plus de 40 %. À l'inverse, l'instabilité gouvernementale (1,5 %) et surtout le crime et le vol (1,4 %) ne posent presque pas de difficulté.

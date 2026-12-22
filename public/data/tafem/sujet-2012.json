@@ -1,5 +1,29 @@
 {
   "annee": 2012,
+  "lectures": [
+    {
+      "id": "t2012-1",
+      "titre": "Coopératives : une stratégie jusqu'en 2020",
+      "paragraphes": [
+        "Au Maroc, l'économie sociale est confiée au ministère des Affaires Générales et de la Gouvernance. Sa stratégie nationale couvre la période 2010-2020. Elle s'applique dans les territoires grâce aux Plans Régionaux pour le Développement de l'Économie Sociale et Solidaire (PRDESS).",
+        "Le programme d'accompagnement des coopératives s'appelle Mourafaka. De 2011 à 2015, il doit appuyer 2 500 nouvelles coopératives après leur création. Son enveloppe est de 105 MDH : l'État en paie 100, à raison de 20 par an, et l'Office de Développement de la Coopération (ODECO) les 5 autres.",
+        "Les petites coopératives recevront un guide de gestion. Pour le faire connaître, 100 formateurs seront formés en entrepreneuriat coopératif.",
+        "Le droit évolue également. Une nouvelle loi sur les coopératives a été approuvée par le Conseil du gouvernement le 7 septembre 2011.",
+        "Reste à mieux informer. Un Observatoire de l'Économie Sociale et Solidaire est mis en place, avec un portail web. Le Matin a présenté ce programme le 26 avril 2012."
+      ]
+    },
+    {
+      "id": "t2012-2",
+      "titre": "Les quatre modernisations dont la Chine a besoin",
+      "paragraphes": [
+        "Depuis les années 1980, la Chine a sorti 600 millions de personnes de la pauvreté. Deuxième puissance économique de la planète, elle concentre 1/4 de la croissance mondiale. Pour Le Monde du 16 avril 2012, son modèle doit pourtant changer, par quatre modernisations radicales.",
+        "La première concerne le mode de développement. Le pays dépend trop de ses exportations et doit consommer davantage. La spéculation immobilière a aussi laissé des traces : 65 millions de logements seraient vacants.",
+        "La deuxième concerne la société chinoise.",
+        "La troisième concerne la politique. Selon un sondage, 63 % des Chinois préfèrent une démocratie à l'occidentale. Le souvenir du « printemps de Pékin » de 1989, sur la place Tian'anmen, reste présent.",
+        "La quatrième concerne la relation de la Chine avec le monde. Sa montée en puissance inquiète ses voisins. En 2010, elle a connu des incidents maritimes avec le Japon et le Vietnam."
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "2012-1",

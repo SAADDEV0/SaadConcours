@@ -1,5 +1,29 @@
 {
   "annee": 2009,
+  "lectures": [
+    {
+      "id": "t2009-1",
+      "titre": "Compétitivité : le Maroc recule de neuf places",
+      "paragraphes": [
+        "Le Forum économique mondial a comparé la compétitivité de 134 pays pour la période 2008-2009, à partir de 12 piliers. Le premier est celui des institutions, le douzième celui de l'innovation. Le Maroc passe du 64e au 73e rang et perd donc 9 places.",
+        "Deux points expliquent cette chute : le système éducatif et l'environnement sécuritaire. Le marché du travail reste faible aussi, au 128e rang. En revanche, la création d'entreprise est simple et rapide, et l'environnement macroéconomique est bon. Les patrons interrogés citent dans l'ordre quatre freins aux affaires : la corruption, la réglementation fiscale, l'accès au financement, puis le taux d'imposition.",
+        "La Tunisie est première en Afrique du Nord, à la 36e place. Elle a pour atouts ses dépenses publiques bien gérées, la transparence de ses politiques et ses écoles. Il lui reste à travailler la rationalisation du management macroéconomique.",
+        "La Libye est 91e. Grâce aux hydrocarbures et à une faible dette extérieure, son environnement macroéconomique est pourtant le 6e du monde.",
+        "L'Algérie est 99e. Son système financier est jugé inefficace et instable ; sa capacité d'innovation et son marché du travail sont aussi critiqués."
+      ]
+    },
+    {
+      "id": "t2009-2",
+      "titre": "Les grands noms analysent la crise : le fardeau de la récession doit être partagé",
+      "paragraphes": [
+        "Ce titre est celui de l'article de L'Économiste du 5 janvier 2009. Son auteur défend l'aide aux pays pauvres en pleine récession.",
+        "Il part d'un progrès. Aujourd'hui, moins de 25 % de la population mondiale vit dans l'extrême pauvreté au sens de la Banque mondiale, contre 40 % en 1981. Le nombre de personnes concernées est passé de 1,9 milliard à 1,4 milliard. Le recul est spectaculaire en Chine et en Inde.",
+        "La pauvreté est aussi relative. Aux États-Unis, 97 % des personnes officiellement pauvres possèdent une télévision en couleur et une voiture.",
+        "Dans les pays en développement, une partie de l'opinion accuse la mondialisation : sans commerce avec les pays riches, dit-elle, la récession ne les aurait pas touchés. L'auteur discute cette idée.",
+        "Il craint surtout que les pays riches prennent la crise actuelle comme prétexte pour réduire leur aide. Barack Obama veut déjà reporter son engagement à cause de la récession. Pourtant, même doublée, l'aide américaine n'atteindrait pas 50 milliards de dollars par an. Le budget de la défense des États-Unis, lui, est de 685 milliards de dollars en 2008."
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "2009-1",

@@ -1,5 +1,29 @@
 {
   "annee": 2007,
+  "lectures": [
+    {
+      "id": "t2007-1",
+      "titre": "Le climat au programme à Casablanca",
+      "paragraphes": [
+        "Le Groupe d'experts intergouvernemental sur l'évolution du climat (GIEC) et la Direction de la météorologie nationale ont organisé une rencontre internationale à Casablanca. Le but était de restituer les synthèses des rapports des trois groupes de travail du GIEC. La journée a été demandée par le président du GIEC, Rajendra Pachauri. Elle fait partie, dit-il, de la stratégie de communication du GIEC.",
+        "Les chiffres sont inquiétants. D'ici 2100, la température moyenne mondiale augmenterait probablement de 2 à 4 °C, et jusqu'à 6,4 °C dans le pire des scénarios. Au cours du siècle à venir, le niveau de la mer monterait de 20 à 50 cm.",
+        "Le GIEC a été créé par deux institutions : l'Organisation météorologique mondiale (OMM) et le Programme des Nations unies pour l'environnement (PNUE). L'OMM a tenu son XVe congrès en mai dernier à Genève.",
+        "Les réunions du GIEC se sont succédé à Paris puis à Bangkok. La synthèse finale sera présentée à Valence.",
+        "L'alerte n'est pas nouvelle : la communauté scientifique tire la sonnette d'alarme sur le réchauffement depuis plus de 1/4 de siècle."
+      ]
+    },
+    {
+      "id": "t2007-2",
+      "titre": "L'Afrique avance, le Maroc cherche sa place",
+      "paragraphes": [
+        "L'Afrique a enregistré une croissance de 5,5 %, et 6,2 % sont attendus pour 2007. Mais est-elle compétitive ? Le Forum économique mondial (WEF, en anglais World Economic Forum) répond dans un rapport que L'Économiste résume le 18 juin 2007.",
+        "La Tunisie est première du continent avec 4,72 points et le 29e rang mondial ; elle est même 28e pour l'innovation. L'Afrique du Sud suit avec 4,42 points, puis la Mauritanie, au 3e rang africain, avec 4,22 points. L'Égypte est 65e au classement mondial, le Maroc 72e et l'Algérie 76e.",
+        "Pour les entreprises africaines, le principal obstacle est la difficulté d'accéder aux services financiers. S'y ajoutent des infrastructures déficientes, la corruption et la faiblesse des institutions.",
+        "Au Maroc, le volet le plus mal classé est celui de la santé et de l'éducation primaire, au 89e rang. L'enseignement supérieur est 87e.",
+        "Les entrepreneurs marocains ont dit ce qui les gêne : le financement pour 80 % d'entre eux, les taxes pour 60 %, l'acquisition des terrains pour plus de 40 %. À l'inverse, l'instabilité gouvernementale (1,5 %) et surtout le crime et le vol (1,4 %) ne posent presque pas de difficulté."
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "2007-1",

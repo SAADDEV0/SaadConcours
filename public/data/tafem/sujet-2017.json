@@ -1,5 +1,29 @@
 {
   "annee": 2017,
+  "lectures": [
+    {
+      "id": "t2017-1",
+      "titre": "Le digital ; une arme à double tranchant",
+      "paragraphes": [
+        "Ce titre est celui de l'article du magazine Économie Entreprises de janvier 2017. Le digital y apparaît comme une chance et comme une menace pour l'emploi et le commerce.",
+        "Côté chance, l'intelligence artificielle et les algorithmes permettent de gagner en maîtrise de gestion. Quel que soit le secteur, l'innovation de rupture passe par la numérisation. Dans les marchés de renouvellement, le digital sert à améliorer la perception du produit ou du service, et à le rendre plus accessible.",
+        "Aucun secteur n'y échappe. Le tourisme est concerné, avec les Tours Opérateurs (TO). L'industrie du luxe, elle, doit être présente sur internet pour parer à la contrefaçon.",
+        "Deux professionnels sont cités. Mounir Jazouli est président du Groupement des Annonceurs du Maroc (GAM). Smael Sebti est PDG de WB&C Digital Marketing and Technology.",
+        "Une condition revient : l'implication des TPE, des PME et des agences digitales. C'est elle qui permettra le développement du « web as a service » et du « web as an entertainment », c'est-à-dire du web utilisé comme service et comme loisir."
+      ]
+    },
+    {
+      "id": "t2017-2",
+      "titre": "Maroc-Afrique subsaharienne : un modèle réussi du partenariat Sud-Sud",
+      "paragraphes": [
+        "Ce titre est celui de l'article publié par Bamada.net. En 1984, le Maroc s'est retiré de l'Organisation de l'Unité Africaine. Ses relations avec le continent n'ont pas cessé pour autant. Depuis une dizaine d'années, leur intensification est même une priorité stratégique de la politique étrangère.",
+        "Les échanges le montrent. En 2014, le commerce entre le Maroc et les pays africains s'est élevé à 38 milliards de dirhams, soit 4 milliards de dollars, après une hausse de 14 % par an. Il représente 6 % du total des échanges extérieurs du Maroc, contre 4 % en 2004. Les pays subsahariens en font 40 %.",
+        "Les exportations vers l'Afrique subsaharienne ont progressé encore plus vite : 19 % par an entre 2004 et 2014, de 2 à 13 milliards de dirhams.",
+        "Les Investissements Directs à l'Étranger (IDE) suivent le même chemin. Le Maroc est le deuxième exportateur intracontinental après l'Afrique du Sud. Parmi les groupes présents figurent l'OCP, Addoha et la Société Nationale d'Investissement (SNI).",
+        "Des secteurs restent à développer davantage : l'éducation, l'énergie et la grande distribution."
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "2017-1",

@@ -1,5 +1,28 @@
 {
   "annee": 2021,
+  "lectures": [
+    {
+      "id": "t2021-1",
+      "titre": "Le Nouveau Modèle de Développement présenté au Roi",
+      "paragraphes": [
+        "Mardi 25 mai 2021, au Palais Royal de Fès, Chakib Benmoussa a présenté au Roi Mohammed VI le rapport de la Commission Spéciale sur le Modèle de Développement (CSMD), qu'il préside. Le journal Aujourd'hui le Maroc en a publié les grandes lignes deux jours plus tard, le 27 mai.",
+        "Le document propose un Nouveau Modèle de Développement (NMD) avec des objectifs chiffrés à l'horizon 2035. La part de l'emploi informel serait ramenée à 20 %. Le taux d'activité des femmes atteindrait 45 %, contre 22 % en 2019. À la fin du primaire, 90 % des élèves maîtriseraient les apprentissages de base. Plus de 80 % des citoyens seraient satisfaits de l'administration et des services publics.",
+        "Pour y parvenir, la CSMD veut une administration renouvelée dans ses compétences et ses méthodes. Le levier à utiliser au maximum est celui du numérique, qui peut la transformer rapidement.",
+        "La commission sépare trois niveaux dans les politiques publiques. Le niveau stratégique relève du champ politique. La régulation revient à l'administration permanente. Le niveau opérationnel est confié à des acteurs publics ou privés, dans les territoires.",
+        "Enfin, un mécanisme de suivi garantirait la mise en œuvre du modèle. Il serait placé sous l'autorité de Sa Majesté le Roi, à qui il rendrait compte."
+      ]
+    },
+    {
+      "id": "t2021-2",
+      "titre": "Le Maroc, investisseur en Afrique",
+      "paragraphes": [
+        "L'Agence Marocaine de Développement des Investissements et des Exportations (AMDIE) et le cabinet Mazars ont publié ensemble une « Analyse de l'investissement en Afrique en 2020 ». Le Maroc y figure parmi les premiers investisseurs du continent.",
+        "Sur le plan commercial, le Royaume avait conclu près de 1 000 accords avec 28 pays amis. Ses investissements directs, eux, touchent 30 pays. Entre 2003 et 2017, il a injecté en Afrique un stock de 37 milliards de dirhams. Sur cette période, le continent a reçu en moyenne 60 % des investissements directs (IDE) sortant du Maroc. L'Afrique de l'Ouest en a accueilli plus de la moitié en valeur : c'est là que se trouvent les principaux partenaires économiques du pays.",
+        "Le climat des affaires compte aussi. Au classement Doing Business 2020, les îles Maurice sont premières en Afrique, au 13e rang mondial. Le Rwanda est 38e et le Maroc 53e.",
+        "Le rapport s'intéresse enfin au Partenariat Public-Privé (PPP). De 2008 à 2018, cinq économies ont réuni plus de 50 % des projets réussis selon ce modèle : l'Afrique du Sud, le Maroc, le Nigeria, l'Égypte et le Ghana. La zone de libre-échange continentale africaine, la Zlecaf, devrait ouvrir de nouvelles occasions d'investir."
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "2021-1",

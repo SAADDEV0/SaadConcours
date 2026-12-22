@@ -5,10 +5,12 @@ import ChromeInit from "../../../_shared/ChromeInit";
 import { breadcrumbJsonLd } from "../../../_shared/listingSchema";
 import JsonLd from "../../../_shared/JsonLd";
 import ChaineWhatsapp from "../../../_shared/ChaineWhatsapp";
+import { Fragment } from "react";
 import { Icon } from "../../../_shared/icons";
 import { DUREES, EPREUVES, LETTRES } from "../../../../lib/tafem";
-import { SUJETS, lireSujet, manquantesDe } from "../../../../lib/tafemDonnees";
+import { SUJETS, lecturesDe, lireSujet, manquantesDe } from "../../../../lib/tafemDonnees";
 import Question from "../../Question";
+import BoutonPdf from "../../BoutonPdf";
 
 export const dynamic = "force-static";
 export const revalidate = false;
@@ -45,8 +47,10 @@ export default async function SujetTafemPage(props) {
   const settings = await getSettings().catch(() => null);
   const questions = lireSujet(s.annee);
   const duree = DUREES.find((d) => d.annee === s.annee);
+  const [minLecture, minReponses] = duree.memo.split(" + ").map(Number);
   const reserves = questions.filter((q) => q.reserve).map((q) => q.n);
   const manquantes = manquantesDe(s.annee);
+  const lectures = lecturesDe(s.annee);
   const autres = SUJETS.filter((x) => x.annee !== s.annee);
 
   return (
@@ -92,6 +96,15 @@ export default async function SujetTafemPage(props) {
                 </p>
               )}
               <div className="sp-hero-actions">
+                <BoutonPdf
+                  annee={s.annee}
+                  duree={duree.total}
+                  note={
+                    manquantes.length
+                      ? `Les questions ${manquantes[0]} à ${manquantes[manquantes.length - 1]} manquent : leur page est absente de toutes les copies du livret que nous avons trouvées.`
+                      : ""
+                  }
+                />
                 <a className="sp-btn" href={`/tafem/generateur#e=${s.annee}`}>
                   <Icon name="clock" size={18} />
                   Le refaire avec chrono et note
@@ -139,8 +152,12 @@ export default async function SujetTafemPage(props) {
                   {e.key === "memorisation" ? (
                     <>
                       <p>
-                        {e.nb} questions, après {duree.memo.split(" + ")[0]} minutes de lecture. Les deux textes étaient des articles
-                        de presse, que nous ne reproduisons pas. Les corrections redonnent les chiffres et les faits demandés.
+                        Le jour du test : {minLecture} minutes pour lire deux textes, puis {minReponses} minutes pour répondre à{" "}
+                        {e.nb} questions sans les revoir. Lis donc chaque texte ci-dessous, puis réponds sans remonter.
+                      </p>
+                      <p>
+                        Les questions sont celles du concours. Les textes, eux, sont réécrits par nous à partir des faits demandés,
+                        car les articles d&apos;origine sont protégés par le droit d&apos;auteur :
                       </p>
                       <ul>
                         {s.textes.map((t, i) => (
@@ -155,7 +172,8 @@ export default async function SujetTafemPage(props) {
                       </ul>
                       <p>
                         Pour t&apos;exercer dans les vraies conditions, avec un texte qui disparaît :{" "}
-                        <a href="/tafem/generateur#e=memorisation">générateur de mémorisation</a>.
+                        <a href={`/tafem/generateur#e=${s.annee}`}>ce sujet avec chrono</a> ou{" "}
+                        <a href="/tafem/generateur#e=memorisation">un texte au hasard</a>.
                       </p>
                     </>
                   ) : (
@@ -168,11 +186,29 @@ export default async function SujetTafemPage(props) {
                     </p>
                   )}
                 </div>
-                {questions
-                  .filter((q) => q.epreuve === e.key)
-                  .map((q) => (
-                    <Question key={q.id} q={q} titre={`Question ${q.n}`} />
-                  ))}
+                {e.key === "memorisation"
+                  ? lectures.map((t, i) => (
+                      <Fragment key={t.id}>
+                        <div className="cd-card tf-prose tf-lecture" id={`texte-${i + 1}`}>
+                          <h3>
+                            Texte {i + 1}. {t.titre}
+                          </h3>
+                          {t.paragraphes.map((p) => (
+                            <p key={p.slice(0, 40)}>{p}</p>
+                          ))}
+                          <p className="tf-note">
+                            Questions {i * 10 + 1} à {i * 10 + 10}. Texte rédigé par SaadConcours, ce n&apos;est pas l&apos;article du
+                            livret.
+                          </p>
+                        </div>
+                        {questions
+                          .filter((q) => q.epreuve === e.key && (q.n <= 10 ? 0 : 1) === i)
+                          .map((q) => (
+                            <Question key={q.id} q={q} titre={`Question ${q.n}`} />
+                          ))}
+                      </Fragment>
+                    ))
+                  : questions.filter((q) => q.epreuve === e.key).map((q) => <Question key={q.id} q={q} titre={`Question ${q.n}`} />)}
               </section>
             ))}
 

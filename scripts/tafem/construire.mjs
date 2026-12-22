@@ -75,6 +75,23 @@ const lire = (f) => fs.readFileSync(path.join(ICI, f), "utf8").replace(/\r/g, ""
 const ecrire = (f, data) => fs.writeFileSync(path.join(SORTIE, f), JSON.stringify(data, null, 2) + "\n");
 fs.mkdirSync(SORTIE, { recursive: true });
 
+// Textes de lecture des vrais sujets (lectures.txt) : « #<année>-<1 ou 2> | <titre> », puis
+// un paragraphe par ligne. Rédigés par nous à partir des faits que les questions demandent ;
+// jamais l'article de presse du livret.
+const lectures = {};
+// Espaces insécables : « 275 000 » et « 62 % » ne se coupent pas en fin de ligne.
+const lier = (s) => s.replace(/(?<=\b\d{1,3}) (?=\d{3}\b)/g, "\u00a0").replace(/(?<=\d) (?=%|m³|DH\b|km²)/g, "\u00a0");
+for (const bloc of lire("lectures.txt").join("\n").split(/^#/m).filter((b) => b.trim())) {
+  const [tete, ...corps] = bloc.split("\n");
+  const [id, titre] = tete.split("|").map((s) => s.trim());
+  const [annee, n] = id.split("-").map(Number);
+  (lectures[annee] ||= [])[n - 1] = { id: `t${id}`, titre, paragraphes: corps.map((l) => lier(l.trim())).filter(Boolean) };
+}
+const nombres = (s) => s.replace(/(?<=\d)[\u00a0\u202f\s](?=\d{3}\b)/g, "").match(/\d+(?:,\d+)?/g) || [];
+const EN_LETTRES = { 2: "deux", 3: "trois", 4: "quatre", 5: "cinq" };
+// Réponses à calculer ou à convertir : le nombre n'est pas écrit tel quel dans le texte.
+const CALCULEES = ["2010-8", "2012-1", "2013-7"];
+
 // 1. Sujets réels : un fichier par année.
 const reelles = [];
 for (const f of fs.readdirSync(ICI).filter((x) => /^\d{4}\.txt$/.test(x)).sort()) {
@@ -86,7 +103,17 @@ for (const f of fs.readdirSync(ICI).filter((x) => /^\d{4}\.txt$/.test(x)).sort()
   if (questions.map((q) => q.n).join() !== attendues.join()) erreurs.push(`${f}: ${attendues.length} questions attendues dans l'ordre`);
   const bornes = { memorisation: [1, 20], problemes: [21, 40], culture: [41, 70], francais: [71, 100] };
   for (const q of questions) if (q.n < bornes[q.epreuve][0] || q.n > bornes[q.epreuve][1]) erreurs.push(`${f} @${q.n}: mauvaise épreuve ${q.epreuve}`);
-  ecrire(`sujet-${annee}.json`, { annee, ...(manquantes.length ? { manquantes } : {}), questions });
+  const lus = lectures[annee] || [];
+  if (lus.filter(Boolean).length !== 2) erreurs.push(`lectures.txt : deux textes attendus pour ${annee}`);
+  // Chaque nombre d'une bonne réponse doit se retrouver dans le texte à lire.
+  for (const q of questions.filter((x) => x.epreuve === "memorisation" && x.bonne !== null && !CALCULEES.includes(x.id))) {
+    const t = lus[q.n <= 10 ? 0 : 1];
+    const texte = t ? [t.titre, ...t.paragraphes].join(" ") : "";
+    const vus = new Set(nombres(texte));
+    const absents = nombres(q.options[q.bonne]).filter((x) => !vus.has(x) && !vus.has(String(Number(x))) && !(EN_LETTRES[x] && texte.toLowerCase().includes(EN_LETTRES[x])));
+    if (absents.length) erreurs.push(`lectures.txt, question ${q.id} : ${absents} absent du texte (« ${q.enonce} » → ${q.options[q.bonne]})`);
+  }
+  ecrire(`sujet-${annee}.json`, { annee, ...(manquantes.length ? { manquantes } : {}), lectures: lus, questions });
   reelles.push(...questions.map((q) => ({ ...q, annee })));
 }
 
@@ -105,9 +132,16 @@ for (const bloc of lire("textes.txt").join("\n").split(/^#/m).filter((b) => b.tr
   textes.push({ id, titre, mots: paragraphes.join(" ").split(/\s+/).length, paragraphes, questions });
 }
 
-// Banque du générateur : tout sauf la mémorisation des vrais sujets (elle n'a de
-// sens qu'avec les articles de presse, que le site ne reproduit pas) et les
-// questions avec réserve (énoncé fautif ou réponse périmée).
+// Les textes des vrais sujets rejoignent le tirage, sauf ceux dont une question porte une
+// réserve : le vrai sujet, lui, les garde tous.
+for (const annee of Object.keys(lectures).sort().reverse())
+  lectures[annee].forEach((t, i) => {
+    const questions = reelles.filter((q) => q.annee === Number(annee) && q.epreuve === "memorisation" && (q.n <= 10 ? 0 : 1) === i);
+    if (questions.length === 10 && !questions.some((q) => q.reserve)) textes.push({ ...t, annee: Number(annee), mots: t.paragraphes.join(" ").split(/\s+/).length, questions });
+  });
+
+// Banque du générateur : tout sauf la mémorisation des vrais sujets (elle reste avec son
+// texte, dans textes.json) et les questions avec réserve (énoncé fautif ou réponse périmée).
 const banque = [...reelles.filter((q) => q.epreuve !== "memorisation" && !q.reserve), ...inedites].map(({ n, ...q }) => (q.annee ? { ...q, n } : q));
 const ids = [...banque, ...textes.flatMap((t) => t.questions)].map((q) => q.id);
 if (new Set(ids).size !== ids.length) erreurs.push("identifiants en double");
@@ -119,5 +153,5 @@ ecrire("banque.json", { questions: banque });
 ecrire("textes.json", { textes });
 
 const compte = (liste, cle) => liste.reduce((o, q) => ((o[q[cle]] = (o[q[cle]] || 0) + 1), o), {});
-for (const e of EPREUVES) console.log(e.key.padEnd(13), "réelles", JSON.stringify(compte(reelles.filter((q) => q.epreuve === e.key), "type")), "| inédites", JSON.stringify(compte([...inedites, ...textes.flatMap((t) => t.questions)].filter((q) => q.epreuve === e.key), "type")));
-console.log("textes", textes.map((t) => `${t.id}:${t.mots}`).join(" "), "| réponses inédites", JSON.stringify(compte([...inedites, ...textes.flatMap((t) => t.questions)], "bonne")));
+for (const e of EPREUVES) console.log(e.key.padEnd(13), "réelles", JSON.stringify(compte(reelles.filter((q) => q.epreuve === e.key), "type")), "| inédites", JSON.stringify(compte([...inedites, ...textes.flatMap((t) => t.questions)].filter((q) => q.epreuve === e.key && !q.annee), "type")));
+console.log("textes", textes.map((t) => `${t.id}:${t.mots}`).join(" "), "| réponses inédites", JSON.stringify(compte([...inedites, ...textes.flatMap((t) => t.questions)].filter((q) => !q.annee), "bonne")));

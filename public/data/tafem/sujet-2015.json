@@ -1,5 +1,30 @@
 {
   "annee": 2015,
+  "lectures": [
+    {
+      "id": "t2015-1",
+      "titre": "L'Afrique de l'Ouest et du Centre, pays par pays",
+      "paragraphes": [
+        "Le Forum Afrique Développement a été co-organisé par Attijariwafa bank et Maroc Export. L'Économiste du 19 février 2015 en profite pour présenter les partenaires du Maroc, un par un.",
+        "Le Gabon est le 5e producteur de pétrole d'Afrique subsaharienne et le 2e producteur de bois du continent. Depuis 2008, il réduit son endettement par un remboursement anticipé au Club de Paris. Le Mali et le Sénégal, eux, ont profité des programmes d'allègement de la dette, les initiatives PPTE et IADM.",
+        "Le Mali est le 3e producteur d'or du continent. Le Burkina Faso est connu pour son coton. Entre 2003 et 2013, il a reçu 8 % de l'ensemble des IDE marocains en Afrique. Ces deux pays ont connu une période d'instabilité. La Côte d'Ivoire est le premier producteur mondial de cacao.",
+        "Le Bénin est présenté comme l'une des démocraties les plus stables de la région. Son port, le port autonome de Cotonou, dessert les pays enclavés de l'Hinterland : le Niger, le Burkina Faso et le Mali. Il donne ainsi accès à un marché de 200 millions de consommateurs."
+      ]
+    },
+    {
+      "id": "t2015-2",
+      "titre": "G7 : ce que les sept pays ont promis",
+      "paragraphes": [
+        "Le sommet du G7 de juin 2015 s'est réuni en Allemagne, autour d'Angela Merkel. Le communiqué final traite six sujets.",
+        "Ukraine : le G7 demande le respect du cessez-le-feu et le retrait des armes lourdes, prévus par les accords négociés à Minsk en février.",
+        "Terrorisme : il est solidaire de tous les pays touchés, notamment l'Irak, la Tunisie et le Nigeria. Il appelle aussi à une solution politique en Syrie.",
+        "Économie et commerce : il s'engage à soutenir les investissements dans l'éducation et les infrastructures, à réduire l'endettement et à poursuivre les réformes structurelles. Il est favorable à un fonds mondial pour la prévention des accidents du travail.",
+        "Climat : il vise une baisse mondiale des gaz à effet de serre dans le haut de la fourchette de 40 % à 70 % d'ici 2050, par rapport à 2010. Il veut développer les énergies renouvelables. Il confirme les 100 milliards de dollars par an à mobiliser pour le climat d'ici 2020, avec de l'argent public et privé.",
+        "Santé : au moins 60 pays seront aidés pendant les cinq années à venir.",
+        "Femmes : il veut réduire de 25 % d'ici à 2025 l'écart de taux d'activité entre les hommes et les femmes."
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "2015-1",

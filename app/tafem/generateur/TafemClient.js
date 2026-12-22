@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { mmss } from "../../_shared/genCommun";
 import { Icon } from "../../_shared/icons";
 import { EPREUVES, LETTRES, epreuveParCle, lienMethode, reponseDe, typeParCle, typesDe } from "../../../lib/tafem";
+import { pdfTafem } from "../pdfTafem";
 import { ORIGINES, construireTest, depuisHash, minutesPour, noter, versHash } from "../../../lib/tafemTirage";
 
 // Générateur de tests TAFEM (voir page.js). Trois phases : les réglages, le test
@@ -56,6 +57,23 @@ function Correction({ q, reponse }) {
         </a>
       </p>
     </div>
+  );
+}
+
+// Texte de mémorisation. `annee` : questions d'un vrai sujet, texte réécrit par nous.
+function Texte({ t }) {
+  return (
+    <>
+      <h3>{t.titre}</h3>
+      {t.paragraphes.map((p) => (
+        <p key={p.slice(0, 40)}>{p}</p>
+      ))}
+      <p className="tf-note">
+        {t.annee
+          ? `Questions du TAFEM ${t.annee}. Texte réécrit par SaadConcours à partir des faits demandés, ce n'est pas l'article du livret.`
+          : "Noms et chiffres inventés pour l'exercice."}
+      </p>
+    </>
   );
 }
 
@@ -177,6 +195,7 @@ export default function TafemClient({ comptes, annees, manquantes = {} }) {
 
   const courante = test?.etapes[etape];
   const questions = useMemo(() => test?.etapes.flatMap((e) => e.questions || []) || [], [test]);
+  const textesLus = useMemo(() => test?.etapes.flatMap((e) => e.lecture || []) || [], [test]);
   const immediat = !!test?.reglages.immediat;
 
   // Étape suivante, ou correction après la dernière.
@@ -237,7 +256,10 @@ export default function TafemClient({ comptes, annees, manquantes = {} }) {
 
   const refaireErreurs = () => {
     const rates = questions.filter((q) => q.bonne !== null && reponses[q.id] !== q.bonne);
-    setTest({ etapes: [{ epreuve: rates[0].epreuve, questions: rates, minutes: 0 }], reglages: { ...test.reglages, chrono: false, immediat: true }, revision: true });
+    // Une question de mémorisation ne se refait pas sans son texte : on le relit d'abord.
+    const relire = textesLus.length > 0 && rates.some((q) => q.epreuve === "memorisation");
+    const etapes = [...(relire ? [{ epreuve: "memorisation", lecture: textesLus, minutes: 0 }] : []), { epreuve: rates[0].epreuve, questions: rates, minutes: 0 }];
+    setTest({ etapes, reglages: { ...test.reglages, chrono: false, immediat: true }, revision: true });
     setEtape(0);
     setReponses({});
     setFin(0);
@@ -258,30 +280,11 @@ export default function TafemClient({ comptes, annees, manquantes = {} }) {
   const telecharger = async () => {
     setPdf("en-cours");
     try {
-      const { buildConcoursPdf } = await import("../../_shared/concoursPdf");
-      const enonce = [];
-      const corrige = [];
-      let n = 0;
-      for (const e of test.etapes) {
-        const titre = test.revision ? "Questions à refaire" : epreuveParCle(e.epreuve).label;
-        if (e.lecture) {
-          for (const t of e.lecture) enonce.push(`## Texte à mémoriser : ${t.titre}`, "", ...t.paragraphes.flatMap((p) => [p, ""]));
-          continue;
-        }
-        enonce.push(`## ${titre}${test.revision ? "" : ` (${e.questions.length} questions, ${e.minutes} min)`}`, "");
-        corrige.push(`## ${titre}`, "");
-        for (const q of e.questions) {
-          n++;
-          enonce.push(`### Question ${n}`, "", ...q.enonce.split("\n").flatMap((l) => [l, ""]), ...q.options.map((o, i) => `- **${LETTRES[i]})** ${o}`), "");
-          corrige.push(`**Question ${n}. ${reponseDe(q)}** ${q.explication} *Méthode : ${typeParCle[q.type].reflexe}*`, "");
-        }
-      }
-      // Les polices du PDF n'ont pas l'espace fine insécable.
-      const net = (l) => l.join("\n").replace(/\u202f/g, "\u00a0");
-      const doc = await buildConcoursPdf({
-        id: "",
-        enonce_md: net(enonce),
-        corrige_md: net(corrige),
+      const vrai = test.reglages.mode === "sujet" && !test.revision;
+      const doc = await pdfTafem({
+        etapes: test.etapes,
+        revision: !!test.revision,
+        ...(vrai ? { numero: (q) => q.n } : {}),
         entete: {
           eyebrow: "Test d'entraînement TAFEM · SaadConcours",
           crumb: "Test TAFEM généré",
@@ -289,7 +292,7 @@ export default function TafemClient({ comptes, annees, manquantes = {} }) {
           page: "Test d'entraînement au TAFEM",
           cellules: [
             ["Épreuve", titreTest],
-            ["Questions", String(n)],
+            ["Questions", String(questions.length)],
             ["Barème", "+3 / −1 / 0"],
             ["Date", new Date().toLocaleDateString("fr-FR")],
           ],
@@ -309,7 +312,7 @@ export default function TafemClient({ comptes, annees, manquantes = {} }) {
       : test.reglages.mode === "complet"
         ? "Test complet"
         : test.reglages.mode === "sujet"
-          ? `Sujet ${test.reglages.annee}, questions 21 à 100${sauf(test.reglages.annee)}`
+          ? `Sujet ${test.reglages.annee}, questions 1 à 100${sauf(test.reglages.annee)}`
           : epreuveParCle(test.reglages.epreuve).label;
 
   const memo = reg.mode === "epreuve" && reg.epreuve === "memorisation";
@@ -373,7 +376,7 @@ export default function TafemClient({ comptes, annees, manquantes = {} }) {
                   <Icon name="file-pen" size={18} />
                 </span>
                 <strong>Un vrai sujet</strong>
-                <span>Questions 21 à 100{reg.mode === "sujet" ? sauf(reg.annee || annees[0]) : ""}</span>
+                <span>Les 100 questions{reg.mode === "sujet" ? sauf(reg.annee || annees[0]) : ""}</span>
               </button>
             </div>
           </fieldset>
@@ -432,7 +435,7 @@ export default function TafemClient({ comptes, annees, manquantes = {} }) {
                 </select>
               </label>
             )}
-            {reg.mode === "epreuve" && !memo && (
+            {reg.mode === "epreuve" && (
               <label className="gen-field">
                 <span className="gen-label">Origine</span>
                 <select value={reg.origine} onChange={(e) => maj({ origine: e.target.value })}>
@@ -483,7 +486,7 @@ export default function TafemClient({ comptes, annees, manquantes = {} }) {
                 {fini
                   ? `Correction de ${questions.length} questions`
                   : test.etapes.length > 1
-                    ? `Étape ${etape + 1} sur ${test.etapes.length} : ${epreuveParCle(courante.epreuve).label}${courante.lecture ? ", lecture" : ""}`
+                    ? `Étape ${etape + 1} sur ${test.etapes.length} : ${test.revision && !courante.lecture ? "questions à refaire" : epreuveParCle(courante.epreuve).label}${courante.lecture ? ", lecture" : ""}`
                     : `${questions.length} questions`}
               </p>
             </div>
@@ -568,18 +571,23 @@ export default function TafemClient({ comptes, annees, manquantes = {} }) {
           {!fini && courante.lecture && (
             <div className="cd-card tf-prose tf-lecture">
               <p className="tf-note">
-                Lis et retiens. Dès que tu passes aux questions, le texte disparaît. Noms et chiffres sont inventés pour l&apos;exercice.
+                Lis et retiens. Dès que tu passes aux questions, le texte disparaît.
               </p>
               {courante.lecture.map((t) => (
                 <section key={t.id}>
-                  <h3>{t.titre}</h3>
-                  {t.paragraphes.map((p) => (
-                    <p key={p.slice(0, 40)}>{p}</p>
-                  ))}
+                  <Texte t={t} />
                 </section>
               ))}
             </div>
           )}
+
+          {fini &&
+            textesLus.map((t) => (
+              <details key={t.id} className="cd-card tf-prose tf-lecture">
+                <summary>Relire le texte : {t.titre}</summary>
+                <Texte t={t} />
+              </details>
+            ))}
 
           {(fini ? questions : courante.questions || []).map((q, i) => (
             <CarteQuestion key={q.id} q={q} n={(fini ? 0 : debut) + i + 1} reponse={reponses[q.id]} corrige={fini || (immediat && reponses[q.id] !== undefined)} choisir={choisir} />

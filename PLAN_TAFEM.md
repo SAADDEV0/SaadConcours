@@ -8,7 +8,7 @@ recette X2 (`recettes/site.md`). Les sections 6 et 7 gardent le plan d'origine ;
 | Fait | Reste à faire |
 |---|---|
 | `/tafem`, `/tafem/<épreuve>` (4), `/tafem/sujets/<année>` : 17 sujets, 2007 à 2019, 2021 à 2024 ; `/tafem/generateur` | Sujets 2020, 2025 et 2026 (livrets introuvables) ; questions 31 à 34 de 2019 et 94 à 100 de 2011 |
-| 1 689 questions réelles expliquées, 209 inédites, 6 textes de mémorisation (60 questions), 34 modèles de problèmes | Plus d'inédites sur les types courts : problèmes, institutions, expressions |
+| 1 689 questions réelles expliquées, 209 inédites, 6 textes de mémorisation inventés et 34 textes à lire pour les vrais sujets, 34 modèles de problèmes | Plus d'inédites sur les types courts : problèmes, institutions, expressions |
 | Calculateurs de score et de présélection | Points de la section 8, cahier TAFEM, vidéos, calendrier 2027 |
 
 Écarts avec le plan : pas de niveau `post_bac` ni de drapeau `TAFEM_LANCE` (la section s'ouvre quand

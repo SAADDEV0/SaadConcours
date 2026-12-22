@@ -6,6 +6,28 @@
     33,
     34
   ],
+  "lectures": [
+    {
+      "id": "t2019-1",
+      "titre": "Régions : la marche vers l'équité",
+      "paragraphes": [
+        "Les Plans de Développement Régional (PDR) sont au cœur de la régionalisation avancée. Celle-ci vise un développement socio-économique équitable entre les territoires.",
+        "L'article du livret situe le référendum qui a lancé ce processus au 31 juillet 2011, et cite l'article 9 de la Constitution de 2011 comme base de la régionalisation élargie. Des élections parlementaires ont suivi en novembre 2011. La mise en place a pris du temps : les décrets d'application de la loi organique sur les régions n'ont tous été adoptés qu'en juin 2018.",
+        "La réforme permettra d'élaborer des schémas régionaux d'aménagement du territoire. La charte de la déconcentration, elle, restait à écrire en mai 2019.",
+        "L'argent suit peu à peu. La loi de finances 2019 a relevé la part des régions dans les recettes de l'impôt sur les sociétés (IS) et de l'impôt sur le revenu (IR) de 4 à 5 %. Le budget prévu pour les régions est de 4,8 milliards de DH en 2019. À l'horizon 2021, celui des douze régions devrait atteindre 10 milliards de DH, ce qui suppose des ressources durables."
+      ]
+    },
+    {
+      "id": "t2019-2",
+      "titre": "La Zlec entre en vigueur",
+      "paragraphes": [
+        "La Zone de libre-échange continentale (Zlec) est entrée en vigueur le 30 mai 2019. Le seuil de 22 ratifications avait été atteint le 29 avril. Le lancement officiel est prévu le 7 juillet à Niamey.",
+        "Depuis mars 2018, 52 des 55 États membres de l'Union africaine (UA) ont signé l'accord. Le Nigeria ne l'avait pas encore fait au 3 juin 2019 : il attendait les résultats d'une étude d'impact. Si tous les membres signent, la zone ouvrira un marché de 1,2 milliard de personnes, avec un PIB cumulé de 2 500 milliards de dollars.",
+        "Le principe est l'élimination progressive des droits de douane entre pays membres. Le chemin à faire est long : le commerce intra-africain ne représente que 16 % des échanges des pays du continent, et l'Afrique ne pèse que 2 % du commerce mondial.",
+        "Les prévisions sont encourageantes. L'UA estime que la Zlec augmentera le commerce intra-africain de près de 60 % d'ici à 2022. Pour la Banque africaine de développement (BAD), elle ajoutera plus de 35 milliards de dollars au PIB du continent durant les cinq prochaines années. Certains experts calculent aussi une baisse des importations africaines de 10,2 milliards de dollars."
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "2019-1",

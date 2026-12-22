@@ -1,5 +1,29 @@
 {
   "annee": 2018,
+  "lectures": [
+    {
+      "id": "t2018-1",
+      "titre": "La dette mondiale bat son record",
+      "paragraphes": [
+        "La dette mondiale n'a jamais été aussi haute. En 2016, elle a atteint 164 000 milliards de dollars, soit 225 % du PIB mondial. Son précédent sommet datait de 2009. Le FMI donne l'alerte dans son rapport d'avril 2018, le « Moniteur des finances publiques », publié à Washington. La Banque des Règlements Internationaux (BRI), l'Institut de la Finance Internationale (IIF) et l'OCDE suivent aussi la question.",
+        "La Chine explique une grande partie de la hausse depuis 2007. La chute des prix des matières premières, en 2014, a aussi fragilisé les pays exportateurs.",
+        "Tous les pays n'ont pas le même niveau d'endettement public. La dette des pays avancés atteint en moyenne 106 % du PIB, celle des pays émergents 50 %. Dans les pays en développement à faible revenu, le ratio moyen a franchi la barre de 40 % en 2017.",
+        "Les États-Unis inquiètent le FMI : avec la réforme fiscale approuvée, leur dette atteindrait 116,9 % du PIB d'ici 2023.",
+        "Au Maroc, le Haut-Commissariat au Plan (HCP) suit la dette publique globale. Elle est passée de 80,9 % du PIB en 2016 à 81,6 % en 2017, et atteindrait 82,3 % en 2018."
+      ]
+    },
+    {
+      "id": "t2018-2",
+      "titre": "Le dirham flexible, une réforme mal comprise",
+      "paragraphes": [
+        "Que savent les Marocains de la flexibilisation du dirham ? Sunergia Etudes leur a posé la question. Premier résultat : la moitié des personnes sondées n'a aucune idée de ce que c'est. L'ignorance atteint 78 % chez les personnes sans qualification ; elle est encore de 36 % chez les universitaires.",
+        "Parmi ceux qui comprennent la réforme, 18 % y sont favorables, 20 % y sont défavorables et 11 % n'ont pas d'avis. Dans l'esprit du public, elle est assimilée à une dépréciation de la monnaie et à une hausse des prix.",
+        "Ces craintes ne se sont pas vérifiées. Plus de trois mois après l'élargissement de la bande de fluctuation, l'inflation est de 2 % en moyenne, proche de la cible de Bank Al-Maghrib.",
+        "Le problème vient de la communication : elle a beaucoup ciblé les entreprises et peu touché le grand public. Or les ménages sont concernés. À fin 2016, leur dette financière totalisait 309 milliards de DH, dont 199 milliards de crédits immobiliers, souvent pris sur vingt ans.",
+        "La réforme sera progressive. Il faudrait au moins 10 ans pour arriver à un système où le marché fixe la valeur du dirham."
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "2018-1",

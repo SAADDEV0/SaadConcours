@@ -84,7 +84,7 @@ function getImageDimensions(dataUrl) {
 // Builds the énoncé/corrigé document without saving it — shared by
 // downloadConcoursPdf and the admin's PDF studio, which previews it with its
 // unsaved settings (`brandingOverride`) and without the scans (`images`).
-export async function buildConcoursPdf(c, brandingOverride, { images = true } = {}) {
+export async function buildConcoursPdf(c, brandingOverride, { images = true, compress = false } = {}) {
   const [settings] = await Promise.all([brandingOverride ? null : loadPdfSettings(), ensureConcoursPdfScripts()]);
   let branding = brandingOverride || (await resolvePdfBranding(settings));
 
@@ -109,7 +109,7 @@ export async function buildConcoursPdf(c, brandingOverride, { images = true } = 
   if (`${c.enonce_md || ""}${corrigeMd || ""}`.includes("$")) await ensureMathPdfScripts().catch(() => {});
 
   const { jsPDF } = window.jspdf;
-  const doc = new jsPDF({ unit: "mm", format: "a4" });
+  const doc = new jsPDF({ unit: "mm", format: "a4", compress });
   // Sujet en arabe (Masters de droit, `langue: "ar"`) : police arabe
   // embarquée, et chaque ligne qui contient de l'arabe calée à droite — le
   // bandeau du corrigé et les lignes en français restent à gauche. Même

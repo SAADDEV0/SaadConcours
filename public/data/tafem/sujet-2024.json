@@ -1,5 +1,29 @@
 {
   "annee": 2024,
+  "lectures": [
+    {
+      "id": "t2024-1",
+      "titre": "Vingt-six jours de chaleur en trop",
+      "paragraphes": [
+        "En moyenne mondiale, le changement climatique a ajouté 26 jours de chaleur extrême en un an. C'est le résultat d'un rapport du centre climatique de la Croix-Rouge internationale, établi avec le réseau scientifique WWA et l'ONG Climate Central. Le Figaro en rend compte le 28 mai 2024.",
+        "Les chercheurs ont compté, du 15 mai 2023 au 15 mai 2024, les jours où une région a connu des températures supérieures à 90 % de celles enregistrées sur la période 1991-2020. Ils ont ensuite estimé ce que ce nombre aurait été sans réchauffement. Les 26 journées d'écart sont celles que le réchauffement a rendues au moins deux fois plus probables.",
+        "Sur l'année écoulée, 6,3 milliards de personnes, soit environ 78 % de l'humanité, ont vécu au moins 31 jours de chaleur extrême. Au total, 76 vagues de chaleur extrêmes ont été relevées dans 90 pays, sur tous les continents sauf l'Antarctique.",
+        "L'Amérique latine est très touchée. Le Suriname aurait connu 24 jours de chaleur extrême sans changement climatique, bien moins que le nombre observé. En Équateur, on en a compté 180 au lieu de 10 ; au Guyana, 174 au lieu de 33 ; au Salvador, 163 au lieu de 15 ; au Panama, 149 au lieu de 12.",
+        "La chaleur tue. Une étude de référence attribue 61 672 décès en Europe aux canicules de l'été 2022."
+      ]
+    },
+    {
+      "id": "t2024-2",
+      "titre": "Data centers : garder les données au Maroc",
+      "paragraphes": [
+        "Où sont stockées les données sensibles d'un pays ? Pour le Maroc, la question touche à la souveraineté. Les câbles sous-marins, les data centers souverains et les solutions de cybersécurité forment ce que l'on appelle les Actifs Numériques d'Importance Vitale (ANIV).",
+        "Le droit marocain a déjà posé une règle. La loi 05-20 relative à la cybersécurité impose que les données sensibles soient exclusivement hébergées sur le territoire national.",
+        "Le marché suit. En 2022, les data centers du Maroc ont attiré 27 millions de dollars d'investissements directs étrangers. Le montant attendu en 2028 est de 51 millions de dollars. Le marché devrait donc croître de plus de 80 % d'ici 2028, au rythme de 11,18 % par an.",
+        "Les annonces se multiplient. En décembre 2023, N+ONE a présenté un nouveau data center de 2 000 m² à Nouaceur. L'américain Oracle compte mobiliser 1,4 milliard de dirhams pour ouvrir deux régions de cloud public, à Casablanca et à Settat.",
+        "Le Royaume part avec une avance : il compte 23 data centers certifiés Tier, ce qui le place au premier rang en Afrique, devant l'Afrique du Sud, qui en a 21. L'Opinion a consacré un article à ce sujet le 1er juin 2024."
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "2024-1",

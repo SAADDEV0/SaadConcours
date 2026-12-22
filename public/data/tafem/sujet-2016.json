@@ -1,5 +1,29 @@
 {
   "annee": 2016,
+  "lectures": [
+    {
+      "id": "t2016-1",
+      "titre": "Marrakech prépare la COP 22",
+      "paragraphes": [
+        "La COP 22 se tiendra à Marrakech du 7 au 18 novembre 2016, sur le site de Bab Ighli. Le village s'étendra sur 25 hectares. Son aménagement représente un marché de 700 millions de dirhams, soit 64 millions d'euros.",
+        "Deux partenaires participent aux frais d'organisation : l'Union européenne, avec 7 millions d'euros, et le PNUD, avec 2 millions de dollars.",
+        "Le Maroc est engagé depuis longtemps. Dès juin 2015, il a promis de réduire ses émissions de gaz à effet de serre d'au moins 13 % à l'horizon 2030, par rapport à 2010. Le 20 septembre 2015, le Roi et le président français ont signé « l'appel de Tanger » en faveur d'un accord sur le climat.",
+        "Tanger reste au centre de l'actualité : la XXIIe Med Cop, réunion des pays de la Méditerranée, y aura lieu les 18 et 19 juillet.",
+        "Les entreprises se mobilisent aussi. La CGEM a annoncé quatre rencontres thématiques régionales, à Casablanca, Marrakech, Agadir et Tanger."
+      ]
+    },
+    {
+      "id": "t2016-2",
+      "titre": "La Chine et le Maroc se rapprochent",
+      "paragraphes": [
+        "Le mercredi 11 mai 2016, le Roi Mohammed VI a commencé une visite officielle à Pékin. Seize conventions et mémorandums y ont été signés. Le premier de ces 16 accords est militaire ; les autres touchent notamment à l'énergie et à l'industrie.",
+        "La Chine investit chaque année 75 milliards de dollars en dehors de ses frontières, dont 11 milliards sur le continent africain. Pékin a promis de réserver 60 milliards de dollars à l'Afrique.",
+        "Au Maroc, les montants sont plus modestes : 200 millions de dollars, investis par une trentaine d'entreprises. La majorité opère dans l'informatique et les télécommunications, comme Huawei et ZTE.",
+        "La pêche côtière est un autre secteur, plus ancien. La société CNFC (China National Fisheries Corporation) est basée à Agadir depuis 1988.",
+        "Le rapprochement entre patrons des deux pays n'est pas nouveau : la CGEM avait organisé un forum maroco-chinois en novembre 2014."
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "2016-1",

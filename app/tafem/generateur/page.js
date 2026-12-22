@@ -85,7 +85,8 @@ export default function GenerateurTafemPage() {
             <p>
               Des sujets de {[...SUJETS].map((s) => s.annee).sort().join(", ")}, avec leur année et leur numéro, et de questions
               inédites écrites sur les mêmes types. Les problèmes marqués « nombres variables » changent de valeurs à chaque tirage.
-              Les textes de mémorisation sont écrits pour l&apos;exercice : leurs personnages et leurs chiffres sont inventés.
+              Les textes de mémorisation sont tous écrits par nous. Ceux des vrais sujets reprennent les faits que les questions
+              demandent ; dans les autres, les personnages et les chiffres sont inventés.
             </p>
             <h2>Les fiches de méthode</h2>
             <ul>

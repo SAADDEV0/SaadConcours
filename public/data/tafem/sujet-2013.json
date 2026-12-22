@@ -1,5 +1,28 @@
 {
   "annee": 2013,
+  "lectures": [
+    {
+      "id": "t2013-1",
+      "titre": "Les investisseurs du Golfe à Tanger",
+      "paragraphes": [
+        "Gulfinvest a tenu sa troisième édition à Tanger, avec environ 150 hommes d'affaires arabes. L'Économiste y consacre un article le 8 mai 2013.",
+        "Que cherchent les investisseurs du Golfe ? L'alimentaire vient en premier, puis l'énergie. L'immobilier et le tourisme passent après.",
+        "L'Agence de Développement de l'Agriculture a donc présenté les possibilités du Maroc dans son domaine. Selon son directeur, la location des terrains agricoles de l'État porte déjà sur 100 000 hectares, avec plus de 2,6 milliards de dirhams d'investissements. Un nouvel appel d'offres concerne 6 138 terrains.",
+        "Les Émirats sont déjà bien placés. Selon les chiffres du ministère des Finances pour 2011, ils sont la deuxième source d'Investissements Directs Étrangers (IDE) au Maroc, avec 4,5 milliards de dirhams, derrière la France.",
+        "Le tourisme garde ses fidèles : le groupe CMKD accompagne le secteur hôtelier marocain depuis plusieurs décennies. Un hôtel de 150 millions de dirhams est aussi cité."
+      ]
+    },
+    {
+      "id": "t2013-2",
+      "titre": "Produire sans polluer",
+      "paragraphes": [
+        "La Société financière internationale (SFI), membre du Groupe de la Banque mondiale, et le Centre marocain de production propre (CMPP) ont signé une convention de partenariat. Le but est d'encourager les entreprises à respecter l'environnement.",
+        "Trois projets sont prévus : une étude, un projet pilote dans l'industrie et un autre dans une zone industrielle. Leur budget total est de 955 000 dollars. Les premiers à en profiter seront les producteurs et conserveries de poisson, ainsi que les entreprises d'un parc industriel de Casablanca.",
+        "Quatre personnes représentent les partenaires. Saïd Mouline est président du CMPP et Hanan Hanzaz en est la directrice. Joumana Cobein représente la SFI au Maroc. M'Hamed Younes Lahlou représente l'association Izdihar, qui réunit les industriels de Sidi Bernoussi. Les zones industrielles de ce quartier réalisent un chiffre d'affaires de 63 milliards de DH.",
+        "Le CMPP encourage les technologies propres depuis 10 ans. Il fait partie du réseau international créé par l'Organisation des Nations Unies pour le Développement Industriel (ONUDI) et le Programme des Nations unies pour l'environnement (PNUE)."
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "2013-1",

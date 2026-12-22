@@ -9,6 +9,29 @@
     99,
     100
   ],
+  "lectures": [
+    {
+      "id": "t2011-1",
+      "titre": "Régionalisation avancée : ce qui va changer",
+      "paragraphes": [
+        "Deux visions s'opposaient. La première était une régionalisation administrative, mise en place par simple voie réglementaire. La seconde était une régionalisation politique, inscrite dans la Constitution. Le Roi a choisi la voie politique. Le nouveau statut devrait être adopté en juin 2011.",
+        "Le projet de la commission consultative prévoit 12 régions, 12 préfectures et 63 provinces. Le conseil régional sera élu au suffrage direct, ce qui est une rupture avec le passé. Le mode de scrutin n'est pas fixé : il sera proposé par le gouvernement et les partis politiques.",
+        "Le président du conseil devient l'ordonnateur des recettes et des dépenses de fonctionnement, un rôle que la tutelle des walis limitait jusque-là. Une Agence Régionale d'Exécution des Projets (AREP) assurera l'exécution des projets et programmes de développement décidés par le conseil. La participation des femmes à la gestion locale sera consacrée par la Constitution.",
+        "Tout cela a un prix. La commission estime le coût entre 128 et 215 milliards de DH, à débloquer sur 2 mandatures."
+      ]
+    },
+    {
+      "id": "t2011-2",
+      "titre": "Dialogue social : le SMIG augmente, le textile s'inquiète",
+      "paragraphes": [
+        "Le dernier round du dialogue social s'est déroulé du 6 avril au 26 avril 2011. Il se termine par un accord que Le Matin détaille le lendemain.",
+        "Le SMIG augmentera de 15 % dans l'industrie, le commerce et les services, en deux phases : 10 % au 1er juillet 2011, puis 5 % au 1er juillet 2012.",
+        "Les retraités du privé sont aussi concernés. La pension minimale versée par la CNSS passe de 600 à 1 000 DH à partir du 1er juillet 2011. La mesure profite à 111 380 retraités, en plus des ayants droit. Elle coûte 1 milliard 44 millions de DH par an.",
+        "Pour la promotion, le quota des bénéficiaires était de 28 % avant l'accord. Il passera à 30 % en juillet 2011, puis à 33 % en janvier 2012. Un « Programme national d'habitat social », destiné aux employés à faible revenu, sera préparé avec la CDG.",
+        "Les industriels du textile et de l'habillement craignent pour leur compétitivité. Le SMIG marocain est désormais plus élevé que celui de la Roumanie et de la Bulgarie, et proche de celui de la Russie."
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "2011-1",

@@ -1,5 +1,29 @@
 {
   "annee": 2022,
+  "lectures": [
+    {
+      "id": "t2022-1",
+      "titre": "Croissance en panne, prix en hausse",
+      "paragraphes": [
+        "Mardi 22 mars 2022, à Rabat, le gouverneur de Bank Al-Maghrib (BAM) a annoncé une année difficile. Après un rebond de 7,3 % en 2021, la croissance marocaine ne dépassera pas 0,7 % en 2022. Elle remonterait à 4,6 % en 2023.",
+        "L'inflation, elle, s'accélère. Elle était de 1,4 % en 2021. BAM prévoyait au départ 1,8 % pour 2022 ; elle annonce maintenant 4,7 %.",
+        "La sécheresse pèse lourd. La récolte de céréales est attendue à 25 millions de quintaux, contre 103,2 millions l'année précédente. Une année agricole moyenne donne 75 millions de quintaux. Si la pluie revenait, le gouverneur juge possible une croissance de 2 %.",
+        "Du côté des finances publiques, deux leviers aideront l'État. Le premier est celui des financements innovants : la loi de finances en attendait 12 milliards de dirhams, et l'exécutif en espère maintenant 20, soit 8 de plus. Le second vient des recettes de monopole : les résultats du groupe OCP rapporteraient 4,5 milliards de dirhams supplémentaires.",
+        "Les transferts des Marocains résidant à l'étranger (MRE) ont atteint le record de 93,3 milliards de dirhams en 2021 ; ils reviendraient à 79,3 milliards en 2022. Le déficit du compte courant serait de 3,7 % en 2023. En cas de besoin, le pays pourrait se tourner vers la Ligne de Précaution et de Liquidité (LPL) du FMI."
+      ]
+    },
+    {
+      "id": "t2022-2",
+      "titre": "Quatre axes contre le manque d'eau",
+      "paragraphes": [
+        "Face au stress hydrique, le ministre de l'Équipement et de l'Eau a présenté au Parlement une feuille de route en quatre axes : construire des barrages, dessaler l'eau de mer, réutiliser les eaux usées et lutter contre le gaspillage.",
+        "La situation est grave. En 2022, les barrages ne sont remplis qu'à 33 %. Les apports en eau de la saison vont baisser de 80 %. Ce taux de remplissage de 33 % explique l'urgence.",
+        "Premier axe, les barrages. Seize sont déjà lancés, et le programme en prévoit 20 à l'horizon 2027. La capacité totale de stockage du pays passera alors de 19 à 24 milliards de mètres cubes.",
+        "Deuxième axe, le dessalement. Le programme prévoit une vingtaine de stations. Celles de Dakhla et d'Agadir ont été lancées. D'autres projets concernent Casablanca, Safi et El Jadida, avec le site de Jorf Lasfar.",
+        "Le ministère protège aussi les nappes phréatiques : 6 nouveaux contrats de nappe sont mis en place en 2022. Enfin, 120 barrages collinaires, de petite taille, sont prévus d'ici à 2023."
+      ]
+    }
+  ],
   "questions": [
     {
       "id": "2022-1",
