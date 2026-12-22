@@ -235,5 +235,5 @@ ECT économie-droit 2015.
 6. Écriture par script (fiches en fin de tableau + miroirs `extraits/` et `corriges/`), contrôles de C1
    (rendu `marked`, `$` appariés, `formatQCM` sans `<!--c-->`, `git diff --numstat` = ajouts seuls), puis
    `npm run check`. Mettre à jour la ligne CNAEM de `public/llms.txt` (sessions et épreuves couvertes).
-   Sujets disponibles à la source, pas encore en ligne (relevé du 2026-12-22) : ECT éco-droit 2012 à 2014, ECT gestion
+   Sujets disponibles à la source, pas encore en ligne (relevé du 2026-12-22) : ECT gestion
    2012 à 2016, ECS maths 2013, 2016 et 2019 (scans), maths ECT 2018 (scan), anglais 2014, 2015 et 2019.
