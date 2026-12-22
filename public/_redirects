@@ -540,6 +540,12 @@
 /concours/SD_Mohammedia_FSJES_Mohammedia_DA /concours/ville/mohammedia 301
 /images/Mohammedia/SD_Mohammedia_FSJES_Mohammedia_DA/SD_Mohammedia_FSJES_Mohammedia_DA_p1.webp /concours/ville/mohammedia 301
 
+# Chapitres de méthode déplacés de languessoft_cours vers mtu_cours (22/12/2026).
+/cours/languessoft_cours/la-prise-de-notes-et-l-ecoute-active-en-amphi /cours/mtu_cours/la-prise-de-notes-et-l-ecoute-active-en-amphi 301
+/cours/languessoft_cours/organiser-son-semestre-la-methodologie-de-travail /cours/mtu_cours/organiser-son-semestre-la-methodologie-de-travail 301
+/cours/languessoft_cours/recherche-documentaire-sources-et-plagiat /cours/mtu_cours/recherche-documentaire-sources-et-plagiat 301
+/cours/languessoft_cours/les-ecrits-universitaires /cours/mtu_cours/les-ecrits-universitaires 301
+
 # ── Règles à motif : TOUJOURS EN DERNIER ─────────────────────────────────────
 # « * » (tout ce qui suit) et « :nom » (un segment, repris dans la destination)
 # font d'une règle une règle dynamique : 100 au plus, contre 2 000 exactes. Et

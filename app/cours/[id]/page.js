@@ -62,6 +62,13 @@ function getRelatedCours(list, current, limit = 4) {
 // « … exercices corrigés pdf », « les chapitres de comptabilité générale s1 ».
 // La description générale ne gardait que le chapitre « Introduction ».
 const SEO_MODULE = {
+  // mtu (22/12/2026, à la publication) : les étudiants tapent « méthodologie de travail
+  // universitaire s1 pdf » ou « MTU s1 » ; le nom complet faisait tomber l'un des deux.
+  mtu_cours: {
+    title: "Méthodologie de Travail Universitaire S1 (MTU) FSJES : cours PDF",
+    description:
+      "Cours de MTU S1 FSJES en 9 chapitres : LMD et validation, modes d'enseignement, prise de notes, gestion du temps, recherche, raisonnements. PDF, exercices, QCM.",
+  },
   comptagen1_cours: {
     title: "Comptabilité Générale S1 FSJES : cours PDF et exercices corrigés",
     description:
