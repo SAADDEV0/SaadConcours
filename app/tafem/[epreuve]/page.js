@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { getSettings } from "@/lib/store";
 import { chromeHtml, footerHtml } from "../../_shared/chrome";
+import ChromeInit from "../../_shared/ChromeInit";
 import { breadcrumbJsonLd } from "../../_shared/listingSchema";
 import JsonLd from "../../_shared/JsonLd";
 import ChaineWhatsapp from "../../_shared/ChaineWhatsapp";
@@ -122,6 +123,7 @@ export default async function EpreuvePage(props) {
           breadcrumbJsonLd([{ name: "TAFEM", path: "/tafem" }, { name: e.label, path: `/tafem/${e.slug}` }]),
         ]}
       />
+      <ChromeInit />
       <div dangerouslySetInnerHTML={{ __html: chromeHtml({ active: "tafem" }) }} />
 
       <div className="bac-space">

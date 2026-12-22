@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { getAllPrepa, getSettings } from "@/lib/store";
 import { chromeHtml, footerHtml } from "../../_shared/chrome";
+import ChromeInit from "../../_shared/ChromeInit";
 import { breadcrumbJsonLd } from "../../_shared/listingSchema";
 import JsonLd from "../../_shared/JsonLd";
 import ChaineWhatsapp from "../../_shared/ChaineWhatsapp";
@@ -72,6 +73,7 @@ export default async function PrepaOptionPage(props) {
   return (
     <>
       <JsonLd data={[jsonLd, breadcrumbJsonLd([{ name: `Cours de prépa ${o.court}`, path: href }])]} />
+      <ChromeInit />
       <div dangerouslySetInnerHTML={{ __html: chromeHtml({ active: `prepa-${o.code}` }) }} />
 
       <div className="bac-space">

@@ -1,5 +1,6 @@
 import { getSettings } from "@/lib/store";
 import { chromeHtml, footerHtml } from "../_shared/chrome";
+import ChromeInit from "../_shared/ChromeInit";
 import { breadcrumbJsonLd, collectionJsonLd } from "../_shared/listingSchema";
 import JsonLd from "../_shared/JsonLd";
 import ChaineWhatsapp from "../_shared/ChaineWhatsapp";
@@ -62,6 +63,7 @@ export default async function TafemPage() {
           breadcrumbJsonLd([{ name: "TAFEM", path: PATH }]),
         ]}
       />
+      <ChromeInit />
       <div dangerouslySetInnerHTML={{ __html: chromeHtml({ active: "tafem" }) }} />
 
       <div className="bac-space">
