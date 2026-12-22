@@ -176,7 +176,7 @@ La première voie est la plus sûre : il n'est pas nécessaire de prouver l'inte
 
 **Conséquences.** Le prix est restitué. La société peut aussi demander des dommages-intérêts. L'affaire relève du **tribunal de commerce** si la demande dépasse 20 000 DH (articles 5 et 6 de la loi 53-95).
 
-**Voie de secours.** La garantie des vices cachés (articles 549 et 556 du DOC) permettrait la résolution de la vente. Mais elle est fragile ici : le délai est de 30 jours après la livraison (article 573), et la clause d'exclusion peut être opposée (article 571).
+**Voie de secours.** La garantie des vices cachés (articles 549 et 556 du DOC) permettrait la résolution de la vente. En principe, l'acheteur doit agir dans les 30 jours après la livraison (article 573), et le vendeur peut exclure sa garantie (article 571). Mais le vendeur **de mauvaise foi**, qui a employé des manœuvres pour cacher le vice, ne peut opposer ni ce délai ni cette clause (article 574). Cette voie dépend donc, comme le dol, de la preuve de sa mauvaise foi.
 
 ## Ce que le jury attend
 

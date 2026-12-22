@@ -19,7 +19,7 @@
 
 | Force | Intensité | Explication |
 |---|---|---|
-| **Rivalité entre concurrents** | Forte | Surcapacité nationale, taux d'utilisation tombé à 73, guerre des prix |
+| **Rivalité entre concurrents** | Forte | Surcapacité nationale, taux d'utilisation tombé à 73 %, guerre des prix |
 | **Nouveaux entrants** | Assez forte | Barrières franchissables ; projets à Berrechid et à Taroudant ; importations |
 | **Pouvoir des clients** | Fort | Produit banalisé, grands distributeurs, demande en baisse |
 | **Pouvoir des fournisseurs** | Moyen à fort | Ferraille en partie importée, énergie coûteuse ; réduit par l'aciérie |
