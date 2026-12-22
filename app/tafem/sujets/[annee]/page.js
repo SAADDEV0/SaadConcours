@@ -84,6 +84,7 @@ export default async function SujetTafemPage(props) {
                 {manquantes.length ? `${questions.length} des 100 questions` : "Les 100 questions"} du test, dans l&apos;ordre du livret. Réponds d&apos;abord, puis ouvre la réponse : elle donne
                 l&apos;explication et la méthode du type de question. Durée de cette session : {duree.total}.
               </p>
+              {s.note && <p>{s.note}</p>}
               {manquantes.length > 0 && (
                 <p>
                   Il manque les questions {manquantes[0]} à {manquantes[manquantes.length - 1]} : leur page est absente de toutes les
@@ -113,7 +114,7 @@ export default async function SujetTafemPage(props) {
                       .map((q) => (
                         <li key={q.n}>
                           <a href={`#q${q.n}`}>
-                            {q.n} <strong>{LETTRES[q.bonne]}</strong>
+                            {q.n} <strong>{q.bonne === null ? "–" : LETTRES[q.bonne]}</strong>
                             {q.reserve ? "*" : ""}
                           </a>
                         </li>
@@ -123,7 +124,7 @@ export default async function SujetTafemPage(props) {
               ))}
               {reserves.length > 0 && (
                 <p className="tf-note">
-                  * Questions {reserves.join(", ")} : l&apos;énoncé contient une imprécision, ou la réponse a changé depuis. Le détail
+                  * Questions {reserves.join(", ")} : l&apos;énoncé contient une imprécision, ou la réponse a changé depuis. Un tiret signale une question sans réponse sûre. Le détail
                   est dans la correction.
                 </p>
               )}
@@ -147,7 +148,8 @@ export default async function SujetTafemPage(props) {
                             <strong>
                               Texte {i + 1} (questions {i * 10 + 1} à {i * 10 + 10}) :
                             </strong>{" "}
-                            <cite>{t.journal}</cite>, {t.date}, sur {t.sujet}.
+                            {t.journal ? <cite>{t.journal}</cite> : "journal non indiqué"}
+                            {t.date ? `, ${t.date}` : ""}, sur {t.sujet}.
                           </li>
                         ))}
                       </ul>

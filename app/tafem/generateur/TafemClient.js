@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { mmss } from "../../_shared/genCommun";
 import { Icon } from "../../_shared/icons";
-import { EPREUVES, LETTRES, epreuveParCle, lienMethode, typeParCle, typesDe } from "../../../lib/tafem";
+import { EPREUVES, LETTRES, epreuveParCle, lienMethode, reponseDe, typeParCle, typesDe } from "../../../lib/tafem";
 import { ORIGINES, construireTest, depuisHash, minutesPour, noter, versHash } from "../../../lib/tafemTirage";
 
 // Générateur de tests TAFEM (voir page.js). Trois phases : les réglages, le test
@@ -40,12 +40,12 @@ function origineDe(q) {
 
 function Correction({ q, reponse }) {
   const type = typeParCle[q.type];
-  const etat = reponse === undefined ? "vide" : reponse === q.bonne ? "juste" : "fausse";
+  const etat = reponse === undefined || q.bonne === null ? "vide" : reponse === q.bonne ? "juste" : "fausse";
   return (
     <div className={`tf-corr is-${etat}`}>
       <p>
         <strong>
-          {etat === "juste" ? "Juste, +3." : etat === "fausse" ? "Faux, −1." : "Sans réponse, 0."} Réponse {LETTRES[q.bonne]}.
+          {etat === "juste" ? "Juste, +3." : etat === "fausse" ? "Faux, −1." : reponse === undefined ? "Sans réponse, 0." : "Question neutralisée, 0."} {reponseDe(q)}
         </strong>{" "}
         {q.explication}
       </p>
@@ -236,7 +236,7 @@ export default function TafemClient({ comptes, annees, manquantes = {} }) {
   const score = useMemo(() => (fini ? noter(questions, reponses) : null), [fini, questions, reponses]);
 
   const refaireErreurs = () => {
-    const rates = questions.filter((q) => reponses[q.id] !== q.bonne);
+    const rates = questions.filter((q) => q.bonne !== null && reponses[q.id] !== q.bonne);
     setTest({ etapes: [{ epreuve: rates[0].epreuve, questions: rates, minutes: 0 }], reglages: { ...test.reglages, chrono: false, immediat: true }, revision: true });
     setEtape(0);
     setReponses({});
@@ -273,7 +273,7 @@ export default function TafemClient({ comptes, annees, manquantes = {} }) {
         for (const q of e.questions) {
           n++;
           enonce.push(`### Question ${n}`, "", ...q.enonce.split("\n").flatMap((l) => [l, ""]), ...q.options.map((o, i) => `- **${LETTRES[i]})** ${o}`), "");
-          corrige.push(`**Question ${n} : ${LETTRES[q.bonne]}.** ${q.explication} *Méthode : ${typeParCle[q.type].reflexe}*`, "");
+          corrige.push(`**Question ${n}. ${reponseDe(q)}** ${q.explication} *Méthode : ${typeParCle[q.type].reflexe}*`, "");
         }
       }
       // Les polices du PDF n'ont pas l'espace fine insécable.

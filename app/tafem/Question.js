@@ -1,4 +1,4 @@
-import { LETTRES, typeParCle, lienMethode } from "../../lib/tafem";
+import { typeParCle, lienMethode, LETTRES, reponseDe } from "../../lib/tafem";
 
 // Une question de QCM avec sa réponse repliée : énoncé, quatre propositions, puis
 // l'explication et le réflexe de méthode du type. Rendu au build, sans JavaScript.
@@ -31,7 +31,7 @@ export default function Question({ q, titre, niveau = 3, methode = true }) {
       <details className="gen-corrige">
         <summary>Voir la réponse{methode ? " et la méthode" : ""}</summary>
         <p>
-          <strong className="tf-bonne">Réponse {LETTRES[q.bonne]}.</strong> {q.explication}
+          <strong className="tf-bonne">{reponseDe(q)}</strong> {q.explication}
         </p>
         {methode && (
           <p className="tf-methode">

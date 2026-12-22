@@ -1,0 +1,1511 @@
+{
+  "annee": 2012,
+  "questions": [
+    {
+      "id": "2012-1",
+      "n": 1,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "La stratégie nationale pour le développement de l'économie sociale s'étale sur :",
+      "options": [
+        "20 ans",
+        "15 ans",
+        "10 ans",
+        "5 ans"
+      ],
+      "bonne": 2,
+      "explication": "La stratégie couvre 2010-2020, donc dix ans. Le texte donne la période, pas la durée : il faut faire la soustraction. Les 5 ans sont ceux du programme Mourafaka."
+    },
+    {
+      "id": "2012-2",
+      "n": 2,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Sur la période 2011-2015, le nombre de nouvelles coopératives prévues pour bénéficier du programme d'appui post-création est de :",
+      "options": [
+        "1500",
+        "2000",
+        "2500",
+        "3000"
+      ],
+      "bonne": 2,
+      "explication": "2 500 nouvelles coopératives accompagnées en cinq ans."
+    },
+    {
+      "id": "2012-3",
+      "n": 3,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le montant de l'enveloppe budgétaire allouée au programme d'appui aux coopératives pour la période 2011-2015 est de :",
+      "options": [
+        "105 MDH",
+        "110 MDH",
+        "115 MDH",
+        "120 MDH"
+      ],
+      "bonne": 0,
+      "explication": "105 millions de dirhams : 100 payés par l'État, 20 par an, et 5 par l'ODECO. Retenir le total et sa décomposition."
+    },
+    {
+      "id": "2012-4",
+      "n": 4,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Le programme d'accompagnement des coopératives s'appelle :",
+      "options": [
+        "Moucharaka",
+        "Moussanada",
+        "Mourafaka",
+        "Mourabaha"
+      ],
+      "bonne": 2,
+      "explication": "Mourafaka, « accompagnement » en arabe. Les quatre mots commencent par « mou » : le sens aide à retrouver le bon."
+    },
+    {
+      "id": "2012-5",
+      "n": 5,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "La vulgarisation du guide de gestion pour les petites coopératives nécessite la formation de 100 formateurs en :",
+      "options": [
+        "Pilotage des projets coopératifs",
+        "Montage des projets coopératifs",
+        "Entrepreneuriat coopératif",
+        "Management des coopératives"
+      ],
+      "bonne": 2,
+      "explication": "Entrepreneuriat coopératif. Les autres réponses ont un sens proche, mais ne sont pas les mots du texte."
+    },
+    {
+      "id": "2012-6",
+      "n": 6,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "La nouvelle loi régissant le secteur coopératif a été approuvée par le Conseil du gouvernement du :",
+      "options": [
+        "7 septembre 2010",
+        "7 novembre 2010",
+        "7 septembre 2011",
+        "7 novembre 2011"
+      ],
+      "bonne": 2,
+      "explication": "Le 7 septembre 2011. Le jour est le même partout : il fallait retenir le mois et l'année."
+    },
+    {
+      "id": "2012-7",
+      "n": 7,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "L'organe chargé de l'économie sociale est :",
+      "options": [
+        "Le Ministère de l'Économie et des Finances",
+        "L'Office de Développement des Coopératives",
+        "Le Haut-Commissariat au Plan",
+        "Le Ministère des Affaires Générales et de la Gouvernance"
+      ],
+      "bonne": 3,
+      "explication": "Le ministère des Affaires générales et de la Gouvernance, cité au premier paragraphe. L'ODECO participe seulement au financement du programme."
+    },
+    {
+      "id": "2012-8",
+      "n": 8,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Le sigle « PRDESS » désigne :",
+      "options": [
+        "Plans Régionaux pour le Développement de l'Économie Sociale et Solidaire",
+        "Plans Régionaux pour le Développement de l'État Social et Solidaire",
+        "Plans Relatifs au Développement de l'Économie Sociale et Solidaire",
+        "Planification Régionale pour le Développement de l'Économie Sociale et Solidaire"
+      ],
+      "bonne": 0,
+      "explication": "Plans régionaux pour le développement de l'économie sociale et solidaire. Chaque mauvaise réponse change un seul mot."
+    },
+    {
+      "id": "2012-9",
+      "n": 9,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Le sigle « ODECO » signifie :",
+      "options": [
+        "L'Office de Développement des Entreprises, des Coopératives et des Organisations",
+        "L'Office de Développement de la Coopération",
+        "L'Organisation et le Développement des Coopératives",
+        "L'Organisme de Développement des Entreprises et des Coopératives"
+      ],
+      "bonne": 1,
+      "explication": "Office du développement de la coopération. Le CO est celui de « coopération »."
+    },
+    {
+      "id": "2012-10",
+      "n": 10,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Afin de renforcer le dispositif de l'information et de la communication, un Observatoire a été mis en place. Il s'agit de :",
+      "options": [
+        "L'Observatoire des Métiers de la Coopérative",
+        "L'Observatoire de l'Économie Sociale et Solidaire",
+        "L'Observatoire des Coopératives et des Entreprises",
+        "L'Observatoire des Coopératives et des Associations"
+      ],
+      "bonne": 1,
+      "explication": "L'Observatoire de l'économie sociale et solidaire, prévu avec un portail web. Il porte le nom du sujet de l'article."
+    },
+    {
+      "id": "2012-11",
+      "n": 11,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "Le « printemps de Pékin » a eu lieu en :",
+      "options": [
+        "1999",
+        "1989",
+        "1979",
+        "1969"
+      ],
+      "bonne": 1,
+      "explication": "En 1989, sur la place Tian'anmen. C'est aussi une date de culture générale : même sans le texte, on pouvait répondre."
+    },
+    {
+      "id": "2012-12",
+      "n": 12,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Dans combien de modernisations radicales la Chine doit-elle s'engager pour accélérer la transformation de son modèle ?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "bonne": 2,
+      "explication": "Quatre : le nombre est dans le titre du texte. Le titre se lit toujours en premier."
+    },
+    {
+      "id": "2012-13",
+      "n": 13,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Quel est le taux des Chinois qui expriment leur préférence pour une démocratie à l'occidentale ?",
+      "options": [
+        "43 %",
+        "53 %",
+        "63 %",
+        "73 %"
+      ],
+      "bonne": 2,
+      "explication": "63 %. Le chiffre ouvre le paragraphe sur la modernisation politique."
+    },
+    {
+      "id": "2012-14",
+      "n": 14,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Suite aux bulles spéculatives sur l'immobilier, le nombre de logements vacants est estimé à :",
+      "options": [
+        "55 millions",
+        "65 millions",
+        "75 millions",
+        "85 millions"
+      ],
+      "bonne": 1,
+      "explication": "65 millions de logements vacants, donnés entre parenthèses. Les chiffres entre parenthèses tombent souvent."
+    },
+    {
+      "id": "2012-15",
+      "n": 15,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "La source du second texte est :",
+      "options": [
+        "Le Monde",
+        "La Vie éco",
+        "L'Économiste",
+        "Le Matin"
+      ],
+      "bonne": 0,
+      "explication": "Le Monde, du 16 avril 2012. Le Matin est la source du premier texte."
+    },
+    {
+      "id": "2012-16",
+      "n": 16,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Depuis les années 1980, la Chine a réussi à sortir de la pauvreté :",
+      "options": [
+        "600 millions de personnes",
+        "550 millions de personnes",
+        "500 millions de personnes",
+        "450 millions de personnes"
+      ],
+      "bonne": 0,
+      "explication": "600 millions de personnes, dès la première phrase du texte."
+    },
+    {
+      "id": "2012-17",
+      "n": 17,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "La Chine, deuxième puissance économique de la planète, concentre le :",
+      "options": [
+        "1/3 de la croissance mondiale",
+        "1/4 de la croissance mondiale",
+        "1/5 de la croissance mondiale",
+        "1/6 de la croissance mondiale"
+      ],
+      "bonne": 1,
+      "explication": "Un quart de la croissance mondiale, dans la même phrase que le chiffre de la question 16."
+    },
+    {
+      "id": "2012-18",
+      "n": 18,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "En 2010, selon le texte, la Chine a eu des incidents maritimes avec les pays suivants :",
+      "options": [
+        "le Japon et le Vietnam",
+        "le Japon et les Philippines",
+        "le Vietnam et les Philippines",
+        "le Japon et la Corée du Sud"
+      ],
+      "bonne": 0,
+      "explication": "Le Japon et le Vietnam. Les Philippines, elles aussi en conflit avec la Chine en mer, ne sont pas citées dans le texte."
+    },
+    {
+      "id": "2012-19",
+      "n": 19,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "La première modernisation radicale concerne :",
+      "options": [
+        "le mode de développement",
+        "la société chinoise",
+        "la relation de la Chine avec le monde",
+        "la politique"
+      ],
+      "bonne": 0,
+      "explication": "Le mode de développement : moins d'exportations, plus de consommation. Quand un texte annonce quatre points, noter leur ordre."
+    },
+    {
+      "id": "2012-20",
+      "n": 20,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "La troisième modernisation radicale concerne :",
+      "options": [
+        "le mode de développement",
+        "la société chinoise",
+        "la relation de la Chine avec le monde",
+        "la politique"
+      ],
+      "bonne": 3,
+      "explication": "L'ordre est : développement, société, politique, relation au monde. La troisième est donc la politique."
+    },
+    {
+      "id": "2012-21",
+      "n": 21,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Partager une somme de 2898 DH entre 2 employés proportionnellement à leur ancienneté, 12 et 15 ans, et à leur nombre d'enfants, 2 et 3. Quelle est la part reçue par le premier employé ?",
+      "options": [
+        "1890 DH",
+        "1008 DH",
+        "1180 DH",
+        "1208 DH"
+      ],
+      "bonne": 1,
+      "explication": "Pour deux critères, on multiplie : 12 × 2 = 24 et 15 × 3 = 45, au total 69. 2898 ÷ 69 = 42, et 24 × 42 = 1008 DH. 1890 est la part du second."
+    },
+    {
+      "id": "2012-22",
+      "n": 22,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Un bureau d'études a estimé les travaux de construction d'une école. Le terrassement et la maçonnerie sont évalués à 922 500 DH. Les autres lots représentent, en pourcentage de l'estimation totale : menuiserie 26 %, plomberie-chauffage 15 %, installation électrique 3,5 %, peintures-vitrerie 2,5 %, planchers-carrelages 8 %. Quel est le montant de l'estimation des travaux ?",
+      "options": [
+        "1 750 500 DH",
+        "1 850 500 DH",
+        "1 950 500 DH",
+        "2 050 000 DH"
+      ],
+      "bonne": 3,
+      "explication": "Les autres lots font 55 %, donc 922 500 DH représentent 45 %. 922 500 ÷ 0,45 = 2 050 000 DH."
+    },
+    {
+      "id": "2012-23",
+      "n": 23,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Pour payer une dette, M. Karimi économise 906 DH. Cette somme lui permet seulement de rembourser les 3/5 de sa dette. Quel était le montant de sa dette ?",
+      "options": [
+        "1310 DH",
+        "1510 DH",
+        "1710 DH",
+        "1910 DH"
+      ],
+      "bonne": 1,
+      "explication": "906 ÷ 3 = 302 DH pour un cinquième, donc 302 × 5 = 1510 DH."
+    },
+    {
+      "id": "2012-24",
+      "n": 24,
+      "epreuve": "problemes",
+      "type": "moyennes",
+      "enonce": "La moyenne de 6 nombres est égale à 19. Si j'élimine un des 6 nombres, la moyenne devient égale à 21. Quelle est la valeur du nombre éliminé ?",
+      "options": [
+        "3",
+        "8",
+        "9",
+        "11"
+      ],
+      "bonne": 2,
+      "explication": "On passe par les sommes : 6 × 19 = 114 et 5 × 21 = 105. Le nombre éliminé est 114 − 105 = 9."
+    },
+    {
+      "id": "2012-25",
+      "n": 25,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Combien de litres d'alcool dois-je ajouter à une solution de 100 litres qui contient 15 % d'alcool, si je veux obtenir une solution qui contient 30 % d'alcool ?",
+      "options": [
+        "150/7 litres",
+        "180/7 litres",
+        "100/3 litres",
+        "110/3 litres"
+      ],
+      "bonne": 0,
+      "explication": "15 + x = 0,30 × (100 + x), donc 0,70x = 15 et x = 150/7, environ 21,4 litres. Répondre 15 serait oublier que le volume total augmente aussi."
+    },
+    {
+      "id": "2012-26",
+      "n": 26,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Une élection a opposé deux candidats, X et Y. 70 % des électeurs ont voté pour Y. Parmi les électeurs qui ont participé à cette élection, 60 % sont des hommes. Sachant que 35 % des électeurs femmes ont voté pour X, quel est le pourcentage d'électeurs hommes qui ont voté pour Y ?",
+      "options": [
+        "14 %",
+        "16 %",
+        "26 %",
+        "44 %"
+      ],
+      "bonne": 3,
+      "explication": "Sur 100 votants : 40 femmes, dont 14 pour X et 26 pour Y. Y a 70 voix, dont 70 − 26 = 44 d'hommes. Le pourcentage est donné sur l'ensemble des votants."
+    },
+    {
+      "id": "2012-27",
+      "n": 27,
+      "epreuve": "problemes",
+      "type": "multiples",
+      "enonce": "Imane a caché un nombre de trois chiffres. Au quinzième de ce nombre, on soustrait 46. À son douzième, on soustrait 55. À son dixième, on soustrait 65. En multipliant les trois résultats, on retrouve le nombre. Quel est-il ?",
+      "options": [
+        "690",
+        "720",
+        "780",
+        "840"
+      ],
+      "bonne": 2,
+      "explication": "On teste les propositions. Avec 780 : 52 − 46 = 6, 65 − 55 = 10, 78 − 65 = 13, et 6 × 10 × 13 = 780. Avec 720, on trouve 2 × 5 × 7 = 70."
+    },
+    {
+      "id": "2012-28",
+      "n": 28,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "Lors d'une réunion, les garçons se serrent la main et les filles s'embrassent. On a compté 18 salutations (poignées de main et embrassades). Les garçons et les filles se sont salués d'un simple bonjour. Il y avait deux fois plus de garçons que de filles. Combien de personnes participaient à la réunion ?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "9"
+      ],
+      "bonne": 3,
+      "explication": "Entre n personnes, il y a n(n − 1) ÷ 2 salutations. Avec 6 garçons et 3 filles : 15 + 3 = 18. Il y avait donc 9 personnes."
+    },
+    {
+      "id": "2012-29",
+      "n": 29,
+      "epreuve": "problemes",
+      "type": "moyennes",
+      "enonce": "La moyenne de 17 nombres est égale à 186. La moyenne de 45 autres nombres est égale à 310. Quelle est la moyenne des 62 nombres ?",
+      "options": [
+        "276",
+        "286",
+        "298",
+        "354"
+      ],
+      "bonne": 0,
+      "explication": "17 × 186 = 3162 et 45 × 310 = 13 950, soit 17 112 en tout. 17 112 ÷ 62 = 276. La réponse D est impossible : une moyenne ne dépasse pas 310."
+    },
+    {
+      "id": "2012-30",
+      "n": 30,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "On vous fait une remise de 5 % sur un produit marqué 450 DH. Vous le revendez 525 DH. Quel est, en pourcentage, le bénéfice réalisé par rapport au prix payé à l'achat ?",
+      "options": [
+        "22,8 %",
+        "21,8 %",
+        "20,8 %",
+        "19,8 %"
+      ],
+      "bonne": 0,
+      "explication": "Prix payé : 450 × 0,95 = 427,50 DH. Bénéfice : 97,50 DH. 97,50 ÷ 427,50 = 0,228, soit 22,8 %."
+    },
+    {
+      "id": "2012-31",
+      "n": 31,
+      "epreuve": "problemes",
+      "type": "suffisance",
+      "enonce": "Quel est le coût de production moyen de la voiture V ?\n(1) Le coût de production de 100 voitures V et de 100 voitures W est égal à 22 millions de dirhams.\n(2) Le coût de production moyen d'une voiture V dépasse de 20 000 dirhams celui d'une voiture W.",
+      "options": [
+        "L'information (1) suffit à elle seule, et l'information (2) seule ne suffit pas",
+        "L'information (2) suffit à elle seule, et l'information (1) seule ne suffit pas",
+        "Les deux informations ensemble suffisent, et aucune ne suffit séparément",
+        "Les deux informations ensemble ne suffisent pas"
+      ],
+      "bonne": 2,
+      "explication": "(1) donne V + W = 220 000 et (2) donne V − W = 20 000. Deux inconnues demandent deux équations : ensemble, elles donnent V = 120 000 DH."
+    },
+    {
+      "id": "2012-32",
+      "n": 32,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Quel nombre remplace le point d'interrogation, commun à la ligne et à la colonne ?\nLigne : 121 ; 990 ; ? ; 22 ; 143\nColonne : 147 ; 56 ; ? ; 35 ; 91",
+      "options": [
+        "111",
+        "140",
+        "145",
+        "154"
+      ],
+      "bonne": 3,
+      "explication": "La ligne contient des multiples de 11, la colonne des multiples de 7. Il faut un multiple des deux, donc de 77 : 154 = 2 × 77."
+    },
+    {
+      "id": "2012-33",
+      "n": 33,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Lors d'une élection municipale, 5 candidats se sont présentés et 23 750 personnes ont voté. Le candidat placé en tête a obtenu respectivement 225, 1346, 1729 et 2250 voix de plus que ses adversaires. Combien de voix le candidat placé en dernier a-t-il obtenues ?",
+      "options": [
+        "2630",
+        "2436",
+        "3190",
+        "3610"
+      ],
+      "bonne": 3,
+      "explication": "Les écarts font 5550. Si tous avaient le score du premier, il y aurait 23 750 + 5550 = 29 300 voix, soit 5860 chacun. Le dernier a 5860 − 2250 = 3610 voix."
+    },
+    {
+      "id": "2012-34",
+      "n": 34,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Dans une usine, la production est assurée par trois machines, dont une seule est bien réglée. La première assure 30 % de la production, avec 5 % de produits défectueux ; la deuxième 35 %, avec 10 % de produits défectueux. Sur 1000 pièces produites, combien sont défectueuses ?",
+      "options": [
+        "45",
+        "50",
+        "55",
+        "60"
+      ],
+      "bonne": 1,
+      "explication": "Première machine : 300 pièces, dont 15 défectueuses. Deuxième : 350 pièces, dont 35 défectueuses. Au total 50."
+    },
+    {
+      "id": "2012-35",
+      "n": 35,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "En achetant 3 stylos et 7 cahiers, je paie 116 DH ; en achetant 8 stylos et 6 cahiers du même type, je paie 151 DH. Quel est le prix d'un cahier ?",
+      "options": [
+        "10,5 DH",
+        "11,5 DH",
+        "12,5 DH",
+        "13,5 DH"
+      ],
+      "bonne": 2,
+      "explication": "On multiplie la première ligne par 8 et la seconde par 3 : 56c − 18c = 928 − 453, donc 38c = 475 et c = 12,5 DH."
+    },
+    {
+      "id": "2012-36",
+      "n": 36,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Un capital est placé à intérêt simple. Au bout de trois ans, le capital et les intérêts font 40 000 DH. Au même taux, au bout de 5 ans et six mois, ils font 46 000 DH. Quel est le montant du capital ?",
+      "options": [
+        "32 800 DH",
+        "35 000 DH",
+        "36 000 DH",
+        "36 200 DH"
+      ],
+      "bonne": 0,
+      "explication": "En 2 ans et demi, les intérêts sont de 6 000 DH, soit 2 400 DH par an. 40 000 − 3 × 2 400 = 32 800 DH."
+    },
+    {
+      "id": "2012-37",
+      "n": 37,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Que vaut le double de la somme des 30 premiers entiers naturels non nuls ?",
+      "options": [
+        "930",
+        "870",
+        "465",
+        "435"
+      ],
+      "bonne": 0,
+      "explication": "La somme de 1 à n est n(n + 1) ÷ 2, donc son double est 30 × 31 = 930. La réponse 465 est la somme elle-même."
+    },
+    {
+      "id": "2012-38",
+      "n": 38,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Le grand-père est deux fois plus âgé que le père, et le père est quatre fois plus vieux que son fils Brahim. Tous les trois ont ensemble 104 ans. Quel est l'âge de Brahim ?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "bonne": 2,
+      "explication": "Si Brahim a x ans, le père a 4x et le grand-père 8x. 13x = 104, donc x = 8."
+    },
+    {
+      "id": "2012-39",
+      "n": 39,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Un employé est rémunéré pour le quart de son travail au taux horaire plein, et pour le temps restant aux trois quarts du taux plein. Le taux horaire plein est de 66 DH. Quelle est sa rémunération pour douze heures de travail ?",
+      "options": [
+        "643,50 DH",
+        "622,50 DH",
+        "580,25 DH",
+        "710,50 DH"
+      ],
+      "bonne": 0,
+      "explication": "3 heures à 66 DH font 198 DH. 9 heures à 49,50 DH font 445,50 DH. Total : 643,50 DH."
+    },
+    {
+      "id": "2012-40",
+      "n": 40,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Après 2 augmentations successives, la première de 10 %, la seconde de 20 %, un objet coûte 792 DH. Combien coûtait-il avant les 2 augmentations ?",
+      "options": [
+        "600 DH",
+        "590 DH",
+        "610 DH",
+        "580 DH"
+      ],
+      "bonne": 0,
+      "explication": "1,10 × 1,20 = 1,32, et 792 ÷ 1,32 = 600 DH. Deux hausses de 10 % et 20 % font 32 %, pas 30 %."
+    },
+    {
+      "id": "2012-41",
+      "n": 41,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "L'UNESCO désigne :",
+      "options": [
+        "L'Organisation des Nations Unies pour l'Éducation, la Science et la Culture",
+        "L'Organisation des Nations Unies pour l'Enseignement des Sciences et de la Communication",
+        "L'Union Nationale de l'Enseignement des Sciences et de la Communication",
+        "L'Union Nationale pour l'Éducation, la Science et la Culture"
+      ],
+      "bonne": 0,
+      "explication": "L'Organisation des Nations unies pour l'éducation, la science et la culture, dont le siège est à Paris. UN veut dire United Nations."
+    },
+    {
+      "id": "2012-42",
+      "n": 42,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Le plan Marshall concerne :",
+      "options": [
+        "la réduction du déficit budgétaire américain",
+        "la réduction de la dette européenne",
+        "la reconstruction de l'Europe",
+        "la réduction de la dette des pays du Tiers Monde"
+      ],
+      "bonne": 2,
+      "explication": "L'aide américaine à la reconstruction de l'Europe après la Seconde Guerre mondiale, annoncée en 1947 par George Marshall."
+    },
+    {
+      "id": "2012-43",
+      "n": 43,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Au Maroc, le CJD désigne :",
+      "options": [
+        "Le Centre des Jeunes Dirigeants d'entreprises",
+        "Le Cercle des Jeunes Dirigeants d'entreprises",
+        "La Communauté des Jeunes Dirigeants d'entreprises",
+        "Le Centre des Jeunes Dirigeants"
+      ],
+      "bonne": 0,
+      "explication": "Le nom complet est « Centre des jeunes dirigeants d'entreprise ». La question est maladroite, car l'association se présente aussi sous le nom court de la réponse D.",
+      "reserve": true
+    },
+    {
+      "id": "2012-44",
+      "n": 44,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Au Maroc, la SNRT désigne :",
+      "options": [
+        "La Société Nationale de Radiodiffusion et de Télévision",
+        "La Société Nationale de Réseaux de Télécommunication",
+        "Le Système National de Réhabilitation de la Télévision",
+        "La Société Nationale de Radio et de la Télévision"
+      ],
+      "bonne": 0,
+      "explication": "Société nationale de radiodiffusion et de télévision, qui gère Al Aoula et les radios publiques. La réponse D remplace « radiodiffusion » par « radio »."
+    },
+    {
+      "id": "2012-45",
+      "n": 45,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "L'actuel président de la CGEM est :",
+      "options": [
+        "Soraya Badraoui",
+        "Miriem Bensalah Chaqroun",
+        "Moulay Hafid Elalamy",
+        "Mohamed Horani"
+      ],
+      "bonne": 1,
+      "explication": "Miriem Bensalah Chaqroun venait d'être élue, en mai 2012, à la place de Mohamed Horani. Le nom a changé depuis : il est à revoir avant chaque test.",
+      "reserve": true
+    },
+    {
+      "id": "2012-46",
+      "n": 46,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Au Maroc, le PCD désigne le :",
+      "options": [
+        "Plan de Construction et de Développement",
+        "Programme des Communes en Difficulté",
+        "Programme Communal de Développement",
+        "Parti des Communistes Démocratiques"
+      ],
+      "bonne": 2,
+      "explication": "Le nom exact est « plan communal de développement ». La réponse C est la seule à parler de développement communal. Depuis 2015, on parle de programme d'action de la commune.",
+      "reserve": true
+    },
+    {
+      "id": "2012-47",
+      "n": 47,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Le séisme et le tsunami au Japon, en 2011, ont eu lieu au mois de :",
+      "options": [
+        "mars",
+        "juin",
+        "septembre",
+        "décembre"
+      ],
+      "bonne": 0,
+      "explication": "Le 11 mars 2011. Le tsunami a provoqué l'accident de la centrale nucléaire de Fukushima."
+    },
+    {
+      "id": "2012-48",
+      "n": 48,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "La discipline créée par Sigmund Freud est :",
+      "options": [
+        "La sociologie",
+        "La psychanalyse",
+        "La psychologie",
+        "L'épidémiologie"
+      ],
+      "bonne": 1,
+      "explication": "La psychanalyse, fondée sur l'étude de l'inconscient. La psychologie existait avant lui."
+    },
+    {
+      "id": "2012-49",
+      "n": 49,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Dans quelle ville se trouve le Parlement européen ?",
+      "options": [
+        "Bruxelles",
+        "Berlin",
+        "Paris",
+        "Strasbourg"
+      ],
+      "bonne": 3,
+      "explication": "Son siège officiel est à Strasbourg. Des réunions ont aussi lieu à Bruxelles, où se trouve la Commission européenne."
+    },
+    {
+      "id": "2012-50",
+      "n": 50,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Le dernier championnat professionnel marocain de football (la Botola Pro) a été remporté par :",
+      "options": [
+        "Le FUS",
+        "Le MAS",
+        "Le MAT",
+        "Le WAC"
+      ],
+      "bonne": 2,
+      "explication": "Le Moghreb Athletic de Tétouan, champion en 2012. La réponse ne vaut que pour la date du test.",
+      "reserve": true
+    },
+    {
+      "id": "2012-51",
+      "n": 51,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Le parti qui a remporté les dernières élections législatives en Tunisie est :",
+      "options": [
+        "Ennahda",
+        "Le Parti Démocrate Progressiste (PDP)",
+        "Ettajdid",
+        "Le Parti Socialiste de Gauche (PSG)"
+      ],
+      "bonne": 0,
+      "explication": "Ennahda, arrivé en tête de l'élection de l'Assemblée constituante en octobre 2011. D'autres élections ont eu lieu depuis.",
+      "reserve": true
+    },
+    {
+      "id": "2012-52",
+      "n": 52,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Qui est le président-directeur général du réseau social Facebook ?",
+      "options": [
+        "Mark Zuckerberg",
+        "Steve Jobs",
+        "Julian Assange",
+        "Gilles Kahn"
+      ],
+      "bonne": 0,
+      "explication": "Mark Zuckerberg, qui l'a créé en 2004. Steve Jobs dirigeait Apple et Julian Assange a fondé WikiLeaks."
+    },
+    {
+      "id": "2012-53",
+      "n": 53,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "La longueur des côtes du Maroc (océan Atlantique et mer Méditerranée) est :",
+      "options": [
+        "de 3300 km à 3500 km",
+        "de 3100 km à 3300 km",
+        "de 2900 km à 3100 km",
+        "de 2700 km à 2900 km"
+      ],
+      "bonne": 0,
+      "explication": "Environ 3 500 km, dont près de 3 000 sur l'Atlantique et 500 sur la Méditerranée."
+    },
+    {
+      "id": "2012-54",
+      "n": 54,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Au second tour des élections présidentielles françaises de 2012, François Hollande a obtenu :",
+      "options": [
+        "50,6 % des voix",
+        "51,6 % des voix",
+        "52,6 % des voix",
+        "53,6 % des voix"
+      ],
+      "bonne": 1,
+      "explication": "51,6 % des voix, le 6 mai 2012, face à Nicolas Sarkozy."
+    },
+    {
+      "id": "2012-55",
+      "n": 55,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "En 2013, la 17e édition des Jeux méditerranéens sera organisée en :",
+      "options": [
+        "Espagne",
+        "France",
+        "Italie",
+        "Turquie"
+      ],
+      "bonne": 3,
+      "explication": "À Mersin, en Turquie. La ville grecque prévue au départ, Volos, avait été écartée à cause de la crise."
+    },
+    {
+      "id": "2012-56",
+      "n": 56,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "La capitale d'Oman est :",
+      "options": [
+        "Al Manamah",
+        "Mascate",
+        "Sanaa",
+        "Aden"
+      ],
+      "bonne": 1,
+      "explication": "Mascate. Al Manamah est la capitale de Bahreïn, Sanaa celle du Yémen, où se trouve aussi Aden."
+    },
+    {
+      "id": "2012-57",
+      "n": 57,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "La dynastie almohade a régné après la dynastie :",
+      "options": [
+        "mérinide",
+        "almoravide",
+        "wattasside",
+        "idrisside"
+      ],
+      "bonne": 1,
+      "explication": "L'ordre est : Idrissides, Almoravides, Almohades, Mérinides, Wattassides, Saadiens, Alaouites. Les Almohades prennent Marrakech en 1147."
+    },
+    {
+      "id": "2012-58",
+      "n": 58,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Le point culminant de la chaîne montagneuse du Haut Atlas est :",
+      "options": [
+        "Toubkal",
+        "Tidirhine",
+        "Saghro",
+        "Siroua"
+      ],
+      "bonne": 0,
+      "explication": "Le Toubkal, 4 167 m, plus haut sommet d'Afrique du Nord. Le Tidirhine est le point culminant du Rif."
+    },
+    {
+      "id": "2012-59",
+      "n": 59,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Le plus long fleuve qui se jette dans la Méditerranée est :",
+      "options": [
+        "Bouregreg",
+        "Sebou",
+        "Oum Er-Rbia",
+        "Moulouya"
+      ],
+      "bonne": 3,
+      "explication": "Parmi les quatre fleuves marocains proposés, seule la Moulouya se jette dans la Méditerranée. Les trois autres vont vers l'Atlantique."
+    },
+    {
+      "id": "2012-60",
+      "n": 60,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Le projet Renault Tanger a été inauguré par Sa Majesté le Roi Mohammed VI en :",
+      "options": [
+        "janvier 2012",
+        "février 2012",
+        "mars 2012",
+        "avril 2012"
+      ],
+      "bonne": 1,
+      "explication": "Le 9 février 2012, à Melloussa, entre Tanger et Tétouan."
+    },
+    {
+      "id": "2012-61",
+      "n": 61,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Ibn Rochd (Averroès) est un philosophe arabe du :",
+      "options": [
+        "12e siècle",
+        "13e siècle",
+        "14e siècle",
+        "15e siècle"
+      ],
+      "bonne": 0,
+      "explication": "Né à Cordoue en 1126 et mort à Marrakech en 1198 : le 12e siècle. Il a commenté Aristote."
+    },
+    {
+      "id": "2012-62",
+      "n": 62,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "La plus grosse planète du système solaire est :",
+      "options": [
+        "Saturne",
+        "La Terre",
+        "Jupiter",
+        "Neptune"
+      ],
+      "bonne": 2,
+      "explication": "Jupiter, dont le diamètre est onze fois celui de la Terre. Saturne, connue pour ses anneaux, est la deuxième."
+    },
+    {
+      "id": "2012-63",
+      "n": 63,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Le président Léopold Sédar Senghor a été de 1960 à 1980 chef d'État :",
+      "options": [
+        "de Côte d'Ivoire",
+        "du Gabon",
+        "du Sénégal",
+        "du Cameroun"
+      ],
+      "bonne": 2,
+      "explication": "Du Sénégal, dont il a été le premier président. Poète, il a aussi été élu à l'Académie française."
+    },
+    {
+      "id": "2012-64",
+      "n": 64,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Quel est le pays européen le plus touché par la crise financière ?",
+      "options": [
+        "L'Espagne",
+        "La Grèce",
+        "L'Italie",
+        "Le Portugal"
+      ],
+      "bonne": 1,
+      "explication": "La Grèce, dont la dette a dû être réduite et financée par l'Union européenne et le FMI à partir de 2010."
+    },
+    {
+      "id": "2012-65",
+      "n": 65,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Le Parti de la Justice et du Développement (PJD) a remporté lors des dernières élections législatives au Maroc :",
+      "options": [
+        "117 sièges",
+        "112 sièges",
+        "107 sièges",
+        "102 sièges"
+      ],
+      "bonne": 2,
+      "explication": "107 sièges sur 395, en novembre 2011. Deux élections ont eu lieu depuis, en 2016 et en 2021.",
+      "reserve": true
+    },
+    {
+      "id": "2012-66",
+      "n": 66,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Dans quelle ville est organisé le Festival national du film marocain ?",
+      "options": [
+        "Marrakech",
+        "Rabat",
+        "Tanger",
+        "Tétouan"
+      ],
+      "bonne": 2,
+      "explication": "À Tanger. Marrakech accueille le Festival international du film : l'adjectif « national » ou « international » fait la réponse."
+    },
+    {
+      "id": "2012-67",
+      "n": 67,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Qui a remporté la CAN 2012 ?",
+      "options": [
+        "La Zambie",
+        "La Côte d'Ivoire",
+        "Le Ghana",
+        "L'Égypte"
+      ],
+      "bonne": 0,
+      "explication": "La Zambie, aux tirs au but contre la Côte d'Ivoire. L'Égypte avait gagné les trois éditions précédentes."
+    },
+    {
+      "id": "2012-68",
+      "n": 68,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Qui est l'auteur de « La Gloire de mon père » ?",
+      "options": [
+        "Marcel Pagnol",
+        "Victor Hugo",
+        "Voltaire",
+        "Descartes"
+      ],
+      "bonne": 0,
+      "explication": "Marcel Pagnol, en 1957. C'est le premier livre de ses souvenirs d'enfance, suivi du « Château de ma mère »."
+    },
+    {
+      "id": "2012-69",
+      "n": 69,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Dans quelle ville se trouve la Bibliothèque nationale du Royaume du Maroc ?",
+      "options": [
+        "Casablanca",
+        "Fès",
+        "Marrakech",
+        "Rabat"
+      ],
+      "bonne": 3,
+      "explication": "À Rabat, la capitale. Fès abrite la bibliothèque de la Qaraouiyine, l'une des plus anciennes du monde."
+    },
+    {
+      "id": "2012-70",
+      "n": 70,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "À quelle date est célébrée la Journée mondiale de la liberté de la presse ?",
+      "options": [
+        "3 mars",
+        "3 avril",
+        "3 mai",
+        "3 juin"
+      ],
+      "bonne": 2,
+      "explication": "Le 3 mai, proclamée par l'ONU en 1993."
+    },
+    {
+      "id": "2012-71",
+      "n": 71,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "La deuxième personne du singulier du présent de l'indicatif de « valoir » est :",
+      "options": [
+        "Tu vaux",
+        "Tu vales",
+        "Tu vaut",
+        "Tu vaus"
+      ],
+      "bonne": 0,
+      "explication": "Valoir, pouvoir et vouloir prennent un x : je vaux, tu vaux, il vaut."
+    },
+    {
+      "id": "2012-72",
+      "n": 72,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Elles se sont mutuellement …",
+      "options": [
+        "félicité",
+        "félicitée",
+        "félicités",
+        "félicitées"
+      ],
+      "bonne": 3,
+      "explication": "On félicite quelqu'un : « se » est complément d'objet direct, placé avant le verbe. Le participe s'accorde au féminin pluriel."
+    },
+    {
+      "id": "2012-73",
+      "n": 73,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Un consensus est :",
+      "options": [
+        "un accord",
+        "un mystère",
+        "un prêt",
+        "un désaccord"
+      ],
+      "bonne": 0,
+      "explication": "Un accord entre toutes les personnes concernées. On écrit « consensus » avec un s après le n, comme dans « consentir »."
+    },
+    {
+      "id": "2012-74",
+      "n": 74,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Des économies draconiennes sont des économies :",
+      "options": [
+        "impopulaires",
+        "trop partielles",
+        "très sévères",
+        "populaires"
+      ],
+      "bonne": 2,
+      "explication": "Le mot vient de Dracon, législateur d'Athènes connu pour la dureté de ses lois : très sévères."
+    },
+    {
+      "id": "2012-75",
+      "n": 75,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Quelle est la deuxième personne du pluriel du verbe « payer » à l'imparfait de l'indicatif ?",
+      "options": [
+        "Vous paierez",
+        "Vous payerez",
+        "Vous payez",
+        "Vous payiez"
+      ],
+      "bonne": 3,
+      "explication": "L'imparfait se termine par -iez : pay + iez. « Vous payez » est au présent, les deux premières formes sont au futur."
+    },
+    {
+      "id": "2012-76",
+      "n": 76,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Que signifient des « solutions préconisées » ?",
+      "options": [
+        "solutions recommandées",
+        "solutions interdites",
+        "solutions exclues",
+        "solutions refusées"
+      ],
+      "bonne": 0,
+      "explication": "Préconiser, c'est recommander vivement. Les trois autres réponses ont le sens contraire."
+    },
+    {
+      "id": "2012-77",
+      "n": 77,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Donnez l'homonyme du mot « session » :",
+      "options": [
+        "siège",
+        "réunion",
+        "cession",
+        "pièce"
+      ],
+      "bonne": 2,
+      "explication": "« Cession » se prononce comme « session » : c'est l'action de céder. « Réunion » est un synonyme, pas un homonyme."
+    },
+    {
+      "id": "2012-78",
+      "n": 78,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel est le synonyme du verbe « dilapider » ?",
+      "options": [
+        "gaspiller",
+        "économiser",
+        "épargner",
+        "distancer"
+      ],
+      "bonne": 0,
+      "explication": "Dilapider sa fortune, c'est la gaspiller. Économiser et épargner sont des contraires."
+    },
+    {
+      "id": "2012-79",
+      "n": 79,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Donnez le synonyme du mot « pragmatique » :",
+      "options": [
+        "fantaisiste",
+        "incommode",
+        "rêveur",
+        "efficace"
+      ],
+      "bonne": 3,
+      "explication": "Une personne pragmatique s'intéresse à l'action et aux résultats. « Efficace » est le sens le plus proche."
+    },
+    {
+      "id": "2012-80",
+      "n": 80,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "« In fine » signifie :",
+      "options": [
+        "en fin",
+        "sans suite",
+        "à la suite de",
+        "par ailleurs"
+      ],
+      "bonne": 0,
+      "explication": "Expression latine : à la fin, en fin de compte. Elle s'emploie aussi pour un prêt dont le capital est remboursé à la fin."
+    },
+    {
+      "id": "2012-81",
+      "n": 81,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "« Ses conclusions ont été corroborées par ses collègues » signifie que les collègues les ont :",
+      "options": [
+        "contestées",
+        "démenties",
+        "confirmées",
+        "arrosées"
+      ],
+      "bonne": 2,
+      "explication": "Corroborer, c'est confirmer, renforcer par une preuve. Contester et démentir disent le contraire."
+    },
+    {
+      "id": "2012-82",
+      "n": 82,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Indiquez la bonne orthographe :",
+      "options": [
+        "coefficiant",
+        "coeficient",
+        "coefficient",
+        "coeficiant"
+      ],
+      "bonne": 2,
+      "explication": "Deux f et la fin en -ient, comme « efficient » et « patient »."
+    },
+    {
+      "id": "2012-83",
+      "n": 83,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Au conditionnel présent, « je peux » devient :",
+      "options": [
+        "je pourrai",
+        "je pouvais",
+        "je pourrais",
+        "je puisse"
+      ],
+      "bonne": 2,
+      "explication": "« Je pourrais », avec un s. Sans s, c'est le futur. « Je pouvais » est à l'imparfait et « je puisse » au subjonctif."
+    },
+    {
+      "id": "2012-84",
+      "n": 84,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "L'expression « vous n'êtes pas sans savoir » signifie :",
+      "options": [
+        "vous savez",
+        "vous ignorez",
+        "vous doutez",
+        "vous hésitez"
+      ],
+      "bonne": 0,
+      "explication": "Deux négations se compensent : ne pas être sans savoir, c'est savoir. « Vous n'êtes pas sans ignorer » est donc une faute."
+    },
+    {
+      "id": "2012-85",
+      "n": 85,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "« La loi dont il parlait avait été abrogée ». Quelle est la signification du mot « abrogée » ?",
+      "options": [
+        "annulée",
+        "publiée",
+        "signée",
+        "amendée"
+      ],
+      "bonne": 0,
+      "explication": "Abroger une loi, c'est la supprimer pour l'avenir. L'amender, c'est seulement la modifier."
+    },
+    {
+      "id": "2012-86",
+      "n": 86,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Pour changer de vie, il faut que vous … motivés.",
+      "options": [
+        "êtes",
+        "étiez",
+        "seriez",
+        "soyez"
+      ],
+      "bonne": 3,
+      "explication": "« Il faut que » demande le subjonctif : que vous soyez, sans i après le y."
+    },
+    {
+      "id": "2012-87",
+      "n": 87,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Il y a … de bruit ici que je préfère aller travailler ailleurs.",
+      "options": [
+        "assez",
+        "beaucoup",
+        "tellement",
+        "trop"
+      ],
+      "bonne": 2,
+      "explication": "« Tellement … que » exprime la conséquence. « Trop » et « assez » se construisent avec « pour que »."
+    },
+    {
+      "id": "2012-88",
+      "n": 88,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "L'économie est en plein essor, elle a …",
+      "options": [
+        "perduré",
+        "profité",
+        "progressé",
+        "redoublé"
+      ],
+      "bonne": 2,
+      "explication": "« En plein essor » veut dire en forte croissance : elle a progressé. « Perdurer » signifie seulement durer."
+    },
+    {
+      "id": "2012-89",
+      "n": 89,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Quel est le seul verbe conjugué au conditionnel passé ?",
+      "options": [
+        "Vous diriez",
+        "Tu auras dit",
+        "Nous aurions dit",
+        "Ils se diraient"
+      ],
+      "bonne": 2,
+      "explication": "L'auxiliaire au conditionnel présent, « aurions », suivi du participe passé. « Tu auras dit » est un futur antérieur."
+    },
+    {
+      "id": "2012-90",
+      "n": 90,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "« Les armoires que j'ai … m'ont … les reins », dit-elle en soupirant.",
+      "options": [
+        "transporté/cassé",
+        "transportées/cassée",
+        "transportées/cassé",
+        "transporté/cassée"
+      ],
+      "bonne": 2,
+      "explication": "« Que », mis pour « les armoires », est placé avant : transportées. « Les reins » est placé après : cassé reste invariable."
+    },
+    {
+      "id": "2012-91",
+      "n": 91,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Chassez l'intrus :",
+      "options": [
+        "Antivol",
+        "Antique",
+        "Antichar",
+        "Anticonstitutionnel"
+      ],
+      "bonne": 1,
+      "explication": "Dans antivol, antichar et anticonstitutionnel, « anti » est un préfixe qui veut dire « contre ». « Antique » vient d'un mot latin qui signifie « ancien »."
+    },
+    {
+      "id": "2012-92",
+      "n": 92,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Un dilemme est :",
+      "options": [
+        "un drame",
+        "un choix douloureux entre deux solutions",
+        "une décision justifiée",
+        "une question importante"
+      ],
+      "bonne": 1,
+      "explication": "Un choix obligé entre deux solutions qui ont chacune des inconvénients. Le mot s'écrit avec deux m, sans n."
+    },
+    {
+      "id": "2012-93",
+      "n": 93,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Qu'est-ce qu'un moratoire ?",
+      "options": [
+        "Un lieu où meurent des personnes",
+        "Un délai avant l'application d'une décision",
+        "Un chant grégorien",
+        "Un type de poisson de l'Atlantique Nord"
+      ],
+      "bonne": 1,
+      "explication": "Un délai ou une suspension décidés avant d'appliquer une mesure ou de payer une dette. Le mot n'a rien à voir avec la mort."
+    },
+    {
+      "id": "2012-94",
+      "n": 94,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "« Jeter le bébé avec l'eau du bain » signifie :",
+      "options": [
+        "Se rendre coupable d'un délit en toute connaissance de cause",
+        "Se rendre coupable d'un parricide",
+        "Faire un amalgame qui empêche de distinguer l'accessoire de l'essentiel",
+        "Être pathologiquement inconscient"
+      ],
+      "bonne": 2,
+      "explication": "Rejeter tout en bloc, l'essentiel (le bébé) avec ce qui est inutile (l'eau sale)."
+    },
+    {
+      "id": "2012-95",
+      "n": 95,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Qu'est-ce qu'un néologisme ?",
+      "options": [
+        "un raisonnement vicieux",
+        "un raisonnement logique",
+        "un mot nouveau, ou de sens nouveau",
+        "un nouveau style littéraire"
+      ],
+      "bonne": 2,
+      "explication": "« Néo » veut dire nouveau et « logos » parole, mot. Un raisonnement trompeur est un sophisme."
+    },
+    {
+      "id": "2012-96",
+      "n": 96,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Un leitmotiv est :",
+      "options": [
+        "un motif de broderie",
+        "un propos répété, une profession de foi",
+        "un bois gravé",
+        "l'ancêtre de l'automobile"
+      ],
+      "bonne": 1,
+      "explication": "Une formule qui revient sans cesse. Le mot vient de l'allemand et désignait d'abord un thème musical répété."
+    },
+    {
+      "id": "2012-97",
+      "n": 97,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Une seule de ces expressions est correctement orthographiée, laquelle ?",
+      "options": [
+        "les amandes et condamnations pécuniaires",
+        "les amandes et condamnations pécunières",
+        "les amendes et condamnations pécuniaires",
+        "les amendes et condamnations pécunières"
+      ],
+      "bonne": 2,
+      "explication": "« Amende » avec un e est une somme à payer, « amande » est un fruit. L'adjectif est « pécuniaire » aux deux genres : « pécunière » n'existe pas."
+    },
+    {
+      "id": "2012-98",
+      "n": 98,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Quelle est la forme correcte ?",
+      "options": [
+        "Quant à vous, quand viendrez-vous ?",
+        "Quand à vous, quand viendrez-vous ?",
+        "Quand à vous, quant viendrez-vous ?",
+        "Quant à vous, quant viendrez-vous ?"
+      ],
+      "bonne": 0,
+      "explication": "« Quant à » signifie « en ce qui concerne » et se reconnaît au « à » qui suit. « Quand » exprime le temps."
+    },
+    {
+      "id": "2012-99",
+      "n": 99,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Une seule de ces quatre phrases est correctement orthographiée, laquelle ?",
+      "options": [
+        "Après que Rania nous ait rejoints, nous l'avons déposée à la gare.",
+        "Après que Rania nous a rejoints, nous l'avons déposée à la gare.",
+        "Après que Rania nous ait rejoints, nous l'avons déposé à la gare.",
+        "Après que Rania nous ait rejoint, nous l'avons déposée à la gare."
+      ],
+      "bonne": 1,
+      "explication": "« Après que » est suivi de l'indicatif, car l'action a déjà eu lieu. C'est « avant que » qui demande le subjonctif."
+    },
+    {
+      "id": "2012-100",
+      "n": 100,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Laquelle de ces phrases est correcte ?",
+      "options": [
+        "Il aura terminé d'ici à la fin de l'année.",
+        "La région dont je viens est verdoyante.",
+        "Ils passent le concours chez l'ENCG.",
+        "Compte tenu de son âge, il mange de trop."
+      ],
+      "bonne": 0,
+      "explication": "On dit « d'ici à » suivi d'une date. Il faudrait écrire : la région d'où je viens, à l'ENCG, il mange trop."
+    }
+  ]
+}

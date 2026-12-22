@@ -1,0 +1,1508 @@
+{
+  "annee": 2024,
+  "questions": [
+    {
+      "id": "2024-1",
+      "n": 1,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Au Salvador, quelle est l'estimation du nombre de jours de chaleur extrême en l'absence du changement climatique ?",
+      "options": [
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "bonne": 0,
+      "explication": "Le Salvador a connu 163 jours, contre 15 estimés sans changement climatique. Chaque pays du texte porte deux chiffres : il faut les retenir par paires."
+    },
+    {
+      "id": "2024-2",
+      "n": 2,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "Pendant quelle période, le rapport, établi par le réseau scientifique WWA et l'ONG Climate Central, a comptabilisé les jours où des régions ont connu des températures supérieures à 90 % de celles enregistrées sur la période 1991-2020 ?",
+      "options": [
+        "15 mai 2023 – 15 mai 2024",
+        "15 juin 2023 – 15 juin 2024",
+        "15 mai 2022 – 15 mai 2023",
+        "15 juin 2022 – 15 juin 2023"
+      ],
+      "bonne": 0,
+      "explication": "L'article date du 28 mai 2024 et parle des « douze derniers mois » : du 15 mai 2023 au 15 mai 2024. La date du journal suffit à écarter les périodes qui finissent en juin 2024 ou en 2023."
+    },
+    {
+      "id": "2024-3",
+      "n": 3,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Quel est le nombre de personnes dans le monde qui ont connu au moins 31 jours de chaleur extrême sur l'année écoulée ?",
+      "options": [
+        "6,2 milliards",
+        "6,3 milliards",
+        "6,4 milliards",
+        "6,5 milliards"
+      ],
+      "bonne": 1,
+      "explication": "6,3 milliards de personnes, soit environ 78 % de l'humanité. Les deux chiffres vont ensemble."
+    },
+    {
+      "id": "2024-4",
+      "n": 4,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En Guyana, quelle est l'estimation du nombre de jours de chaleur extrême en l'absence du changement climatique ?",
+      "options": [
+        "30",
+        "32",
+        "33",
+        "34"
+      ],
+      "bonne": 2,
+      "explication": "Guyana : 174 jours, contre 33 estimés sans changement climatique. C'est la plus forte des cinq valeurs « sans changement »."
+    },
+    {
+      "id": "2024-5",
+      "n": 5,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Selon une étude de référence, quel est le nombre de décès en Europe qui était attribué aux canicules de l'été 2022 ?",
+      "options": [
+        "61 672 personnes",
+        "62 672 personnes",
+        "61 572 personnes",
+        "62 572 personnes"
+      ],
+      "bonne": 0,
+      "explication": "61 672 décès. Quand les propositions ne changent que d'un chiffre, on retient le nombre en deux blocs : 61, puis 672."
+    },
+    {
+      "id": "2024-6",
+      "n": 6,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Selon un rapport du centre climatique de la Croix-Rouge internationale, le changement climatique a causé en moyenne, à travers le monde :",
+      "options": [
+        "24 jours de chaleur extrême supplémentaires",
+        "25 jours de chaleur extrême supplémentaires",
+        "26 jours de chaleur extrême supplémentaires",
+        "27 jours de chaleur extrême supplémentaires"
+      ],
+      "bonne": 2,
+      "explication": "26 jours : c'est le premier chiffre du texte, et il revient au deuxième paragraphe. Le 24 est un piège : c'est l'estimation du Suriname."
+    },
+    {
+      "id": "2024-7",
+      "n": 7,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En Équateur, quelle est l'estimation du nombre de jours de chaleur extrême en l'absence du changement climatique ?",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "bonne": 0,
+      "explication": "Équateur : 180 jours au lieu de 10. Le 12 appartient au Panama."
+    },
+    {
+      "id": "2024-8",
+      "n": 8,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Quel est le nombre moyen, dans le monde, donné par les scientifiques parmi les journées excessivement chaudes qui ont enregistré une température extrême rendue deux fois plus probable par l'effet du réchauffement climatique ?",
+      "options": [
+        "23",
+        "24",
+        "25",
+        "26"
+      ],
+      "bonne": 3,
+      "explication": "C'est le même 26 qu'à la question 6, demandé autrement : ces 26 journées sont celles que le réchauffement a rendues deux fois plus probables."
+    },
+    {
+      "id": "2024-9",
+      "n": 9,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Dans 90 pays différents sur tous les continents sauf l'Antarctique, combien de vagues de chaleur extrêmes ont été relevées ?",
+      "options": [
+        "73",
+        "74",
+        "75",
+        "76"
+      ],
+      "bonne": 3,
+      "explication": "76 vagues dans 90 pays. Ne pas confondre avec les 78 % de l'humanité concernés."
+    },
+    {
+      "id": "2024-10",
+      "n": 10,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Au Panama, quelle est l'estimation du nombre de jours de chaleur extrême en l'absence du changement climatique ?",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "bonne": 1,
+      "explication": "Panama : 149 jours au lieu de 12. Le 10 est la valeur de l'Équateur. Quatre questions sur dix portent sur cette seule phrase du texte."
+    },
+    {
+      "id": "2024-11",
+      "n": 11,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Que signifie ANIV ?",
+      "options": [
+        "Actifs Numériques d'Importance Vitale",
+        "Activités Numériques d'Importance Vitale",
+        "Activités Numériques d'Importance Volatile",
+        "Actifs Numériques d'Importance Volatile"
+      ],
+      "bonne": 0,
+      "explication": "Actifs Numériques d'Importance Vitale : câbles sous-marins, data centers souverains et solutions de cybersécurité. Ce sont des biens à protéger, donc des « actifs », et non des activités."
+    },
+    {
+      "id": "2024-12",
+      "n": 12,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "La loi relative à la cybersécurité est :",
+      "options": [
+        "La loi 05-20",
+        "La loi 05-21",
+        "La loi 06-20",
+        "La loi 06-21"
+      ],
+      "bonne": 0,
+      "explication": "Loi 05-20. Dans une référence marocaine, le premier nombre est le numéro de la loi et le second l'année : 2020."
+    },
+    {
+      "id": "2024-13",
+      "n": 13,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "La loi relative à la cybersécurité impose que les données sensibles soient :",
+      "options": [
+        "exclusivement hébergées sur le marché national",
+        "exclusivement hébergées sur le territoire national",
+        "inclusivement hébergées sur le territoire national",
+        "inclusivement hébergées sur le marché national"
+      ],
+      "bonne": 1,
+      "explication": "L'expression est entre guillemets dans le texte : « exclusivement hébergées sur le territoire national ». Une citation entre guillemets est souvent demandée mot à mot."
+    },
+    {
+      "id": "2024-14",
+      "n": 14,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "D'ici 2028, le marché des data centers au Maroc devrait croître de plus de :",
+      "options": [
+        "86 %",
+        "84 %",
+        "82 %",
+        "80 %"
+      ],
+      "bonne": 3,
+      "explication": "Plus de 80 % d'ici 2028. On peut le retrouver : de 27 à 51 millions de dollars, la hausse est de 24/27, soit environ 89 %, donc bien « plus de 80 % »."
+    },
+    {
+      "id": "2024-15",
+      "n": 15,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En 2022, le marché des data centers au Maroc a attiré des IDE de :",
+      "options": [
+        "27 millions de dollars",
+        "28 millions de dollars",
+        "51 millions de dollars",
+        "52 millions de dollars"
+      ],
+      "bonne": 0,
+      "explication": "27 millions en 2022, 51 millions attendus en 2028. Le piège est de prendre le chiffre de l'autre année."
+    },
+    {
+      "id": "2024-16",
+      "n": 16,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le marché des data centers au Maroc devrait attirer, en 2028, des IDE de l'ordre de :",
+      "options": [
+        "51 millions de dollars",
+        "52 millions de dollars",
+        "53 millions de dollars",
+        "54 millions de dollars"
+      ],
+      "bonne": 0,
+      "explication": "51 millions de dollars en 2028, contre 27 millions en 2022, soit 11,18 % par an."
+    },
+    {
+      "id": "2024-17",
+      "n": 17,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "À combien s'élève l'investissement que compte mobiliser l'acteur international Oracle, pour ouvrir les deux régions de cloud public au Maroc ?",
+      "options": [
+        "1,54 milliard de dirhams",
+        "1,5 milliard de dirhams",
+        "1,45 milliard de dirhams",
+        "1,4 milliard de dirhams"
+      ],
+      "bonne": 3,
+      "explication": "1,4 milliard de dirhams, pour deux régions de cloud : Casablanca et Settat."
+    },
+    {
+      "id": "2024-18",
+      "n": 18,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "La construction d'un nouveau data center à Nouaceur a été annoncée en :",
+      "options": [
+        "Septembre 2023",
+        "Octobre 2023",
+        "Novembre 2023",
+        "Décembre 2023"
+      ],
+      "bonne": 3,
+      "explication": "Décembre 2023, par N+ONE, pour un centre de 2 000 m² à Nouaceur."
+    },
+    {
+      "id": "2024-19",
+      "n": 19,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Combien de data centers certifiés Tier existe-t-il au Maroc ?",
+      "options": [
+        "21",
+        "22",
+        "23",
+        "24"
+      ],
+      "bonne": 2,
+      "explication": "23 au Maroc, ce qui en fait le premier pays africain dans ce domaine. Le 21 est le chiffre de l'Afrique du Sud."
+    },
+    {
+      "id": "2024-20",
+      "n": 20,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Combien de data centers certifiés Tier existe-t-il en Afrique du Sud ?",
+      "options": [
+        "21",
+        "22",
+        "23",
+        "24"
+      ],
+      "bonne": 0,
+      "explication": "21 en Afrique du Sud, contre 23 au Maroc. Les questions 19 et 20 se répondent : une seule paire retenue donne 6 points."
+    },
+    {
+      "id": "2024-21",
+      "n": 21,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Trouver la valeur manquante.\nPremier bloc : 23, et dessous 3 et 5.\nDeuxième bloc : 39, et dessous 4 et 7.\nTroisième bloc : 34, et dessous ? et 4.",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "7"
+      ],
+      "bonne": 2,
+      "explication": "Le nombre du haut est le produit des deux du bas plus leur somme : 3 × 5 + 3 + 5 = 23 et 4 × 7 + 4 + 7 = 39. Donc 4x + x + 4 = 34, soit 5x = 30 et x = 6."
+    },
+    {
+      "id": "2024-22",
+      "n": 22,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Un fermier a 100 animaux dans sa ferme, composés de poules, vaches et moutons. Au total, il a 260 pattes. Sachant que le nombre de moutons est le double du nombre de vaches. Combien y a-t-il respectivement de poules, de vaches et de moutons sur la ferme ?",
+      "options": [
+        "10, 30 et 60",
+        "25, 25 et 50",
+        "55, 15 et 30",
+        "70, 10 et 20"
+      ],
+      "bonne": 3,
+      "explication": "Si tous étaient des poules, il y aurait 200 pattes. Il en manque 60, soit 2 par animal à quatre pattes : 30 vaches et moutons, donc 70 poules. Le double : 10 vaches et 20 moutons."
+    },
+    {
+      "id": "2024-23",
+      "n": 23,
+      "epreuve": "problemes",
+      "type": "intervalles",
+      "enonce": "Combien de fois trouve-t-on le chiffre 9 dans la série de nombres entiers de 1 à 100 ?",
+      "options": [
+        "10",
+        "11",
+        "19",
+        "20"
+      ],
+      "bonne": 3,
+      "explication": "Dix fois comme unité (9, 19, …, 99) et dix fois comme dizaine (90 à 99) : 20 fois. Le 99 compte deux fois ; 19 est le nombre de nombres qui contiennent un 9, pas le nombre de chiffres 9."
+    },
+    {
+      "id": "2024-24",
+      "n": 24,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "Décrypter le code à trois chiffres, sachant que dans les codes suivants :\n9 7 4 : un chiffre est bon mais mal placé.\n0 9 8 : deux chiffres sont bons mais mal placés.\n9 0 6 : un chiffre est bon et bien placé.",
+      "options": [
+        "094",
+        "409",
+        "807",
+        "907"
+      ],
+      "bonne": 2,
+      "explication": "On teste les réponses. 807 : avec 974, seul le 7 est commun et il est mal placé ; avec 098, le 0 et le 8 sont communs et mal placés ; avec 906, seul le 0 est commun et bien placé. Les autres échouent dès le premier ou le troisième indice : 907, par exemple, a deux chiffres communs avec 906."
+    },
+    {
+      "id": "2024-25",
+      "n": 25,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Quel est le nombre suivant de cette suite : 9 – 12 – 15 – 9 – 21 – 6 – ?",
+      "options": [
+        "25",
+        "26",
+        "27",
+        "28"
+      ],
+      "bonne": 2,
+      "explication": "Deux suites sont mêlées. Rangs impairs : 9, 15, 21, puis 27 (+6). Rangs pairs : 12, 9, 6 (−3). Le nombre cherché est au rang 7 : 27."
+    },
+    {
+      "id": "2024-26",
+      "n": 26,
+      "epreuve": "problemes",
+      "type": "vitesse",
+      "enonce": "Un train A part d'une ville A et roule à 100 km/h. Un train B part d'une ville B située à 250 km de la ville A, et roule à 150 km/h. Enfin un hélicoptère est en stationnaire au-dessus du train B et vole à 350 km/h.\nLes trois démarrent en même temps ; quand l'hélicoptère rejoint le train A, il retourne vers le train B, puis rejoint le train A et ainsi de suite, jusqu'à ce que les trois se croisent.\nSans tenir compte des accélérations de chacun, combien l'hélicoptère aura-t-il parcouru ?",
+      "options": [
+        "250 km",
+        "275 km",
+        "350 km",
+        "375 km"
+      ],
+      "bonne": 2,
+      "explication": "Inutile de suivre les allers-retours. Les trains se rapprochent à 100 + 150 = 250 km/h : ils se croisent au bout d'une heure. L'hélicoptère a donc volé une heure à 350 km/h, soit 350 km."
+    },
+    {
+      "id": "2024-27",
+      "n": 27,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Combien puis-je avoir d'animaux sachant que tous sauf 4 sont des chats, tous sauf 4 sont des ânes et tous sauf 4 sont des coqs ?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "bonne": 1,
+      "explication": "Avec n animaux, il y a n − 4 chats, n − 4 ânes et n − 4 coqs. Donc 3(n − 4) = n, soit 2n = 12 et n = 6 : deux de chaque."
+    },
+    {
+      "id": "2024-28",
+      "n": 28,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Un bureau des parents d'élèves a fait voyager un nombre f de filles pour suivre une formation. Pour le voyage, n bus ont été loués.\nSi on mettait 37 filles par bus, 11 filles n'auraient pas de place mais en mettant 43 filles par bus, il resterait une place dans un bus.\nDéterminer le nombre de bus et le nombre de filles.",
+      "options": [
+        "2 et 85",
+        "2 et 90",
+        "3 et 85",
+        "3 et 90"
+      ],
+      "bonne": 0,
+      "explication": "f = 37n + 11 = 43n − 1, donc 6n = 12 et n = 2. f = 37 × 2 + 11 = 85."
+    },
+    {
+      "id": "2024-29",
+      "n": 29,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Un œuf d'autruche permet de faire une omelette correspondant à 24 œufs de poules. Avec 6 œufs de poule, on fait une omelette pour 5 personnes.\nCombien faut-il d'œufs d'autruche pour que 60 personnes mangent de l'omelette ? (On n'utilise que des œufs d'autruche.)",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "bonne": 0,
+      "explication": "60 personnes, c'est 12 fois 5 personnes : 12 × 6 = 72 œufs de poule. 72 ÷ 24 = 3 œufs d'autruche."
+    },
+    {
+      "id": "2024-30",
+      "n": 30,
+      "epreuve": "problemes",
+      "type": "vitesse",
+      "enonce": "Si six hommes creusent cinq trous en cinq minutes, combien de temps en secondes faut-il à deux hommes pour faire un demi-trou ?",
+      "options": [
+        "80",
+        "85",
+        "90",
+        "95"
+      ],
+      "bonne": 2,
+      "explication": "Cinq trous demandent 6 × 5 = 30 minutes de travail d'un homme, soit 6 minutes par trou et 3 pour un demi-trou. À deux : 1 minute 30, donc 90 secondes."
+    },
+    {
+      "id": "2024-31",
+      "n": 31,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Hamid a aujourd'hui 14 ans de plus que Brahim. Dans 9 ans, l'âge de Hamid sera le double de celui de Brahim.\nQuel est l'âge de Hamid et de Brahim aujourd'hui ?",
+      "options": [
+        "19 ans et 5 ans",
+        "19 ans et 6 ans",
+        "20 ans et 5 ans",
+        "20 ans et 6 ans"
+      ],
+      "bonne": 0,
+      "explication": "L'écart de 14 ans ne change pas. Quand Hamid aura le double, Brahim aura 14 ans et Hamid 28. Neuf ans plus tôt : 5 et 19 ans. Autre voie : seules A et D ont un écart de 14 ans, et 20 + 9 = 29 est impair."
+    },
+    {
+      "id": "2024-32",
+      "n": 32,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "J'ai acheté 1 poulet à 45 DH que j'ai vendu à 55 DH. Ensuite, j'ai racheté ce même poulet à 60 DH que j'ai revendu à 70 DH.\nQuel est mon bénéfice en DH ?",
+      "options": [
+        "15",
+        "20",
+        "25",
+        "30"
+      ],
+      "bonne": 1,
+      "explication": "Deux opérations séparées : 55 − 45 = 10, puis 70 − 60 = 10. Bénéfice : 20 DH. Vérification : 125 encaissés moins 105 payés. L'écart entre 55 et 60 n'est pas une perte."
+    },
+    {
+      "id": "2024-33",
+      "n": 33,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Complétez la série : Un (2) Huit (4) Douze (5) Six (3) Neuf (?)",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "8"
+      ],
+      "bonne": 1,
+      "explication": "Le nombre entre parenthèses est le nombre de lettres du mot : un (2), huit (4), douze (5), six (3), neuf (4). Quand le calcul ne donne rien, on compte les lettres."
+    },
+    {
+      "id": "2024-34",
+      "n": 34,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Quel est l'intrus ? 332 – 54 – 92 – 912 – 36",
+      "options": [
+        "36",
+        "54",
+        "92",
+        "332"
+      ],
+      "bonne": 2,
+      "explication": "On multiplie les chiffres de chaque nombre : 3 × 3 × 2 = 18, 5 × 4 = 20, 9 × 2 = 18, 9 × 1 × 2 = 18, 3 × 6 = 18. Seul 54 ne donne pas 18."
+    },
+    {
+      "id": "2024-35",
+      "n": 35,
+      "epreuve": "problemes",
+      "type": "intervalles",
+      "enonce": "Quel est le plus grand nombre de cubes de 1 cm d'arête que l'on peut faire rentrer dans un cube de 6 cm d'arête ?",
+      "options": [
+        "12",
+        "24",
+        "36",
+        "48"
+      ],
+      "bonne": 2,
+      "explication": "Le calcul juste donne 6 × 6 × 6 = 216 petits cubes, un nombre qui n'est pas proposé : la question contient une erreur. La réponse la plus proche de l'intention est 36, qui correspond à une seule couche (6 × 6).",
+      "reserve": true
+    },
+    {
+      "id": "2024-36",
+      "n": 36,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Soit f = (z × k)/p ; z, k et p sont positifs.\nSi l'on multiplie p par 4, que l'on divise k par 2 et que l'on divise z par 3, on peut dire que f sera alors :",
+      "options": [
+        "4 fois plus petit",
+        "6 fois plus petit",
+        "12 fois plus petit",
+        "24 fois plus petit"
+      ],
+      "bonne": 3,
+      "explication": "Diviser k par 2 et z par 3 divise le numérateur par 6. Multiplier le dénominateur par 4 divise encore par 4. En tout : 2 × 3 × 4 = 24 fois plus petit."
+    },
+    {
+      "id": "2024-37",
+      "n": 37,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "« Il est faux que l'économie de ce pays souffre à la fois d'une trop grande inflation et de taux d'intérêt trop élevés. »\nCet énoncé est équivalent à :",
+      "options": [
+        "L'économie de ce pays ne souffre ni d'une trop grande inflation, ni de taux d'intérêt trop élevés.",
+        "L'économie de ce pays ne souffre pas d'une trop grande inflation ou ne souffre pas de taux d'intérêt trop élevés.",
+        "L'économie de ce pays souffre d'une trop grande inflation, mais pas de taux d'intérêt trop élevés.",
+        "L'économie de ce pays ne souffre pas d'une trop grande inflation, mais bien de taux d'intérêt trop élevés."
+      ],
+      "bonne": 1,
+      "explication": "La négation de « A et B » est « non A ou non B » : au moins un des deux problèmes est absent. La réponse A nie les deux, ce qui en dit trop."
+    },
+    {
+      "id": "2024-38",
+      "n": 38,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Une personne a dépensé tout ce qu'elle avait en poche dans cinq magasins. Dans chacun, elle a dépensé 100 DH de plus que la moitié de ce qu'elle avait en entrant.\nCombien avait-elle en poche au départ ?",
+      "options": [
+        "600 DH",
+        "1 400 DH",
+        "3 000 DH",
+        "6 200 DH"
+      ],
+      "bonne": 3,
+      "explication": "On remonte depuis la fin : avant chaque magasin, elle avait (reste + 100) × 2. De 0 : 200, 600, 1 400, 3 000, 6 200. Il faut cinq étapes : les autres propositions sont celles où l'on s'arrête trop tôt."
+    },
+    {
+      "id": "2024-39",
+      "n": 39,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "Mohamed se lève de très bonne heure tous les matins. Il possède des chaussettes blanches, des noires et des bleues ; seulement comme il n'est pas très organisé, il les range en vrac dans un tiroir sans les mettre par paires.\nOr ce matin, il n'y a plus de lumière dans la maison et Mohamed ne parvient pas à distinguer les couleurs. Quel nombre minimum de chaussettes lui faut-il sortir pour être sûr qu'il en a bien deux de la même couleur ?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "bonne": 2,
+      "explication": "On imagine le pire cas : les trois premières chaussettes sont de trois couleurs différentes. La quatrième a forcément une couleur déjà sortie. Règle : nombre de couleurs + 1."
+    },
+    {
+      "id": "2024-40",
+      "n": 40,
+      "epreuve": "problemes",
+      "type": "ensembles",
+      "enonce": "Dans une entreprise 25 % des employés sont des femmes et 35 % des employés sont des cadres. On sait que 20 % des cadres sont des femmes.\nQuel est le pourcentage d'hommes parmi les employés non cadres ?",
+      "options": [
+        "39,5 %",
+        "47 %",
+        "52 %",
+        "72,5 %"
+      ],
+      "bonne": 3,
+      "explication": "Sur 100 employés : 35 cadres, dont 7 femmes et 28 hommes. Il y a 75 hommes, donc 47 non cadres, sur 65 non cadres en tout. 47 ÷ 65 = 72,3 %, et non 72,5 % : l'arrondi du sujet est inexact. Le piège est de répondre 47 %, qui est la part dans toute l'entreprise.",
+      "reserve": true
+    },
+    {
+      "id": "2024-41",
+      "n": 41,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Combien d'équipes nationales participeront à la prochaine coupe du monde de football ?",
+      "options": [
+        "32",
+        "40",
+        "44",
+        "48"
+      ],
+      "bonne": 3,
+      "explication": "En juillet 2024, la prochaine Coupe du monde est celle de 2026, la première à 48 équipes. Il y en avait 32 de 1998 à 2022."
+    },
+    {
+      "id": "2024-42",
+      "n": 42,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Parmi les disciplines suivantes, laquelle a intégré pour la première fois les Jeux olympiques (Paris-2024) ?",
+      "options": [
+        "Le Surf",
+        "Le Skateboard",
+        "L'Escalade Sportive",
+        "Le Breaking"
+      ],
+      "bonne": 3,
+      "explication": "Le breaking est la seule nouveauté de Paris 2024. Le surf, le skateboard et l'escalade étaient entrés à Tokyo, en 2021."
+    },
+    {
+      "id": "2024-43",
+      "n": 43,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Combien de stations de dessalement sont en service actuellement au Maroc ?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "bonne": 2,
+      "explication": "12 est le nombre donné par la presse vers cette période, mais il dépend du décompte : 11 stations étaient annoncées début 2023, 15 à la fin de 2024. Chiffre à retenir avec sa date ; il augmente chaque année.",
+      "reserve": true
+    },
+    {
+      "id": "2024-44",
+      "n": 44,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Au Maroc et selon le HCP, le taux de chômage national en 2023 s'élève à :",
+      "options": [
+        "12 %",
+        "12,8 %",
+        "13 %",
+        "13,8 %"
+      ],
+      "bonne": 2,
+      "explication": "13 % en 2023, contre 11,8 % en 2022 selon le Haut-Commissariat au Plan. Ce chiffre change chaque année : retenir l'année avec le taux."
+    },
+    {
+      "id": "2024-45",
+      "n": 45,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Qui a remporté la coupe du Trône – Basketball – 2023/2024 ?",
+      "options": [
+        "ASS",
+        "FUS",
+        "IRT",
+        "MAS"
+      ],
+      "bonne": 0,
+      "explication": "L'Association sportive de Salé a battu le Maghreb de Fès (MAS) 70 à 53 en finale, en juin 2024. Le MAS est le piège : c'est le finaliste."
+    },
+    {
+      "id": "2024-46",
+      "n": 46,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Qu'est-ce que le Xénon ?",
+      "options": [
+        "Un gaz",
+        "Un liquide",
+        "Un minerai",
+        "Une technique"
+      ],
+      "bonne": 0,
+      "explication": "Le xénon est un gaz rare, comme l'hélium, le néon ou l'argon. Il a servi à éclairer des phares de voiture."
+    },
+    {
+      "id": "2024-47",
+      "n": 47,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "À quoi un ABS sert-il sur une voiture ?",
+      "options": [
+        "à rendre le freinage moins dangereux",
+        "à régler la température du moteur",
+        "à mieux régler les changements de vitesse",
+        "à faciliter les virages"
+      ],
+      "bonne": 0,
+      "explication": "L'ABS est le système antiblocage des roues : au freinage, les roues continuent de tourner et le conducteur garde la direction."
+    },
+    {
+      "id": "2024-48",
+      "n": 48,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Quel est l'athlète le plus titré des Jeux olympiques ?",
+      "options": [
+        "Carl Lewis",
+        "Michael Johnson",
+        "Michael Phelps",
+        "Usain Bolt"
+      ],
+      "bonne": 2,
+      "explication": "Le nageur américain Michael Phelps a gagné 28 médailles, dont 23 d'or. Carl Lewis en a 9 d'or, Usain Bolt 8."
+    },
+    {
+      "id": "2024-49",
+      "n": 49,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quel est le plus petit État du monde ?",
+      "options": [
+        "Saint-Marin",
+        "Le Vatican",
+        "Monaco",
+        "Andorre"
+      ],
+      "bonne": 1,
+      "explication": "Le Vatican : 0,44 km². Monaco vient ensuite, avec environ 2 km²."
+    },
+    {
+      "id": "2024-50",
+      "n": 50,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "En combien de temps la Terre tourne-t-elle autour du Soleil ?",
+      "options": [
+        "365 jours et demi",
+        "365 jours et un quart",
+        "364 jours et un quart",
+        "364 jours"
+      ],
+      "bonne": 1,
+      "explication": "Environ 365,25 jours. Ce quart de jour explique l'année bissextile : un jour de plus tous les quatre ans."
+    },
+    {
+      "id": "2024-51",
+      "n": 51,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Davos est réputé pour accueillir chaque année :",
+      "options": [
+        "Le Forum culturel mondial",
+        "Le Forum économique mondial",
+        "Le forum environnemental mondial",
+        "Le forum financier mondial"
+      ],
+      "bonne": 1,
+      "explication": "Le Forum économique mondial (WEF) se tient chaque hiver à Davos, en Suisse."
+    },
+    {
+      "id": "2024-52",
+      "n": 52,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quel est l'océan qui a la plus grande superficie ?",
+      "options": [
+        "L'Antarctique",
+        "L'Atlantique",
+        "L'Océan indien",
+        "Le Pacifique"
+      ],
+      "bonne": 3,
+      "explication": "Le Pacifique couvre environ un tiers de la surface de la Terre. Viennent ensuite l'Atlantique, puis l'océan Indien."
+    },
+    {
+      "id": "2024-53",
+      "n": 53,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Quel fut le premier calife de l'Islam ?",
+      "options": [
+        "Ali",
+        "Abou Bakr",
+        "Omar",
+        "Othman"
+      ],
+      "bonne": 1,
+      "explication": "Ordre des quatre califes bien guidés : Abou Bakr, Omar, Othman, Ali. Le premier devient calife en 632."
+    },
+    {
+      "id": "2024-54",
+      "n": 54,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Sous quel règne fut construite la mosquée de Cordoue ?",
+      "options": [
+        "Abd Er-rahman Ier",
+        "Abd Er-rahman II",
+        "Al-Hakam Ier",
+        "Hicham Ier"
+      ],
+      "bonne": 0,
+      "explication": "Abd Er-rahman Ier, fondateur de l'émirat omeyyade de Cordoue, lance la construction vers 785. Ses successeurs, dont Abd Er-rahman II, l'ont agrandie."
+    },
+    {
+      "id": "2024-55",
+      "n": 55,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Quel est, dans le corps humain, l'os le plus long ?",
+      "options": [
+        "Le radius",
+        "L'humérus",
+        "Le fémur",
+        "Le cubitus"
+      ],
+      "bonne": 2,
+      "explication": "Le fémur, l'os de la cuisse. Les trois autres sont des os du bras et de l'avant-bras."
+    },
+    {
+      "id": "2024-56",
+      "n": 56,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Où a eu lieu le premier sommet de la Terre en 1992 ?",
+      "options": [
+        "Londres",
+        "Rio de Janeiro",
+        "Buenos Aires",
+        "Sao Paulo"
+      ],
+      "bonne": 1,
+      "explication": "Rio de Janeiro, au Brésil, en juin 1992. La convention de l'ONU sur le climat y a été ouverte à la signature : les COP en découlent."
+    },
+    {
+      "id": "2024-57",
+      "n": 57,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Quelle organisation créée en 1963 entend lutter pour l'unité politique et économique du continent africain ?",
+      "options": [
+        "L'AEA",
+        "La Ligue Africaine",
+        "L'OSEAN",
+        "L'OUA"
+      ],
+      "bonne": 3,
+      "explication": "L'Organisation de l'unité africaine, créée à Addis-Abeba en 1963. L'Union africaine (UA) l'a remplacée en 2002."
+    },
+    {
+      "id": "2024-58",
+      "n": 58,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Laquelle des inventions suivantes doit-on à Alfred Nobel ?",
+      "options": [
+        "La machine à vapeur",
+        "La dynamite",
+        "L'électricité",
+        "Le téléphone"
+      ],
+      "bonne": 1,
+      "explication": "Le chimiste suédois Alfred Nobel fait breveter la dynamite en 1867. Sa fortune finance les prix Nobel."
+    },
+    {
+      "id": "2024-59",
+      "n": 59,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Quel est le poète ayant donné des couleurs aux voyelles ?",
+      "options": [
+        "Verlaine",
+        "Rimbaud",
+        "Hugo",
+        "Baudelaire"
+      ],
+      "bonne": 1,
+      "explication": "Arthur Rimbaud, dans le sonnet « Voyelles », donne une couleur à chacune : le noir pour A, le blanc pour E, le rouge pour I."
+    },
+    {
+      "id": "2024-60",
+      "n": 60,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Le premier footballeur marocain qui a reçu le trophée du ballon d'or africain est :",
+      "options": [
+        "Mohamed Timoumi",
+        "Laarbi Benbarek",
+        "Badou Zaki",
+        "Ahmed Faras"
+      ],
+      "bonne": 3,
+      "explication": "Ahmed Faras en 1975, un an avant la CAN remportée par le Maroc. Mohamed Timoumi l'a reçu en 1985 et Badou Zaki en 1986."
+    },
+    {
+      "id": "2024-61",
+      "n": 61,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "En France, un film peut recevoir un :",
+      "options": [
+        "César",
+        "Le Golden Globe Award",
+        "Le Lion d'or",
+        "Oscar"
+      ],
+      "bonne": 0,
+      "explication": "Les César récompensent le cinéma en France. Les Oscars et les Golden Globes sont américains, le Lion d'or est remis à Venise."
+    },
+    {
+      "id": "2024-62",
+      "n": 62,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Quel est l'organisme marocain qui régule le paysage audiovisuel ?",
+      "options": [
+        "HACA",
+        "CMPP",
+        "CDT",
+        "CCM"
+      ],
+      "bonne": 0,
+      "explication": "La Haute Autorité de la communication audiovisuelle, créée en 2002. La CDT est un syndicat et le CCM le Centre cinématographique marocain."
+    },
+    {
+      "id": "2024-63",
+      "n": 63,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Quel est le nombre de régions au Maroc ?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "bonne": 2,
+      "explication": "12 régions depuis le découpage de 2015, contre 16 auparavant."
+    },
+    {
+      "id": "2024-64",
+      "n": 64,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Quel peintre a inventé le Cubisme ?",
+      "options": [
+        "Georges Cubitus",
+        "Jean Renoir",
+        "Pablo Picasso",
+        "Salvador Dali"
+      ],
+      "bonne": 2,
+      "explication": "Pablo Picasso, avec Georges Braque, à partir de 1907. « Georges Cubitus » est un nom inventé, Jean Renoir est un cinéaste et Dali un surréaliste."
+    },
+    {
+      "id": "2024-65",
+      "n": 65,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "De combien de députés la chambre des représentants au Maroc est-elle constituée ?",
+      "options": [
+        "380",
+        "385",
+        "390",
+        "395"
+      ],
+      "bonne": 3,
+      "explication": "395 membres à la Chambre des représentants, élus pour cinq ans. La Chambre des conseillers en compte 120."
+    },
+    {
+      "id": "2024-66",
+      "n": 66,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Quel est le nom de l'actuel président de la FIFA ?",
+      "options": [
+        "Michel Platini",
+        "Joseph Blatter",
+        "Issa Hayatou",
+        "Gianni Infantino"
+      ],
+      "bonne": 3,
+      "explication": "Gianni Infantino préside la FIFA depuis février 2016. Il a succédé à Joseph Blatter, après l'intérim d'Issa Hayatou."
+    },
+    {
+      "id": "2024-67",
+      "n": 67,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Les « Mille et une nuits » ont pour auteur :",
+      "options": [
+        "Taoufik Al Hakim",
+        "Auteur anonyme",
+        "Abdallah Ibn Al Muqaffa",
+        "Abbas Mahmoud Al-Aqqad"
+      ],
+      "bonne": 1,
+      "explication": "C'est un recueil de contes sans auteur connu. Ibn Al Muqaffa est le piège : il a traduit en arabe « Kalila wa Dimna »."
+    },
+    {
+      "id": "2024-68",
+      "n": 68,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Parmi ces auteurs, lequel n'est pas marocain ?",
+      "options": [
+        "Mohamed Bennis",
+        "Fouad Laroui",
+        "Driss Chraïbi",
+        "Amine Maalouf"
+      ],
+      "bonne": 3,
+      "explication": "Amin Maalouf est franco-libanais, prix Goncourt 1993 pour « Le Rocher de Tanios ». Les trois autres sont marocains."
+    },
+    {
+      "id": "2024-69",
+      "n": 69,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "En quelle année les indépendances du Maroc et de la Tunisie ont-elles été proclamées ?",
+      "options": [
+        "1954",
+        "1955",
+        "1956",
+        "1957"
+      ],
+      "bonne": 2,
+      "explication": "1956 pour les deux pays, en mars : le 2 pour le Maroc, le 20 pour la Tunisie."
+    },
+    {
+      "id": "2024-70",
+      "n": 70,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "L'ONU a été créée en :",
+      "options": [
+        "1914",
+        "1939",
+        "1945",
+        "1951"
+      ],
+      "bonne": 2,
+      "explication": "1945, à la fin de la Seconde Guerre mondiale. La Charte entre en vigueur le 24 octobre 1945. 1914 et 1939 sont les dates de début des deux guerres."
+    },
+    {
+      "id": "2024-71",
+      "n": 71,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "La canicule exacerbe des problèmes de santé antérieurs. « exacerbe » signifie :",
+      "options": [
+        "limite",
+        "fait disparaître",
+        "intensifie et irrite",
+        "apaise et atténue"
+      ],
+      "bonne": 2,
+      "explication": "Exacerber, c'est rendre plus aigu, plus violent. Les trois autres propositions vont dans le sens contraire. Le mot vient du texte 1."
+    },
+    {
+      "id": "2024-72",
+      "n": 72,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel est l'antonyme de « rentabilité » ?",
+      "options": [
+        "Profitabilité",
+        "Inefficacité",
+        "Gain",
+        "Efficience"
+      ],
+      "bonne": 1,
+      "explication": "Profitabilité, gain et efficience vont dans le même sens que rentabilité. Seule « inefficacité » s'y oppose : on répond par élimination."
+    },
+    {
+      "id": "2024-73",
+      "n": 73,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel est l'antonyme de « frugal » dans : « c'est un repas frugal » ?",
+      "options": [
+        "Copieux",
+        "Négligent",
+        "Prolixe",
+        "Austère"
+      ],
+      "bonne": 0,
+      "explication": "Un repas frugal est simple et peu abondant ; son contraire est copieux. « Austère » est proche de frugal, et « prolixe » se dit d'une personne trop bavarde."
+    },
+    {
+      "id": "2024-74",
+      "n": 74,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Remplacer les points de suspension par le mot adéquat : Qui produit l'effet attendu : …",
+      "options": [
+        "Factice",
+        "Contrefait",
+        "Efficient",
+        "Tangible"
+      ],
+      "bonne": 2,
+      "explication": "Est efficient ce qui produit l'effet attendu. Factice et contrefait veulent dire faux, tangible veut dire que l'on peut toucher."
+    },
+    {
+      "id": "2024-75",
+      "n": 75,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Parmi les phrases suivantes, quelle est celle qui exprime une hypothèse ?",
+      "options": [
+        "Approchez-vous un peu plus de moi !",
+        "Sois prudent mon ami !",
+        "Supprime ce mot et la phrase perd son sens !",
+        "Excusez-moi de vous avoir dérangé !"
+      ],
+      "bonne": 2,
+      "explication": "On peut la remplacer par « Si tu supprimes ce mot, la phrase perd son sens ». L'impératif suivi de « et » vaut une condition. Les autres expriment un ordre, un conseil et une excuse."
+    },
+    {
+      "id": "2024-76",
+      "n": 76,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Quelle est la fonction grammaticale du mot « ingénieux » dans : « Il passe pour ingénieux » ?",
+      "options": [
+        "COD",
+        "COI",
+        "Attribut du sujet",
+        "Attribut du COD"
+      ],
+      "bonne": 2,
+      "explication": "« Passer pour » se comporte comme un verbe d'état : on peut dire « il est ingénieux ». L'adjectif qualifie donc le sujet « il »."
+    },
+    {
+      "id": "2024-77",
+      "n": 77,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Lequel de ces langages ne figure pas dans les trois registres de langue communément admis ?",
+      "options": [
+        "Le langage familier",
+        "Le langage courant",
+        "Le langage artificiel",
+        "Le langage soutenu"
+      ],
+      "bonne": 2,
+      "explication": "Les trois registres sont familier, courant et soutenu. Un langage artificiel est une langue construite, par exemple en informatique."
+    },
+    {
+      "id": "2024-78",
+      "n": 78,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Son bébé a fait ses … premiers pas hier.",
+      "options": [
+        "tous",
+        "toute",
+        "tout",
+        "toutes"
+      ],
+      "bonne": 2,
+      "explication": "« Tout » est ici un adverbe qui veut dire « tout à fait » : il renforce « premiers » et reste invariable devant un masculin pluriel. On écrit de même « les tout premiers jours »."
+    },
+    {
+      "id": "2024-79",
+      "n": 79,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Cela passe inéluctablement par la mise en place de data centers. Inéluctablement est un adverbe de :",
+      "options": [
+        "comparaison",
+        "conséquence",
+        "doute",
+        "manière"
+      ],
+      "bonne": 3,
+      "explication": "Formé sur l'adjectif « inéluctable » avec le suffixe -ment, il répond à la question « comment ? » : de manière inévitable. Il exprime une certitude, donc pas un doute."
+    },
+    {
+      "id": "2024-80",
+      "n": 80,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Tous souhaitent une navigation qui … sans tempête.",
+      "options": [
+        "sera",
+        "est",
+        "soit",
+        "serait"
+      ],
+      "bonne": 2,
+      "explication": "Après un verbe de souhait, la relative qui décrit une chose désirée, pas encore certaine, se met au subjonctif : « une navigation qui soit sans tempête »."
+    },
+    {
+      "id": "2024-81",
+      "n": 81,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Compléter la phrase suivante : Il nous a … des cerises bien mûres qu'il a … dans son jardin.",
+      "options": [
+        "apportés / cueillies",
+        "apportés / cueilli",
+        "apporté / cueillies",
+        "apporté / cueilli"
+      ],
+      "bonne": 2,
+      "explication": "Il a apporté quoi ? Des cerises : le COD est après, donc pas d'accord, et « nous » est un COI. Il a cueilli quoi ? « Qu' », mis pour cerises, placé avant : cueillies."
+    },
+    {
+      "id": "2024-82",
+      "n": 82,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Il a eu droit à un procès à …",
+      "options": [
+        "huis clot",
+        "huit clos",
+        "huis clos",
+        "huit clot"
+      ],
+      "bonne": 2,
+      "explication": "« Huis » est un vieux mot qui veut dire porte, comme dans « huissier ». À huis clos : portes fermées, sans public."
+    },
+    {
+      "id": "2024-83",
+      "n": 83,
+      "epreuve": "francais",
+      "type": "nombres",
+      "enonce": "Parmi ces noms, lequel est féminin ?",
+      "options": [
+        "Arôme",
+        "Emblème",
+        "Espèce",
+        "Magazine"
+      ],
+      "bonne": 2,
+      "explication": "On dit une espèce, et toujours « une espèce de », même devant un masculin. Arôme, emblème et magazine sont masculins."
+    },
+    {
+      "id": "2024-84",
+      "n": 84,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "foi, fois, foie, foix, sont des :",
+      "options": [
+        "homographes",
+        "synonymes",
+        "antonymes",
+        "homophones"
+      ],
+      "bonne": 3,
+      "explication": "Même son, orthographe et sens différents : ce sont des homophones. Des homographes s'écrivent de la même façon."
+    },
+    {
+      "id": "2024-85",
+      "n": 85,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Mon ami me racontait qu'il les …",
+      "options": [
+        "a vu",
+        "avait vu",
+        "verra",
+        "avait vus"
+      ],
+      "bonne": 3,
+      "explication": "Le récit est au passé, l'action racontée est antérieure : plus-que-parfait. Le COD « les » est placé avant, donc « avait vus » avec un s."
+    },
+    {
+      "id": "2024-86",
+      "n": 86,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Si tu …, tu me le …",
+      "options": [
+        "le serais / dirais",
+        "l'aurai prévenu / dirai",
+        "le savais / dirais",
+        "préviendrai / aurai pris"
+      ],
+      "bonne": 2,
+      "explication": "« Si » + imparfait, puis conditionnel présent : « Si tu le savais, tu me le dirais ». Le conditionnel ne suit jamais ce « si »."
+    },
+    {
+      "id": "2024-87",
+      "n": 87,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "C'est une menteuse invétérée ; elle ne cesse de raconter des histoires. Quel est le sens du mot « invétérée » ?",
+      "options": [
+        "incorrigible",
+        "courageuse",
+        "occasionnelle",
+        "timide"
+      ],
+      "bonne": 0,
+      "explication": "Invétéré se dit d'une habitude ancienne et fixée. « Elle ne cesse de » donne l'indice et écarte « occasionnelle »."
+    },
+    {
+      "id": "2024-88",
+      "n": 88,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Latifa, Ahmed et moi, on est …",
+      "options": [
+        "assuré",
+        "assurer",
+        "assurés",
+        "assurées"
+      ],
+      "bonne": 2,
+      "explication": "« On » veut dire « nous » : le participe s'accorde avec les personnes désignées. Avec Ahmed dans le groupe, le masculin l'emporte : assurés."
+    },
+    {
+      "id": "2024-89",
+      "n": 89,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Je dormais quand un bruit …",
+      "options": [
+        "m'éveilla",
+        "m'avait éveillé",
+        "m'éveillait",
+        "m'éveillera"
+      ],
+      "bonne": 0,
+      "explication": "L'imparfait pose le décor (« je dormais »), le passé simple marque l'action brève qui l'interrompt : m'éveilla."
+    },
+    {
+      "id": "2024-90",
+      "n": 90,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "« Cet élève est-il sérieux ? » est un énoncé interrogatif direct. La proposition interrogative indirecte sera :",
+      "options": [
+        "Je me demande pourquoi cet élève est sérieux",
+        "Je me demande si cet élève est sérieux",
+        "Je me demande si cet élève est-il sérieux",
+        "Je me demande pourquoi cet élève est-il sérieux"
+      ],
+      "bonne": 1,
+      "explication": "Une question à laquelle on répond par oui ou non devient « si… ». À l'indirect, l'inversion du sujet disparaît : « si cet élève est sérieux »."
+    },
+    {
+      "id": "2024-91",
+      "n": 91,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "La difficulté consiste à anticiper le processus à travers lequel … les augmentations salariales.",
+      "options": [
+        "s'échelonneront",
+        "s'échelonne",
+        "s'échelonnaient",
+        "s'échelonnèrent"
+      ],
+      "bonne": 0,
+      "explication": "Le sujet est inversé : ce sont « les augmentations » qui s'échelonnent, donc un pluriel. « Anticiper » regarde vers l'avenir : futur."
+    },
+    {
+      "id": "2024-92",
+      "n": 92,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Laquelle des phrases suivantes est mal orthographiée ?",
+      "options": [
+        "Les livres que j'ai faits imprimer ont eu du succès",
+        "Les sangliers que les chasseurs ont poursuivis ont été tués",
+        "Ils se sont rencontrés par hasard sur le pont des Arts",
+        "Nous emménagerons une fois les travaux achevés"
+      ],
+      "bonne": 0,
+      "explication": "Le participe « fait » suivi d'un infinitif est toujours invariable : « les livres que j'ai fait imprimer ». Les autres accords sont corrects."
+    },
+    {
+      "id": "2024-93",
+      "n": 93,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Compléter la phrase suivante : « Les factures que nous avons … établir sont maintenant disponibles. »",
+      "options": [
+        "faits",
+        "fais",
+        "faites",
+        "fait"
+      ],
+      "bonne": 3,
+      "explication": "« Fait » suivi d'un infinitif (« établir ») ne s'accorde jamais, même si le COD « factures » est placé avant. C'est la règle de la question 92."
+    },
+    {
+      "id": "2024-94",
+      "n": 94,
+      "epreuve": "francais",
+      "type": "nombres",
+      "enonce": "Quel est le pluriel du mot « œil-de-bœuf » ?",
+      "options": [
+        "Des œils-de-bœuf",
+        "Des yeux-de-bœufs",
+        "Des yeux-de-bœuf",
+        "Des œils-de-bœufs"
+      ],
+      "bonne": 0,
+      "explication": "Un œil-de-bœuf est une petite fenêtre ronde. Dans les noms composés, « œil » donne « œils », et « bœuf », complément, reste au singulier."
+    },
+    {
+      "id": "2024-95",
+      "n": 95,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Sortir sain et sauf d'un accident, c'est s'en tirer … :",
+      "options": [
+        "hidemne",
+        "indéme",
+        "indemne",
+        "indemme"
+      ],
+      "bonne": 2,
+      "explication": "Indemne s'écrit avec -mn-, comme « indemnité ». Il veut dire : sans aucun dommage."
+    },
+    {
+      "id": "2024-96",
+      "n": 96,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "« La cigogne fut invitée à dîner par le renard. » Cette phrase est à la voix passive. À la voix active, on écrira :",
+      "options": [
+        "Le renard invite à dîner la cigogne",
+        "Le renard invitait à dîner la cigogne",
+        "Le renard invita à dîner la cigogne",
+        "Le renard a invité à dîner la cigogne"
+      ],
+      "bonne": 2,
+      "explication": "On garde le temps de l'auxiliaire être : « fut » est un passé simple, donc « invita »."
+    },
+    {
+      "id": "2024-97",
+      "n": 97,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "Compléter le proverbe suivant : « Bien faire et laisser … »",
+      "options": [
+        "agir",
+        "dire",
+        "écrire",
+        "réagir"
+      ],
+      "bonne": 1,
+      "explication": "« Bien faire et laisser dire » : agir comme il faut, sans s'occuper des critiques."
+    },
+    {
+      "id": "2024-98",
+      "n": 98,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Je ne trouve pas le bout de papier … j'avais écrit les informations.",
+      "options": [
+        "dans lequel",
+        "dont",
+        "où",
+        "sur lequel"
+      ],
+      "bonne": 3,
+      "explication": "On écrit sur un bout de papier : « sur lequel ». « Dans lequel » donnerait un mauvais lieu et « dont » demande un verbe construit avec « de ». « Où » se dit parfois, mais « sur lequel » est la forme précise."
+    },
+    {
+      "id": "2024-99",
+      "n": 99,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "« Quand allez-vous distribuer l'examen aux étudiants ? » Quelle est la réponse exacte à cette question en remplaçant « l'examen » et « aux étudiants » par deux pronoms ?",
+      "options": [
+        "Dans dix minutes, nous allons le leur distribuer",
+        "Dans dix minutes, nous allons le les distribuer",
+        "Dans dix minutes, nous allons leur en distribuer",
+        "Dans dix minutes, nous allons les leur distribuer"
+      ],
+      "bonne": 0,
+      "explication": "« L'examen », COD singulier, devient « le » ; « aux étudiants », COI pluriel, devient « leur ». Ordre à la 3e personne : le, la, les avant lui, leur."
+    },
+    {
+      "id": "2024-100",
+      "n": 100,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "« Le trafic étant trop dense, je reporterai mon départ. » La proposition « Le trafic étant trop dense » est :",
+      "options": [
+        "Complément circonstanciel de but",
+        "Complément circonstanciel de cause",
+        "Complément circonstanciel de conséquence",
+        "Complément circonstanciel de manière"
+      ],
+      "bonne": 1,
+      "explication": "On peut dire « parce que le trafic est trop dense » : c'est la cause. La conséquence est le départ reporté."
+    }
+  ]
+}

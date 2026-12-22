@@ -1,0 +1,1510 @@
+{
+  "annee": 2016,
+  "questions": [
+    {
+      "id": "2016-1",
+      "n": 1,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "La COP 22 se déroule à Marrakech sur le site de :",
+      "options": [
+        "Bab Ighli",
+        "Bab Aghmat",
+        "Bab Agnaou",
+        "Bab Ksiba"
+      ],
+      "bonne": 0,
+      "explication": "Bab Ighli. Les trois autres sont aussi des portes de Marrakech : connaître la ville ne suffit pas, il faut avoir retenu le nom du texte."
+    },
+    {
+      "id": "2016-2",
+      "n": 2,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le projet d'aménagement du village de la COP 22 représente un marché de :",
+      "options": [
+        "500 millions de dirhams",
+        "600 millions de dirhams",
+        "700 millions de dirhams",
+        "800 millions de dirhams"
+      ],
+      "bonne": 2,
+      "explication": "700 millions de dirhams, soit 64 millions d'euros. Retenir le montant avec sa monnaie : le texte donne les deux."
+    },
+    {
+      "id": "2016-3",
+      "n": 3,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "« L'appel de Tanger » a été signé le :",
+      "options": [
+        "20 septembre 2015",
+        "20 octobre 2015",
+        "20 novembre 2015",
+        "20 décembre 2015"
+      ],
+      "bonne": 0,
+      "explication": "Le 20 septembre 2015, par le Roi et le président français. Seul le mois change d'une réponse à l'autre."
+    },
+    {
+      "id": "2016-4",
+      "n": 4,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "L'Union européenne va contribuer aux frais d'organisation de la COP 22 avec un montant de :",
+      "options": [
+        "2 millions d'euros",
+        "5 millions d'euros",
+        "7 millions d'euros",
+        "9 millions d'euros"
+      ],
+      "bonne": 2,
+      "explication": "7 millions d'euros. Le 2 est la contribution du PNUD, en dollars : noter chaque montant avec celui qui paie."
+    },
+    {
+      "id": "2016-5",
+      "n": 5,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "La CGEM a annoncé un programme de quatre rencontres thématiques régionales qui se dérouleront à :",
+      "options": [
+        "Casablanca, Marrakech, Agadir et Tanger",
+        "Casablanca, Marrakech, Agadir et Oujda",
+        "Casablanca, Marrakech, Laâyoune et Tanger",
+        "Casablanca, Oujda, Agadir et Tanger"
+      ],
+      "bonne": 0,
+      "explication": "Ni Oujda ni Laâyoune ne sont dans le texte : repérer ces deux intrus élimine trois réponses d'un coup."
+    },
+    {
+      "id": "2016-6",
+      "n": 6,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "La XXIIe Med Cop aura lieu les 18 et 19 juillet à :",
+      "options": [
+        "Al Hoceima",
+        "Marseille",
+        "Tanger",
+        "Tunis"
+      ],
+      "bonne": 2,
+      "explication": "À Tanger. Deux événements du texte sont liés à cette ville : l'appel de Tanger et la Med Cop."
+    },
+    {
+      "id": "2016-7",
+      "n": 7,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "La COP 22 se déroulera à Marrakech :",
+      "options": [
+        "du 07 au 18 septembre",
+        "du 17 au 28 septembre",
+        "du 07 au 18 novembre",
+        "du 17 au 28 novembre"
+      ],
+      "bonne": 2,
+      "explication": "Du 7 au 18 novembre 2016. Il faut deux informations, les jours et le mois : la date se retient en entier."
+    },
+    {
+      "id": "2016-8",
+      "n": 8,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le village de la COP 22 s'étendra sur une superficie de :",
+      "options": [
+        "15 hectares",
+        "20 hectares",
+        "25 hectares",
+        "30 hectares"
+      ],
+      "bonne": 2,
+      "explication": "25 hectares. Le texte donne dans la même phrase la surface et le prix : les mémoriser ensemble."
+    },
+    {
+      "id": "2016-9",
+      "n": 9,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le Maroc s'est engagé, dès juin 2015, à une réduction des gaz à effet de serre par rapport à 2010 d'au moins :",
+      "options": [
+        "11 % à l'horizon 2030",
+        "13 % à l'horizon 2030",
+        "15 % à l'horizon 2030",
+        "17 % à l'horizon 2030"
+      ],
+      "bonne": 1,
+      "explication": "Au moins 13 % d'ici 2030. L'année de départ (2010) et l'horizon (2030) sont déjà dans la question : seul le taux compte."
+    },
+    {
+      "id": "2016-10",
+      "n": 10,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "La contribution du PNUD aux frais d'organisation de la COP 22 est à hauteur de :",
+      "options": [
+        "2 millions de dollars",
+        "5 millions de dollars",
+        "7 millions de dollars",
+        "9 millions de dollars"
+      ],
+      "bonne": 0,
+      "explication": "2 millions de dollars. C'est l'image inversée de la question 4 : le 7 appartient à l'Union européenne."
+    },
+    {
+      "id": "2016-11",
+      "n": 11,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Lors de la visite officielle de SM Mohammed VI en Chine, le premier accord signé concerne le domaine :",
+      "options": [
+        "de l'énergie",
+        "militaire",
+        "de l'industrie",
+        "de la pêche côtière"
+      ],
+      "bonne": 1,
+      "explication": "Le premier des seize accords est militaire. Les autres domaines existent aussi dans le texte, mais pas en première place."
+    },
+    {
+      "id": "2016-12",
+      "n": 12,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Les entreprises chinoises implantées au Maroc opèrent pour la majorité dans les secteurs :",
+      "options": [
+        "de l'informatique et des télécommunications",
+        "de l'informatique et de la pêche côtière",
+        "de l'informatique et de l'industrie automobile",
+        "de l'informatique et des énergies renouvelables"
+      ],
+      "bonne": 0,
+      "explication": "Informatique et télécommunications, avec Huawei et ZTE en exemple. La pêche est citée ensuite, comme un secteur de plus."
+    },
+    {
+      "id": "2016-13",
+      "n": 13,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "La société chinoise CNFC, basée à Agadir, opère dans le secteur :",
+      "options": [
+        "de la pêche côtière",
+        "des télécommunications",
+        "de l'informatique",
+        "de l'agriculture"
+      ],
+      "bonne": 0,
+      "explication": "La pêche côtière. Le nom de la société (China National Fisheries Corporation) contient la réponse : « fisheries » veut dire pêcheries."
+    },
+    {
+      "id": "2016-14",
+      "n": 14,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le montant en dollars investi par la Chine dans le continent africain s'élève à :",
+      "options": [
+        "10 milliards",
+        "11 milliards",
+        "12 milliards",
+        "13 milliards"
+      ],
+      "bonne": 1,
+      "explication": "11 milliards, sur les 75 investis chaque année hors de Chine. Les deux nombres sont demandés dans ce sujet (questions 14 et 18)."
+    },
+    {
+      "id": "2016-15",
+      "n": 15,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Lors de la visite royale en Chine, combien de conventions et de mémorandums ont été signés ?",
+      "options": [
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "bonne": 2,
+      "explication": "16, un nombre donné deux fois dans le texte. Un chiffre répété a de fortes chances d'être demandé."
+    },
+    {
+      "id": "2016-16",
+      "n": 16,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le montant des investissements chinois au Maroc porte sur :",
+      "options": [
+        "100 millions de dollars",
+        "150 millions de dollars",
+        "200 millions de dollars",
+        "250 millions de dollars"
+      ],
+      "bonne": 2,
+      "explication": "200 millions de dollars, réalisés par une trentaine d'entreprises. Attention à l'unité : millions pour le Maroc, milliards pour l'Afrique."
+    },
+    {
+      "id": "2016-17",
+      "n": 17,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "La société chinoise CNFC est basée à Agadir depuis :",
+      "options": [
+        "1978",
+        "1988",
+        "1998",
+        "2008"
+      ],
+      "bonne": 1,
+      "explication": "1988 : c'est la seule date ancienne du texte, toutes les autres sont de 2014 à 2016."
+    },
+    {
+      "id": "2016-18",
+      "n": 18,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le montant en dollars investi par la Chine en dehors de ses frontières s'élève à :",
+      "options": [
+        "60 milliards",
+        "65 milliards",
+        "70 milliards",
+        "75 milliards"
+      ],
+      "bonne": 3,
+      "explication": "75 milliards par an. Les 60 milliards du texte sont la somme que Pékin veut réserver à l'Afrique."
+    },
+    {
+      "id": "2016-19",
+      "n": 19,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "Le forum maroco-chinois organisé par la CGEM a eu lieu en :",
+      "options": [
+        "octobre 2014",
+        "novembre 2014",
+        "octobre 2015",
+        "novembre 2015"
+      ],
+      "bonne": 1,
+      "explication": "Novembre 2014. Deux éléments à fixer, le mois et l'année : chaque mauvaise réponse en change un."
+    },
+    {
+      "id": "2016-20",
+      "n": 20,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "La visite de Sa Majesté le Roi Mohammed VI à Pékin a débuté le :",
+      "options": [
+        "05 mai 2016",
+        "11 mai 2016",
+        "17 mai 2016",
+        "23 mai 2016"
+      ],
+      "bonne": 1,
+      "explication": "Le mercredi 11 mai 2016. L'article est daté du lendemain, ce qui aide à retrouver la réponse."
+    },
+    {
+      "id": "2016-21",
+      "n": 21,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "La somme de deux nombres entiers est 286. Si l'on ajoute 19 à chacun d'eux, l'un devient le quintuple de l'autre. Déterminer ces deux nombres.",
+      "options": [
+        "(56 ; 230)",
+        "(210 ; 76)",
+        "(251 ; 35)",
+        "(220 ; 66)"
+      ],
+      "bonne": 2,
+      "explication": "Après l'ajout, la somme vaut 286 + 38 = 324, soit 6 parts de 54. Le petit nombre est 54 − 19 = 35 et le grand 270 − 19 = 251."
+    },
+    {
+      "id": "2016-22",
+      "n": 22,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Les nombres suivants sont les termes d'une progression, donnez le terme suivant :\n0,0064 ; 0,032 ; 0,16 ; 0,8 ; 4 ; 20 ; …",
+      "options": [
+        "60",
+        "80",
+        "100",
+        "120"
+      ],
+      "bonne": 2,
+      "explication": "On multiplie chaque fois par 5 : 0,8 × 5 = 4, 4 × 5 = 20, 20 × 5 = 100. Commencer par les termes les plus simples."
+    },
+    {
+      "id": "2016-23",
+      "n": 23,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "En achetant 4 kg de pêches et 3 kg de tomates, j'ai payé 62 dirhams. Une semaine après, j'achète les mêmes produits pour 57,70 dirhams, car les pêches ont baissé de 20 % et les tomates ont augmenté de 25 %. Quel était le prix initial du kg de pêches ?",
+      "options": [
+        "10 dirhams",
+        "11 dirhams",
+        "12 dirhams",
+        "13 dirhams"
+      ],
+      "bonne": 1,
+      "explication": "On teste 11 : pêches 44 DH, donc tomates 18 DH. Ensuite 44 × 0,8 = 35,20 et 18 × 1,25 = 22,50, soit 57,70 DH. La même question a été posée en 2015 avec des bananes."
+    },
+    {
+      "id": "2016-24",
+      "n": 24,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Un bureau d'études a estimé les travaux de construction d'une école pour la commune X. Le terrassement et la maçonnerie sont évalués à 922 500 dirhams. Les autres lots représentent, en pourcentage de l'estimation totale :\nmenuiserie : 26 % ; plomberie-chauffage : 15 % ; installation électrique : 3,5 % ; peintures-vitrerie : 2,5 % ; planchers-carrelages : 8 %.\nQuel est le montant de l'estimation des travaux ?",
+      "options": [
+        "2 050 000 dirhams",
+        "2 150 000 dirhams",
+        "2 200 000 dirhams",
+        "2 250 000 dirhams"
+      ],
+      "bonne": 0,
+      "explication": "Les autres lots font 55 %, donc le terrassement et la maçonnerie 45 %. 922 500 ÷ 45 = 20 500 pour 1 %, soit 2 050 000 DH."
+    },
+    {
+      "id": "2016-25",
+      "n": 25,
+      "epreuve": "problemes",
+      "type": "vitesse",
+      "enonce": "Un fabricant de photocopieuses garantit qu'une de ses machines peut réaliser une photocopie toutes les 2,5 secondes. À ce rythme, combien de photocopies peut-on effectuer en une heure ?",
+      "options": [
+        "1 300",
+        "1 340",
+        "1 400",
+        "1 440"
+      ],
+      "bonne": 3,
+      "explication": "Une heure compte 3 600 secondes : 3 600 ÷ 2,5 = 1 440. Pour diviser par 2,5, multiplier par 4 et diviser par 10."
+    },
+    {
+      "id": "2016-26",
+      "n": 26,
+      "epreuve": "problemes",
+      "type": "moyennes",
+      "enonce": "La moyenne de 6 nombres est égale à 19. Si on élimine un des 6 nombres, la moyenne devient égale à 21.\nQuelle est la valeur du nombre que l'on a éliminé ?",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "11"
+      ],
+      "bonne": 2,
+      "explication": "On passe par les sommes : 6 × 19 = 114 et 5 × 21 = 105. Le nombre éliminé est 114 − 105 = 9."
+    },
+    {
+      "id": "2016-27",
+      "n": 27,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Trouver le nombre qui manque, au croisement d'une colonne et d'une ligne.\nColonne : 147 ; 56 ; ? ; 35 ; 91\nLigne : 121 ; 990 ; ? ; 22 ; 143",
+      "options": [
+        "49",
+        "111",
+        "154",
+        "165"
+      ],
+      "bonne": 2,
+      "explication": "La colonne contient des multiples de 7, la ligne des multiples de 11. Le nombre commun est un multiple de 77 : 154 = 77 × 2."
+    },
+    {
+      "id": "2016-28",
+      "n": 28,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Quatre ouvriers ayant une ancienneté de 12, 10, 8 et 7 ans respectivement reçoivent une prime globale de 7 400 dirhams. Cette prime sera partagée entre eux proportionnellement à leur ancienneté. Déterminer la part du quatrième ouvrier (7 ans d'ancienneté).",
+      "options": [
+        "1 200 dirhams",
+        "1 300 dirhams",
+        "1 400 dirhams",
+        "1 500 dirhams"
+      ],
+      "bonne": 2,
+      "explication": "12 + 10 + 8 + 7 = 37 parts. Une part vaut 7 400 ÷ 37 = 200 DH, donc le quatrième reçoit 7 × 200 = 1 400 DH."
+    },
+    {
+      "id": "2016-29",
+      "n": 29,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Une enquête est réalisée auprès de la population étudiante d'un campus universitaire. Cette enquête révèle que :\nles filles représentent 48 % de la population étudiante ;\nles étudiant(e)s en droit représentent 40 % de la population étudiante ;\nchez les étudiant(e)s en droit, 45 % sont des filles.\nLaquelle de ces affirmations est correcte ?",
+      "options": [
+        "45 % des filles étudient le droit",
+        "40 % des filles étudient le droit",
+        "37,5 % des filles étudient le droit",
+        "18 % des filles étudient le droit"
+      ],
+      "bonne": 2,
+      "explication": "Sur 100 étudiants : 40 en droit, dont 18 filles. Il y a 48 filles en tout, donc 18 ÷ 48 = 37,5 %. Le 18 % se rapporte à tous les étudiants, pas aux filles."
+    },
+    {
+      "id": "2016-30",
+      "n": 30,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Un producteur vend, le premier mois, 5 % de sa production. Le deuxième mois, il vend 12 % de sa production. Il lui reste alors 17 430 kg. Quelle est la quantité totale de sa production en kg ?",
+      "options": [
+        "20 500 kg",
+        "21 000 kg",
+        "21 500 kg",
+        "22 000 kg"
+      ],
+      "bonne": 1,
+      "explication": "Les deux ventes portent sur la production totale : 17 %, il reste 83 %. 17 430 ÷ 83 = 210, donc 21 000 kg. La question était déjà posée en 2015."
+    },
+    {
+      "id": "2016-31",
+      "n": 31,
+      "epreuve": "problemes",
+      "type": "intervalles",
+      "enonce": "Deux villages sont distants de 4,360 km. La route reliant les deux villages est bordée d'arbres de part et d'autre. Les arbres sont espacés de 15 m, et le premier arbre se trouve à 200 m de la sortie de chaque village. Combien y a-t-il d'arbres sur la route reliant les deux villages ?",
+      "options": [
+        "264",
+        "265",
+        "528",
+        "530"
+      ],
+      "bonne": 3,
+      "explication": "4 360 − 400 = 3 960 m plantés, soit 264 intervalles et 265 arbres par côté. Il y a deux côtés : 530. Les pièges : oublier le + 1, oublier le deuxième côté."
+    },
+    {
+      "id": "2016-32",
+      "n": 32,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Le père de Karim est de 23 ans son aîné. Dans 15 ans, la somme de leurs âges sera égale à 77 ans. Quel est l'âge du père de Karim ?",
+      "options": [
+        "35 ans",
+        "38 ans",
+        "41 ans",
+        "44 ans"
+      ],
+      "bonne": 0,
+      "explication": "Dans 15 ans, ils auront vieilli de 30 ans à eux deux : la somme actuelle est 47. Père : (47 + 23) ÷ 2 = 35 ans, Karim 12 ans."
+    },
+    {
+      "id": "2016-33",
+      "n": 33,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Une agence de voyage propose une croisière qui coûte S dirhams le premier jour et S/6 DH chaque jour supplémentaire. Quel est le coût en dirhams d'un voyage de J jours (J > 1) ?",
+      "options": [
+        "(S.J + 6S) / 6",
+        "6.S.J",
+        "(S.J + 5S) / 6",
+        "S.J / 6"
+      ],
+      "bonne": 2,
+      "explication": "S pour le premier jour, puis (J − 1) jours à S/6 : (6S + S.J − S) / 6 = (S.J + 5S) / 6. Contrôle avec J = 1 : on retrouve bien S."
+    },
+    {
+      "id": "2016-34",
+      "n": 34,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Quatre ouvriers, travaillant au même rythme, peuvent terminer les deux tiers d'un travail donné en 40 minutes. En combien de minutes un de ces ouvriers pourrait-il terminer les deux cinquièmes de ce même travail ?",
+      "options": [
+        "88 minutes",
+        "96 minutes",
+        "112 minutes",
+        "120 minutes"
+      ],
+      "bonne": 1,
+      "explication": "Les 2/3 demandent 4 × 40 = 160 minutes de travail, donc le tout 240. Les 2/5 de 240 font 96 minutes pour un seul ouvrier."
+    },
+    {
+      "id": "2016-35",
+      "n": 35,
+      "epreuve": "problemes",
+      "type": "ensembles",
+      "enonce": "Un jardin rectangulaire a pour dimensions 36 m sur 13 m. Il y a 2 allées de 2 m de large qui se croisent. Le reste du terrain est en pelouse. Quelle est l'aire de la pelouse ?",
+      "options": [
+        "372 m²",
+        "374 m²",
+        "376 m²",
+        "378 m²"
+      ],
+      "bonne": 1,
+      "explication": "On pousse les allées contre les bords : il reste un rectangle de 34 m sur 11 m, soit 374 m². En soustrayant les allées, ne pas compter deux fois le croisement de 4 m²."
+    },
+    {
+      "id": "2016-36",
+      "n": 36,
+      "epreuve": "problemes",
+      "type": "ensembles",
+      "enonce": "Parmi 38 étudiants de la 3e année filière commerce de l'ENCG, 26 apprennent l'espagnol, 15 l'allemand dont 8 apprennent aussi l'espagnol. Quel est le nombre d'étudiants de la 3e année filière commerce de l'ENCG qui n'apprennent aucune de ces langues ?",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "11"
+      ],
+      "bonne": 0,
+      "explication": "Au moins une langue : 26 + 15 − 8 = 33. Aucune : 38 − 33 = 5. On retire les 8 une fois, car ils sont comptés dans les deux groupes."
+    },
+    {
+      "id": "2016-37",
+      "n": 37,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Trois élèves se présentent aux élections des délégués d'une classe. L'un d'entre eux reçoit les 3/5 des voix et un autre les 3/4 des voix restantes. Quelle fraction de toutes les voix reçoit le troisième ?",
+      "options": [
+        "2/5",
+        "3/10",
+        "1/5",
+        "1/10"
+      ],
+      "bonne": 3,
+      "explication": "Il reste 2/5 des voix. Le troisième en reçoit le quart : 1/4 × 2/5 = 1/10."
+    },
+    {
+      "id": "2016-38",
+      "n": 38,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "Un serpent met une heure et demie pour faire le tour de son territoire en rampant. Quand il fait le même circuit dans l'autre sens, il ne met plus que 90 minutes. D'où vient la différence ?",
+      "options": [
+        "De la fatigue",
+        "Des obstacles",
+        "Aucune différence",
+        "Autre réponse"
+      ],
+      "bonne": 2,
+      "explication": "Une heure et demie, c'est 90 minutes. Il n'y a pas de différence : convertir avant de chercher une cause."
+    },
+    {
+      "id": "2016-39",
+      "n": 39,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Une élection a opposé deux candidats : X et Y. 70 % des électeurs ont voté pour Y. Parmi les électeurs qui ont participé à cette élection, 60 % sont des hommes. Sachant que 35 % des électeurs femmes ont voté pour X, quel est le pourcentage d'électeurs hommes qui ont voté pour Y ?",
+      "options": [
+        "28 %",
+        "36 %",
+        "44 %",
+        "52 %"
+      ],
+      "bonne": 2,
+      "explication": "Sur 100 électeurs : 40 femmes, dont 14 pour X et 26 pour Y. Y a 70 voix, donc 70 − 26 = 44 viennent des hommes. C'est 44 % de tous les électeurs ; rapporté aux seuls hommes, ce serait 73 %, absent des réponses."
+    },
+    {
+      "id": "2016-40",
+      "n": 40,
+      "epreuve": "problemes",
+      "type": "ensembles",
+      "enonce": "Les cinq membres de votre nouveau service se rencontrent pour la première fois et se saluent deux à deux par une poignée de main. Combien de poignées de main seront ainsi échangées pour que chacun ait salué tous les autres ?",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "25"
+      ],
+      "bonne": 0,
+      "explication": "Chacun serre 4 mains : 5 × 4 = 20, mais chaque poignée est comptée deux fois. 20 ÷ 2 = 10."
+    },
+    {
+      "id": "2016-41",
+      "n": 41,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "L'invité d'honneur du Salon international de l'édition et du livre (SIEL) qui s'est tenu à Casablanca du 11 au 21 février 2016 était :",
+      "options": [
+        "Les Émirats arabes unis",
+        "L'Arabie saoudite",
+        "La Communauté économique des États de l'Afrique de l'Ouest (CEDEAO)",
+        "L'Égypte"
+      ],
+      "bonne": 0,
+      "explication": "Les Émirats arabes unis étaient l'invité d'honneur de cette 22e édition. Le SIEL se tient à Rabat depuis 2022."
+    },
+    {
+      "id": "2016-42",
+      "n": 42,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Au Maroc, depuis 1997, le mandat du gouvernement est de :",
+      "options": [
+        "4 ans",
+        "5 ans",
+        "6 ans",
+        "7 ans"
+      ],
+      "bonne": 1,
+      "explication": "5 ans : c'est la durée du mandat de la Chambre des représentants, et le gouvernement est formé après son élection."
+    },
+    {
+      "id": "2016-43",
+      "n": 43,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "La commémoration de l'allégeance de Oued Eddahab est célébrée le :",
+      "options": [
+        "14 août",
+        "21 août",
+        "6 novembre",
+        "18 novembre"
+      ],
+      "bonne": 0,
+      "explication": "Le 14 août (1979). Le 21 août est la fête de la Jeunesse, le 6 novembre la Marche verte, le 18 novembre l'Indépendance."
+    },
+    {
+      "id": "2016-44",
+      "n": 44,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Quelle ville du Maroc a abrité le 32e Championnat d'Afrique des clubs vainqueurs de coupe de handball ?",
+      "options": [
+        "Agadir",
+        "Laâyoune",
+        "Marrakech",
+        "Tanger"
+      ],
+      "bonne": 1,
+      "explication": "Laâyoune, en mai 2016. Le club égyptien du Zamalek a gagné la finale contre l'Espérance de Tunis."
+    },
+    {
+      "id": "2016-45",
+      "n": 45,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "La journée mondiale de l'environnement est célébrée le :",
+      "options": [
+        "20 mars",
+        "22 avril",
+        "25 mai",
+        "5 juin"
+      ],
+      "bonne": 3,
+      "explication": "Le 5 juin, date d'ouverture de la conférence de Stockholm de 1972. Le 22 avril est le Jour de la Terre."
+    },
+    {
+      "id": "2016-46",
+      "n": 46,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Parmi les fleuves ci-dessous un seul se jette dans la Méditerranée. Lequel ?",
+      "options": [
+        "Moulouya",
+        "Sebou",
+        "Ghriss",
+        "Ziz"
+      ],
+      "bonne": 0,
+      "explication": "La Moulouya. Le Sebou se jette dans l'Atlantique ; le Ghriss et le Ziz coulent vers le Sahara."
+    },
+    {
+      "id": "2016-47",
+      "n": 47,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Le Festival international du film documentaire se tient annuellement au Maroc à :",
+      "options": [
+        "Khouribga",
+        "Marrakech",
+        "Tétouan",
+        "Tanger"
+      ],
+      "bonne": 0,
+      "explication": "Khouribga, qui accueille aussi le festival du cinéma africain. Un autre festival du documentaire, le FIDADOC, se tient à Agadir."
+    },
+    {
+      "id": "2016-48",
+      "n": 48,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Tayeb Saddiki, décédé le 5 février 2016, était :",
+      "options": [
+        "Philosophe",
+        "Historien",
+        "Dramaturge",
+        "Compositeur"
+      ],
+      "bonne": 2,
+      "explication": "Dramaturge, metteur en scène et comédien né à Essaouira, l'un des fondateurs du théâtre marocain moderne."
+    },
+    {
+      "id": "2016-49",
+      "n": 49,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "La dernière édition du Students Challenge au Maroc a eu lieu en :",
+      "options": [
+        "Janvier",
+        "Février",
+        "Mars",
+        "Avril"
+      ],
+      "bonne": 1,
+      "explication": "Ce raid étudiant dans le désert marocain se courait en février. L'énoncé ne donne pas l'année, et la course a ensuite été remplacée par le Bab el Raid.",
+      "reserve": true
+    },
+    {
+      "id": "2016-50",
+      "n": 50,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Le plan « Maroc Numeric 2013 » a été lancé en :",
+      "options": [
+        "2007",
+        "2009",
+        "2011",
+        "2013"
+      ],
+      "bonne": 1,
+      "explication": "2009. L'année du titre, 2013, est la fin du plan : c'est le piège."
+    },
+    {
+      "id": "2016-51",
+      "n": 51,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Que désigne le PNUD ?",
+      "options": [
+        "Programme des Nations unies pour le développement",
+        "Programme des Nations unies contre la déforestation",
+        "Plan des Nations unies pour le développement",
+        "Plan des Nations unies contre la déforestation"
+      ],
+      "bonne": 0,
+      "explication": "Le PNUD publie chaque année le rapport sur le développement humain et l'indice IDH."
+    },
+    {
+      "id": "2016-52",
+      "n": 52,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "La Fête ou Moussem des Roses se déroule à :",
+      "options": [
+        "El Kelâa des Sraghna",
+        "Kalâat Magouna",
+        "Lhajeb",
+        "Taliouine"
+      ],
+      "bonne": 1,
+      "explication": "Kalâat M'Gouna, dans la province de Tinghir, au mois de mai. Taliouine est connue pour le safran."
+    },
+    {
+      "id": "2016-53",
+      "n": 53,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "La 43e édition du Trophée Hassan II de golf s'est déroulée à :",
+      "options": [
+        "Agadir",
+        "Marrakech",
+        "Rabat",
+        "Settat"
+      ],
+      "bonne": 2,
+      "explication": "À Rabat, au Royal Golf Dar Es Salam, en 2016. Les éditions précédentes avaient eu lieu à Agadir, d'où la proposition A."
+    },
+    {
+      "id": "2016-54",
+      "n": 54,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Les prochaines élections législatives au Maroc auront lieu le :",
+      "options": [
+        "7 octobre 2016",
+        "9 octobre 2016",
+        "11 octobre 2016",
+        "13 octobre 2016"
+      ],
+      "bonne": 0,
+      "explication": "Le vendredi 7 octobre 2016 : la question a été posée trois mois avant. Des législatives ont eu lieu depuis, notamment le 8 septembre 2021.",
+      "reserve": true
+    },
+    {
+      "id": "2016-55",
+      "n": 55,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Le premier sommet humanitaire mondial s'est déroulé les 23 et 24 mai 2016 à :",
+      "options": [
+        "Genève",
+        "Istanbul",
+        "Londres",
+        "Paris"
+      ],
+      "bonne": 1,
+      "explication": "À Istanbul, en Turquie, à l'initiative du secrétaire général de l'ONU Ban Ki-moon."
+    },
+    {
+      "id": "2016-56",
+      "n": 56,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Le Printemps de la Poésie est organisé au Maroc chaque année à :",
+      "options": [
+        "Agadir",
+        "Casablanca",
+        "Fès",
+        "Marrakech"
+      ],
+      "bonne": 3,
+      "explication": "À Marrakech, au mois de mars. Fès a son propre rendez-vous, consacré au zajal, la poésie en arabe dialectal."
+    },
+    {
+      "id": "2016-57",
+      "n": 57,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Le Meeting international Mohammed VI d'athlétisme, premier meeting africain de la Ligue de diamant, a eu lieu à Rabat le :",
+      "options": [
+        "6 mai 2016",
+        "14 mai 2016",
+        "22 mai 2016",
+        "28 mai 2016"
+      ],
+      "bonne": 2,
+      "explication": "Le 22 mai 2016. Rabat est la première ville d'Afrique à entrer dans le circuit de la Ligue de diamant."
+    },
+    {
+      "id": "2016-58",
+      "n": 58,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Au Maroc, l'ANRT désigne :",
+      "options": [
+        "L'Agence nationale de réglementation des télécommunications",
+        "L'Agence nationale des régies des télécommunications",
+        "L'Alliance nationale des régies des télécommunications",
+        "L'Association nationale de réglementation des télécommunications"
+      ],
+      "bonne": 0,
+      "explication": "L'ANRT, créée par la loi 24-96, contrôle le marché du téléphone et d'internet."
+    },
+    {
+      "id": "2016-59",
+      "n": 59,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "À qui a été décerné le prix Nobel d'économie 2015 ?",
+      "options": [
+        "Lars Peter Hansen",
+        "Jean Tirole",
+        "Eugene F. Fama",
+        "Angus Deaton"
+      ],
+      "bonne": 3,
+      "explication": "Angus Deaton, pour son travail sur la consommation et la pauvreté. Tirole l'a reçu en 2014, Fama et Hansen en 2013."
+    },
+    {
+      "id": "2016-60",
+      "n": 60,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "La dynastie idrisside a régné :",
+      "options": [
+        "de 589 à 685",
+        "de 689 à 780",
+        "de 789 à 985",
+        "de 990 à 1189"
+      ],
+      "bonne": 2,
+      "explication": "De la fin du VIIIe siècle à la fin du Xe. Repère : Idriss Ier est proclamé à Volubilis vers 789."
+    },
+    {
+      "id": "2016-61",
+      "n": 61,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "La hauteur du Jbel Toubkal est de :",
+      "options": [
+        "3 945 m",
+        "4 071 m",
+        "4 165 m",
+        "4 255 m"
+      ],
+      "bonne": 2,
+      "explication": "4 165 m (4 167 m selon les mesures récentes). C'est le plus haut sommet d'Afrique du Nord, et 4 071 m est l'altitude du M'Goun."
+    },
+    {
+      "id": "2016-62",
+      "n": 62,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Quel Grec est connu comme « le père de la médecine » ?",
+      "options": [
+        "Socrate",
+        "Hippocrate",
+        "Théophraste",
+        "Érasistrate"
+      ],
+      "bonne": 1,
+      "explication": "Hippocrate, d'où le « serment d'Hippocrate » des médecins. Socrate est un philosophe."
+    },
+    {
+      "id": "2016-63",
+      "n": 63,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "En 2016, le nombre d'universités publiques marocaines est de :",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "bonne": 2,
+      "explication": "13 est le nombre donné par le ministère à cette époque, Al Quaraouiyine comprise. Les chiffres de 2017 en comptent 12 : la réponse dépend de l'année et de la façon de compter.",
+      "reserve": true
+    },
+    {
+      "id": "2016-64",
+      "n": 64,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "En quelle année le Maroc a-t-il remporté pour la première fois la Coupe d'Afrique des nations de futsal (mini-foot) ?",
+      "options": [
+        "2013",
+        "2014",
+        "2015",
+        "2016"
+      ],
+      "bonne": 3,
+      "explication": "En 2016, en Afrique du Sud, contre l'Égypte. Le Maroc a gardé son titre en 2020 et en 2024."
+    },
+    {
+      "id": "2016-65",
+      "n": 65,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "La dernière visite de SM le Roi Mohammed VI en Russie a eu lieu :",
+      "options": [
+        "en février",
+        "en mars",
+        "en avril",
+        "en mai"
+      ],
+      "bonne": 1,
+      "explication": "En mars 2016, à Moscou. « Dernière » s'entend à la date du concours, en juillet 2016 ; la visite en Chine a suivi en mai.",
+      "reserve": true
+    },
+    {
+      "id": "2016-66",
+      "n": 66,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Cloud computing signifie :",
+      "options": [
+        "Informatique en nuage",
+        "Logiciel de sauvegarde",
+        "Technologie smartphone",
+        "Unité de sauvegarde interne"
+      ],
+      "bonne": 0,
+      "explication": "« Cloud » veut dire nuage : les données et les logiciels sont sur des serveurs distants, accessibles par internet."
+    },
+    {
+      "id": "2016-67",
+      "n": 67,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quel est le plus petit État du monde ?",
+      "options": [
+        "Macao",
+        "Monaco",
+        "Saint-Martin",
+        "Le Vatican"
+      ],
+      "bonne": 3,
+      "explication": "Le Vatican (0,44 km²), puis Monaco (environ 2 km²). La question est revenue en 2017."
+    },
+    {
+      "id": "2016-68",
+      "n": 68,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Une de ces portes ne se trouve pas à Fès :",
+      "options": [
+        "Bab Boujloud",
+        "Bab Ftouh",
+        "Bab Charia",
+        "Bab Ksiba"
+      ],
+      "bonne": 3,
+      "explication": "Bab Ksiba est à Marrakech, dans le quartier de la Kasbah."
+    },
+    {
+      "id": "2016-69",
+      "n": 69,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "La capitale de l'Inde est :",
+      "options": [
+        "Bombay",
+        "Calcutta",
+        "Madras",
+        "New Delhi"
+      ],
+      "bonne": 3,
+      "explication": "New Delhi. Bombay est la capitale économique, et Calcutta a été la capitale jusqu'en 1911."
+    },
+    {
+      "id": "2016-70",
+      "n": 70,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Quelle dynastie a fondé la ville de Marrakech ?",
+      "options": [
+        "Les Almohades",
+        "Les Almoravides",
+        "Les Idrissides",
+        "Les Saadiens"
+      ],
+      "bonne": 1,
+      "explication": "Les Almoravides, vers 1070. Les Almohades y ont construit la Koutoubia, les Saadiens leurs tombeaux ; les Idrissides ont fondé Fès."
+    },
+    {
+      "id": "2016-71",
+      "n": 71,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Un événement qui a peu de chances de se produire est …",
+      "options": [
+        "inattendu",
+        "impossible",
+        "improbable",
+        "inhabituel"
+      ],
+      "bonne": 2,
+      "explication": "Improbable : peu probable, mais possible. Impossible veut dire aucune chance ; inattendu, que l'on n'attendait pas."
+    },
+    {
+      "id": "2016-72",
+      "n": 72,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "« Que chacun regagne sa chambre ! » Dans cette phrase, à quel mode est conjugué le verbe ?",
+      "options": [
+        "Indicatif",
+        "Impératif",
+        "Subjonctif",
+        "Conditionnel"
+      ],
+      "bonne": 2,
+      "explication": "Le subjonctif, introduit par « que », exprime ici un ordre à la troisième personne, que l'impératif ne possède pas."
+    },
+    {
+      "id": "2016-73",
+      "n": 73,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel mot ne contient pas de préfixe ?",
+      "options": [
+        "Désarmer",
+        "Discipline",
+        "Amoral",
+        "Monoski"
+      ],
+      "bonne": 1,
+      "explication": "Dés-armer, a-moral, mono-ski : on retire le début, il reste un mot. « Cipline » n'existe pas : « dis » n'est pas un préfixe ici."
+    },
+    {
+      "id": "2016-74",
+      "n": 74,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Conjuguez le verbe pouvoir au passé simple.",
+      "options": [
+        "Je pus",
+        "Je pue",
+        "Je put",
+        "Je pu"
+      ],
+      "bonne": 0,
+      "explication": "Je pus, tu pus, il put : les terminaisons en -us, -us, -ut. « Je pue » vient du verbe puer."
+    },
+    {
+      "id": "2016-75",
+      "n": 75,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Le contraire d'officieux est :",
+      "options": [
+        "incertain",
+        "officiel",
+        "provisoire",
+        "mérité"
+      ],
+      "bonne": 1,
+      "explication": "Officiel : annoncé par l'autorité. Officieux : qui vient d'une bonne source, mais sans confirmation publique."
+    },
+    {
+      "id": "2016-76",
+      "n": 76,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "On écrit :",
+      "options": [
+        "erronné",
+        "erroné",
+        "eroné",
+        "eronné"
+      ],
+      "bonne": 1,
+      "explication": "Erroné : deux r comme dans erreur, un seul n."
+    },
+    {
+      "id": "2016-77",
+      "n": 77,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "L'antonyme du mot beauté est :",
+      "options": [
+        "richesse",
+        "séduction",
+        "charme",
+        "laideur"
+      ],
+      "bonne": 3,
+      "explication": "L'antonyme est le contraire : laideur. Séduction et charme ont un sens voisin de beauté."
+    },
+    {
+      "id": "2016-78",
+      "n": 78,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Quel est le bon accord du participe passé du verbe acheter dans la phrase suivante : « Nous nous étions … des skis pour la saison des sports d'hiver. »",
+      "options": [
+        "achetée",
+        "achetées",
+        "achetés",
+        "acheté"
+      ],
+      "bonne": 3,
+      "explication": "Nous avions acheté quoi ? Des skis, placé après : pas d'accord. « Nous » veut dire « à nous »."
+    },
+    {
+      "id": "2016-79",
+      "n": 79,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Il faudrait que l'on expose tes :",
+      "options": [
+        "chefs-d'œuvres",
+        "chefs-d'œuvre",
+        "chef-d'œuvre",
+        "chef-d'œuvres"
+      ],
+      "bonne": 1,
+      "explication": "Des chefs-d'œuvre : le premier nom prend le s, « œuvre » reste au singulier, car c'est un complément."
+    },
+    {
+      "id": "2016-80",
+      "n": 80,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Comment se conjugue le verbe essuyer à la première personne du pluriel de l'imparfait de l'indicatif ?",
+      "options": [
+        "Nous essuyâmes",
+        "Nous essuions",
+        "Nous essuyions",
+        "Nous essuyons"
+      ],
+      "bonne": 2,
+      "explication": "Le radical garde son y et la terminaison est -ions : essuy-ions. Sans le i, « essuyons » est au présent."
+    },
+    {
+      "id": "2016-81",
+      "n": 81,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Cf. signifie :",
+      "options": [
+        "Confaire",
+        "Confert",
+        "Confére",
+        "Confère"
+      ],
+      "bonne": 3,
+      "explication": "Cf. est l'abréviation du latin « confer », « comparez, reportez-vous à ». Le mot exact n'est pas dans les réponses ; « confère » en est la forme la plus proche.",
+      "reserve": true
+    },
+    {
+      "id": "2016-82",
+      "n": 82,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Lequel de ces mots n'est pas un déterminant ?",
+      "options": [
+        "Le",
+        "On",
+        "Les",
+        "Un"
+      ],
+      "bonne": 1,
+      "explication": "« On » est un pronom, toujours sujet. Les autres sont des articles, placés devant un nom."
+    },
+    {
+      "id": "2016-83",
+      "n": 83,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Lequel de ces verbes est conjugué au subjonctif présent ?",
+      "options": [
+        "Que je finisse",
+        "Je finirais",
+        "Que j'eusse fini",
+        "J'aurais fini"
+      ],
+      "bonne": 0,
+      "explication": "« Je finirais » est au conditionnel présent, « que j'eusse fini » au subjonctif plus-que-parfait, « j'aurais fini » au conditionnel passé."
+    },
+    {
+      "id": "2016-84",
+      "n": 84,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel est l'intrus parmi ces mots ?",
+      "options": [
+        "Régicide",
+        "Homicide",
+        "Fongicide",
+        "Parricide"
+      ],
+      "bonne": 2,
+      "explication": "« -cide » veut dire qui tue. Un fongicide tue les champignons ; les trois autres mots désignent le meurtre d'une personne."
+    },
+    {
+      "id": "2016-85",
+      "n": 85,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Que signifie intra ?",
+      "options": [
+        "Auprès de",
+        "Privé de",
+        "À l'intérieur de",
+        "Vers"
+      ],
+      "bonne": 2,
+      "explication": "Intra : à l'intérieur, comme dans intraveineux. Ne pas confondre avec « inter », entre."
+    },
+    {
+      "id": "2016-86",
+      "n": 86,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Parmi les mots suivants, lequel n'est pas une conjonction de coordination ?",
+      "options": [
+        "Car",
+        "Mais",
+        "Or",
+        "Où"
+      ],
+      "bonne": 3,
+      "explication": "Mais, ou, et, donc, or, ni, car : « ou » s'y écrit sans accent. « Où » avec accent indique le lieu ou le temps."
+    },
+    {
+      "id": "2016-87",
+      "n": 87,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Quelle est la conjugaison correcte du verbe aller à la première personne du singulier du futur simple de l'indicatif ?",
+      "options": [
+        "Que j'aille",
+        "J'irai",
+        "Je vais",
+        "J'irais"
+      ],
+      "bonne": 1,
+      "explication": "Le futur finit en -ai, le conditionnel en -ais. Remplacer par « nous » : nous irons (futur), nous irions (conditionnel)."
+    },
+    {
+      "id": "2016-88",
+      "n": 88,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Quel est le verbe mal orthographié ?",
+      "options": [
+        "Interconnecter",
+        "Interrompre",
+        "Intercaler",
+        "Interjetter"
+      ],
+      "bonne": 3,
+      "explication": "On écrit interjeter, avec un seul t, comme jeter : « interjeter appel »."
+    },
+    {
+      "id": "2016-89",
+      "n": 89,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel est le synonyme d'incommensurable ?",
+      "options": [
+        "Incomplet",
+        "Innombrable",
+        "Incommode",
+        "Inconciliable"
+      ],
+      "bonne": 1,
+      "explication": "Incommensurable : trop grand pour être mesuré. « Innombrable », trop nombreux pour être compté, est la proposition la plus proche."
+    },
+    {
+      "id": "2016-90",
+      "n": 90,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Un seul des noms suivants est féminin. Lequel ?",
+      "options": [
+        "épiderme",
+        "épilogue",
+        "éphéméride",
+        "épisode"
+      ],
+      "bonne": 2,
+      "explication": "Une éphéméride : un calendrier dont on détache une feuille par jour. On dit un épiderme, un épilogue, un épisode."
+    },
+    {
+      "id": "2016-91",
+      "n": 91,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "À nos âges, on a besoin d'être :",
+      "options": [
+        "soigné",
+        "soigner",
+        "soignés",
+        "soignées"
+      ],
+      "bonne": 2,
+      "explication": "« À nos âges » montre que « on » veut dire « nous » : le participe se met au pluriel, soignés. Un infinitif est impossible après « être »."
+    },
+    {
+      "id": "2016-92",
+      "n": 92,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Quelle est la conjugaison du verbe pouvoir à la première personne du pluriel du conditionnel présent ?",
+      "options": [
+        "Nous pourrions",
+        "Nous puissions",
+        "Nous pourrons",
+        "Nous pouvions"
+      ],
+      "bonne": 0,
+      "explication": "Radical du futur (pourr-) et terminaison de l'imparfait (-ions). « Puissions » est un subjonctif, « pouvions » un imparfait."
+    },
+    {
+      "id": "2016-93",
+      "n": 93,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Quel mot ne s'accorde jamais au pluriel ?",
+      "options": [
+        "Nez",
+        "Bleu",
+        "Lundi",
+        "Ami"
+      ],
+      "bonne": 0,
+      "explication": "Un nom qui finit par s, x ou z ne change pas : un nez, des nez. On écrit des lundis, des bleus, des amis."
+    },
+    {
+      "id": "2016-94",
+      "n": 94,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel est le synonyme de ostensible ?",
+      "options": [
+        "onéreux",
+        "secret",
+        "visible",
+        "discret"
+      ],
+      "bonne": 2,
+      "explication": "Ostensible : fait pour être vu. Secret et discret sont des contraires, onéreux veut dire cher."
+    },
+    {
+      "id": "2016-95",
+      "n": 95,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Quelle est la forme correcte ?",
+      "options": [
+        "Il faut palier à la pénurie.",
+        "Il faut pallier à la pénurie.",
+        "Il faut palier la pénurie.",
+        "Il faut pallier la pénurie."
+      ],
+      "bonne": 3,
+      "explication": "Pallier prend deux l et se construit sans « à ». La question est revenue en 2017."
+    },
+    {
+      "id": "2016-96",
+      "n": 96,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Quelle est la phrase correcte ?",
+      "options": [
+        "Ils se sont cherchés querelle.",
+        "Ils se sont accusés mutuellement.",
+        "Elles se sont proposées de les recopier.",
+        "Ils se sont lavé à l'eau tiède."
+      ],
+      "bonne": 1,
+      "explication": "Accuser quelqu'un : « se » est objet direct, on accorde. On écrit : ils se sont cherché querelle, elles se sont proposé de…, ils se sont lavés à l'eau tiède."
+    },
+    {
+      "id": "2016-97",
+      "n": 97,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Compléter correctement la phrase suivante : « L'agrafe … qu'il avait … était … »",
+      "options": [
+        "rouillée … oubliée … tombé",
+        "rouillée … oubliée … tombée",
+        "rouillé … oublié … tombé",
+        "rouillée … oublié … tombée"
+      ],
+      "bonne": 1,
+      "explication": "« Agrafe » est féminin. Rouillée : adjectif ; oubliée : « que » placé avant ; tombée : auxiliaire être. Les trois mots s'accordent."
+    },
+    {
+      "id": "2016-98",
+      "n": 98,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Quelle phrase comporte un pronom démonstratif ?",
+      "options": [
+        "Mon corsage ressemble à cette chemise.",
+        "Cette question a déjà été évoquée.",
+        "Dans ce jeu, lui seul gagne.",
+        "Ce sera amusant."
+      ],
+      "bonne": 3,
+      "explication": "« Ce » est seul, sujet de « sera » : pronom. Devant un nom (cette chemise, ce jeu), c'est un déterminant."
+    },
+    {
+      "id": "2016-99",
+      "n": 99,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Complétez : « … riches qu'ils soient et … soient leurs possessions, je ne les crains pas. »",
+      "options": [
+        "quelque – quelles que",
+        "quelques – quelles que",
+        "quels que – quelles que",
+        "quel que – quelles que"
+      ],
+      "bonne": 0,
+      "explication": "Devant un adjectif, « quelque » veut dire « si » et reste invariable. Devant « être », on écrit en deux mots et on accorde : quelles que soient leurs possessions."
+    },
+    {
+      "id": "2016-100",
+      "n": 100,
+      "epreuve": "francais",
+      "type": "nombres",
+      "enonce": "223 s'écrit :",
+      "options": [
+        "deux cent vingt-trois",
+        "deux-cent vingt-trois",
+        "deux cents vingt-trois",
+        "deux-cent vingt trois"
+      ],
+      "bonne": 0,
+      "explication": "« Cent » suivi d'un autre nombre ne prend pas de s. Le trait d'union se met entre vingt et trois. L'orthographe de 1990 admet aussi deux-cent-vingt-trois, absent des réponses."
+    }
+  ]
+}

@@ -1,0 +1,1512 @@
+{
+  "annee": 2014,
+  "questions": [
+    {
+      "id": "2014-1",
+      "n": 1,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Le SIAM désigne :",
+      "options": [
+        "Le Salon International de l'Agriculture au Maroc",
+        "Le Salon de l'Industrie Agricole au Maroc",
+        "La Stratégie Internationale de l'Agriculture au Maroc",
+        "La Stratégie de l'Industrie Agricole au Maroc"
+      ],
+      "bonne": 0,
+      "explication": "Salon International de l'Agriculture au Maroc, organisé chaque printemps à Meknès. Le « I » est celui d'International, pas d'Industrie."
+    },
+    {
+      "id": "2014-2",
+      "n": 2,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "L'édition du SIAM 2014 est :",
+      "options": [
+        "La 6e édition",
+        "La 7e édition",
+        "La 8e édition",
+        "La 9e édition"
+      ],
+      "bonne": 3,
+      "explication": "C'était la neuvième. Un numéro d'édition est toujours demandé quand le texte parle d'un salon ou d'un festival."
+    },
+    {
+      "id": "2014-3",
+      "n": 3,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "La croissance du PIB agricole a mobilisé :",
+      "options": [
+        "23 milliards de DH d'investissement",
+        "33 milliards de DH d'investissement",
+        "53 milliards de DH d'investissement",
+        "63 milliards de DH d'investissement"
+      ],
+      "bonne": 2,
+      "explication": "53 milliards de dirhams, investis en cinq ans depuis le lancement du Plan Maroc Vert. Les quatre montants se terminent par 3 : seul le chiffre des dizaines est à retenir."
+    },
+    {
+      "id": "2014-4",
+      "n": 4,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "L'année 2014 a été désignée comme :",
+      "options": [
+        "Année internationale de l'agriculture familiale",
+        "Année internationale de l'agriculture solidaire",
+        "Année nationale de l'agriculture familiale",
+        "Année nationale de l'agriculture solidaire"
+      ],
+      "bonne": 0,
+      "explication": "Les Nations unies ont fait de 2014 l'Année internationale de l'agriculture familiale. « Solidaire » est le mot du Plan Maroc Vert, pas celui de l'ONU."
+    },
+    {
+      "id": "2014-5",
+      "n": 5,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "PMV signifie :",
+      "options": [
+        "Programme Maroc Vert",
+        "Projet Maroc Vert",
+        "Pilier du Maroc Vert",
+        "Plan Maroc Vert"
+      ],
+      "bonne": 3,
+      "explication": "Plan Maroc Vert, la stratégie agricole lancée en 2008. Elle repose sur deux piliers, d'où le piège de la réponse C."
+    },
+    {
+      "id": "2014-6",
+      "n": 6,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Depuis le démarrage du PMV, le pourcentage des projets de l'agriculture solidaire programmés et lancés est pas moins de :",
+      "options": [
+        "95 %",
+        "90 %",
+        "85 %",
+        "80 %"
+      ],
+      "bonne": 3,
+      "explication": "80 % des projets. L'autre pourcentage du paragraphe, 56 %, concerne les populations ciblées : chaque chiffre se retient avec ce qu'il mesure."
+    },
+    {
+      "id": "2014-7",
+      "n": 7,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Les différentes filières agricoles qui ont enregistré une croissance continue avec une progression importante sont :",
+      "options": [
+        "Les olives, les viandes blanches et le miel",
+        "Les olives, les viandes rouges et le lait",
+        "Les olives, les viandes rouges et le miel",
+        "Les olives, les viandes blanches et le lait"
+      ],
+      "bonne": null,
+      "explication": "La réponse était dans la fin de l'article, sur une page absente de la copie du livret que nous avons. Nous préférons ne pas en donner une au hasard. Pour une liste de trois éléments, retenir celui qui change d'une proposition à l'autre.",
+      "reserve": true
+    },
+    {
+      "id": "2014-8",
+      "n": 8,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Au cours de la période 2008-2012, le PIB agricole, en comparaison avec 2005-2007, s'est accru de près de :",
+      "options": [
+        "32 %",
+        "42 %",
+        "52 %",
+        "62 %"
+      ],
+      "bonne": 0,
+      "explication": "32 %, d'après le bilan du Plan Maroc Vert présenté par le ministère de l'Agriculture. La production, elle, avait augmenté de 43 % sur les mêmes périodes."
+    },
+    {
+      "id": "2014-9",
+      "n": 9,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "La thématique du SIAM 2014 est :",
+      "options": [
+        "L'agriculture solidaire",
+        "L'agriculture nationale",
+        "L'agriculture familiale",
+        "L'agriculture bio"
+      ],
+      "bonne": 2,
+      "explication": "L'agriculture familiale, comme l'année internationale décidée par l'ONU. C'est aussi le titre du texte."
+    },
+    {
+      "id": "2014-10",
+      "n": 10,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Le prolongement de l'exonération fiscale concerne :",
+      "options": [
+        "Les grands exploitants",
+        "Les agriculteurs espagnols",
+        "Les petits agriculteurs",
+        "Les agriculteurs français"
+      ],
+      "bonne": 2,
+      "explication": "Les petits agriculteurs. À partir de 2014, la loi de finances a commencé à imposer les grandes exploitations et a gardé l'exonération pour les petites et les moyennes."
+    },
+    {
+      "id": "2014-11",
+      "n": 11,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "La moyenne mondiale de la densité des forages est de plus de :",
+      "options": [
+        "10 puits par 100 km²",
+        "15 puits par 100 km²",
+        "20 puits par 100 km²",
+        "25 puits par 100 km²"
+      ],
+      "bonne": 0,
+      "explication": "Plus de 10 puits par 100 km², à comparer au chiffre marocain donné à côté, 0,04. Deux nombres comparés dans une phrase donnent souvent deux questions."
+    },
+    {
+      "id": "2014-12",
+      "n": 12,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le nombre de forages programmés pour 2014 est de :",
+      "options": [
+        "21",
+        "22",
+        "27",
+        "32"
+      ],
+      "bonne": 2,
+      "explication": "27 forages pour 2014, contre 4 réalisés en 2013."
+    },
+    {
+      "id": "2014-13",
+      "n": 13,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Selon l'ONHYM, le nombre de sociétés qui explorent le sous-sol marocain est de :",
+      "options": [
+        "22",
+        "32",
+        "34",
+        "38"
+      ],
+      "bonne": 2,
+      "explication": "34 sociétés. Ne pas confondre avec les 27 forages : la question 12 portait sur les puits, celle-ci porte sur les sociétés."
+    },
+    {
+      "id": "2014-14",
+      "n": 14,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "La densité des forages au Maroc est de :",
+      "options": [
+        "0,04 puits par 100 km²",
+        "0,4 puits par 100 km²",
+        "0,06 puits par 100 km²",
+        "0,6 puits par 100 km²"
+      ],
+      "bonne": 0,
+      "explication": "0,04 puits par 100 km². Pour un nombre décimal, compter les zéros pendant la lecture : 0,04 et 0,4 sont tous les deux proposés."
+    },
+    {
+      "id": "2014-15",
+      "n": 15,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Une opération de forage en onshore coûte :",
+      "options": [
+        "Entre 50 et 100 MDH",
+        "Entre 50 et 150 MDH",
+        "Entre 100 et 150 MDH",
+        "Entre 50 et 250 MDH"
+      ],
+      "bonne": 1,
+      "explication": "Entre 50 et 150 millions de dirhams à terre. Pour un intervalle, il faut retenir les deux bornes."
+    },
+    {
+      "id": "2014-16",
+      "n": 16,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "En mai 2014, le groupe irlandais Fastnet Oil & Gas a annoncé la découverte du pétrole en onshore à :",
+      "options": [
+        "Foum Lahcen",
+        "Foum Assaka",
+        "Essaouira",
+        "Tarfaya"
+      ],
+      "bonne": 1,
+      "explication": "Foum Assaka. L'énoncé contient une erreur : ce permis est en mer, donc offshore, et non onshore.",
+      "reserve": true
+    },
+    {
+      "id": "2014-17",
+      "n": 17,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Avant la révision du code des hydrocarbures, le Maroc exigeait une participation de 51 % dans :",
+      "options": [
+        "Les opérations d'exploitation",
+        "Les opérations de production",
+        "Les opérations d'exploration",
+        "Les opérations d'extraction"
+      ],
+      "bonne": 2,
+      "explication": "Les opérations d'exploration. Les quatre mots décrivent des étapes proches : seul le mot exact du texte compte."
+    },
+    {
+      "id": "2014-18",
+      "n": 18,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Depuis la révision du code des hydrocarbures, l'État limite sa participation à :",
+      "options": [
+        "25 %",
+        "40 %",
+        "45 %",
+        "51 %"
+      ],
+      "bonne": 0,
+      "explication": "25 %, contre 51 % avant la révision. Le texte oppose un avant et un après : la mauvaise réponse D est l'ancien chiffre."
+    },
+    {
+      "id": "2014-19",
+      "n": 19,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "L'investissement dans les installations et la production en offshore peut aller jusqu'à :",
+      "options": [
+        "10 milliards de DH",
+        "15 milliards de DH",
+        "20 milliards de DH",
+        "25 milliards de DH"
+      ],
+      "bonne": 2,
+      "explication": "20 milliards de dirhams en mer, contre 5 milliards à terre."
+    },
+    {
+      "id": "2014-20",
+      "n": 20,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "La superficie des bassins sédimentaires au Maroc est de :",
+      "options": [
+        "900 000 km²",
+        "970 000 km²",
+        "980 000 km²",
+        "990 000 km²"
+      ],
+      "bonne": 0,
+      "explication": "900 000 km², à terre et en mer. Le nombre rond est ici le bon."
+    },
+    {
+      "id": "2014-21",
+      "n": 21,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Quelle est la somme des cent premiers nombres entiers : 1 + 2 + 3 + … + 99 + 100 ?",
+      "options": [
+        "4950",
+        "5000",
+        "9900",
+        "9950"
+      ],
+      "bonne": null,
+      "explication": "La somme vaut 100 × 101 ÷ 2 = 5050, et 5050 n'est pas proposé. La réponse 4950 est la somme de 0 à 99, soit 99 × 100 ÷ 2 : c'est sans doute celle qu'attendait le jury, mais elle ne correspond pas à la somme écrite.",
+      "reserve": true
+    },
+    {
+      "id": "2014-22",
+      "n": 22,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "Un tournoi de tennis à élimination directe est organisé entre n joueurs. Combien de parties faut-il jouer, finale comprise ?",
+      "options": [
+        "n²",
+        "2n",
+        "n − 1",
+        "2n − 1"
+      ],
+      "bonne": 2,
+      "explication": "Chaque partie élimine un joueur. Pour garder un seul vainqueur, il faut éliminer n − 1 joueurs, donc jouer n − 1 parties. Vérification : 4 joueurs, 2 demi-finales et 1 finale, soit 3."
+    },
+    {
+      "id": "2014-23",
+      "n": 23,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Dans une entreprise, 25 % des employés sont des femmes, 35 % des employés sont des cadres et 20 % des cadres sont des femmes. Quel est le pourcentage d'hommes parmi les employés non cadres ?",
+      "options": [
+        "38 %",
+        "47 %",
+        "48 %",
+        "57 %"
+      ],
+      "bonne": 1,
+      "explication": "Sur 100 employés : 75 hommes et 35 cadres, dont 28 hommes. Il reste 75 − 28 = 47 hommes non cadres, soit 47 % de tous les employés. L'énoncé est mal rédigé : parmi les 65 non-cadres, la part des hommes serait 47 ÷ 65, environ 72 %, qui n'est pas proposée.",
+      "reserve": true
+    },
+    {
+      "id": "2014-24",
+      "n": 24,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "La production d'une entreprise a augmenté de 25 % en 2012 par rapport à 2011, puis baissé de 10 % en 2013 par rapport à 2012. Quel pourcentage de la production de 2011 a été réalisé en 2013 ?",
+      "options": [
+        "105,5 %",
+        "112,5 %",
+        "120,5 %",
+        "125,5 %"
+      ],
+      "bonne": 1,
+      "explication": "On multiplie les coefficients : 1,25 × 0,90 = 1,125, soit 112,5 %. Le piège est de faire 25 − 10 = 15."
+    },
+    {
+      "id": "2014-25",
+      "n": 25,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Un marchand possède deux qualités de thé. S'il mélange 4 kg de la première et 3 kg de la seconde, le kilo de mélange vaut 50 DH. S'il mélange 3 kg de la première et 4 kg de la seconde, le kilo vaut 60 DH. Quels sont les prix du kilo de chaque qualité ?",
+      "options": [
+        "(20 ; 50)",
+        "(20 ; 90)",
+        "(50 ; 20)",
+        "(90 ; 20)"
+      ],
+      "bonne": 1,
+      "explication": "4a + 3b = 350 et 3a + 4b = 420. En additionnant : a + b = 110. En soustrayant : b − a = 70. Donc a = 20 et b = 90."
+    },
+    {
+      "id": "2014-26",
+      "n": 26,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "J'ai quatre fois l'âge que vous aviez, quand j'avais l'âge que vous avez. J'ai quarante ans, quel âge avez-vous ?",
+      "options": [
+        "15",
+        "20",
+        "25",
+        "30"
+      ],
+      "bonne": 2,
+      "explication": "Vous aviez 40 ÷ 4 = 10 ans quand j'avais votre âge x. L'écart d'âge ne change pas : 40 − x = x − 10, donc x = 25."
+    },
+    {
+      "id": "2014-27",
+      "n": 27,
+      "epreuve": "problemes",
+      "type": "multiples",
+      "enonce": "Deux motards font une course sur un circuit. Anass fait un tour en 25 minutes, Mohammed en 30 minutes. Ils partent ensemble. Au bout de combien de temps Anass rattrape-t-il Mohammed ?",
+      "options": [
+        "100 mn",
+        "120 mn",
+        "150 mn",
+        "180 mn"
+      ],
+      "bonne": 2,
+      "explication": "Anass doit avoir un tour d'avance. Le plus petit multiple commun de 25 et 30 est 150 : Anass a fait 6 tours et Mohammed 5."
+    },
+    {
+      "id": "2014-28",
+      "n": 28,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "La somme de trois entiers naturels consécutifs m, n et p est égale à 72. Combien vaut m + p ?",
+      "options": [
+        "36",
+        "38",
+        "46",
+        "48"
+      ],
+      "bonne": 3,
+      "explication": "Le nombre du milieu est 72 ÷ 3 = 24, donc les trois nombres sont 23, 24 et 25. m + p = 48, le double du nombre du milieu."
+    },
+    {
+      "id": "2014-29",
+      "n": 29,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Quelle est la plus grande valeur ?",
+      "options": [
+        "8^14",
+        "16^11",
+        "2^41",
+        "64^6"
+      ],
+      "bonne": 1,
+      "explication": "On écrit tout en puissances de 2 : 8^14 = 2^42, 16^11 = 2^44, 64^6 = 2^36. Le plus grand exposant est 44."
+    },
+    {
+      "id": "2014-30",
+      "n": 30,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Quel nombre complète la suite 10, 17, 27, 44, 71, … ?",
+      "options": [
+        "115",
+        "117",
+        "119",
+        "129"
+      ],
+      "bonne": 0,
+      "explication": "Chaque terme est la somme des deux précédents : 10 + 17 = 27, 17 + 27 = 44, 27 + 44 = 71, donc 44 + 71 = 115."
+    },
+    {
+      "id": "2014-31",
+      "n": 31,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Quelle chaîne de caractères remplace le point d'interrogation, commun à la ligne et à la colonne ?\nLigne : JUL ; PMU ; BUK ; ZAU ; ?\nColonne : ? ; HCF ; XQC ; MCL ; PBC",
+      "options": [
+        "YUC",
+        "YCU",
+        "UYC",
+        "UCY"
+      ],
+      "bonne": 0,
+      "explication": "Dans la ligne, la lettre U est en 2e, 3e, 2e puis 3e position : la suivante l'a en 2e. Dans la colonne, la lettre C est en 2e, 3e, 2e, 3e position après la case cherchée : cette case l'a donc en 3e. U en 2e et C en 3e : YUC."
+    },
+    {
+      "id": "2014-32",
+      "n": 32,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Le chiffre d'affaires d'une entreprise baisse de 20 %, puis de 50 %. De quel pourcentage doit-il augmenter pour revenir à son niveau de départ ?",
+      "options": [
+        "150 %",
+        "200 %",
+        "225 %",
+        "250 %"
+      ],
+      "bonne": 0,
+      "explication": "Sur 100 : 80, puis 40. Pour repasser de 40 à 100, il faut ajouter 60, soit 60 ÷ 40 = 150 %."
+    },
+    {
+      "id": "2014-33",
+      "n": 33,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Dans un restaurant, 40 % des clients ont pris une pizza, 1/7 un gratin et les 16 autres des pâtes. Combien de plats ont été servis ?",
+      "options": [
+        "30",
+        "32",
+        "35",
+        "38"
+      ],
+      "bonne": 2,
+      "explication": "2/5 + 1/7 = 14/35 + 5/35 = 19/35. Les pâtes représentent 16/35 du total, et 16 clients : il y a donc 35 plats."
+    },
+    {
+      "id": "2014-34",
+      "n": 34,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Quel nombre remplace le point d'interrogation, commun à la ligne et à la colonne ?\nColonne : 81 ; 100 ; ? ; 16 ; 49\nLigne : 40 ; 45 ; 155 ; 800 ; ?",
+      "options": [
+        "49",
+        "125",
+        "205",
+        "225"
+      ],
+      "bonne": 3,
+      "explication": "La colonne ne contient que des carrés, la ligne que des multiples de 5. Seul 225 est les deux à la fois : 15² = 225."
+    },
+    {
+      "id": "2014-35",
+      "n": 35,
+      "epreuve": "problemes",
+      "type": "moyennes",
+      "enonce": "Un candidat passe quatre épreuves de coefficients 2, 3, 6 et 2. Il a obtenu 12, 6 et 9 aux trois premières. Quelle note minimale doit-il avoir à la dernière pour obtenir 10 de moyenne ?",
+      "options": [
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "bonne": 2,
+      "explication": "Il faut 10 × 13 = 130 points. Il en a 24 + 18 + 54 = 96. Il en manque 34, à diviser par le coefficient 2 : 17."
+    },
+    {
+      "id": "2014-36",
+      "n": 36,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Dans une basse-cour, il y a des poules et des lapins : 22 têtes et 72 pattes. Combien y a-t-il de lapins ?",
+      "options": [
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "bonne": 1,
+      "explication": "Si tous étaient des poules, il y aurait 44 pattes. Les 28 pattes en trop viennent des lapins, 2 de plus chacun : 14 lapins."
+    },
+    {
+      "id": "2014-37",
+      "n": 37,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Un contremaître partage 8730 DH entre deux ouvriers payés au même salaire horaire. Le premier a travaillé 13 jours à 7 heures par jour, le second 20 jours à 10 heures par jour. Combien reçoit chacun ?",
+      "options": [
+        "(2710 ; 6020)",
+        "(2700 ; 6030)",
+        "(2730 ; 6000)",
+        "(2705 ; 6025)"
+      ],
+      "bonne": 2,
+      "explication": "13 × 7 = 91 heures et 20 × 10 = 200 heures, soit 291 heures. 8730 ÷ 291 = 30 DH l'heure. Les parts sont 2730 et 6000."
+    },
+    {
+      "id": "2014-38",
+      "n": 38,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Quelle est la moitié du quart du tiers de 252 ?",
+      "options": [
+        "21/3",
+        "63/2",
+        "15/3",
+        "21/2"
+      ],
+      "bonne": 3,
+      "explication": "Le tiers de 252 est 84, le quart de 84 est 21, la moitié de 21 est 21/2."
+    },
+    {
+      "id": "2014-39",
+      "n": 39,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Un conseil municipal compte 37 membres. Il y a 21 hommes de plus que de femmes. Combien y a-t-il de femmes ?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "bonne": 3,
+      "explication": "37 − 21 = 16, partagé en deux : 8 femmes et 29 hommes. Vérification : 29 − 8 = 21."
+    },
+    {
+      "id": "2014-40",
+      "n": 40,
+      "epreuve": "problemes",
+      "type": "intervalles",
+      "enonce": "Un théâtre propose deux tarifs. Tarif A : 75 DH la place. Tarif B : 52,5 DH la place, avec une carte d'abonnement de 270 DH valable un an. À partir de combien de places a-t-on intérêt à s'abonner ?",
+      "options": [
+        "13",
+        "15",
+        "19",
+        "20"
+      ],
+      "bonne": 0,
+      "explication": "L'abonné gagne 22,5 DH par place. 270 ÷ 22,5 = 12 : à 12 places les deux tarifs sont égaux, l'abonnement devient intéressant à la 13e."
+    },
+    {
+      "id": "2014-41",
+      "n": 41,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Le MAT (Moghreb Athletic de Tétouan) a remporté le championnat du Maroc 2013/2014. C'est pour :",
+      "options": [
+        "la 1re fois",
+        "la 2e fois",
+        "la 3e fois",
+        "la 4e fois"
+      ],
+      "bonne": 1,
+      "explication": "C'était son deuxième titre, après celui de 2012."
+    },
+    {
+      "id": "2014-42",
+      "n": 42,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "En quelle année a eu lieu l'entrée en Bourse de Facebook ?",
+      "options": [
+        "2011",
+        "2012",
+        "2013",
+        "2014"
+      ],
+      "bonne": 1,
+      "explication": "En mai 2012, à New York, sur le Nasdaq. L'entreprise s'appelle Meta depuis 2021."
+    },
+    {
+      "id": "2014-43",
+      "n": 43,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Qui est le président du jury du dernier Festival international du film de Marrakech ?",
+      "options": [
+        "John Boorman",
+        "Martin Scorsese",
+        "Emir Kusturica",
+        "John Malkovich"
+      ],
+      "bonne": 1,
+      "explication": "Martin Scorsese présidait le jury de l'édition de décembre 2013. La réponse n'est valable qu'à la date du test, car le président change à chaque édition.",
+      "reserve": true
+    },
+    {
+      "id": "2014-44",
+      "n": 44,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Quel est le pays organisateur de la Coupe d'Afrique des nations 2015 ?",
+      "options": [
+        "Afrique du Sud",
+        "Libye",
+        "Maroc",
+        "Gabon"
+      ],
+      "bonne": 2,
+      "explication": "Le jour du test, c'était le Maroc. En novembre 2014, la compétition lui a été retirée après sa demande de report à cause d'Ebola, et elle s'est jouée en Guinée équatoriale.",
+      "reserve": true
+    },
+    {
+      "id": "2014-45",
+      "n": 45,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "En quelle année est décédé Nelson Mandela ?",
+      "options": [
+        "2011",
+        "2012",
+        "2013",
+        "2014"
+      ],
+      "bonne": 2,
+      "explication": "Il est mort le 5 décembre 2013, à 95 ans. Il avait été président de l'Afrique du Sud de 1994 à 1999."
+    },
+    {
+      "id": "2014-46",
+      "n": 46,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "La première station solaire du programme Noor est construite à :",
+      "options": [
+        "Ouarzazate",
+        "Boujdour",
+        "Tarfaya",
+        "Laâyoune"
+      ],
+      "bonne": 0,
+      "explication": "Noor I a été construite près de Ouarzazate et mise en service en 2016. Tarfaya est connue pour son parc éolien."
+    },
+    {
+      "id": "2014-47",
+      "n": 47,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "2014 correspond, dans le calendrier amazigh, à l'année :",
+      "options": [
+        "2964",
+        "3964",
+        "4964",
+        "5964"
+      ],
+      "bonne": 0,
+      "explication": "Le calendrier amazigh a 950 ans d'avance : 2014 + 950 = 2964. Il part de 950 avant J.-C."
+    },
+    {
+      "id": "2014-48",
+      "n": 48,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quelle est la capitale du Mali ?",
+      "options": [
+        "Tombouctou",
+        "Bamako",
+        "Ségou",
+        "Conakry"
+      ],
+      "bonne": 1,
+      "explication": "Bamako. Tombouctou et Ségou sont aussi des villes du Mali, Conakry est la capitale de la Guinée."
+    },
+    {
+      "id": "2014-49",
+      "n": 49,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "En quelle année a disparu l'URSS ?",
+      "options": [
+        "1989",
+        "1990",
+        "1992",
+        "1991"
+      ],
+      "bonne": 3,
+      "explication": "En décembre 1991. 1989 est l'année de la chute du mur de Berlin, 1990 celle de la réunification de l'Allemagne."
+    },
+    {
+      "id": "2014-50",
+      "n": 50,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Que sont les Casques bleus ?",
+      "options": [
+        "Les forces militaires de l'OTAN",
+        "Les forces militaires de l'ONU",
+        "Les forces de maintien de la paix de l'OTAN",
+        "Les forces de maintien de la paix de l'ONU"
+      ],
+      "bonne": 3,
+      "explication": "Les Casques bleus sont les forces de maintien de la paix de l'ONU. Le bleu est la couleur des Nations unies."
+    },
+    {
+      "id": "2014-51",
+      "n": 51,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Où se trouve le siège de l'UNICEF ?",
+      "options": [
+        "New York",
+        "La Haye",
+        "Genève",
+        "Bruxelles"
+      ],
+      "bonne": 0,
+      "explication": "À New York, comme celui de l'ONU. Genève accueille l'OMS, le HCR et l'OIT, La Haye la Cour internationale de justice."
+    },
+    {
+      "id": "2014-52",
+      "n": 52,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Quelle ville organise les Jeux olympiques d'été de 2016 ?",
+      "options": [
+        "Rio de Janeiro",
+        "Tokyo",
+        "Moscou",
+        "Madrid"
+      ],
+      "bonne": 0,
+      "explication": "Rio de Janeiro, première ville d'Amérique du Sud à les accueillir. Tokyo a suivi, avec les Jeux de 2020 disputés en 2021."
+    },
+    {
+      "id": "2014-53",
+      "n": 53,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Le penseur marocain Mahdi Elmandjra est décédé en 2014, au mois de :",
+      "options": [
+        "Juillet",
+        "Juin",
+        "Mai",
+        "Avril"
+      ],
+      "bonne": 1,
+      "explication": "Il est mort le 13 juin 2014 à Rabat, un mois avant le test. L'actualité des trois derniers mois est toujours à revoir."
+    },
+    {
+      "id": "2014-54",
+      "n": 54,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quel est le premier producteur et exportateur mondial de café ?",
+      "options": [
+        "Brésil",
+        "Colombie",
+        "Côte d'Ivoire",
+        "Costa Rica"
+      ],
+      "bonne": 0,
+      "explication": "Le Brésil, loin devant les autres. La Côte d'Ivoire est première pour le cacao, d'où le piège."
+    },
+    {
+      "id": "2014-55",
+      "n": 55,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Où s'est tenu le premier sommet de la Terre, en 1992 ?",
+      "options": [
+        "Londres",
+        "Rio de Janeiro",
+        "Buenos Aires",
+        "São Paulo"
+      ],
+      "bonne": 1,
+      "explication": "À Rio de Janeiro, en juin 1992. C'est là qu'est née la convention des Nations unies sur le climat, à l'origine des COP."
+    },
+    {
+      "id": "2014-56",
+      "n": 56,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "En quelle année le Maroc et la Tunisie ont-ils obtenu leur indépendance ?",
+      "options": [
+        "1956",
+        "1954",
+        "1958",
+        "1960"
+      ],
+      "bonne": 0,
+      "explication": "En mars 1956 pour les deux : le 2 mars pour le Maroc, le 20 mars pour la Tunisie."
+    },
+    {
+      "id": "2014-57",
+      "n": 57,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Quelle est la monnaie chinoise ?",
+      "options": [
+        "Lats",
+        "Yen",
+        "Loti",
+        "Yuan"
+      ],
+      "bonne": 3,
+      "explication": "Le yuan. Le yen est la monnaie du Japon, le loti celle du Lesotho, et le lats était celle de la Lettonie avant l'euro."
+    },
+    {
+      "id": "2014-58",
+      "n": 58,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Quel jour a lieu la fête de la musique ?",
+      "options": [
+        "1er mai",
+        "1er juin",
+        "21 mai",
+        "21 juin"
+      ],
+      "bonne": 3,
+      "explication": "Le 21 juin, jour du solstice d'été le plus souvent. Elle a été créée en France en 1982."
+    },
+    {
+      "id": "2014-59",
+      "n": 59,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Le papyrus est un symbole de la civilisation :",
+      "options": [
+        "romaine",
+        "byzantine",
+        "ottomane",
+        "égyptienne"
+      ],
+      "bonne": 3,
+      "explication": "La plante pousse au bord du Nil, et les Égyptiens de l'Antiquité en faisaient leur support d'écriture."
+    },
+    {
+      "id": "2014-60",
+      "n": 60,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Au Maroc, qui exerce le pouvoir législatif ?",
+      "options": [
+        "Le Parlement",
+        "Le Gouvernement",
+        "Le Conseil constitutionnel",
+        "Le Chef du Gouvernement"
+      ],
+      "bonne": 0,
+      "explication": "Le Parlement vote les lois (article 70 de la Constitution de 2011). Le Gouvernement exerce le pouvoir exécutif."
+    },
+    {
+      "id": "2014-61",
+      "n": 61,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Victor Hugo a écrit :",
+      "options": [
+        "Le Père Goriot",
+        "Madame Bovary",
+        "L'Assommoir",
+        "Les Misérables"
+      ],
+      "bonne": 3,
+      "explication": "Les Misérables, en 1862. Le Père Goriot est de Balzac, Madame Bovary de Flaubert, L'Assommoir de Zola."
+    },
+    {
+      "id": "2014-62",
+      "n": 62,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Les accords de Schengen concernent :",
+      "options": [
+        "l'industrie aéronautique",
+        "la production de fer et de charbon",
+        "la suppression des contrôles aux frontières",
+        "la politique étrangère et de défense commune"
+      ],
+      "bonne": 2,
+      "explication": "Ils suppriment les contrôles aux frontières entre les pays signataires. Le charbon et l'acier renvoient à la CECA, créée en 1951."
+    },
+    {
+      "id": "2014-63",
+      "n": 63,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "La Marche verte a eu lieu en 1975, au mois de :",
+      "options": [
+        "septembre",
+        "octobre",
+        "novembre",
+        "décembre"
+      ],
+      "bonne": 2,
+      "explication": "Le 6 novembre 1975, avec 350 000 participants. Elle avait été annoncée le 16 octobre, d'où le piège de la réponse B."
+    },
+    {
+      "id": "2014-64",
+      "n": 64,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Lequel de ces pays ne fait pas partie de la zone euro ?",
+      "options": [
+        "Italie",
+        "Grèce",
+        "Suède",
+        "Autriche"
+      ],
+      "bonne": 2,
+      "explication": "La Suède est dans l'Union européenne mais a gardé la couronne : les Suédois ont refusé l'euro par référendum en 2003."
+    },
+    {
+      "id": "2014-65",
+      "n": 65,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Qui est surnommé « le père de sa Nation » et « Mahatma » ?",
+      "options": [
+        "Hô Chi Minh",
+        "Mao Zedong",
+        "Jawaharlal Nehru",
+        "Mohandas Gandhi"
+      ],
+      "bonne": 3,
+      "explication": "Mohandas Gandhi. « Mahatma » signifie « grande âme ». Nehru a été le premier chef de gouvernement de l'Inde indépendante."
+    },
+    {
+      "id": "2014-66",
+      "n": 66,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Quel fruit est associé à Newton ?",
+      "options": [
+        "La poire",
+        "La pomme",
+        "La cerise",
+        "La banane"
+      ],
+      "bonne": 1,
+      "explication": "La pomme, dont la chute lui aurait inspiré la loi de la gravitation universelle."
+    },
+    {
+      "id": "2014-67",
+      "n": 67,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Qu'est-ce que le MP3 ?",
+      "options": [
+        "Un protocole d'échange de fichiers",
+        "Un format de compression de données",
+        "Une méthode de protection de fichiers",
+        "Un site pour télécharger gratuitement de la musique"
+      ],
+      "bonne": 1,
+      "explication": "Un format de compression pour les fichiers audio : il réduit leur taille en supprimant des sons peu audibles."
+    },
+    {
+      "id": "2014-68",
+      "n": 68,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "En 2014, une femme a été nommée wali pour la première fois au Maroc. De quelle région ?",
+      "options": [
+        "Chaouia-Ourdigha",
+        "Doukkala-Abda",
+        "Marrakech-Tansift-El Haouz",
+        "Gharb-Chrarda-Beni Hssen"
+      ],
+      "bonne": 3,
+      "explication": "Zineb El Adaoui a été nommée wali de la région Gharb-Chrarda-Beni Hssen, à Kénitra. Cette région a été réunie à celle de Rabat-Salé en 2015."
+    },
+    {
+      "id": "2014-69",
+      "n": 69,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Lequel de ces pays le roi Mohammed VI n'a-t-il pas visité pendant sa tournée africaine de février et mars 2014 ?",
+      "options": [
+        "Cameroun",
+        "Côte d'Ivoire",
+        "Gabon",
+        "Mali"
+      ],
+      "bonne": 0,
+      "explication": "La tournée est passée par le Mali, la Côte d'Ivoire, la Guinée et le Gabon. Le Cameroun n'en faisait pas partie."
+    },
+    {
+      "id": "2014-70",
+      "n": 70,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Qui a reçu le prix Nobel de la paix 2013 ?",
+      "options": [
+        "Barack Obama",
+        "l'Union européenne",
+        "le Comité international de la Croix-Rouge",
+        "l'Organisation pour l'interdiction des armes chimiques"
+      ],
+      "bonne": 3,
+      "explication": "L'Organisation pour l'interdiction des armes chimiques. L'Union européenne l'avait reçu en 2012 et Barack Obama en 2009."
+    },
+    {
+      "id": "2014-71",
+      "n": 71,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "La chambre que ma sœur m'avait … contenait une armoire verte.",
+      "options": [
+        "prêter",
+        "prêtée",
+        "prêtez",
+        "prêté"
+      ],
+      "bonne": 1,
+      "explication": "Avec avoir, le participe s'accorde avec le complément d'objet direct placé avant : « que » reprend « la chambre », féminin singulier."
+    },
+    {
+      "id": "2014-72",
+      "n": 72,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Une nécropole est :",
+      "options": [
+        "un cimetière",
+        "un sanctuaire",
+        "une stèle",
+        "un temple"
+      ],
+      "bonne": 0,
+      "explication": "« Nécro » veut dire mort et « polis » cité : une cité des morts, donc un grand cimetière antique."
+    },
+    {
+      "id": "2014-73",
+      "n": 73,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Éliminez l'intrus :",
+      "options": [
+        "Chou",
+        "Caillou",
+        "Pou",
+        "Écrou"
+      ],
+      "bonne": 3,
+      "explication": "Chou, caillou et pou prennent un x au pluriel, comme bijou, genou, hibou et joujou. Écrou prend un s : des écrous."
+    },
+    {
+      "id": "2014-74",
+      "n": 74,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Le verbe « résoudre », à la 3e personne du singulier du passé composé, donne :",
+      "options": [
+        "Il a résout",
+        "Il a résolu",
+        "Il a résoud",
+        "Il a résolut"
+      ],
+      "bonne": 1,
+      "explication": "Le participe passé est « résolu ». « Il résolut », avec un t, est le passé simple."
+    },
+    {
+      "id": "2014-75",
+      "n": 75,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Lequel de ces mots fait son pluriel en « aux » ?",
+      "options": [
+        "Chacal",
+        "Journal",
+        "Festival",
+        "Bal"
+      ],
+      "bonne": 1,
+      "explication": "Un journal, des journaux. Chacal, festival et bal font partie des exceptions qui prennent un s, comme carnaval et récital."
+    },
+    {
+      "id": "2014-76",
+      "n": 76,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Quel mot est mal orthographié ?",
+      "options": [
+        "négligence",
+        "vigilence",
+        "réticence",
+        "prudence"
+      ],
+      "bonne": 1,
+      "explication": "On écrit « vigilance », avec un a, comme l'adjectif « vigilant ». L'adjectif donne la voyelle : prudent, prudence."
+    },
+    {
+      "id": "2014-77",
+      "n": 77,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Dans la phrase « J'ai perdu la montre que j'aimais tant. », le mot « que » est :",
+      "options": [
+        "une conjonction de coordination",
+        "un pronom neutre",
+        "un pronom interrogatif",
+        "un pronom relatif"
+      ],
+      "bonne": 3,
+      "explication": "« Que » remplace « la montre » et introduit une proposition relative : c'est un pronom relatif."
+    },
+    {
+      "id": "2014-78",
+      "n": 78,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Laquelle de ces phrases est à la forme active ?",
+      "options": [
+        "Les coupables seront bientôt identifiés.",
+        "Les remords le hantent.",
+        "Certaines règles ont été rappelées.",
+        "Il fut emmené par deux gardiens."
+      ],
+      "bonne": 1,
+      "explication": "Dans la phrase B, le sujet « les remords » fait l'action. Les trois autres ont l'auxiliaire être et un sujet qui subit l'action."
+    },
+    {
+      "id": "2014-79",
+      "n": 79,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Le verbe « guérir », à la 1re personne du singulier du subjonctif présent, donne :",
+      "options": [
+        "Que je guérie",
+        "Que je guéris",
+        "Que je guérisse",
+        "Que j'aie guéris"
+      ],
+      "bonne": 2,
+      "explication": "Guérir est du 2e groupe : le subjonctif présent se forme avec -iss-, « que je guérisse ». La réponse D serait un subjonctif passé, écrit sans s."
+    },
+    {
+      "id": "2014-80",
+      "n": 80,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "« … soit la question, il y a toujours … réponse du meilleur cru. »",
+      "options": [
+        "Quelle que / quelle que",
+        "Quelque / quelle que",
+        "Quelque / quelque",
+        "Quelle que / quelque"
+      ],
+      "bonne": 3,
+      "explication": "Devant le verbe être au subjonctif, on écrit « quelle que » en deux mots, accordé avec « question ». Devant un nom, « quelque » s'écrit en un mot."
+    },
+    {
+      "id": "2014-81",
+      "n": 81,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel est le synonyme de « donation » ?",
+      "options": [
+        "Don",
+        "Édification",
+        "Distribution",
+        "Concession"
+      ],
+      "bonne": 0,
+      "explication": "Une donation est un don, fait devant notaire quand il s'agit de droit. Une concession est un droit accordé ou un point que l'on cède."
+    },
+    {
+      "id": "2014-82",
+      "n": 82,
+      "epreuve": "francais",
+      "type": "nombres",
+      "enonce": "« … exemplaires de ce livre ont été vendus. » Quelle écriture est correcte ?",
+      "options": [
+        "Cinq million cinq cent milles",
+        "Un million huit-cents mille",
+        "Six millions deux cent cinquante mille",
+        "Neuf cent deux milles"
+      ],
+      "bonne": 2,
+      "explication": "« Million » est un nom et prend un s. « Mille » est invariable. « Cent » reste au singulier quand un autre nombre le suit."
+    },
+    {
+      "id": "2014-83",
+      "n": 83,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Quelle expression est correcte ?",
+      "options": [
+        "Des chaussures oranges",
+        "Des yeux marrons",
+        "Des vestes bleu clair",
+        "Des gants rose"
+      ],
+      "bonne": 2,
+      "explication": "Une couleur composée de deux mots est invariable : bleu clair. Orange et marron, tirés de noms de fruits, ne varient pas non plus. « Rose » s'accorde : des gants roses."
+    },
+    {
+      "id": "2014-84",
+      "n": 84,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Le participe présent du verbe « pourvoir » est :",
+      "options": [
+        "pourvoirant",
+        "pourvu",
+        "pourvoyent",
+        "pourvoyant"
+      ],
+      "bonne": 3,
+      "explication": "On part de « nous pourvoyons » et l'on remplace -ons par -ant : pourvoyant. « Pourvu » est le participe passé."
+    },
+    {
+      "id": "2014-85",
+      "n": 85,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "« … à vous, je me demande bien … vous vous ferez enfin à l'idée que vous avez tort ! »",
+      "options": [
+        "Quant / Quand",
+        "Qu'en / Quand",
+        "Quant / Quant",
+        "Quand / Qu'en"
+      ],
+      "bonne": 0,
+      "explication": "« Quant à » signifie « en ce qui concerne ». « Quand » se remplace par « à quel moment »."
+    },
+    {
+      "id": "2014-86",
+      "n": 86,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "« Les … invités que nous avons … sont partis … ailleurs. »",
+      "options": [
+        "Treizes – attendus – dînés",
+        "Treizes – attendu – dîné",
+        "Treize – attendus – dîner",
+        "Treize – attendu – dîné"
+      ],
+      "bonne": 2,
+      "explication": "« Treize » est invariable. « Attendus » s'accorde avec « que », mis pour les invités. Après « partis », on met l'infinitif : on dirait « partis manger »."
+    },
+    {
+      "id": "2014-87",
+      "n": 87,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel mot n'est pas synonyme des trois autres ?",
+      "options": [
+        "Division",
+        "Graduation",
+        "Échelle",
+        "Ratio"
+      ],
+      "bonne": 3,
+      "explication": "Division, graduation et échelle désignent les repères d'un instrument de mesure. Un ratio est un rapport entre deux grandeurs. La question est revenue en 2015."
+    },
+    {
+      "id": "2014-88",
+      "n": 88,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Quelle phrase est correcte ?",
+      "options": [
+        "Je vous serais gré de me renvoyer ces bordereaux signés.",
+        "Je vous saurais gré de me renvoyer ces bordereaux signés.",
+        "Je vous saurais gré de me renvoyé ces bordereaux signés.",
+        "Je vous saurai gré de me renvoyer ces bordereaux signés."
+      ],
+      "bonne": 1,
+      "explication": "L'expression est « savoir gré », pas « être gré ». La formule de politesse se met au conditionnel : « je vous saurais gré de » suivi de l'infinitif."
+    },
+    {
+      "id": "2014-89",
+      "n": 89,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Quel est le pluriel de « savoir-faire » ?",
+      "options": [
+        "Savoirs-faires",
+        "Savoir-faires",
+        "Savoir-faire",
+        "Savoirs-faire"
+      ],
+      "bonne": 2,
+      "explication": "Le mot est formé de deux verbes à l'infinitif : il est invariable, comme « savoir-vivre »."
+    },
+    {
+      "id": "2014-90",
+      "n": 90,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Quelle phrase est correcte ?",
+      "options": [
+        "La pièce qu'il a vu jouer l'a ému.",
+        "La pièce qu'il a vue jouer l'a ému.",
+        "La pièce qu'il a vu joué l'a ému.",
+        "La pièce qu'il a vue jouée l'a ému."
+      ],
+      "bonne": 0,
+      "explication": "Après « vu », on met l'infinitif. La pièce ne fait pas l'action de jouer, elle est jouée : « vu » reste invariable."
+    },
+    {
+      "id": "2014-91",
+      "n": 91,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "« Pourras-tu … demander si … enfants viendront aussi ? »",
+      "options": [
+        "leur / leur",
+        "leurs / leurs",
+        "leurs / leur",
+        "leur / leurs"
+      ],
+      "bonne": 3,
+      "explication": "Devant un verbe, « leur » est un pronom invariable. Devant un nom pluriel, c'est un déterminant : leurs enfants."
+    },
+    {
+      "id": "2014-92",
+      "n": 92,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Quelle est la bonne orthographe ?",
+      "options": [
+        "Accueillir",
+        "Acceuillir",
+        "Acueillir",
+        "Aceuillir"
+      ],
+      "bonne": 0,
+      "explication": "Deux c, puis « ueil » : le u suit le c pour garder le son « k », comme dans cueillir, recueil et orgueil."
+    },
+    {
+      "id": "2014-93",
+      "n": 93,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Dans quelle phrase le participe passé est-il mal accordé ?",
+      "options": [
+        "Ismaïl lui a vendu du pain.",
+        "Ce sont les fruits que lui a donné Adam.",
+        "Ayoub nous a regardés depuis sa fenêtre.",
+        "Brahim nous a parlé depuis sa fenêtre."
+      ],
+      "bonne": 1,
+      "explication": "Il faut « donnés » : « que » reprend « les fruits » et précède le verbe. Le sujet, Adam, est placé après, et c'est ce qui trompe."
+    },
+    {
+      "id": "2014-94",
+      "n": 94,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Trouvez l'erreur :",
+      "options": [
+        "Une télévision",
+        "Une espèce",
+        "Une bouteille",
+        "Une entracte"
+      ],
+      "bonne": 3,
+      "explication": "« Entracte » est masculin : un entracte. « Espèce » est toujours féminin, même dans « une espèce de camion »."
+    },
+    {
+      "id": "2014-95",
+      "n": 95,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "« Inas manifeste une aptitude réelle à apprécier des choses très diverses, sans aucun esprit exclusif. » On dit qu'elle est :",
+      "options": [
+        "éclectique",
+        "tolérante",
+        "dilettante",
+        "lymphatique"
+      ],
+      "bonne": 0,
+      "explication": "Éclectique : qui a des goûts variés. Un dilettante s'occupe d'une chose en amateur, une personne lymphatique manque d'énergie."
+    },
+    {
+      "id": "2014-96",
+      "n": 96,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Dans quelle phrase le verbe est-il mal accordé ?",
+      "options": [
+        "La foule, hargneuse, avançait.",
+        "Une bande de malfaiteurs traînaient.",
+        "Tout homme a droit à une vie digne.",
+        "Les étudiants ont bien géré leur temps."
+      ],
+      "bonne": 1,
+      "explication": "Le jury attendait « une bande de malfaiteurs traînait ». L'usage admet pourtant les deux accords après un nom collectif suivi d'un complément au pluriel : avec « bande » ou avec « malfaiteurs ».",
+      "reserve": true
+    },
+    {
+      "id": "2014-97",
+      "n": 97,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Dans quelle phrase le mot « fond » est-il mal orthographié ?",
+      "options": [
+        "Sa valise a été fouillée de fond en comble.",
+        "L'argent était prêté à fond perdu.",
+        "Il a étudié la gestion à fond.",
+        "Cette musique fait un très bon fond sonore."
+      ],
+      "bonne": 1,
+      "explication": "On écrit « à fonds perdu », car il s'agit d'argent : un fonds, avec un s même au singulier. « Fond » sans s est la partie la plus basse ou l'arrière-plan."
+    },
+    {
+      "id": "2014-98",
+      "n": 98,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Lequel de ces mots est féminin ?",
+      "options": [
+        "Convention",
+        "Contrat",
+        "Accord",
+        "Acte"
+      ],
+      "bonne": 0,
+      "explication": "Une convention. Presque tous les noms en -tion sont féminins, sauf bastion."
+    },
+    {
+      "id": "2014-99",
+      "n": 99,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Quel mot est mal orthographié ?",
+      "options": [
+        "exhaucer",
+        "exhorter",
+        "exhaustif",
+        "exhiber"
+      ],
+      "bonne": 0,
+      "explication": "Pour un vœu, on écrit « exaucer », sans h. « Exhausser », avec h et deux s, veut dire rendre plus haut."
+    },
+    {
+      "id": "2014-100",
+      "n": 100,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Lequel de ces verbes est du 3e groupe ?",
+      "options": [
+        "Munir",
+        "Mourir",
+        "Bondir",
+        "Finir"
+      ],
+      "bonne": 1,
+      "explication": "Mourir donne « nous mourons ». Munir, bondir et finir donnent -issons, la marque du 2e groupe."
+    }
+  ]
+}

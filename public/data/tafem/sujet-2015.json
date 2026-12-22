@@ -1,0 +1,1514 @@
+{
+  "annee": 2015,
+  "questions": [
+    {
+      "id": "2015-1",
+      "n": 1,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Depuis 2008, le Gabon a entrepris de réduire son endettement via :",
+      "options": [
+        "des initiatives PPTE et IADM",
+        "un soutien de la communauté financière internationale",
+        "un remboursement anticipé au Club de Paris",
+        "des programmes d'allègement de dettes"
+      ],
+      "bonne": 2,
+      "explication": "Le Gabon a remboursé en avance le Club de Paris. Les autres réponses sont vraies pour d'autres pays du texte, le Mali et le Sénégal : associer chaque fait à son pays."
+    },
+    {
+      "id": "2015-2",
+      "n": 2,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le Gabon est le :",
+      "options": [
+        "5e producteur de pétrole d'Afrique subsaharienne",
+        "5e producteur de pétrole du continent",
+        "2e producteur de pétrole d'Afrique subsaharienne",
+        "2e producteur de pétrole du continent"
+      ],
+      "bonne": 0,
+      "explication": "Cinquième, et seulement en Afrique subsaharienne. Un classement se retient avec deux informations : le rang et la zone."
+    },
+    {
+      "id": "2015-3",
+      "n": 3,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Selon le texte, parmi les pays suivants un est qualifié de « démocratie la plus stable de la région » :",
+      "options": [
+        "le Mali",
+        "le Gabon",
+        "le Burkina Faso",
+        "le Bénin"
+      ],
+      "bonne": 3,
+      "explication": "Le Bénin, « l'une des » démocraties les plus stables selon le texte. Le Mali et le Burkina Faso y sont cités pour leur instabilité."
+    },
+    {
+      "id": "2015-4",
+      "n": 4,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Entre 2003 et 2013, le Burkina Faso a récolté … de l'ensemble des IDE marocains à l'échelle continentale.",
+      "options": [
+        "3 %",
+        "5 %",
+        "8 %",
+        "10 %"
+      ],
+      "bonne": 2,
+      "explication": "8 % : c'est le seul pourcentage du texte. Un chiffre seul de son espèce est presque toujours demandé."
+    },
+    {
+      "id": "2015-5",
+      "n": 5,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Le premier producteur mondial de cacao est :",
+      "options": [
+        "le Bénin",
+        "le Cameroun",
+        "la Côte d'Ivoire",
+        "le Gabon"
+      ],
+      "bonne": 2,
+      "explication": "La Côte d'Ivoire. Chaque pays du texte a son produit : cacao, coton (Burkina Faso), or (Mali), bois et pétrole (Gabon)."
+    },
+    {
+      "id": "2015-6",
+      "n": 6,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Les pays enclavés de l'Hinterland sont :",
+      "options": [
+        "Niger, Burkina Faso et Mali",
+        "Bénin, Burkina Faso et Mali",
+        "Niger, Burkina Faso et Gabon",
+        "Bénin, Niger et Burkina Faso"
+      ],
+      "bonne": 0,
+      "explication": "Enclavé veut dire sans accès à la mer. Le Bénin et le Gabon ont une côte : ils ne peuvent pas être dans la liste."
+    },
+    {
+      "id": "2015-7",
+      "n": 7,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le Mali est le :",
+      "options": [
+        "3e producteur d'or du continent",
+        "5e producteur d'or du continent",
+        "3e producteur de coton du continent",
+        "5e producteur de coton du continent"
+      ],
+      "bonne": 0,
+      "explication": "Troisième producteur d'or. Le coton appartient au Burkina Faso, et le rang de cinquième au Gabon."
+    },
+    {
+      "id": "2015-8",
+      "n": 8,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le port autonome de Cotonou offre un accès à un marché de :",
+      "options": [
+        "150 millions de consommateurs",
+        "180 millions de consommateurs",
+        "200 millions de consommateurs",
+        "250 millions de consommateurs"
+      ],
+      "bonne": 2,
+      "explication": "200 millions de consommateurs. Le chiffre se trouve dans le dernier paragraphe, celui qu'on lit souvent trop vite."
+    },
+    {
+      "id": "2015-9",
+      "n": 9,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Le Forum Afrique Développement :",
+      "options": [
+        "a été organisé par Attijariwafa bank",
+        "a été organisé par Maroc Export",
+        "a été co-organisé par Attijariwafa bank et Maroc Export",
+        "a été co-organisé par Attijariwafa bank et la BAD"
+      ],
+      "bonne": 2,
+      "explication": "Deux organisateurs, cités dès la première phrase. Les réponses A et B n'en donnent qu'un : elles sont incomplètes."
+    },
+    {
+      "id": "2015-10",
+      "n": 10,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le Gabon est le :",
+      "options": [
+        "5e producteur de bois d'Afrique subsaharienne",
+        "5e producteur de bois du continent",
+        "2e producteur de bois d'Afrique subsaharienne",
+        "2e producteur de bois du continent"
+      ],
+      "bonne": 3,
+      "explication": "Deuxième producteur africain de bois. C'est le miroir de la question 2 : pour le pétrole, cinquième d'Afrique subsaharienne."
+    },
+    {
+      "id": "2015-11",
+      "n": 11,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Parmi les points suivants, un ne figure pas dans le communiqué final du G7 :",
+      "options": [
+        "Immigration",
+        "Femmes",
+        "Ukraine",
+        "Économie et commerce"
+      ],
+      "bonne": 0,
+      "explication": "Le texte a six intertitres : Ukraine, terrorisme, économie et commerce, climat, santé, femmes. Les mémoriser donne la réponse."
+    },
+    {
+      "id": "2015-12",
+      "n": 12,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "L'objectif mondial de réduction des émissions de gaz à effet de serre dans le haut de la fourchette est de :",
+      "options": [
+        "50 % à 70 %",
+        "40 % à 70 %",
+        "25 % à 70 %",
+        "25 % à 40 %"
+      ],
+      "bonne": 1,
+      "explication": "De 40 à 70 % d'ici 2050 par rapport à 2010. Le 25 % du texte concerne les inégalités entre hommes et femmes."
+    },
+    {
+      "id": "2015-13",
+      "n": 13,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Sur le plan économique, le G7 s'engage à soutenir les investissements dans :",
+      "options": [
+        "l'éducation et les infrastructures",
+        "l'éducation et les énergies renouvelables",
+        "l'économie sociale et les infrastructures",
+        "l'énergie renouvelable et l'eau potable"
+      ],
+      "bonne": 0,
+      "explication": "L'éducation et les infrastructures. Les énergies renouvelables sont dans le paragraphe sur le climat, pas dans celui sur l'économie."
+    },
+    {
+      "id": "2015-14",
+      "n": 14,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Le G7 est solidaire de tous les pays et de toutes les régions touchés par le terrorisme, notamment :",
+      "options": [
+        "l'Irak, la Tunisie et le Nigeria",
+        "l'Irak, la Somalie et le Nigeria",
+        "l'Irak, la Syrie et le Nigeria",
+        "l'Irak, le Yémen et le Nigeria"
+      ],
+      "bonne": 0,
+      "explication": "Seul le deuxième pays change : c'est la Tunisie. La Syrie est bien dans le texte, mais dans une autre phrase."
+    },
+    {
+      "id": "2015-15",
+      "n": 15,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Le sommet du G7 s'est réuni :",
+      "options": [
+        "en Suisse",
+        "en France",
+        "au Canada",
+        "en Allemagne"
+      ],
+      "bonne": 3,
+      "explication": "En Allemagne, « sous la houlette » d'Angela Merkel. La réponse est dans l'introduction."
+    },
+    {
+      "id": "2015-16",
+      "n": 16,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Le G7 réaffirme son engagement à mobiliser 100 milliards de dollars par an pour des initiatives en faveur :",
+      "options": [
+        "du climat",
+        "des énergies renouvelables",
+        "de l'éducation et des infrastructures",
+        "de la lutte contre le terrorisme"
+      ],
+      "bonne": 0,
+      "explication": "Du climat, d'ici 2020, avec de l'argent public et privé. C'est le seul montant du texte."
+    },
+    {
+      "id": "2015-17",
+      "n": 17,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "Le G7 a réitéré son appel au respect du cessez-le-feu et au retrait des armes lourdes prévu dans les accords négociés à Minsk en :",
+      "options": [
+        "mai",
+        "avril",
+        "mars",
+        "février"
+      ],
+      "bonne": 3,
+      "explication": "En février. Retenir ensemble la ville et le mois : « Minsk, février »."
+    },
+    {
+      "id": "2015-18",
+      "n": 18,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Pendant les cinq années à venir, en matière de santé, combien de pays au moins seront aidés par le G7 ?",
+      "options": [
+        "25",
+        "40",
+        "60",
+        "70"
+      ],
+      "bonne": 2,
+      "explication": "Au moins 60 pays. Les trois autres nombres existent dans le texte, mais ce sont des pourcentages."
+    },
+    {
+      "id": "2015-19",
+      "n": 19,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Le G7 est favorable à la création d'un fonds mondial pour :",
+      "options": [
+        "la prévention des accidents du travail",
+        "la réduction des niveaux d'endettement",
+        "la mise en œuvre des réformes structurelles",
+        "l'éducation et les infrastructures"
+      ],
+      "bonne": 0,
+      "explication": "La prévention des accidents du travail, à la fin du paragraphe économique. Les autres réponses sont des engagements, sans fonds mondial."
+    },
+    {
+      "id": "2015-20",
+      "n": 20,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "Le G7 veut prendre des mesures afin de réduire de 25 % les inégalités homme-femme, en matière de taux d'activité, d'ici à :",
+      "options": [
+        "2050",
+        "2030",
+        "2025",
+        "2020"
+      ],
+      "bonne": 2,
+      "explication": "2025. Les autres dates du texte ont chacune leur sujet : 2020 pour les 100 milliards, 2050 pour les émissions."
+    },
+    {
+      "id": "2015-21",
+      "n": 21,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Si l'on augmente la longueur d'un rectangle de 4 m et sa largeur de 5 m, son aire augmente de 830 m². Si l'on diminue sa longueur de 3 m et sa largeur de 4 m, son aire diminue de 627 m².\nQuelle est la longueur du rectangle ?",
+      "options": [
+        "120 m",
+        "126 m",
+        "130 m",
+        "140 m"
+      ],
+      "bonne": 1,
+      "explication": "En développant : 5L + 4l = 810 et 4L + 3l = 639. On multiplie la première par 3 et la seconde par 4, puis on soustrait : L = 2 556 − 2 430 = 126 m (et l = 45 m)."
+    },
+    {
+      "id": "2015-22",
+      "n": 22,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Une entreprise fabrique des téléviseurs. Pour la dernière année, 5 353 unités sont sorties de ses chaînes de production. Le taux de progression de sa production par rapport à l'année précédente a été de 8 %. Combien d'unités (à l'unité inférieure) sont sorties des chaînes de production de cette entreprise l'année précédente ?",
+      "options": [
+        "4 389",
+        "4 722",
+        "4 956",
+        "5 003"
+      ],
+      "bonne": 2,
+      "explication": "On divise par 1,08 : 5 353 ÷ 1,08 ≈ 4 956,5. Retirer 8 % donnerait environ 4 925 : une hausse ne s'annule pas avec une baisse du même taux."
+    },
+    {
+      "id": "2015-23",
+      "n": 23,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Lors d'un référendum, 97 % des votants ont répondu « oui », 2 % « non » ; 2 428 bulletins furent blancs ou nuls. Quel fut le nombre de votants ?",
+      "options": [
+        "235 516",
+        "242 800",
+        "4 876",
+        "42 800"
+      ],
+      "bonne": 1,
+      "explication": "Les bulletins blancs ou nuls font 100 − 97 − 2 = 1 %. Si 1 % vaut 2 428, le total est 242 800."
+    },
+    {
+      "id": "2015-24",
+      "n": 24,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Dans un élevage, la progression du nombre de bêtes est de 20 % par an. En 2012, l'élevage comprenait 2 484 bêtes. En quelle année l'élevage comprenait-il 1 725 bêtes ?",
+      "options": [
+        "2008",
+        "2009",
+        "2010",
+        "2011"
+      ],
+      "bonne": 2,
+      "explication": "On avance depuis 1 725 : × 1,2 = 2 070, × 1,2 = 2 484. Deux ans séparent les deux nombres : 2010."
+    },
+    {
+      "id": "2015-25",
+      "n": 25,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Quelle fraction faut-il ajouter au numérateur et au dénominateur de 2/7 pour obtenir le double de 2/7 ?",
+      "options": [
+        "1/4",
+        "10/3",
+        "14/3",
+        "13/7"
+      ],
+      "bonne": 2,
+      "explication": "(2 + x) / (7 + x) = 4/7. Produit en croix : 14 + 7x = 28 + 4x, donc 3x = 14 et x = 14/3."
+    },
+    {
+      "id": "2015-26",
+      "n": 26,
+      "epreuve": "problemes",
+      "type": "ensembles",
+      "enonce": "Quel est le plus grand nombre de cubes de 1 cm d'arête que l'on peut faire rentrer dans un cube de 6 cm d'arête ?",
+      "options": [
+        "6",
+        "36",
+        "112",
+        "216"
+      ],
+      "bonne": 3,
+      "explication": "6 × 6 × 6 = 216. La réponse 36 ne compte qu'une seule couche."
+    },
+    {
+      "id": "2015-27",
+      "n": 27,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Un employé est rémunéré pour le quart de son travail au taux horaire plein, et pour le temps restant aux trois quarts du taux plein. Le taux horaire plein est de 66 DH. Quelle est sa rémunération pour 12 heures de travail ?",
+      "options": [
+        "580,5 DH",
+        "620,5 DH",
+        "643,5 DH",
+        "710,5 DH"
+      ],
+      "bonne": 2,
+      "explication": "3 heures à 66 DH font 198 DH. 9 heures à 49,50 DH font 445,50 DH. Total : 643,50 DH."
+    },
+    {
+      "id": "2015-28",
+      "n": 28,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Une hausse de 80 % suivie d'une baisse de 50 % donne le résultat suivant :",
+      "options": [
+        "Une baisse de 10 %",
+        "Une baisse de 15 %",
+        "Une hausse de 10 %",
+        "Une hausse de 15 %"
+      ],
+      "bonne": 0,
+      "explication": "1,8 × 0,5 = 0,9 : il reste 90 % du départ, donc une baisse de 10 %. On multiplie les coefficients, on n'additionne pas les taux."
+    },
+    {
+      "id": "2015-29",
+      "n": 29,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Dans une faculté des sciences juridiques, économiques et sociales, la progression du nombre des étudiants a été ces 5 dernières années la suivante : 5 790, 6 100, 6 420, 6 760 et 7 140. À quel effectif peut-on s'attendre l'année suivante ?",
+      "options": [
+        "7 500",
+        "7 550",
+        "7 600",
+        "7 650"
+      ],
+      "bonne": 2,
+      "explication": "Les écarts sont 310, 320, 340, 380. Ils augmentent de 10, 20, 40 : ce nombre double, donc 80. L'écart suivant est 460 et 7 140 + 460 = 7 600."
+    },
+    {
+      "id": "2015-30",
+      "n": 30,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "« Il est faux que l'économie de ce pays souffre à la fois d'une trop grande inflation et de taux d'intérêt trop élevés. »\nÀ quelle phrase cet énoncé est-il équivalent ?",
+      "options": [
+        "L'économie de ce pays ne souffre ni d'une trop grande inflation, ni de taux d'intérêt trop élevés.",
+        "L'économie de ce pays ne souffre pas d'une trop grande inflation ou ne souffre pas de taux d'intérêt trop élevés.",
+        "L'économie de ce pays ne souffre pas d'une trop grande inflation, mais bien de taux d'intérêt trop élevés.",
+        "L'économie de ce pays souffre d'une trop grande inflation, mais pas de taux d'intérêt trop élevés."
+      ],
+      "bonne": 1,
+      "explication": "Le contraire de « A et B » est « pas A ou pas B » : au moins un des deux problèmes est absent, sans savoir lequel. « Ni… ni » va trop loin."
+    },
+    {
+      "id": "2015-31",
+      "n": 31,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "Interrogé sur les causes d'une intoxication alimentaire, un biologiste tient devant vous un raisonnement confus, dont les étapes semblent en fait présentées dans le désordre :\na) Mais il n'y a aucune autre denrée avec laquelle celle-ci aurait pu entrer en contact.\nb) Donc la denrée contenait déjà des germes.\nc) Soit cette denrée contenait déjà des germes, soit elle a été contaminée par une bactérie externe.\nd) Et tous les contenants dans lesquels elle a transité étaient stériles.\ne) Or, elle n'a pu être contaminée de l'extérieur que par un contact avec une autre denrée infectée ou avec un contenant non stérile.\nDans quel ordre faut-il placer ces énoncés pour reconstituer le raisonnement ?",
+      "options": [
+        "a-d-e-b-c",
+        "a-e-c-d-b",
+        "c-a-e-d-b",
+        "c-e-a-d-b"
+      ],
+      "bonne": 3,
+      "explication": "On commence par l'alternative (c) et on finit par « donc » (b). Le « or » (e) annonce deux causes possibles, éliminées ensuite par a puis d : c-e-a-d-b."
+    },
+    {
+      "id": "2015-32",
+      "n": 32,
+      "epreuve": "problemes",
+      "type": "multiples",
+      "enonce": "332 ; 54 ; 92 ; 912 ; 36. Quel est l'intrus ?",
+      "options": [
+        "332",
+        "92",
+        "54",
+        "36"
+      ],
+      "bonne": 2,
+      "explication": "Tous sont divisibles par 4, sauf 54. Il suffit de regarder les deux derniers chiffres : 32, 92, 12 et 36 sont des multiples de 4."
+    },
+    {
+      "id": "2015-33",
+      "n": 33,
+      "epreuve": "problemes",
+      "type": "moyennes",
+      "enonce": "La moyenne arithmétique de trois nombres a, b et c est b². Que vaut c ?",
+      "options": [
+        "a + b²",
+        "b − a",
+        "b(3b − 1) − a",
+        "3b(3a − b) − 1"
+      ],
+      "bonne": 2,
+      "explication": "a + b + c = 3b², donc c = 3b² − b − a = b(3b − 1) − a. Une moyenne se transforme toujours en somme."
+    },
+    {
+      "id": "2015-34",
+      "n": 34,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "En achetant 4 kg de bananes et 3 kg de tomates, j'ai payé 62 DH. Une semaine après, j'achète les mêmes quantités pour 57,70 DH, car le prix de la banane a baissé de 20 % et celui de la tomate a augmenté de 25 %. Quel était le prix initial du kg de bananes ?",
+      "options": [
+        "10 DH",
+        "11 DH",
+        "12 DH",
+        "13 DH"
+      ],
+      "bonne": 1,
+      "explication": "On teste 11 : bananes 44 DH, tomates 18 DH. Ensuite 35,20 + 22,50 = 57,70 DH. La question est revenue en 2016 avec des pêches."
+    },
+    {
+      "id": "2015-35",
+      "n": 35,
+      "epreuve": "problemes",
+      "type": "multiples",
+      "enonce": "On cherche quatre nombres différents parmi les multiples des chiffres 2, 3, 5 ou 7. On sait que :\ndeux des nombres sont multiples de 2, deux sont multiples de 3, deux sont multiples de 5 et deux sont multiples de 7 ;\naucun nombre n'est à la fois multiple de 5 et de 7 ;\nla somme du plus petit et du plus grand nombre équivaut à celle des deux nombres intermédiaires.\nQuel est le plus grand des quatre nombres ?",
+      "options": [
+        "5",
+        "21",
+        "30",
+        "35"
+      ],
+      "bonne": 1,
+      "explication": "14, 15, 20 et 21 respectent toutes les conditions, avec 14 + 21 = 15 + 20 : le plus grand est 21. L'énoncé admet pourtant une autre solution, 5, 14, 21 et 30, dont le plus grand est 30.",
+      "reserve": true
+    },
+    {
+      "id": "2015-36",
+      "n": 36,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Un chantier occupe six personnes : un agent de maîtrise, trois agents qualifiés et deux ouvriers. On répartit une prime totale de 3 440,50 DH entre les six personnes de la manière suivante : la part d'un agent qualifié est le double de celle d'un ouvrier, la part de l'agent de maîtrise est la somme d'une part d'agent qualifié et d'une part d'ouvrier diminuée de 8 DH. Quelle est la part d'un ouvrier ?",
+      "options": [
+        "313,50 DH",
+        "315,50 DH",
+        "320,00 DH",
+        "328,50 DH"
+      ],
+      "bonne": 0,
+      "explication": "Avec x pour un ouvrier : 2x + 6x + (3x − 8) = 3 440,50, donc 11x = 3 448,50 et x = 313,50 DH."
+    },
+    {
+      "id": "2015-37",
+      "n": 37,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Ahmed et Karim reçoivent tous deux une augmentation de leur salaire annuel de 8 %. Sachant qu'Ahmed a reçu une augmentation annuelle de 8 000 DH et que Karim a reçu une augmentation annuelle de 8 400 DH, quelle est la différence entre leurs salaires annuels après l'augmentation ?",
+      "options": [
+        "400 DH",
+        "4 600 DH",
+        "5 000 DH",
+        "5 400 DH"
+      ],
+      "bonne": 3,
+      "explication": "Avant : 8 000 ÷ 0,08 = 100 000 et 8 400 ÷ 0,08 = 105 000. Après : 108 000 et 113 400, soit 5 400 DH d'écart. Le piège est 5 000, l'écart avant l'augmentation."
+    },
+    {
+      "id": "2015-38",
+      "n": 38,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Un producteur vend, le premier mois, 5 % de sa production. Le deuxième mois, il vend 12 % de sa production. Il lui reste alors 17 430 kg. Quelle est la quantité totale de sa production ?",
+      "options": [
+        "20 000 kg",
+        "21 000 kg",
+        "21 500 kg",
+        "22 000 kg"
+      ],
+      "bonne": 1,
+      "explication": "Il a vendu 17 % du total, il reste 83 % : 17 430 ÷ 0,83 = 21 000 kg. La question est revenue en 2016."
+    },
+    {
+      "id": "2015-39",
+      "n": 39,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Complétez la série : tonne ; kilo ; gramme ; 1 ; 0,001 ; ?",
+      "options": [
+        "0,0001",
+        "0,00001",
+        "0,000001",
+        "0,0000001"
+      ],
+      "bonne": 2,
+      "explication": "On compte en tonnes : un kilo vaut 0,001 tonne, un gramme mille fois moins, 0,000001 tonne."
+    },
+    {
+      "id": "2015-40",
+      "n": 40,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Au cours d'une journée de soldes, une consommatrice dépense sur la matinée la moitié de son avoir du jour. À midi, le restaurant lui coûte 200 DH. Au début de l'après-midi, elle marchande une veste de 2 000 DH soldée à 50 % et obtient un rabais de 10 % sur le prix demandé. Elle dépense encore le quart de ce qu'elle avait au départ. À vrai dire, si elle n'avait pas marchandé, il ne lui resterait plus rien.\nCombien cette consommatrice a-t-elle dépensé l'après-midi (restaurant NON compris) ?",
+      "options": [
+        "1 800 DH",
+        "1 900 DH",
+        "2 000 DH",
+        "2 100 DH"
+      ],
+      "bonne": 3,
+      "explication": "Sans marchander, la veste coûte 1 000 DH et tout est dépensé : 1/2 + 1/4 du départ, plus 1 200 DH. Le quart restant vaut 1 200, donc le départ 4 800. Après-midi : 900 + 1 200 = 2 100 DH."
+    },
+    {
+      "id": "2015-41",
+      "n": 41,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quelle est la capitale du Cameroun ?",
+      "options": [
+        "Cotonou",
+        "Libreville",
+        "Ouagadougou",
+        "Yaoundé"
+      ],
+      "bonne": 3,
+      "explication": "Yaoundé, et non Douala, la plus grande ville. Libreville est au Gabon, Ouagadougou au Burkina Faso, Cotonou au Bénin."
+    },
+    {
+      "id": "2015-42",
+      "n": 42,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "La Botola Pro en est à sa :",
+      "options": [
+        "2e édition",
+        "3e édition",
+        "4e édition",
+        "5e édition"
+      ],
+      "bonne": 2,
+      "explication": "Le championnat professionnel a commencé en 2011-2012 : la saison 2014-2015 était la 4e. Le nombre augmente chaque année, compter depuis 2011.",
+      "reserve": true
+    },
+    {
+      "id": "2015-43",
+      "n": 43,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "L'un des pays suivants n'est pas limitrophe du Soudan :",
+      "options": [
+        "Tchad",
+        "Niger",
+        "Libye",
+        "Éthiopie"
+      ],
+      "bonne": 1,
+      "explication": "Le Niger : le Tchad et la Libye le séparent du Soudan. Situer les pays de mémoire sur une carte suffit."
+    },
+    {
+      "id": "2015-44",
+      "n": 44,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Où se trouve le siège de la FIFA ?",
+      "options": [
+        "Autriche",
+        "France",
+        "Pays-Bas",
+        "Suisse"
+      ],
+      "bonne": 3,
+      "explication": "En Suisse, à Zurich. Elle a été fondée à Paris en 1904, d'où la proposition B."
+    },
+    {
+      "id": "2015-45",
+      "n": 45,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "La guerre de libération du Rif a eu lieu entre :",
+      "options": [
+        "1921 – 1926",
+        "1926 – 1931",
+        "1931 – 1936",
+        "1936 – 1941"
+      ],
+      "bonne": 0,
+      "explication": "De la bataille d'Anoual (juillet 1921) à la reddition d'Abdelkrim El Khattabi (mai 1926)."
+    },
+    {
+      "id": "2015-46",
+      "n": 46,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "À quel sport doit-on jouer pendant 2 mi-temps de 40 minutes ?",
+      "options": [
+        "Le basket-ball",
+        "Le handball",
+        "Le volley-ball",
+        "Le rugby"
+      ],
+      "bonne": 3,
+      "explication": "Le rugby à XV : 80 minutes. Handball : 2 × 30 minutes ; basket : 4 quart-temps ; volley : des sets, sans durée fixe."
+    },
+    {
+      "id": "2015-47",
+      "n": 47,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Actuellement, le nombre de régions au Maroc est passé de :",
+      "options": [
+        "20 à 16",
+        "16 à 12",
+        "16 à 10",
+        "12 à 10"
+      ],
+      "bonne": 1,
+      "explication": "De 16 à 12, avec le découpage de 2015. Cette réforme est demandée dans plusieurs sujets."
+    },
+    {
+      "id": "2015-48",
+      "n": 48,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "L'Oscar 2015 pour le meilleur film a été décerné à :",
+      "options": [
+        "Birdman",
+        "Twelve Years a Slave",
+        "Argo",
+        "The Artist"
+      ],
+      "bonne": 0,
+      "explication": "Birdman, d'Alejandro González Iñárritu. Les autres sont les gagnants des années précédentes : 2014, 2013 et 2012."
+    },
+    {
+      "id": "2015-49",
+      "n": 49,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "La bataille des trois rois est aussi nommée :",
+      "options": [
+        "Zallaqa",
+        "Oued Al Makhazine",
+        "Isly",
+        "Anoual"
+      ],
+      "bonne": 1,
+      "explication": "Oued Al Makhazine, le 4 août 1578. Zallaqa : 1086 ; Isly : 1844 ; Anoual : 1921. La question est revenue en 2017."
+    },
+    {
+      "id": "2015-50",
+      "n": 50,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Le Maroc a été l'un des pays fondateurs de l'OUA en :",
+      "options": [
+        "1957",
+        "1963",
+        "1966",
+        "1969"
+      ],
+      "bonne": 1,
+      "explication": "En mai 1963, à Addis-Abeba. Le Maroc en est sorti en 1984 et a rejoint l'Union africaine en 2017."
+    },
+    {
+      "id": "2015-51",
+      "n": 51,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Davos est une commune suisse réputée pour accueillir chaque année le Forum de :",
+      "options": [
+        "l'économie mondiale",
+        "la culture mondiale",
+        "l'économie sociale",
+        "l'environnement"
+      ],
+      "bonne": 0,
+      "explication": "Le Forum économique mondial se réunit à Davos chaque mois de janvier, avec des chefs d'État et des dirigeants d'entreprise."
+    },
+    {
+      "id": "2015-52",
+      "n": 52,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Roland-Garros 2015 a été remporté par :",
+      "options": [
+        "l'Espagnol Rafael Nadal",
+        "le Serbe Novak Djokovic",
+        "le Suisse Roger Federer",
+        "le Suisse Stanislas Wawrinka"
+      ],
+      "bonne": 3,
+      "explication": "Stanislas Wawrinka a battu Novak Djokovic en finale, le 7 juin 2015."
+    },
+    {
+      "id": "2015-53",
+      "n": 53,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Laquelle des villes marocaines suivantes est connue historiquement par son statut international ?",
+      "options": [
+        "Casablanca",
+        "Essaouira",
+        "Fès",
+        "Tanger"
+      ],
+      "bonne": 3,
+      "explication": "Tanger, zone internationale de 1923 à 1956. La question est revenue en 2017."
+    },
+    {
+      "id": "2015-54",
+      "n": 54,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Sous quelle dynastie fut construite la mosquée de Cordoue ?",
+      "options": [
+        "Abbasside",
+        "Almohade",
+        "Idrisside",
+        "Omeyyade"
+      ],
+      "bonne": 3,
+      "explication": "Les Omeyyades d'Espagne : Abd al-Rahman Ier a commencé la mosquée vers 785. Les Abbassides régnaient à Bagdad."
+    },
+    {
+      "id": "2015-55",
+      "n": 55,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Combien de remaniements ministériels a connu le gouvernement Benkirane ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "bonne": 1,
+      "explication": "Deux à la date du concours : octobre 2013, après le départ de l'Istiqlal, et mai 2015. Ce gouvernement a pris fin en 2017.",
+      "reserve": true
+    },
+    {
+      "id": "2015-56",
+      "n": 56,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "La BAD désigne :",
+      "options": [
+        "Banque africaine de développement",
+        "Banque des affaires et du développement",
+        "Banque américaine de développement",
+        "Banque asiatique de développement"
+      ],
+      "bonne": 0,
+      "explication": "La Banque africaine de développement, dont le siège est à Abidjan. La banque asiatique existe aussi, mais son sigle est BAsD."
+    },
+    {
+      "id": "2015-57",
+      "n": 57,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "L'AIE désigne :",
+      "options": [
+        "Agence internationale de l'économie",
+        "Agence internationale de l'énergie",
+        "Agence interministérielle de l'économie",
+        "Agence interministérielle de l'énergie"
+      ],
+      "bonne": 1,
+      "explication": "L'Agence internationale de l'énergie, créée à Paris en 1974 après le premier choc pétrolier. Ne pas confondre avec l'AIEA, l'énergie atomique."
+    },
+    {
+      "id": "2015-58",
+      "n": 58,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Selon le dernier recensement, la population du Maroc est de l'ordre de :",
+      "options": [
+        "32,8 millions",
+        "33,8 millions",
+        "34,8 millions",
+        "35,8 millions"
+      ],
+      "bonne": 1,
+      "explication": "33,8 millions au recensement de 2014, le dernier à la date du concours. Celui de septembre 2024 donne environ 36,8 millions.",
+      "reserve": true
+    },
+    {
+      "id": "2015-59",
+      "n": 59,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quel océan a la plus grande superficie ?",
+      "options": [
+        "Antarctique",
+        "Indien",
+        "Atlantique",
+        "Pacifique"
+      ],
+      "bonne": 3,
+      "explication": "Le Pacifique, environ un tiers de la surface de la Terre. Viennent ensuite l'Atlantique et l'océan Indien."
+    },
+    {
+      "id": "2015-60",
+      "n": 60,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "En 1976, l'épidémie Ebola est apparue pour la première fois en :",
+      "options": [
+        "Guinée",
+        "Libéria",
+        "RDC (Zaïre)",
+        "Sierra Leone"
+      ],
+      "bonne": 2,
+      "explication": "Au Zaïre, près de la rivière Ebola qui lui a donné son nom. Les trois autres pays sont ceux de la grande épidémie de 2014-2016."
+    },
+    {
+      "id": "2015-61",
+      "n": 61,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Qu'est-ce que le huitième art ?",
+      "options": [
+        "La bande dessinée",
+        "Le cinéma",
+        "Les arts médiatiques",
+        "La musique"
+      ],
+      "bonne": 2,
+      "explication": "Les arts médiatiques : radio, télévision, photographie. Le cinéma est le septième art, la bande dessinée le neuvième."
+    },
+    {
+      "id": "2015-62",
+      "n": 62,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Le festival Marrakech du rire a été créé en :",
+      "options": [
+        "2008",
+        "2009",
+        "2010",
+        "2011"
+      ],
+      "bonne": 3,
+      "explication": "En 2011, par l'humoriste Jamel Debbouze."
+    },
+    {
+      "id": "2015-63",
+      "n": 63,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Fatima Mernissi est une :",
+      "options": [
+        "sociologue, écrivaine",
+        "musicienne",
+        "artiste peintre",
+        "actrice"
+      ],
+      "bonne": 0,
+      "explication": "Sociologue et écrivaine née à Fès, connue pour ses livres sur les femmes et l'islam. Elle est morte en novembre 2015."
+    },
+    {
+      "id": "2015-64",
+      "n": 64,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Le prix littéraire de la Mamounia 2014 a été décerné à :",
+      "options": [
+        "Boutaïna Azami pour « Au café des faits divers »",
+        "Hafid Aboulahyane pour « 31 février »",
+        "Mahi Binebine pour « Les étoiles de Sidi Moumen »",
+        "Réda Dalil pour « Le Job »"
+      ],
+      "bonne": 3,
+      "explication": "Réda Dalil, pour son premier roman, « Le Job ». Mahi Binebine avait reçu le premier prix en 2010."
+    },
+    {
+      "id": "2015-65",
+      "n": 65,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Comment s'appelle l'enveloppe d'un insecte avant qu'il ne devienne papillon ?",
+      "options": [
+        "La chrysalide",
+        "Le cocon",
+        "La larve",
+        "La poche"
+      ],
+      "bonne": 0,
+      "explication": "La chrysalide est le stade entre la chenille et le papillon, et le nom de son enveloppe. L'énoncé est imprécis : le cocon, tissé en soie par certaines chenilles, est aussi une enveloppe.",
+      "reserve": true
+    },
+    {
+      "id": "2015-66",
+      "n": 66,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Quel monument d'Alexandrie fait partie des 7 merveilles du monde ?",
+      "options": [
+        "La bibliothèque",
+        "Le phare",
+        "Le port",
+        "Le théâtre"
+      ],
+      "bonne": 1,
+      "explication": "Le phare d'Alexandrie, détruit par des tremblements de terre. La bibliothèque est célèbre, mais ne figure pas dans la liste."
+    },
+    {
+      "id": "2015-67",
+      "n": 67,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Facebook a racheté WhatsApp en :",
+      "options": [
+        "2009",
+        "2011",
+        "2013",
+        "2014"
+      ],
+      "bonne": 3,
+      "explication": "En 2014, pour environ 19 milliards de dollars. 2009 est l'année de création de WhatsApp."
+    },
+    {
+      "id": "2015-68",
+      "n": 68,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Lequel de ces animaux n'est pas un mammifère ?",
+      "options": [
+        "La baleine",
+        "Le dauphin",
+        "L'otarie",
+        "Le requin"
+      ],
+      "bonne": 3,
+      "explication": "Le requin est un poisson : il respire par des branchies. Les trois autres respirent de l'air et allaitent leurs petits."
+    },
+    {
+      "id": "2015-69",
+      "n": 69,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Trouvez l'intrus.",
+      "options": [
+        "Carotte",
+        "Courgette",
+        "Poireau",
+        "Tomate"
+      ],
+      "bonne": 3,
+      "explication": "La tomate, souvent citée comme un fruit et non un légume. Le critère n'est pas donné et la courgette est elle aussi un fruit pour un botaniste : la réponse est la plus probable, pas une certitude.",
+      "reserve": true
+    },
+    {
+      "id": "2015-70",
+      "n": 70,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Une adresse IP version 6 est une série de :",
+      "options": [
+        "32 bits",
+        "64 bits",
+        "96 bits",
+        "128 bits"
+      ],
+      "bonne": 3,
+      "explication": "128 bits en IPv6, 32 bits en IPv4. Cette longueur a été choisie parce que les adresses IPv4 commençaient à manquer."
+    },
+    {
+      "id": "2015-71",
+      "n": 71,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Lequel de ces mots n'est pas synonyme des trois autres ?",
+      "options": [
+        "Division",
+        "Graduation",
+        "Échelle",
+        "Ratio"
+      ],
+      "bonne": 3,
+      "explication": "Division, graduation et échelle désignent les repères d'un instrument de mesure. Un ratio est un rapport entre deux nombres."
+    },
+    {
+      "id": "2015-72",
+      "n": 72,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Quel est le pluriel du mot rouge-gorge ?",
+      "options": [
+        "rouge-gorges",
+        "rouges-gorges",
+        "rouge-gorge",
+        "rouges-gorge"
+      ],
+      "bonne": 1,
+      "explication": "Adjectif et nom prennent tous les deux la marque du pluriel : des rouges-gorges, comme des coffres-forts."
+    },
+    {
+      "id": "2015-73",
+      "n": 73,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Les actrices que j'ai … jouer étaient excellentes.",
+      "options": [
+        "vu",
+        "vue",
+        "vus",
+        "vues"
+      ],
+      "bonne": 3,
+      "explication": "Ce sont les actrices qui jouent, et « que » est placé avant : on accorde, vues. On écrirait « la pièce que j'ai vu jouer », car la pièce ne joue pas."
+    },
+    {
+      "id": "2015-74",
+      "n": 74,
+      "epreuve": "francais",
+      "type": "nombres",
+      "enonce": "… arbre-là, au fond du jardin, a plus de deux … ans.",
+      "options": [
+        "cet – cent",
+        "cet – cents",
+        "ce – cent",
+        "cette – cents"
+      ],
+      "bonne": 1,
+      "explication": "« Cet » devant un nom masculin qui commence par une voyelle. « Deux cents » prend un s, car aucun nombre ne suit."
+    },
+    {
+      "id": "2015-75",
+      "n": 75,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Je vous … quand j'… ma décision.",
+      "options": [
+        "aurais prévenu – avais pris",
+        "aurai prévenu – avais pris",
+        "préviendrais – aurais pris",
+        "préviendrais – aurai pris"
+      ],
+      "bonne": 2,
+      "explication": "Les deux verbes doivent être au même système : conditionnel présent, puis conditionnel passé pour l'action terminée avant. Au futur, on dirait « préviendrai – aurai pris »."
+    },
+    {
+      "id": "2015-76",
+      "n": 76,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Comment appelle-t-on un mot construit sur la base des lettres d'un autre mot ?",
+      "options": [
+        "un synonyme",
+        "un lapsus",
+        "une anagramme",
+        "un antonyme"
+      ],
+      "bonne": 2,
+      "explication": "Une anagramme : « chien » et « niche ». Un lapsus est un mot dit à la place d'un autre par erreur."
+    },
+    {
+      "id": "2015-77",
+      "n": 77,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Les … conseils que vous m'avez donnés m'ont beaucoup aidé.",
+      "options": [
+        "quels que",
+        "quelles que",
+        "quelque",
+        "quelques"
+      ],
+      "bonne": 3,
+      "explication": "« Quelques » veut dire « plusieurs » et s'accorde avec conseils. « Quels que » s'emploie devant le verbe être."
+    },
+    {
+      "id": "2015-78",
+      "n": 78,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Ils sont … mauvaise humeur parce que leurs amis … font la tête.",
+      "options": [
+        "en – leurs",
+        "en – leur",
+        "de – leur",
+        "de – leurs"
+      ],
+      "bonne": 2,
+      "explication": "On est « de » mauvaise humeur. Devant le verbe « font », « leur » est un pronom et ne prend pas de s."
+    },
+    {
+      "id": "2015-79",
+      "n": 79,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Lequel de ces verbes est mal orthographié ?",
+      "options": [
+        "Immiscer",
+        "Gommer",
+        "Condanner",
+        "Encenser"
+      ],
+      "bonne": 2,
+      "explication": "On écrit condamner : le m ne se prononce pas. Même famille : condamnation, damner."
+    },
+    {
+      "id": "2015-80",
+      "n": 80,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Je suis allé … boutique du coin pour acheter des punaises.",
+      "options": [
+        "chez la",
+        "en la",
+        "au",
+        "à la"
+      ],
+      "bonne": 3,
+      "explication": "« À » devant un lieu, « chez » devant une personne : à la boutique, chez le marchand."
+    },
+    {
+      "id": "2015-81",
+      "n": 81,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "C'est vraiment un temps à ne pas mettre un … dehors.",
+      "options": [
+        "chien",
+        "chat",
+        "nez",
+        "doigt"
+      ],
+      "bonne": 0,
+      "explication": "« Un temps à ne pas mettre un chien dehors » : un très mauvais temps. On dit aussi « ne pas mettre le nez dehors », mais avec « le »."
+    },
+    {
+      "id": "2015-82",
+      "n": 82,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "Tu n'es pas dans … ce matin ; tu es de mauvaise humeur.",
+      "options": [
+        "ta tasse",
+        "ton verre",
+        "ton assiette",
+        "tes chaussures"
+      ],
+      "bonne": 2,
+      "explication": "« Ne pas être dans son assiette » : ne pas se sentir comme d'habitude. L'assiette est ici la position du cavalier sur sa selle."
+    },
+    {
+      "id": "2015-83",
+      "n": 83,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "… plus fort pour que je … t'entendre.",
+      "options": [
+        "Parlez – puisse",
+        "Parles – puisses",
+        "Parle – puisse",
+        "Parle – peut"
+      ],
+      "bonne": 2,
+      "explication": "« T'entendre » impose le tutoiement ; l'impératif d'un verbe en -er n'a pas de s : parle. « Pour que » demande le subjonctif : que je puisse."
+    },
+    {
+      "id": "2015-84",
+      "n": 84,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "En revenant … Porto Rico, j'ai rencontré un ami qui allait … Pays-Bas.",
+      "options": [
+        "du – aux",
+        "du – en",
+        "de – aux",
+        "de – en"
+      ],
+      "bonne": 2,
+      "explication": "Porto Rico s'emploie sans article : revenir de Porto Rico. Pays-Bas est un pluriel : aller aux Pays-Bas."
+    },
+    {
+      "id": "2015-85",
+      "n": 85,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Il s'est laissé « griser » par le succès ; sa réussite était incroyable.\nQuel est le sens du mot entre guillemets ?",
+      "options": [
+        "décevoir",
+        "dominer",
+        "dépasser",
+        "enivrer"
+      ],
+      "bonne": 3,
+      "explication": "Griser, c'est rendre un peu ivre : le succès lui est monté à la tête."
+    },
+    {
+      "id": "2015-86",
+      "n": 86,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "En fin de réunion, la discussion est devenue « oiseuse » ; je suis alors parti.\nQuel est le sens du mot entre guillemets ?",
+      "options": [
+        "utile",
+        "vaine",
+        "importante",
+        "intéressante"
+      ],
+      "bonne": 1,
+      "explication": "Oiseux : qui ne sert à rien. La phrase aide : il est parti, donc la discussion n'avait plus d'intérêt."
+    },
+    {
+      "id": "2015-87",
+      "n": 87,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "C'est un juge très « scrupuleux » ; il se donne à fond dans son travail.\nQuel est le sens du mot entre guillemets ?",
+      "options": [
+        "indulgent",
+        "orgueilleux",
+        "consciencieux",
+        "coléreux"
+      ],
+      "bonne": 2,
+      "explication": "Scrupuleux : qui fait son travail avec soin et honnêteté. La seconde partie de la phrase donne le sens."
+    },
+    {
+      "id": "2015-88",
+      "n": 88,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "… à Tanger, ils prirent le bateau pour l'Espagne.",
+      "options": [
+        "Arrivés",
+        "Arrivée",
+        "Arrivé",
+        "Arriver"
+      ],
+      "bonne": 0,
+      "explication": "Le participe en tête de phrase s'accorde avec le sujet qui suit : « ils », masculin pluriel."
+    },
+    {
+      "id": "2015-89",
+      "n": 89,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Quand tu … venu, je t'attendais.",
+      "options": [
+        "es",
+        "ais",
+        "ai",
+        "aie"
+      ],
+      "bonne": 0,
+      "explication": "« Venir » se conjugue avec être : tu es venu. Les trois autres formes sont celles d'avoir ou n'existent pas."
+    },
+    {
+      "id": "2015-90",
+      "n": 90,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Quelle est la conjugaison du verbe dissoudre ?",
+      "options": [
+        "Il a dissous",
+        "Il a dissolu",
+        "Il a dissoud",
+        "Il a dissout"
+      ],
+      "bonne": 0,
+      "explication": "Dissous au masculin, dissoute au féminin : c'est la forme attendue. L'orthographe de 1990 admet aussi « dissout », la réponse D. « Dissolu » est un adjectif qui a un autre sens.",
+      "reserve": true
+    },
+    {
+      "id": "2015-91",
+      "n": 91,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Quelle est la conjugaison du verbe bénir à la première personne du subjonctif présent ?",
+      "options": [
+        "Que je bénie",
+        "Que je bénis",
+        "Que je bénisse",
+        "Que j'aie béni"
+      ],
+      "bonne": 2,
+      "explication": "Bénir se conjugue comme finir : que je finisse, que je bénisse. « Que j'aie béni » est un subjonctif passé."
+    },
+    {
+      "id": "2015-92",
+      "n": 92,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Quelle est la phrase correcte ?",
+      "options": [
+        "Quel est le différent qui les oppose ?",
+        "Quel est le différend qui les opposent ?",
+        "Quel est le différent qui les opposent ?",
+        "Quel est le différend qui les oppose ?"
+      ],
+      "bonne": 3,
+      "explication": "Un différend, avec un d, est un désaccord. Le sujet de « oppose » est « qui », mis pour le différend : singulier."
+    },
+    {
+      "id": "2015-93",
+      "n": 93,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Une personne qui lit avec peine, en hésitant, est une personne qui … :",
+      "options": [
+        "grommelle",
+        "marmonne",
+        "ânonne",
+        "susurre"
+      ],
+      "bonne": 2,
+      "explication": "Ânonner : lire ou réciter en hésitant. Grommeler, c'est se plaindre entre ses dents ; susurrer, parler doucement."
+    },
+    {
+      "id": "2015-94",
+      "n": 94,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "« Je lui ai demandé s'il était prêt. » est une phrase :",
+      "options": [
+        "déclarative",
+        "interrogative",
+        "exclamative",
+        "impérative"
+      ],
+      "bonne": 0,
+      "explication": "Elle raconte une question sans la poser : point final, pas de point d'interrogation. C'est une déclarative qui contient une interrogation indirecte."
+    },
+    {
+      "id": "2015-95",
+      "n": 95,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "S'il neige abondamment, je … le trottoir.",
+      "options": [
+        "nettoierais",
+        "netoierais",
+        "nettoirais",
+        "nettoyerais"
+      ],
+      "bonne": 0,
+      "explication": "Nettoierais est la seule forme bien écrite : deux t, et le y devient i devant un e muet. L'énoncé est fautif : après « s'il neige », au présent, on attend le futur « nettoierai ».",
+      "reserve": true
+    },
+    {
+      "id": "2015-96",
+      "n": 96,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Parmi les phrases suivantes, laquelle contient un participe passé mal accordé ?",
+      "options": [
+        "Le spectacle que j'ai vu jouer.",
+        "Elle s'est construit une maison.",
+        "Combien avez-vous rencontré de personnes ?",
+        "Elles se sont lavées les mains."
+      ],
+      "bonne": 3,
+      "explication": "Elles ont lavé quoi ? Les mains, placé après : « elles se sont lavé les mains ». Même règle pour « elle s'est construit une maison »."
+    },
+    {
+      "id": "2015-97",
+      "n": 97,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Laquelle des phrases suivantes comprend un verbe intransitif ?",
+      "options": [
+        "Il est parti hier du service.",
+        "Elle arriva enfin à son bureau.",
+        "Il serait resté à son cabinet toute la journée.",
+        "Elle allait au travail d'un pas lent."
+      ],
+      "bonne": null,
+      "explication": "Un verbe intransitif n'a pas de complément d'objet. Partir, arriver, rester et aller le sont tous les quatre : ce qui suit indique un lieu ou un temps. Le jour du concours, une question pareille se saute.",
+      "reserve": true
+    },
+    {
+      "id": "2015-98",
+      "n": 98,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel est le sens du mot sagacité ?",
+      "options": [
+        "amabilité",
+        "facilité",
+        "naïveté",
+        "perspicacité"
+      ],
+      "bonne": 3,
+      "explication": "Sagacité : finesse d'esprit, capacité à deviner ce qui est difficile. La naïveté en est presque le contraire."
+    },
+    {
+      "id": "2015-99",
+      "n": 99,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Que veut dire opportun ?",
+      "options": [
+        "qui ennuie",
+        "qui arrive au bon moment",
+        "qui donne de l'affection",
+        "qui est contradictoire"
+      ],
+      "bonne": 1,
+      "explication": "Opportun : au bon moment, comme dans opportunité. « Qui ennuie » est le sens d'importun, le mot qui lui ressemble."
+    },
+    {
+      "id": "2015-100",
+      "n": 100,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Quel verbe n'est pas conjugué au conditionnel présent ?",
+      "options": [
+        "Il verrait.",
+        "Tu courais.",
+        "Je collerais.",
+        "Vous acquerriez."
+      ],
+      "bonne": 1,
+      "explication": "« Tu courais » est à l'imparfait. Au conditionnel, courir prend deux r : tu courrais. Même règle pour acquerriez."
+    }
+  ]
+}

@@ -169,7 +169,9 @@ Lecture des sujets 2018 (partielle), 2022 (complète) et 2023 (questions 1 à 78
 
 **2019 est incomplet partout** : les questions 31 à 34 sont à demander aux abonnés, livret en main.
 
-**Introuvables : 2020, 2024, 2025, 2026.** À demander aux abonnés (chaîne WhatsApp, Instagram). Le premier site qui
+**2024 retrouvé (2026-12-22)** : [concoursmedecine.ma](https://concoursmedecine.ma/concours-encg-tafem-2024-2025/tafem-encg-resolution-de-problemes/epreuve), 14 pages, 100 questions, livret **ressaisi** et non scanné. Durées identiques aux instructions officielles 2024 ; textes : Le Figaro du 28 mai 2024 et L'Opinion du 1er juin 2024 (article retrouvé). Leur 2023 correspond à notre livret sur les questions 21 à 39. Questions 35 et 40 douteuses : à comparer au PDF de [prepaenpoche](https://prepaenpoche.com/concoursencg/), réservé aux inscrits. Ne pas copier leurs corrigés.
+
+**Introuvables : 2020, 2025, 2026.** À demander aux abonnés (chaîne WhatsApp, Instagram). Le premier site qui
 publie 2024 à 2026 avec corrigé prend un avantage net.
 
 ### Culture générale et textes d'entraînement

@@ -3,6 +3,7 @@
 //
 // Format d'une question :
 //   @<n> <type> <lettre>[!]     « ! » : l'explication signale une réserve sur l'énoncé
+//   @<n> <type> ?               aucune réponse, ou plusieurs : l'explication dit pourquoi
 //   <énoncé>                    « // » = retour à la ligne
 //   <A> | <B> | <C> | <D>
 //   <explication>
@@ -45,7 +46,7 @@ function lireQuestions(lignes, { epreuve, id, inedit, ou }) {
     const l = lignes[i].trim();
     if (!l) continue;
     if (l.startsWith("=")) { ep = l.slice(1); continue; }
-    const m = l.match(/^@(\d+) ([a-z]+) ([ABCD])(!?)$/);
+    const m = l.match(/^@(\d+) ([a-z]+) ([ABCD?])(!?)$/);
     if (!m) { erreurs.push(`${ou}: ligne inattendue « ${l.slice(0, 60)} »`); continue; }
     const [, n, type, lettre, reserve] = m;
     const enonce = lignes[++i].trim().replace(/\s*\/\/\s*/g, "\n");
@@ -56,8 +57,8 @@ function lireQuestions(lignes, { epreuve, id, inedit, ou }) {
     else if (TYPE[type].epreuve !== ep) erreurs.push(`${nom}: ${type} n'est pas un type de ${ep}`);
     if (options.length !== 4 || options.some((o) => !o)) erreurs.push(`${nom}: ${options.length} propositions`);
     if (explication.length < 25) erreurs.push(`${nom}: explication trop courte`);
-    const q = { id: id(ep, n), n: Number(n), epreuve: ep, type, enonce, options, bonne: "ABCD".indexOf(lettre), explication };
-    if (reserve) q.reserve = true;
+    const q = { id: id(ep, n), n: Number(n), epreuve: ep, type, enonce, options, bonne: lettre === "?" ? null : "ABCD".indexOf(lettre), explication };
+    if (reserve || lettre === "?") q.reserve = true;
     if (inedit) {
       if (lettre !== "A") erreurs.push(`${nom}: la bonne réponse doit être en premier`);
       if (new Set(options).size !== 4) erreurs.push(`${nom}: propositions identiques`);

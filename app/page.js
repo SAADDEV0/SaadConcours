@@ -145,7 +145,8 @@ export default async function HomePage() {
     postbac: (
       <div className="home-links">
         {EPREUVES.map((e) => carte({ href: `/tafem/${e.slug}`, titre: e.label, icone: e.icon, ligne: `${e.nb} questions · méthode par type` }))}
-        {TAFEM_SUJETS.map((s) => carte({ href: `/tafem/sujets/${s.annee}`, titre: `Sujet TAFEM ${s.annee}`, icone: "file-pen", ligne: `${lireSujetTafem(s.annee).length} réponses expliquées` }))}
+        {TAFEM_SUJETS.slice(0, 5).map((s) => carte({ href: `/tafem/sujets/${s.annee}`, titre: `Sujet TAFEM ${s.annee}`, icone: "file-pen", ligne: `${lireSujetTafem(s.annee).length} réponses expliquées` }))}
+        {carte({ href: "/tafem#sujets", titre: `Les ${TAFEM_SUJETS.length} sujets corrigés`, icone: "file-pen", ligne: `De ${TAFEM_SUJETS[TAFEM_SUJETS.length - 1].annee} à ${TAFEM_SUJETS[0].annee}` })}
         {carte({ href: "/tafem/generateur", titre: "Générateur de tests", icone: "dice", ligne: "Par épreuve ou test complet" })}
       </div>
     ),

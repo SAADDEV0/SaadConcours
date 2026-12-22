@@ -136,7 +136,7 @@ export default async function TafemPage() {
               </div>
             </section>
 
-            <section className="bac-semestre">
+            <section id="sujets" className="bac-semestre">
               <h2 className="bac-semestre-title">Sujets du TAFEM corrigés</h2>
               <div className="sp-mod-cards">
                 {SUJETS.map((s) => (

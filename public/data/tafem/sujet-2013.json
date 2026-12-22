@@ -1,0 +1,1508 @@
+{
+  "annee": 2013,
+  "questions": [
+    {
+      "id": "2013-1",
+      "n": 1,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Les potentialités du Maroc en matière d'investissement agricole ont été présentées par :",
+      "options": [
+        "l'Agence de Développement de l'Agriculture",
+        "le Centre de Développement de l'Agriculture",
+        "la Direction du Développement de l'Agriculture",
+        "le Ministère de l'Agriculture et de la Pêche"
+      ],
+      "bonne": 0,
+      "explication": "L'Agence de Développement de l'Agriculture. Seul le premier mot change entre trois propositions : c'est lui qu'il fallait retenir."
+    },
+    {
+      "id": "2013-2",
+      "n": 2,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En matière d'IDE, selon les derniers chiffres issus du ministère des Finances pour 2011, les Émirats sont :",
+      "options": [
+        "la première source",
+        "la deuxième source",
+        "la troisième source",
+        "la quatrième source"
+      ],
+      "bonne": 1,
+      "explication": "Deuxième source d'investissements directs étrangers, derrière la France, avec 4,5 milliards de dirhams."
+    },
+    {
+      "id": "2013-3",
+      "n": 3,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "La dernière édition de Gulfinvest a réuni à Tanger environ :",
+      "options": [
+        "150 hommes d'affaires arabes",
+        "200 hommes d'affaires arabes",
+        "250 hommes d'affaires arabes",
+        "300 hommes d'affaires arabes"
+      ],
+      "bonne": 0,
+      "explication": "Quelque 150 hommes d'affaires. C'est le premier chiffre du texte. Le même nombre revient à la fin pour un hôtel, en millions de dirhams."
+    },
+    {
+      "id": "2013-4",
+      "n": 4,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Le texte 1 est extrait :",
+      "options": [
+        "du Monde",
+        "du Matin",
+        "de Libération",
+        "de L'Économiste"
+      ],
+      "bonne": 3,
+      "explication": "De L'Économiste. Le second texte vient du Matin, proposé ici comme piège : regarder la source au bas de chaque article."
+    },
+    {
+      "id": "2013-5",
+      "n": 5,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Parmi les centres d'intérêt des investisseurs du Golfe figure en premier lieu :",
+      "options": [
+        "le tourisme",
+        "l'immobilier",
+        "l'énergie",
+        "l'alimentaire"
+      ],
+      "bonne": 3,
+      "explication": "L'alimentaire vient en premier, puis l'énergie. L'immobilier et le tourisme sont cités ensuite : l'ordre d'une liste peut faire la question."
+    },
+    {
+      "id": "2013-6",
+      "n": 6,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Quel est le groupe qui a accompagné le secteur hôtelier marocain depuis plusieurs décennies ?",
+      "options": [
+        "CHKD",
+        "CMDD",
+        "CMHD",
+        "CMKD"
+      ],
+      "bonne": 3,
+      "explication": "CMKD. Un sigle se retient lettre par lettre, car les mauvaises réponses n'en changent qu'une."
+    },
+    {
+      "id": "2013-7",
+      "n": 7,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "L'appel d'offres, lancé par le Maroc en vue de l'exploitation de terrains agricoles propriétés de l'État, concerne :",
+      "options": [
+        "moins de 6000 terrains",
+        "entre 6000 et 6500 terrains",
+        "entre 6500 et 7000 terrains",
+        "plus de 7000 terrains"
+      ],
+      "bonne": 1,
+      "explication": "Le texte donne 6 138 terrains. Un ordre de grandeur suffisait : un peu plus de 6 000."
+    },
+    {
+      "id": "2013-8",
+      "n": 8,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le Gulfinvest qui s'est tenu dernièrement à Tanger en est à :",
+      "options": [
+        "sa première édition",
+        "sa deuxième édition",
+        "sa troisième édition",
+        "sa quatrième édition"
+      ],
+      "bonne": 2,
+      "explication": "C'est la troisième édition. L'information est dans la première phrase du texte."
+    },
+    {
+      "id": "2013-9",
+      "n": 9,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Selon le directeur de l'agence de l'agriculture, le bilan de la location de terrains agricoles de l'État a atteint le volume de :",
+      "options": [
+        "50 000 hectares",
+        "100 000 hectares",
+        "150 000 hectares",
+        "200 000 hectares"
+      ],
+      "bonne": 1,
+      "explication": "100 000 hectares, avec plus de 2,6 milliards de dirhams d'investissements."
+    },
+    {
+      "id": "2013-10",
+      "n": 10,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Selon le texte, IDE signifie :",
+      "options": [
+        "Investissements Directs Émiratis",
+        "Investissements Directs Étrangers",
+        "Investissements Directs Européens",
+        "Investissements Directs Extérieurs"
+      ],
+      "bonne": 1,
+      "explication": "Investissements directs étrangers. Les Émirats sont cités dans la même phrase, d'où le piège de la réponse A."
+    },
+    {
+      "id": "2013-11",
+      "n": 11,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le montant budgétaire consacré à l'ensemble des projets cofinancés par la SFI s'élève à :",
+      "options": [
+        "655 000 dollars",
+        "755 000 dollars",
+        "855 000 dollars",
+        "955 000 dollars"
+      ],
+      "bonne": 3,
+      "explication": "955 000 dollars pour les trois projets. Les propositions ne diffèrent que par le premier chiffre."
+    },
+    {
+      "id": "2013-12",
+      "n": 12,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Que signifie ONUDI ?",
+      "options": [
+        "Organisation des Nations Unies pour le Développement Industriel",
+        "Organisation des Nations Unies pour le Développement des Investissements",
+        "Office des Nations Unies pour le Développement Industriel",
+        "Office des Nations Unies pour le Développement des Investissements"
+      ],
+      "bonne": 0,
+      "explication": "Organisation des Nations unies pour le développement industriel. Elle a son siège à Vienne."
+    },
+    {
+      "id": "2013-13",
+      "n": 13,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Selon le texte, les zones industrielles de Sidi Bernoussi génèrent un chiffre d'affaires de :",
+      "options": [
+        "43 milliards de DH",
+        "53 milliards de DH",
+        "63 milliards de DH",
+        "73 milliards de DH"
+      ],
+      "bonne": 2,
+      "explication": "63 milliards de dirhams, à la fin du second texte."
+    },
+    {
+      "id": "2013-14",
+      "n": 14,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Pour promouvoir la production propre, le CMPP et la SFI visent la mise en place de :",
+      "options": [
+        "2 projets",
+        "3 projets",
+        "4 projets",
+        "5 projets"
+      ],
+      "bonne": 1,
+      "explication": "Trois projets : une étude, un projet pilote dans l'industrie et un autre dans une zone industrielle. Les deux conventions signées ensuite concernent les seuls projets pilotes."
+    },
+    {
+      "id": "2013-15",
+      "n": 15,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "À qui profitera d'abord la signature de la convention de partenariat entre le CMPP et la SFI ?",
+      "options": [
+        "aux producteurs et conserveries de poisson",
+        "aux promoteurs immobiliers",
+        "aux industries de l'énergie",
+        "aux industries de l'agroalimentaire"
+      ],
+      "bonne": 0,
+      "explication": "Aux producteurs et conserveries de poisson, avec les entreprises d'un parc industriel de Casablanca. La réponse D est trop large."
+    },
+    {
+      "id": "2013-16",
+      "n": 16,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Le ou la président(e) du CMPP est :",
+      "options": [
+        "Joumana Cobein",
+        "Hanan Hanzaz",
+        "M'Hamed Younes Lahlou",
+        "Saïd Mouline"
+      ],
+      "bonne": 3,
+      "explication": "Saïd Mouline préside le centre, Hanan Hanzaz le dirige. Les deux autres représentent la SFI au Maroc et l'association Izdihar : quatre noms, quatre fonctions."
+    },
+    {
+      "id": "2013-17",
+      "n": 17,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "La SFI est membre :",
+      "options": [
+        "du Groupe de la Banque mondiale",
+        "du Groupe des Industries Propres",
+        "du Réseau International des Industries Propres",
+        "du Centre International des Industries Propres"
+      ],
+      "bonne": 0,
+      "explication": "La Société financière internationale est la branche de la Banque mondiale qui finance le secteur privé."
+    },
+    {
+      "id": "2013-18",
+      "n": 18,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Pour encourager les entreprises à adopter des pratiques respectueuses de l'environnement, le CMPP et la SFI ont signé :",
+      "options": [
+        "un accord de coopération",
+        "un accord de partenariat",
+        "une convention de coopération",
+        "une convention de partenariat"
+      ],
+      "bonne": 3,
+      "explication": "Une convention de partenariat. Deux mots à retenir ensemble : chacun est remplacé dans les autres propositions."
+    },
+    {
+      "id": "2013-19",
+      "n": 19,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "La mise en œuvre des pratiques de production et des technologies propres est encouragée par le CMPP depuis :",
+      "options": [
+        "3 ans",
+        "5 ans",
+        "8 ans",
+        "10 ans"
+      ],
+      "bonne": 3,
+      "explication": "Depuis dix ans, selon la directrice du centre."
+    },
+    {
+      "id": "2013-20",
+      "n": 20,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Le CMPP fait partie du réseau international des centres de production plus propre mis en place dans le cadre du programme conjoint de :",
+      "options": [
+        "ONUDE et PNUE",
+        "ONUDE et PNUI",
+        "ONUDI et PNUE",
+        "ONUDI et PNUI"
+      ],
+      "bonne": 2,
+      "explication": "L'ONUDI, avec un I comme Industriel, et le PNUE, avec un E comme Environnement."
+    },
+    {
+      "id": "2013-21",
+      "n": 21,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Quel est le nombre qui complète la série suivante ?\n2 ; 7 ; 10 ; 15 ; 18 ; 23 ; …",
+      "options": [
+        "25",
+        "26",
+        "28",
+        "30"
+      ],
+      "bonne": 1,
+      "explication": "On ajoute 5, puis 3, puis 5, puis 3. Après 23, obtenu avec + 5, on ajoute 3 : 26."
+    },
+    {
+      "id": "2013-22",
+      "n": 22,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Trois communes ont participé à la construction d'une salle couverte au prorata de leur population. La commune X compte 2540 habitants, la commune Y 1860 et la commune Z 2780. La commune X a payé 612 000 DH de plus que la commune Y. Quel est le coût total de la salle couverte ?",
+      "options": [
+        "5 462 000 DH",
+        "5 862 000 DH",
+        "6 262 000 DH",
+        "6 462 000 DH"
+      ],
+      "bonne": 3,
+      "explication": "X a 680 habitants de plus que Y, pour 612 000 DH : chaque habitant coûte 900 DH. Au total 7180 habitants × 900 = 6 462 000 DH."
+    },
+    {
+      "id": "2013-23",
+      "n": 23,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Quelle est l'échelle d'une carte sur laquelle une longueur réelle de 3,2 km est représentée par 1,6 cm ?",
+      "options": [
+        "1/80 000",
+        "1/200 000",
+        "1/500 000",
+        "1/600 000"
+      ],
+      "bonne": 1,
+      "explication": "3,2 km = 320 000 cm. 320 000 ÷ 1,6 = 200 000, donc l'échelle est 1/200 000. Le livret présentait la question dans un tableau à plusieurs colonnes, dont seule celle-ci servait."
+    },
+    {
+      "id": "2013-24",
+      "n": 24,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Dans un atelier, pour exécuter 4 pièces, un ouvrier met 1 h 30. Combien de temps mettra-t-il pour exécuter 13 pièces identiques ?",
+      "options": [
+        "3 h 52 min 30 s",
+        "4 h 02 min 30 s",
+        "4 h 52 min 30 s",
+        "5 h 02 min 30 s"
+      ],
+      "bonne": 2,
+      "explication": "90 minutes pour 4 pièces, soit 22,5 minutes par pièce. 13 × 22,5 = 292,5 minutes, c'est-à-dire 4 h 52 min 30 s."
+    },
+    {
+      "id": "2013-25",
+      "n": 25,
+      "epreuve": "problemes",
+      "type": "multiples",
+      "enonce": "On dispose de 3 cordes de 30 m, 78 m et 42 m. On les coupe de sorte que l'on obtienne des cordes toutes de même longueur, cette longueur étant la plus grande possible, sans avoir de chute. Calculer le nombre de cordes obtenues.",
+      "options": [
+        "22",
+        "23",
+        "24",
+        "25"
+      ],
+      "bonne": 3,
+      "explication": "Le plus grand diviseur commun de 30, 78 et 42 est 6. On obtient 5 + 13 + 7 = 25 cordes de 6 m."
+    },
+    {
+      "id": "2013-26",
+      "n": 26,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Une dette est acquittée en 4 versements. Le 1er est égal à 25 % de la dette, le 2e aux 2/9 du reste, le 3e aux 3/8 de la dette et le 4e à 2000 DH. Quel est le montant de la dette ?",
+      "options": [
+        "9600 DH",
+        "9400 DH",
+        "9200 DH",
+        "9000 DH"
+      ],
+      "bonne": 0,
+      "explication": "Le 2e versement vaut 2/9 de 3/4, soit 1/6 de la dette. 1/4 + 1/6 + 3/8 = 19/24. Il reste 5/24, égaux à 2000 DH : la dette est 2000 × 24 ÷ 5 = 9600 DH."
+    },
+    {
+      "id": "2013-27",
+      "n": 27,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Une personne dispose d'un capital. Elle place la moitié de ce capital à 8 % pendant 1 an, et l'autre moitié à 10 % pendant 1 an. Le montant des intérêts réalisés est de 14 400 DH. Quel est le montant du capital placé ?",
+      "options": [
+        "140 400 DH",
+        "150 000 DH",
+        "150 400 DH",
+        "160 000 DH"
+      ],
+      "bonne": 3,
+      "explication": "Deux moitiés égales à 8 % et 10 % rapportent 9 % en moyenne. 14 400 ÷ 0,09 = 160 000 DH."
+    },
+    {
+      "id": "2013-28",
+      "n": 28,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "On veut répartir une prime d'assiduité de 7350 DH entre 3 employés en parts inversement proportionnelles aux nombres de jours d'absence. Le premier a été absent 8 jours, le deuxième 5 jours et le troisième 12 jours. Déterminer la part du 3e employé.",
+      "options": [
+        "1500 DH",
+        "1550 DH",
+        "1600 DH",
+        "1650 DH"
+      ],
+      "bonne": 0,
+      "explication": "Les parts suivent 1/8, 1/5 et 1/12, soit 15, 24 et 10 en multipliant par 120. Le total est 49, et 7350 ÷ 49 = 150. Le 3e reçoit 10 × 150 = 1500 DH, la plus petite part, car il a été le plus absent."
+    },
+    {
+      "id": "2013-29",
+      "n": 29,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Le salaire net d'un employé, après une retenue de 22,3 % pour les cotisations sociales, s'élève à 5322,45 DH. Un de ses collègues de bureau gagne, brut, 650 DH de plus que lui. Quel est le salaire net de son collègue ?",
+      "options": [
+        "7827,50 DH",
+        "6857,50 DH",
+        "6227,50 DH",
+        "5827,50 DH"
+      ],
+      "bonne": 3,
+      "explication": "Le net vaut 77,7 % du brut. Le collègue a donc 650 × 0,777 = 505,05 DH nets de plus : 5322,45 + 505,05 = 5827,50 DH. Inutile de calculer le brut."
+    },
+    {
+      "id": "2013-30",
+      "n": 30,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Trois associés fondent une entreprise en versant 200 000 DH, 150 000 DH et 100 000 DH. La première année, le chiffre d'affaires est de 350 000 DH et le bénéfice net en représente 18 %. Le premier associé, gérant, reçoit 15 % de ce bénéfice. Le reste est partagé entre les trois associés proportionnellement à leurs mises. Quelle est la somme reçue par le premier associé ?",
+      "options": [
+        "33 250 DH",
+        "32 250 DH",
+        "17 850 DH",
+        "11 950 DH"
+      ],
+      "bonne": 0,
+      "explication": "Bénéfice : 63 000 DH. Part de gérant : 9 450 DH. Il reste 53 550 DH, dont 200/450 = 4/9 pour lui, soit 23 800 DH. Total : 33 250 DH."
+    },
+    {
+      "id": "2013-31",
+      "n": 31,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Sachant que x ≠ −2, que vaut (2x² − 8) / (x + 2) ?",
+      "options": [
+        "x + 2",
+        "x² − 2",
+        "2x − 4",
+        "x² − 4"
+      ],
+      "bonne": 2,
+      "explication": "2x² − 8 = 2(x² − 4) = 2(x − 2)(x + 2). On simplifie par x + 2 : il reste 2(x − 2) = 2x − 4."
+    },
+    {
+      "id": "2013-32",
+      "n": 32,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Quel nombre est le plus grand ?",
+      "options": [
+        "8^11",
+        "16^8",
+        "4^16",
+        "2^32"
+      ],
+      "bonne": 0,
+      "explication": "En puissances de 2 : 8^11 = 2^33, et les trois autres valent 2^32. Quand trois propositions sont égales, la bonne est la quatrième."
+    },
+    {
+      "id": "2013-33",
+      "n": 33,
+      "epreuve": "problemes",
+      "type": "suffisance",
+      "enonce": "Soit x un entier naturel impair. Est-ce que y est un entier naturel impair ?\nInformation (1) : la moyenne de x et y est égale à un entier naturel impair.\nInformation (2) : la moyenne de x et (y + 1) est un entier naturel.",
+      "options": [
+        "L'information (1) suffit à elle seule, et l'information (2) seule ne suffit pas",
+        "L'information (2) suffit à elle seule, et l'information (1) seule ne suffit pas",
+        "Les deux informations ensemble suffisent, et aucune ne suffit séparément",
+        "Les deux informations ensemble ne suffisent pas"
+      ],
+      "bonne": null,
+      "explication": "Avec (1), x + y est pair, donc y est impair : on répond oui. Avec (2), x + y + 1 est pair, donc y est pair : on répond non. Chaque information suffit à elle seule, un cas que le livret ne propose pas, et de plus elles se contredisent.",
+      "reserve": true
+    },
+    {
+      "id": "2013-34",
+      "n": 34,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "L'achat de 5 pots de miel et de 6 pots de confiture coûte 30 DH de moins que l'achat de 7 pots de miel et de 4 pots de confiture. Ce dernier achat coûte 149 DH. Combien coûte un pot de miel ?",
+      "options": [
+        "34 DH",
+        "28 DH",
+        "23 DH",
+        "19 DH"
+      ],
+      "bonne": 3,
+      "explication": "2 miels coûtent 30 DH de plus que 2 confitures : une confiture vaut m − 15. Alors 7m + 4(m − 15) = 149, donc 11m = 209 et m = 19 DH."
+    },
+    {
+      "id": "2013-35",
+      "n": 35,
+      "epreuve": "problemes",
+      "type": "intervalles",
+      "enonce": "Si x² − 9 < 0, alors :",
+      "options": [
+        "x < −3",
+        "x > 3",
+        "x < −3 ou x > 3",
+        "−3 < x < 3"
+      ],
+      "bonne": 3,
+      "explication": "x² < 9 veut dire que x est entre −3 et 3. Test rapide : x = 0 convient, et seule la réponse D contient 0."
+    },
+    {
+      "id": "2013-36",
+      "n": 36,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "Si la somme d'un nombre à deux chiffres et d'un nombre à trois chiffres est un nombre à quatre chiffres, laquelle des conclusions suivantes peut-on tirer ?",
+      "options": [
+        "Le premier chiffre de la somme est 1",
+        "Le premier chiffre du nombre à 2 chiffres est 9",
+        "Le premier chiffre de chacun des nombres additionnés est supérieur ou égal à 5",
+        "Il y a une erreur de calcul"
+      ],
+      "bonne": 0,
+      "explication": "La plus grande somme possible est 99 + 999 = 1098, donc le premier chiffre est toujours 1. L'exemple 10 + 990 = 1000 écarte B et C."
+    },
+    {
+      "id": "2013-37",
+      "n": 37,
+      "epreuve": "problemes",
+      "type": "vitesse",
+      "enonce": "Un bassin comporte 3 robinets. Le premier le remplit en 4 heures, le deuxième en 6 heures et le troisième le vide en 9 heures. En considérant que les 3 robinets sont ouverts, au bout de combien de temps le bassin sera-t-il rempli ?",
+      "options": [
+        "3,20 h",
+        "3,23 h",
+        "3,33 h",
+        "3,27 h"
+      ],
+      "bonne": 3,
+      "explication": "En une heure : 1/4 + 1/6 − 1/9 = 9/36 + 6/36 − 4/36 = 11/36 du bassin. Il faut 36 ÷ 11 = 3,27 heures."
+    },
+    {
+      "id": "2013-38",
+      "n": 38,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Quel nombre remplace le point d'interrogation, commun à la ligne et à la colonne ?\nLigne : 84 ; 35 ; 14 ; ? ; 42\nColonne : 9 ; 64 ; ? ; 100 ; 81",
+      "options": [
+        "25",
+        "21",
+        "16",
+        "49"
+      ],
+      "bonne": 3,
+      "explication": "La ligne contient des multiples de 7, la colonne des carrés. 49 = 7² est les deux à la fois. 25 et 16 sont des carrés sans être multiples de 7."
+    },
+    {
+      "id": "2013-39",
+      "n": 39,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Brahim et Khaoula possèdent des chevaux. Si Khaoula en donnait deux à Brahim, ils en auraient le même nombre. Si Brahim en donnait deux à Khaoula, elle en aurait deux fois plus que lui. Quelle est la bonne réponse ?",
+      "options": [
+        "Brahim est plus riche que Khaoula",
+        "Khaoula est plus riche que Brahim",
+        "Brahim a deux fois plus de chevaux que Khaoula",
+        "Khaoula a deux fois plus de chevaux que Brahim"
+      ],
+      "bonne": 1,
+      "explication": "K − 2 = B + 2, donc Khaoula a 4 chevaux de plus. Avec K + 2 = 2(B − 2), on trouve B = 10 et K = 14 : elle est plus riche, sans avoir le double."
+    },
+    {
+      "id": "2013-40",
+      "n": 40,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Une entreprise fabrique des téléviseurs. Cette année, 5 353 unités sont sorties de ses chaînes de production, soit une progression de 8 % par rapport à l'année précédente. Combien d'unités (à l'unité inférieure) étaient sorties l'année précédente ?",
+      "options": [
+        "4 389",
+        "4 722",
+        "4 956",
+        "5 003"
+      ],
+      "bonne": 2,
+      "explication": "On divise par 1,08 : 5353 ÷ 1,08 = 4956,5, soit 4 956. Enlever 8 % de 5353 donnerait 4 925, qui est le calcul à ne pas faire."
+    },
+    {
+      "id": "2013-41",
+      "n": 41,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Le prix « Goncourt de la nouvelle 2013 » a été attribué à :",
+      "options": [
+        "Fouad Laroui",
+        "Nabil Ayouch",
+        "Siham Benchekroune",
+        "Tahar Ben Jelloun"
+      ],
+      "bonne": 0,
+      "explication": "Fouad Laroui, pour « L'Étrange Affaire du pantalon de Dassoukine ». Tahar Ben Jelloun a reçu le Goncourt du roman en 1987."
+    },
+    {
+      "id": "2013-42",
+      "n": 42,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "En quelle année de l'hégire sommes-nous actuellement ?",
+      "options": [
+        "1432",
+        "1433",
+        "1434",
+        "1435"
+      ],
+      "bonne": 2,
+      "explication": "En juillet 2013, on était en 1434. L'année suivante a commencé en novembre 2013. Fin 2026, on est en 1448 : l'année de l'hégire est à réviser avant chaque test.",
+      "reserve": true
+    },
+    {
+      "id": "2013-43",
+      "n": 43,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Quel événement est célébré au Maroc le 11 janvier ?",
+      "options": [
+        "La Fête de l'Indépendance",
+        "La Fête du Trône",
+        "Le Manifeste de l'Indépendance",
+        "La Révolution du Roi et du Peuple"
+      ],
+      "bonne": 2,
+      "explication": "La présentation du Manifeste de l'Indépendance, le 11 janvier 1944. L'Indépendance se fête le 18 novembre, le Trône le 30 juillet, la Révolution du Roi et du Peuple le 20 août."
+    },
+    {
+      "id": "2013-44",
+      "n": 44,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Dans un roman de Jules Verne, en combien de jours doit être réalisé le tour du monde ?",
+      "options": [
+        "60",
+        "80",
+        "100",
+        "120"
+      ],
+      "bonne": 1,
+      "explication": "« Le Tour du monde en quatre-vingts jours », paru en 1872, avec Phileas Fogg et Passepartout."
+    },
+    {
+      "id": "2013-45",
+      "n": 45,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Quel forum économique, créé en 1999 pour améliorer la concertation internationale, intègre un certain nombre de pays émergents ?",
+      "options": [
+        "L'OCDE",
+        "Le FMI",
+        "Le G20",
+        "Le G8"
+      ],
+      "bonne": 2,
+      "explication": "Le G20 a été créé en 1999, après la crise asiatique. Le G8 ne réunissait que des grandes puissances, et le FMI date de 1944."
+    },
+    {
+      "id": "2013-46",
+      "n": 46,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Qu'est-ce que le « neuvième art » ?",
+      "options": [
+        "La bande dessinée",
+        "Les jeux vidéo",
+        "La photographie",
+        "La peinture"
+      ],
+      "bonne": 0,
+      "explication": "La bande dessinée. Le cinéma est le septième art, et la télévision est souvent comptée comme le huitième."
+    },
+    {
+      "id": "2013-47",
+      "n": 47,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Quel indicateur a été développé par le Programme des Nations Unies pour le Développement, pour mesurer le bien-être individuel ou collectif ?",
+      "options": [
+        "Le Produit Intérieur Brut (PIB)",
+        "Le Bonheur National Brut (BNB)",
+        "L'Indicateur de Développement Humain (IDH)",
+        "L'Initiative Nationale pour le Développement Humain (INDH)"
+      ],
+      "bonne": 2,
+      "explication": "L'IDH, créé en 1990 : il combine la santé, l'instruction et le revenu. L'INDH est un programme marocain lancé en 2005, le BNB vient du Bhoutan."
+    },
+    {
+      "id": "2013-48",
+      "n": 48,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Quel est l'organisme des Nations Unies qui prend en charge les questions liées à l'agriculture ?",
+      "options": [
+        "Le FMI",
+        "La CAO",
+        "La FAO",
+        "La NAO"
+      ],
+      "bonne": 2,
+      "explication": "La FAO, Organisation des Nations unies pour l'alimentation et l'agriculture, a son siège à Rome."
+    },
+    {
+      "id": "2013-49",
+      "n": 49,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Parmi les quatre propositions suivantes, trois désignent la même ville. Indiquez la proposition incorrecte.",
+      "options": [
+        "Alexandrie",
+        "Byzance",
+        "Constantinople",
+        "Istanbul"
+      ],
+      "bonne": 0,
+      "explication": "Byzance, Constantinople et Istanbul sont les noms successifs d'une même ville turque. Alexandrie est en Égypte."
+    },
+    {
+      "id": "2013-50",
+      "n": 50,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Les Jeux olympiques 2016 auront lieu :",
+      "options": [
+        "au Brésil",
+        "en Espagne",
+        "au Qatar",
+        "en Turquie"
+      ],
+      "bonne": 0,
+      "explication": "Au Brésil, à Rio de Janeiro. La même question est revenue au TAFEM 2014, avec les villes."
+    },
+    {
+      "id": "2013-51",
+      "n": 51,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "La Déclaration universelle des droits de l'homme a été adoptée par l'Assemblée générale des Nations Unies en :",
+      "options": [
+        "1948",
+        "1793",
+        "1789",
+        "1689"
+      ],
+      "bonne": 0,
+      "explication": "Le 10 décembre 1948, à Paris. L'ONU date de 1945, ce qui écarte les trois autres dates. 1789 est celle de la Déclaration française."
+    },
+    {
+      "id": "2013-52",
+      "n": 52,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Quels accords ont posé la base d'un nouveau système monétaire dans lequel le dollar est la monnaie de référence mondiale ?",
+      "options": [
+        "Bretton Woods",
+        "Helsinki",
+        "Versailles",
+        "Yalta"
+      ],
+      "bonne": 0,
+      "explication": "Les accords de Bretton Woods, en juillet 1944. Ils ont aussi créé le FMI et la Banque mondiale."
+    },
+    {
+      "id": "2013-53",
+      "n": 53,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Quel est le principe de base des mouvements altermondialistes ?",
+      "options": [
+        "Assurer une juste répartition des richesses au niveau mondial dans le respect de la condition humaine",
+        "Promouvoir le modèle libéral",
+        "Protéger les richesses naturelles",
+        "Respecter l'environnement"
+      ],
+      "bonne": 0,
+      "explication": "Une répartition plus juste des richesses. L'environnement fait partie de leurs thèmes, mais c'est le principe des mouvements écologistes. La réponse B est ce qu'ils critiquent."
+    },
+    {
+      "id": "2013-54",
+      "n": 54,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Que mesure l'échelle de Richter ?",
+      "options": [
+        "La température",
+        "La magnitude d'un séisme",
+        "La force des vagues",
+        "La force du vent"
+      ],
+      "bonne": 1,
+      "explication": "La magnitude, donc l'énergie libérée par un séisme. La force du vent se lit sur l'échelle de Beaufort."
+    },
+    {
+      "id": "2013-55",
+      "n": 55,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Combien de fois le Maroc a-t-il organisé la Coupe d'Afrique des nations (CAN) ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "bonne": 0,
+      "explication": "Une seule fois à la date du test, en 1988. Le Maroc l'a organisée une deuxième fois depuis, pour l'édition 2025 : la réponse serait maintenant 2.",
+      "reserve": true
+    },
+    {
+      "id": "2013-56",
+      "n": 56,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Lequel de ces fruits contient davantage de vitamine C ?",
+      "options": [
+        "Le citron",
+        "La fraise",
+        "Le kiwi",
+        "L'orange"
+      ],
+      "bonne": 2,
+      "explication": "Le kiwi : environ 90 mg pour 100 g, contre 50 à 60 mg pour l'orange, la fraise et le citron. L'orange est la réponse à laquelle tout le monde pense."
+    },
+    {
+      "id": "2013-57",
+      "n": 57,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "« The Social Network » est un film sur :",
+      "options": [
+        "Bill Gates",
+        "Steve Jobs",
+        "Mark Zuckerberg",
+        "Michael Dell"
+      ],
+      "bonne": 2,
+      "explication": "Le film de David Fincher, sorti en 2010, raconte la création de Facebook par Mark Zuckerberg."
+    },
+    {
+      "id": "2013-58",
+      "n": 58,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Quelle extension de fichier est associée à des pages web ?",
+      "options": [
+        ".doc",
+        ".html",
+        ".pdf",
+        ".swf"
+      ],
+      "bonne": 1,
+      "explication": "Le HTML est le langage des pages web. Le .doc est un document Word, le .swf une animation Flash."
+    },
+    {
+      "id": "2013-59",
+      "n": 59,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Au Maroc, la meilleure sportive de l'année 2012 est :",
+      "options": [
+        "Najat El Garâa",
+        "Maha Haddioui",
+        "Ghizlane Zouak",
+        "Fatima-Zahra El Allami"
+      ],
+      "bonne": 0,
+      "explication": "Najat El Garâa, championne paralympique du lancer du disque à Londres en 2012, a été élue par la presse nationale."
+    },
+    {
+      "id": "2013-60",
+      "n": 60,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "En mai 2013, qui a dressé le drapeau marocain au sommet du monde (l'Everest) ?",
+      "options": [
+        "Sarah Ben Mansour",
+        "Meriem Borja",
+        "Nacer Ibn Abdeljalil",
+        "Adam Lamhamedi"
+      ],
+      "bonne": 2,
+      "explication": "Nacer Ibn Abdeljalil, premier Marocain au sommet de l'Everest. Adam Lamhamedi est un skieur."
+    },
+    {
+      "id": "2013-61",
+      "n": 61,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "En quel mois est né le prophète Mohammed (paix et salut sur lui) ?",
+      "options": [
+        "Mouharram",
+        "Rabia al awal",
+        "Rabia ath-thani",
+        "Safar"
+      ],
+      "bonne": 1,
+      "explication": "Rabia al awal, troisième mois de l'année de l'hégire. Le Mawlid y est célébré le 12."
+    },
+    {
+      "id": "2013-62",
+      "n": 62,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Où siège la Ligue des États arabes ?",
+      "options": [
+        "à Amman",
+        "à Beyrouth",
+        "au Caire",
+        "à Doha"
+      ],
+      "bonne": 2,
+      "explication": "Au Caire, où elle a été fondée en 1945. Le siège avait été déplacé à Tunis de 1979 à 1990."
+    },
+    {
+      "id": "2013-63",
+      "n": 63,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Parmi ces publications, une seule est un hebdomadaire. Laquelle ?",
+      "options": [
+        "La Vie éco",
+        "L'Économiste",
+        "Le Matin",
+        "Le Soir"
+      ],
+      "bonne": 0,
+      "explication": "La Vie éco paraissait chaque semaine. Les trois autres étaient des quotidiens."
+    },
+    {
+      "id": "2013-64",
+      "n": 64,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Parmi les sources d'énergie suivantes, laquelle est renouvelable ?",
+      "options": [
+        "Charbon",
+        "Gaz",
+        "Pétrole",
+        "Vent"
+      ],
+      "bonne": 3,
+      "explication": "Le vent. Le charbon, le gaz et le pétrole sont des énergies fossiles, dont les réserves s'épuisent."
+    },
+    {
+      "id": "2013-65",
+      "n": 65,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Le RAMED désigne :",
+      "options": [
+        "Le Régime d'Assistance Médicale aux Économiquement Démunis",
+        "Le Régime d'Assurance Médicale aux Économiquement Démunis",
+        "Le Réseau d'Assistance Médicale aux Économiquement Démunis",
+        "Le Réseau d'Assurance Médicale aux Économiquement Démunis"
+      ],
+      "bonne": 0,
+      "explication": "Régime d'assistance, et non d'assurance, car les bénéficiaires ne cotisaient pas. L'AMO Tadamon l'a remplacé en décembre 2022."
+    },
+    {
+      "id": "2013-66",
+      "n": 66,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Ahmed Tayeb El Alej, décédé en 2012, est :",
+      "options": [
+        "une icône de l'histoire du théâtre et de la chanson marocaine",
+        "un artiste peintre",
+        "un homme politique",
+        "un célèbre homme d'affaires"
+      ],
+      "bonne": 0,
+      "explication": "Dramaturge et parolier né à Fès, il a écrit des pièces et de nombreuses chansons marocaines."
+    },
+    {
+      "id": "2013-67",
+      "n": 67,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Cette année, l'OUA a fêté son :",
+      "options": [
+        "30e anniversaire",
+        "40e anniversaire",
+        "50e anniversaire",
+        "60e anniversaire"
+      ],
+      "bonne": 2,
+      "explication": "L'Organisation de l'unité africaine a été fondée en mai 1963 à Addis-Abeba : cinquante ans en 2013. Elle est devenue l'Union africaine en 2002."
+    },
+    {
+      "id": "2013-68",
+      "n": 68,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Le vainqueur du Grand Prix Hassan II 2013 de tennis est :",
+      "options": [
+        "Kevin Anderson",
+        "Robin Haase",
+        "Stanislas Wawrinka",
+        "Tommy Robredo"
+      ],
+      "bonne": 3,
+      "explication": "L'Espagnol Tommy Robredo, à Casablanca, en avril 2013. Il a battu Kevin Anderson en finale, d'où la réponse A."
+    },
+    {
+      "id": "2013-69",
+      "n": 69,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Quel est le nom donné au logiciel permettant l'accès à des pages web ?",
+      "options": [
+        "E-mail",
+        "Navigateur",
+        "Microsoft Outlook",
+        "Gmail"
+      ],
+      "bonne": 1,
+      "explication": "Un navigateur, comme Chrome ou Firefox. Outlook et Gmail servent au courrier électronique."
+    },
+    {
+      "id": "2013-70",
+      "n": 70,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Au Maroc, l'anniversaire de la création des Forces armées royales est célébré, chaque année, en :",
+      "options": [
+        "Mars",
+        "Avril",
+        "Mai",
+        "Juin"
+      ],
+      "bonne": 2,
+      "explication": "Le 14 mai : les FAR ont été créées en 1956, l'année de l'indépendance."
+    },
+    {
+      "id": "2013-71",
+      "n": 71,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Ne jugez pas un grain de poivre par … petite taille : goûtez-le, et vous sentirez comme il pique. (Proverbe arabe)",
+      "options": [
+        "sa",
+        "ca",
+        "ça",
+        "çà"
+      ],
+      "bonne": 0,
+      "explication": "« Sa » est un déterminant possessif : la taille du grain. On peut le remplacer par « ma ». « Ça » se remplace par « cela »."
+    },
+    {
+      "id": "2013-72",
+      "n": 72,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Le secret du changement, … de concentrer toute son énergie non pas à lutter contre le passé, mais à construire l'avenir.",
+      "options": [
+        "ses",
+        "c'est",
+        "ces",
+        "s'est"
+      ],
+      "bonne": 1,
+      "explication": "« C'est » se remplace par « cela est ». « S'est » serait suivi d'un participe passé, « ses » et « ces » d'un nom."
+    },
+    {
+      "id": "2013-73",
+      "n": 73,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Des ennemis disent que je n'ai pas de tête … amis savent que j'ai du cœur.",
+      "options": [
+        "mais mes",
+        "mais mais",
+        "mes mais",
+        "mes mes"
+      ],
+      "bonne": 0,
+      "explication": "« Mais » oppose les deux idées, « mes » est le déterminant possessif placé devant « amis »."
+    },
+    {
+      "id": "2013-74",
+      "n": 74,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Vivre, c'est naître lentement : il serait trop aisé d'… des âmes toutes faites. (Antoine de Saint-Exupéry)",
+      "options": [
+        "emprunté",
+        "emprunter",
+        "empruntés",
+        "empruntées"
+      ],
+      "bonne": 1,
+      "explication": "Après la préposition « de », le verbe est à l'infinitif. Test : on dirait « d'apprendre », pas « d'appris »."
+    },
+    {
+      "id": "2013-75",
+      "n": 75,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Complétez la phrase suivante : « Il y avait tellement de circulation qu'elle a … deux heures pour traverser Paris ».",
+      "options": [
+        "mise",
+        "mit",
+        "mis",
+        "mi"
+      ],
+      "bonne": 2,
+      "explication": "Participe passé de « mettre » avec avoir. Le complément « deux heures » est placé après : pas d'accord, « elle a mis »."
+    },
+    {
+      "id": "2013-76",
+      "n": 76,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Qu'est-ce qu'un axiome ?",
+      "options": [
+        "Une hypothèse de travail",
+        "Une vérité qui doit être admise comme évidente",
+        "Une condition nécessaire",
+        "Une forme de diagramme"
+      ],
+      "bonne": 1,
+      "explication": "Un axiome est admis sans démonstration et sert de point de départ. Une hypothèse, au contraire, reste à démontrer."
+    },
+    {
+      "id": "2013-77",
+      "n": 77,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "« Vers, vert, verre, ver » sont :",
+      "options": [
+        "Des homographes",
+        "Des palindromes",
+        "Des synonymes",
+        "Des homophones"
+      ],
+      "bonne": 3,
+      "explication": "Ils ont le même son (« phone ») et une écriture différente. Des homographes s'écrivent de la même façon, un palindrome se lit dans les deux sens."
+    },
+    {
+      "id": "2013-78",
+      "n": 78,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Dans l'expression « ci-joint », quel est l'infinitif du verbe ici conjugué ?",
+      "options": [
+        "Joindre",
+        "Joigner",
+        "Joinder",
+        "Joignir"
+      ],
+      "bonne": 0,
+      "explication": "« Joint » est le participe passé de « joindre », verbe du 3e groupe, comme « craint » pour « craindre »."
+    },
+    {
+      "id": "2013-79",
+      "n": 79,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Lequel de ces mots est mal orthographié ?",
+      "options": [
+        "Trophée",
+        "Scarabé",
+        "Mausolée",
+        "Aspérité"
+      ],
+      "bonne": 1,
+      "explication": "On écrit « scarabée », avec un e final, bien que le nom soit masculin. Comme lui : trophée, mausolée, musée, lycée."
+    },
+    {
+      "id": "2013-80",
+      "n": 80,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Indiquez le synonyme du mot « élusive » dans l'expression « une réponse élusive ».",
+      "options": [
+        "appropriée",
+        "dilatoire",
+        "pertinente",
+        "succincte"
+      ],
+      "bonne": 1,
+      "explication": "Une réponse élusive évite la question (« éluder »). « Dilatoire » est le plus proche : qui cherche à gagner du temps."
+    },
+    {
+      "id": "2013-81",
+      "n": 81,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Laquelle de ces phrases ne contient pas un superlatif relatif ?",
+      "options": [
+        "C'est son plus cher désir de partir.",
+        "Cyril est le moins brillant des enfants.",
+        "Jacques est le plus fidèle des amis.",
+        "Cet homme, assis, est très obligeant."
+      ],
+      "bonne": 3,
+      "explication": "« Très obligeant » est un superlatif absolu : il ne compare à personne. Le superlatif relatif s'écrit avec le plus, le moins, ou « son plus »."
+    },
+    {
+      "id": "2013-82",
+      "n": 82,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "En littérature, une paraphrase est :",
+      "options": [
+        "Une phrase incomplète",
+        "Une phrase qui ne veut rien dire",
+        "Une phrase sans verbe",
+        "La reprise d'un texte sous une autre forme"
+      ],
+      "bonne": 3,
+      "explication": "Paraphraser, c'est redire avec d'autres mots. Une phrase sans verbe est une phrase nominale."
+    },
+    {
+      "id": "2013-83",
+      "n": 83,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Le verbe « atteindre », à la première personne du singulier du présent de l'indicatif, se conjugue ainsi :",
+      "options": [
+        "J'atteints",
+        "J'atteind",
+        "J'atteinds",
+        "J'atteins"
+      ],
+      "bonne": 3,
+      "explication": "Les verbes en -indre perdent le d au singulier du présent : j'atteins, tu atteins, il atteint. Comme peindre et craindre."
+    },
+    {
+      "id": "2013-84",
+      "n": 84,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Parmi les phrases suivantes, une seule est à la voix passive. Laquelle ?",
+      "options": [
+        "Ils vont partir à l'heure.",
+        "Ils ont pris un pot.",
+        "Il était venu très tôt.",
+        "Il a été vu devant le cinéma."
+      ],
+      "bonne": 3,
+      "explication": "« Il a été vu » : le sujet subit l'action. « Il était venu » a l'auxiliaire être, mais c'est un plus-que-parfait actif."
+    },
+    {
+      "id": "2013-85",
+      "n": 85,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Quel verbe n'est pas conjugué au conditionnel présent ?",
+      "options": [
+        "Il verrait",
+        "Je collerais",
+        "Tu courais",
+        "Il demanderait"
+      ],
+      "bonne": 2,
+      "explication": "« Tu courais » est à l'imparfait. Au conditionnel, « courir » prend deux r : tu courrais."
+    },
+    {
+      "id": "2013-86",
+      "n": 86,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Le subjonctif comprend :",
+      "options": [
+        "deux temps : présent et passé",
+        "trois temps : présent, passé et imparfait",
+        "quatre temps : présent, passé, imparfait et plus-que-parfait",
+        "cinq temps : présent, passé, imparfait, plus-que-parfait et futur"
+      ],
+      "bonne": 2,
+      "explication": "Quatre temps : deux simples (présent, imparfait) et deux composés (passé, plus-que-parfait). Le subjonctif n'a pas de futur."
+    },
+    {
+      "id": "2013-87",
+      "n": 87,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "Les tenants et les aboutissants sont :",
+      "options": [
+        "L'ensemble des arguments dans une plaidoirie",
+        "Les associés et leurs parents",
+        "Tous les détails d'une affaire, depuis l'origine",
+        "Les copropriétaires à dédommager en cas d'expropriation"
+      ],
+      "bonne": 2,
+      "explication": "Connaître les tenants et les aboutissants d'une affaire, c'est en connaître les causes, le déroulement et les suites."
+    },
+    {
+      "id": "2013-88",
+      "n": 88,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "L'adjectif « notoire » signifie :",
+      "options": [
+        "Mal famé",
+        "Connu du public",
+        "Reconnu par l'élite",
+        "Disqualifié"
+      ],
+      "bonne": 1,
+      "explication": "« Notoire » veut dire connu d'un grand nombre de personnes, comme dans « notoriété ». Le mot n'est pas péjoratif en lui-même."
+    },
+    {
+      "id": "2013-89",
+      "n": 89,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Laquelle des propositions suivantes est inexacte ?",
+      "options": [
+        "Le préfixe « aristo » signifie « les meilleurs »",
+        "Le préfixe « hypo » signifie « qui se rapporte au cheval »",
+        "Le préfixe « poly » signifie « plusieurs »",
+        "Le préfixe « iso » signifie « égal »"
+      ],
+      "bonne": 1,
+      "explication": "« Hypo » veut dire « au-dessous », comme dans hypotension. Le cheval, c'est « hippo », avec i et deux p : hippodrome."
+    },
+    {
+      "id": "2013-90",
+      "n": 90,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "Quand on passe d'un sujet à un autre très différent, on :",
+      "options": [
+        "brûle la politesse",
+        "met le pied à l'étrier",
+        "passe du coq à l'âne",
+        "effeuille la marguerite"
+      ],
+      "bonne": 2,
+      "explication": "Passer du coq à l'âne. Brûler la politesse, c'est partir brusquement, et mettre le pied à l'étrier, aider quelqu'un à débuter."
+    },
+    {
+      "id": "2013-91",
+      "n": 91,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Voici diverses phrases à l'impératif ; l'une comporte une faute, laquelle ?",
+      "options": [
+        "Aies le courage de reconnaître tes torts.",
+        "N'abandonne jamais un ami dans la souffrance.",
+        "Vas-y courageusement.",
+        "Parles-en autour de toi."
+      ],
+      "bonne": 0,
+      "explication": "L'impératif d'« avoir » est « aie », sans s. Dans « vas-y » et « parles-en », le s est ajouté pour la prononciation : il est correct."
+    },
+    {
+      "id": "2013-92",
+      "n": 92,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "… les conditions de travail dans cette usine soient de plus en plus difficiles, on pourra peut-être trouver une solution pour améliorer les choses.",
+      "options": [
+        "Bien que",
+        "Tant que",
+        "Malgré",
+        "Cependant"
+      ],
+      "bonne": 0,
+      "explication": "« Soient » est au subjonctif, exigé par « bien que ». « Malgré » se construit avec un nom et « tant que » avec l'indicatif."
+    },
+    {
+      "id": "2013-93",
+      "n": 93,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "« Rester sur sa faim », c'est :",
+      "options": [
+        "Ne pas être satisfait",
+        "Regretter",
+        "N'avoir plus faim",
+        "Vouloir se venger"
+      ],
+      "bonne": 0,
+      "explication": "Avoir encore faim après le repas, donc être déçu, parce que l'on attendait davantage."
+    },
+    {
+      "id": "2013-94",
+      "n": 94,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Une des orthographes du mot « même » est erronée, laquelle ?",
+      "options": [
+        "Ils portent les mêmes chapeaux.",
+        "Elle était la bonté et la grâce mêmes.",
+        "On accuse toujours les mêmes.",
+        "Ils sont économes et mêmes avares."
+      ],
+      "bonne": 3,
+      "explication": "Dans « et même avares », « même » veut dire « aussi » : c'est un adverbe, invariable. Dans les autres phrases, il est adjectif ou pronom."
+    },
+    {
+      "id": "2013-95",
+      "n": 95,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Une seule de ces phrases est correcte, laquelle ?",
+      "options": [
+        "Il est bel et bien coupable.",
+        "C'est un beau éventail.",
+        "Est-il bel ou laid ?",
+        "Quel bel hérisson !"
+      ],
+      "bonne": 0,
+      "explication": "« Bel et bien » est une locution figée. On écrit « un bel éventail » devant une voyelle, mais « beau hérisson », car le h est aspiré, et « beau ou laid »."
+    },
+    {
+      "id": "2013-96",
+      "n": 96,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Un seul de ces noms peut s'employer aussi au singulier.",
+      "options": [
+        "Archives",
+        "Dépens",
+        "Ciseaux",
+        "Pourparlers"
+      ],
+      "bonne": 2,
+      "explication": "Un ciseau est un outil de sculpteur ou de menuisier, des ciseaux servent à couper du papier. Les trois autres s'emploient au pluriel dans l'usage soigné."
+    },
+    {
+      "id": "2013-97",
+      "n": 97,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Quel est l'énoncé erroné ?",
+      "options": [
+        "Quoique la mort soit certaine, ne baissons pas les bras.",
+        "Quoique vous fassiez, c'est trop tard.",
+        "Quoiqu'on l'eût mis en garde, il persista.",
+        "Quoiqu'il soit paresseux, pas d'inquiétude pour lui."
+      ],
+      "bonne": 1,
+      "explication": "Il faut « quoi que vous fassiez », en deux mots, car le sens est « quelle que soit la chose que ». « Quoique » en un mot se remplace par « bien que »."
+    },
+    {
+      "id": "2013-98",
+      "n": 98,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Quelle est la phrase mal orthographiée ?",
+      "options": [
+        "Les sangliers que les chiens ont courus.",
+        "Les cinq mille DH que cet achat m'a coûtés.",
+        "Les douleurs qu'il a endurées.",
+        "La réputation que son acte lui a value."
+      ],
+      "bonne": 1,
+      "explication": "On écrit « m'a coûté » : une somme répond à « combien ? », ce n'est pas un complément d'objet. « Courir un sanglier » et « valoir une réputation » ont, eux, un complément d'objet direct."
+    },
+    {
+      "id": "2013-99",
+      "n": 99,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Une seule des phrases est académiquement correcte :",
+      "options": [
+        "Crier après quelqu'un.",
+        "Il se refuse à avouer son forfait.",
+        "On ira en bicyclette.",
+        "Il est arrivé avec le train de 20 h."
+      ],
+      "bonne": 1,
+      "explication": "« Se refuser à » est correct. Dans la langue soignée, on dit crier contre quelqu'un, aller à bicyclette et arriver par le train."
+    },
+    {
+      "id": "2013-100",
+      "n": 100,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "« Cette voiture, dont la peinture rouillait par plaques, ne me plaisait guère. » La fonction du pronom relatif « dont » est :",
+      "options": [
+        "complément du verbe « rouillait »",
+        "complément d'objet direct",
+        "complément du nom « voiture »",
+        "complément du nom « peinture »"
+      ],
+      "bonne": 3,
+      "explication": "« Dont » remplace « de la voiture » : la peinture de la voiture. Il complète donc le nom « peinture », et « voiture » est son antécédent."
+    }
+  ]
+}
