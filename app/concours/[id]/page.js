@@ -10,7 +10,7 @@ import { ARABE_RE, concoursCardHtml } from "../../_shared/concoursCard";
 import { difficulteHtml } from "../../_shared/format";
 import { formatQCM, markQcmOptions, marquerBlocsArabes, marquerBlocsLatins } from "../../_shared/concoursFormat";
 import { renderMarkdownWithMath } from "../../_shared/mathMarkdown";
-import { concoursSeo } from "../../_shared/concoursSeo";
+import { concoursH1, concoursSeo } from "../../_shared/concoursSeo";
 import ConcoursDetailClient, { ShareButton, DownloadPdfButton } from "./ConcoursDetailClient";
 import Commentaires from "../../_shared/Commentaires";
 import AdSlot from "../../_shared/AdSlot";
@@ -206,6 +206,7 @@ export default async function ConcoursDetailPage(props) {
   const corrigeHtml = corrigeMd ? renderEnonce(corrigeMd, { arabe }) : null;
   const url = `${SITE_URL}/concours/${c.id}`;
   const masterLabel = c.master_reel || c.filiere;
+  const h1 = concoursH1(c);
   const related = getRelatedConcours(list, c);
   const modulesLies = modulesDuConcours(c);
   const corrigeIds = getCorrigeIdsLocal();
@@ -286,17 +287,15 @@ export default async function ConcoursDetailPage(props) {
           {/* Sujet en arabe : intitulé arabe du master (isolé par <bdi>),
              son nom français juste dessous. */}
           <h1>
-            {arabe && ARABE_RE.test(masterLabel || "") ? (
-              <bdi lang="ar">{`ماستر ${masterLabel}`}</bdi>
-            ) : (
-              masterLabel || `${c.etablissement} — ${c.ville} — ${c.annee}`
-            )}
+            {ARABE_RE.test(h1.nom) ? <bdi lang="ar">{h1.nom}</bdi> : h1.nom}
+            {h1.lieu && <span className="sp-h1-lieu"> {h1.lieu}</span>}
           </h1>
           {arabe && c.master_fr && <p className="sp-detail-modules">{`Master ${c.master_fr}`}</p>}
           <div className="sp-detail-meta">
-            <span>{c.etablissement}</span>
-            {c.ville && !String(c.etablissement || "").includes(c.ville) && <span>{c.ville}</span>}
-            <span>{c.annee}</span>
+            {/* Établissement, ville et année sont dans le H1 : ne reste ici
+               que ce qu'il ne dit pas (« (Ibn Zohr) », année non précisée). */}
+            {/\(/.test(c.etablissement || "") && <span>{c.etablissement}</span>}
+            {!/^\d{4}$/.test(String(c.annee)) && c.annee && <span>Année {c.annee}</span>}
             {difficulteHtml(c.difficulte) && <span dangerouslySetInnerHTML={{ __html: difficulteHtml(c.difficulte) }} />}
             {corrigeMd && <span className="sp-detail-corrige">Corrigé disponible</span>}
             {hasImages && (

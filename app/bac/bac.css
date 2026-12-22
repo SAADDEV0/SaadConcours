@@ -29,6 +29,7 @@
 .bac-hero p strong{color:var(--text); font-weight:600;}
 .bac-mat-hero-icon{display:none;}
 .bac-chap-unite{font-size:.9rem; color:var(--text-dim);}
+.bac-chap-maj{margin-top:6px; font-size:.82rem; color:var(--text-dim);}
 
 /* Couleur de la page (« Couleur de page », globals.css) : l'en-tête d'une
    liste est posé sur un bandeau teinté pleine largeur, comme les sections

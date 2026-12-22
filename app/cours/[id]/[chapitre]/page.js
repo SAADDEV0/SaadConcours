@@ -18,6 +18,8 @@ import ChaineWhatsapp from "../../../_shared/ChaineWhatsapp";
 import Commentaires from "../../../_shared/Commentaires";
 import AvisUtile from "../../../_shared/AvisUtile";
 import FaqChapitre from "../../../_shared/FaqChapitre";
+import DateMaj, { dateMaj } from "../../../_shared/DateMaj";
+import { valeurChapitre } from "../../../../lib/datesContenu";
 import AdSlot from "../../../_shared/AdSlot";
 import { fitTitle, clampDescription } from "../../../_shared/seoText";
 import { Icon } from "../../../_shared/icons";
@@ -152,6 +154,7 @@ export default async function CoursChapitrePage(props) {
   const coursRendu = ch.cours ? avecAncres(md(ch.cours)) : null;
   const settings = await getSettings().catch(() => null);
 
+  const maj = dateMaj(fsjesChapitreHref(c, ch), valeurChapitre(ch));
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "LearningResource",
@@ -169,6 +172,7 @@ export default async function CoursChapitrePage(props) {
     isPartOf: { "@type": "Course", name: c.module, url: `${SITE_URL}/cours/${c.id}` },
     provider: { "@type": "Organization", name: "SaadConcours", url: SITE_URL },
     author: { "@type": "Organization", name: "SaadConcours", url: SITE_URL },
+    ...(maj ? { dateModified: maj } : {}),
   };
 
   return (
@@ -226,6 +230,7 @@ export default async function CoursChapitrePage(props) {
                   {c.module}
                   {ch.partie ? ` — ${ch.partie.titre}` : ""}
                 </div>
+                <DateMaj date={maj} />
               </div>
 
               <CahierLien cahier={cahier} />

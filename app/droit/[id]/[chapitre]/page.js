@@ -12,6 +12,8 @@ import AdSlot from "../../../_shared/AdSlot";
 import Commentaires from "../../../_shared/Commentaires";
 import AvisUtile from "../../../_shared/AvisUtile";
 import FaqChapitre from "../../../_shared/FaqChapitre";
+import DateMaj, { dateMaj } from "../../../_shared/DateMaj";
+import { valeurChapitre } from "../../../../lib/datesContenu";
 import { fitTitle, clampDescription } from "../../../_shared/seoText";
 import { droitLangueInfo, droitRangLabel } from "../../../../lib/droitTaxonomy";
 import { droitModule, droitModuleHref, droitChapitreHref, droitExamenHref, droitModuleIcon, droitOuvert, isDroitPublie, droitEquivalent } from "../../../../lib/droit";
@@ -171,6 +173,7 @@ export default async function DroitChapitrePage(props) {
   const { annexe } = droitModule(c);
   const cahier = cahierDuCours(await getAllBoutique().catch(() => []), c.id);
 
+  const maj = dateMaj(droitChapitreHref(c, ch), valeurChapitre(ch));
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "LearningResource",
@@ -188,6 +191,7 @@ export default async function DroitChapitrePage(props) {
     isPartOf: { "@type": "Course", name: c.module, url: `${SITE_URL}${moduleHref}` },
     provider: { "@type": "Organization", name: "SaadConcours", url: SITE_URL },
     author: { "@type": "Organization", name: "SaadConcours", url: SITE_URL },
+    ...(maj ? { dateModified: maj } : {}),
   };
 
   return (
@@ -252,6 +256,7 @@ export default async function DroitChapitrePage(props) {
                   {c.module}
                   {ch.partie ? ` — ${ch.partie.titre}` : ""}
                 </div>
+                <DateMaj date={maj} />
               </div>
 
               <CahierLien cahier={cahier} />
