@@ -35,6 +35,15 @@ Elles priment sur les manuels et sur le cours FSJES :
 - bilan financier : 4 masses à l'actif, 3 au passif (trésorerie-passif dans les DCT) ; CAF par la méthode additive seulement ;
 - seuil de rentabilité : CF × CA / M/CV quand le taux de marge a plusieurs décimales.
 
+**Économie générale & Statistiques : les règles du corrigé officiel** (cadre et corrigés nationaux 2018-2025, relevées le 2026-12-22) :
+- calcul = tableau **Formule | Application numérique | Résultat | Lecture** ; la lecture cite le lieu, la date et l'indicateur ;
+- deux décimales ; ajustement par la **méthode développée**, puis interprétation du **signe de a** en citant les deux variables ;
+- indices : Laspeyres, Paasche, Fisher et indice de valeur ; théories du sous-développement classées internes / externes ;
+- synthèse : accroche, définition, problématique, annonce, deux parties **rédigées**, conclusion avec ouverture ;
+- chiffres du Maroc : dernière année du HCP, de Bank Al-Maghrib et de l'Office des changes (2025 au 2026-12-22) ;
+- graphiques : `<figure style="margin:1.2rem 0"><svg viewBox="0 0 420 270" … stroke="currentColor" font-size="14">` sans ligne
+  vide ; les moyennes s'écrivent `$\bar{x}$` (le caractère x̄ s'affiche mal), jamais dans un QCM.
+
 ### B1 — Rédiger des chapitres Bac
 > **Avant d'écrire** : check programme marocain, check comptabilité marocaine, check SEO et minimums
 > d'exercices et de détails du [§1.9 0)](controle-cours.md#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06) (règle du 2026-12-07).
