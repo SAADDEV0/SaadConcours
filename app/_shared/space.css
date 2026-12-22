@@ -483,6 +483,8 @@
 .sp-toc a:hover{background:var(--bg-inset); color:var(--text);}
 .sp-toc a.is-corrige{color:var(--red);}
 .sp-detail-hero h1{margin-bottom:10px;}
+/* Établissement, ville et année : seconde ligne du titre d'un sujet. */
+.sp-h1-lieu{display:block; margin-top:6px; font-size:.62em; font-weight:600; line-height:1.3; letter-spacing:-.01em; color:var(--text-dim);}
 /* Lieu, année, difficulté, corrigé : une ligne de texte. */
 .sp-detail-meta{display:flex; flex-wrap:wrap; align-items:center; row-gap:4px; font-size:.92rem; color:var(--text-dim);}
 .sp-detail-meta .sp-detail-corrige{color:var(--red); font-weight:600;}

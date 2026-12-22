@@ -66,11 +66,32 @@ function sansRedite(niveau, nom) {
 // « de la FSJES », « de l'ENCG », « de l'EST ».
 const deLa = (lieu) => (/^[AEIOUYÉ]/i.test(lieu) ? `de l'${lieu}` : `de la ${lieu}`);
 
-function libelles(c) {
-  const brut = propre(c.master_reel || c.filiere || "").replace(
+// « Master Spécialisé Finance » → « Finance » : le niveau est dit à part.
+const nomSansNiveau = (c) =>
+  propre(c.master_reel || c.filiere || "").replace(
     /^(master( spécialisé)?( en)?|licence( parcours)?( d'excellence)?|parcours d'excellence)\s+/i,
     ""
   );
+
+// H1 d'une fiche, en deux parties : le concours avec le nom complet du master,
+// puis l'établissement, la ville et l'année. Le H1 ne portait que le nom du
+// master, identique sur des dizaines de fiches (« Comptabilité, Contrôle et
+// Audit (CCA) ») : ni Google ni un moteur de réponse IA n'y lisait de quel
+// sujet il s'agit (audit du 2026-12-22).
+export function concoursH1(c) {
+  const annee = /^\d{4}$/.test(String(c.annee)) ? ` ${c.annee}` : "";
+  if (isCnaem(c)) {
+    const epreuve = propre(c.epreuve || c.master_reel);
+    return { nom: `Concours CNAEM${annee} ${optionCnaem(c).court}${epreuve ? ` : ${epreuve}` : ""}`, lieu: "" };
+  }
+  const lieu = `${lieux(c)[0]}${annee}`.trim();
+  const nom = nomSansNiveau(c);
+  if (c.langue === "ar" && ARABE.test(nom)) return { nom: `ماستر ${nom}`, lieu };
+  return { nom: propre(`Concours ${sansRedite(niveauLabel(c), nom)} ${nom}`), lieu };
+}
+
+function libelles(c) {
+  const brut = nomSansNiveau(c);
   // Épreuve commune à plusieurs masters (« A / B / C ») : on dit combien.
   const communs = brut.split(" / ");
   if (communs.length > 1) return { commune: communs.length };

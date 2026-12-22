@@ -17,6 +17,8 @@ import ChaineWhatsapp from "../../../../_shared/ChaineWhatsapp";
 import Commentaires from "../../../../_shared/Commentaires";
 import AvisUtile from "../../../../_shared/AvisUtile";
 import FaqChapitre from "../../../../_shared/FaqChapitre";
+import DateMaj, { dateMaj } from "../../../../_shared/DateMaj";
+import { valeurBac } from "../../../../../lib/datesContenu";
 import { getSettings } from "@/lib/store";
 
 const SITE_URL = "https://www.saadconcours.space";
@@ -96,6 +98,7 @@ export default async function BacChapitrePage(props) {
   const propre = m.plans && vues.length === 1 ? vues[0].f : null;
   const onglets = ONGLETS.filter((o) => rempli(contenu[o.code]));
   const sommaire = sommaireDe(contenu.cours);
+  const maj = dateMaj(bacChapitreHref(m, c), valeurBac(contenu));
 
   // Même balisage que les chapitres FSJES (app/cours/[id]/[chapitre]/page.js) :
   // les pages Bac n'avaient que le balisage commun à tout le site.
@@ -117,6 +120,7 @@ export default async function BacChapitrePage(props) {
     isPartOf: { "@type": "Course", name: `${m.nom} — ${niv.label}`, url: `${SITE_URL}${bacMatiereHref(m)}` },
     provider: { "@type": "Organization", name: "SaadConcours", url: SITE_URL },
     author: { "@type": "Organization", name: "SaadConcours", url: SITE_URL },
+    ...(maj ? { dateModified: maj } : {}),
   };
 
   return (
@@ -185,6 +189,7 @@ export default async function BacChapitrePage(props) {
                   {c.unite}
                   {m.plans && <span className="bac-badge bac-fil-badge">{propre ? `Filière ${propre.label} seulement` : "Commun SE et SGC"}</span>}
                 </div>
+                <DateMaj date={maj} />
               </div>
 
               <div className="bac-tabs">

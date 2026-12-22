@@ -123,7 +123,25 @@ const htmlPathFor = (route) => (route === "/" ? "index.html" : `${route.replace(
 const manifest = JSON.parse(await readFile(MANIFEST, "utf8"));
 const routes = Object.entries(manifest.routes ?? {});
 
+// LANGUE DE LA PAGE (2026-12-22)
+//   Le layout racine est commun à tout le site : il écrit <html lang="fr">
+//   partout, y compris sur les cours et sujets rédigés en arabe. Bing (donc
+//   Copilot et ChatGPT Search) lit cette balise pour connaître la langue d'une
+//   page. Une page dont le H1 est en arabe est donc publiée avec
+//   <html lang="ar"> ; <body lang="fr"> garde l'interface en français.
+//   Échoue si le layout change de forme, plutôt que de ne plus rien déclarer.
+const HTML_FR = '<html lang="fr"';
+function declarerArabe(html) {
+  const h1 = (html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || "";
+  if (!/[\u0600-\u06ff]/.test(h1.replace(/<[^>]+>/g, ""))) return html;
+  if (!html.includes(HTML_FR) || !html.includes('<body lang="fr"')) {
+    throw new Error('Page en arabe sans <html lang="fr"> ou <body lang="fr"> : app/layout.js a changé, revoir declarerArabe().');
+  }
+  return html.replace(HTML_FR, '<html lang="ar"');
+}
+
 let copied = 0;
+let arabes = 0;
 let ogImages = 0;
 // sharp vient avec next (dépendance optionnelle) ; sans lui, les images
 // partent telles quelles, plus lourdes.
@@ -202,11 +220,14 @@ for (const [route, meta] of routes) {
 
   const dest = join(ASSETS_DIR, rel);
   await mkdir(dirname(dest), { recursive: true });
-  await copyFile(src, dest);
+  const html = await readFile(src, "utf8");
+  const publie = declarerArabe(html);
+  if (publie !== html) arabes += 1;
+  await writeFile(dest, publie);
   copied += 1;
 }
 
-console.log(`  ${copied} pages prérendues publiées en assets statiques`);
+console.log(`  ${copied} pages prérendues publiées en assets statiques (dont ${arabes} déclarées en arabe)`);
 console.log(`  ${ogImages} images de partage publiées en assets${sharp ? ", compressées" : ""} (Content-Type : public/_headers)`);
 
 // Chaque fichier publié sous /admin doit passer par le Worker d'entrée. On

@@ -270,6 +270,10 @@ Le site a été refusé par AdSense pour « low value content ». Les causes, co
   `/boutique`) prend la plus récente des dates des pages qu'elle liste ; le plan comptable est daté par
   `npm run dates:contenu` (historique de `lib/planComptable.js`) : le relancer après toute modification
   de ce fichier (2026-12-11).
+- H1 d'une fiche concours (2026-12-22) : `concoursH1` (`app/_shared/concoursSeo.js`) écrit « Concours Master <nom> »
+  puis « <établissement> <ville> <année> ». Ne pas revenir au seul nom du master : 102 groupes de fiches avaient le même H1.
+- Une page de liste dont les fiches n'ont ni hub de ville ni hub de master (CNAEM) passe `pageSize` à
+  `ConcoursListing` pour lier toutes ses fiches en HTML ; sinon celles après la 24e sont orphelines (2026-12-22).
 
 ### 1.8 GEO (moteurs de réponse IA) : règles fixées par l'audit du 2026-10-02
 - Chaque type de fiche publique a son JSON-LD + `BreadcrumbList` (concours, chapitres FSJES et Bac,
@@ -283,6 +287,12 @@ Le site a été refusé par AdSense pour « low value content ». Les causes, co
 - `robots.txt` autorise les crawlers IA : ne jamais les bloquer. Les nommer explicitement quand un
   nouveau apparaît (ajoutés le 2026-11-06 : Claude-SearchBot, Claude-User, Perplexity-User,
   Applebot-Extended).
+- Chaque chapitre (Licence, Droit, Bac, Prépa) montre « Mis à jour le … » et porte `dateModified`
+  (`app/_shared/DateMaj.js`), la même date que le sitemap. Un chapitre modifié sans `npm run dates:contenu`
+  perd les deux : le lancer avant le commit (2026-12-22).
+- Page dont le H1 est en arabe : `scripts/prerender-to-assets.mjs` la publie avec `<html lang="ar">`,
+  `<body lang="fr">` gardant l'interface en français. Un style pour l'arabe s'écrit donc
+  `:lang(ar):where(:not(html))` quand il vise les descendants, jamais `:lang(ar) …` seul (2026-12-22).
 - Le JSON-LD `WebSite` (`app/layout.js`) porte `alternateName` (« Saad Concours », 2e requête de
   marque) et renvoie à l'organisation par `publisher.@id` : ne pas les retirer.
 

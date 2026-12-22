@@ -261,7 +261,10 @@ export default async function RootLayout({ children }) {
           </>
         )}
       </head>
-      <body>
+      {/* L'interface est en français sur toutes les pages. <html lang> dit la
+         langue du contenu : scripts/prerender-to-assets.mjs le passe à « ar »
+         sur les pages dont le H1 est en arabe. */}
+      <body lang="fr">
         {partnerAdsJson && (
           <script
             id="sc-partner-ads"

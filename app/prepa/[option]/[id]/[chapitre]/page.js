@@ -12,6 +12,8 @@ import AdSlot from "../../../../_shared/AdSlot";
 import Commentaires from "../../../../_shared/Commentaires";
 import AvisUtile from "../../../../_shared/AvisUtile";
 import FaqChapitre from "../../../../_shared/FaqChapitre";
+import DateMaj, { dateMaj } from "../../../../_shared/DateMaj";
+import { valeurChapitre } from "../../../../../lib/datesContenu";
 import ConcoursLies from "../../../../_shared/ConcoursLies";
 import ChaineWhatsapp from "../../../../_shared/ChaineWhatsapp";
 import { fitTitle, clampDescription } from "../../../../_shared/seoText";
@@ -142,6 +144,7 @@ export default async function PrepaChapitrePage(props) {
   const nbSujets = concoursDuModule(c.id).length;
   const sujets = concoursDuChapitre(c.id, i);
 
+  const maj = dateMaj(prepaChapitreHref(c, ch), valeurChapitre(ch));
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "LearningResource",
@@ -159,6 +162,7 @@ export default async function PrepaChapitrePage(props) {
     isPartOf: { "@type": "Course", name: c.module, url: `${SITE_URL}${moduleHref}` },
     provider: { "@type": "Organization", name: "SaadConcours", url: SITE_URL },
     author: { "@type": "Organization", name: "SaadConcours", url: SITE_URL },
+    ...(maj ? { dateModified: maj } : {}),
   };
 
   return (
@@ -210,6 +214,7 @@ export default async function PrepaChapitrePage(props) {
                 </div>
                 <h1>{ch.titre}</h1>
                 <div className="bac-chap-unite">{c.module}</div>
+                <DateMaj date={maj} />
               </div>
 
               <div className="bac-tabs">

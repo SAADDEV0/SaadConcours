@@ -1044,12 +1044,15 @@ body:has(.wa-fab) .bac-edit-fab{bottom:calc(80px + var(--tabbar-h) + env(safe-ar
    de lettres qui casseraient les liaisons. Refonte 2026-12 (« plus
    visible ») : Noto Sans Arabic partout, un cran plus grande que le latin
    (à taille égale, l'arabe paraît plus petit) et en poids 500 dans les
-   textes de lecture, où le 400 paraissait gris et fin. */
+   textes de lecture, où le 400 paraissait gris et fin.
+   :where(:not(html)) : une page en arabe est publiée avec <html lang="ar"> et
+   <body lang="fr"> (scripts/prerender-to-assets.mjs) ; son interface reste en
+   français et ne doit pas prendre ces styles. */
 :root{
   --font-ar: "SC Arabe", var(--font-sans, ui-sans-serif), "Segoe UI", Tahoma, sans-serif;
   --font-ar-reading: var(--font-ar);
 }
-:lang(ar), [dir="rtl"]{font-family:var(--font-ar); letter-spacing:0; line-height:1.85;}
+:lang(ar):where(:not(html)), [dir="rtl"]{font-family:var(--font-ar); letter-spacing:0; line-height:1.85;}
 /* Bouts d'arabe dans une page en français (titres de cartes, onglet
    « Droit · القانون ») : un peu plus grands pour rester à la hauteur du latin. */
 :lang(fr) :is(span, a, strong, b, em, small, label, button):lang(ar):not(:has(*)){font-size:1.08em;}
@@ -1057,9 +1060,9 @@ body:has(.wa-fab) .bac-edit-fab{bottom:calc(80px + var(--tabbar-h) + env(safe-ar
    modules de droit en arabe) : alignés sur le surtitre et les boutons, à
    gauche, plutôt que poussés au bout d'une colonne de largeur fixe. */
 :lang(fr) :is(.bac-mat-hero, .bac-chap-hero, .sp-hero) :is(h1, p, .bac-chap-unite)[dir="rtl"]{text-align:left; unicode-bidi:plaintext;}
-:lang(ar) :is(em, i, cite){font-style:normal; font-weight:600;}
+:lang(ar):where(:not(html)) :is(em, i, cite){font-style:normal; font-weight:600;}
 :is(.enonce-content, .cours-content, .bac-md, .eval-q-text, .bac-qcm-q legend, .bac-qcm-choix):is(:lang(ar), [dir="rtl"]),
-:is(:lang(ar), [dir="rtl"]) :is(.enonce-content, .cours-content, .bac-md, .eval-q-text, .bac-qcm-choix){
+:is(:lang(ar):where(:not(html)), [dir="rtl"]) :is(.enonce-content, .cours-content, .bac-md, .eval-q-text, .bac-qcm-choix){
   font-family:var(--font-ar-reading); font-size:1.14em; font-weight:500; line-height:2; word-spacing:.05em; color:var(--text);
 }
 /* Le texte courant d'un bloc de lecture en arabe hérite de ce bloc (police,
@@ -1070,8 +1073,8 @@ body:has(.wa-fab) .bac-edit-fab{bottom:calc(80px + var(--tabbar-h) + env(safe-ar
   font-family:inherit; line-height:inherit;
 }
 :is(.enonce-content, .cours-content, .bac-md, .eval-q-text, .bac-qcm-choix):lang(ar) :is(strong, b){font-weight:700;}
-:is(:lang(ar), [dir="rtl"]) :is(h1, h2, h3, h4){font-family:var(--font-ar); font-weight:700; line-height:1.5; letter-spacing:0;}
-:is(:lang(ar), [dir="rtl"]) :is(code, pre){font-family:var(--font-mono);}
+:is(:lang(ar):where(:not(html)), [dir="rtl"]) :is(h1, h2, h3, h4){font-family:var(--font-ar); font-weight:700; line-height:1.5; letter-spacing:0;}
+:is(:lang(ar):where(:not(html)), [dir="rtl"]) :is(code, pre){font-family:var(--font-mono);}
 
 
 /* =====================================================================
