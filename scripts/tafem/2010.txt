@@ -1,0 +1,404 @@
+=memorisation
+@1 noms B
+Dans le texte, ATF signifie :
+Amendes techniques forfaitaires | Amendes transactionnelles forfaitaires | Amendes techniques fonctionnelles | Amendes transactionnelles fonctionnelles
+Le texte écrit « amendes transactionnelles et forfaitaires (ATF) ». Un sigle expliqué dans l'article tombe presque toujours.
+@2 chiffres B
+Les trois catégories d'amendes ATF, sans dédoublement, varient entre :
+300 DH et 500 DH | 300 DH et 700 DH | 300 DH et 1 000 DH | 300 DH et 1 500 DH
+Trois montants : 300, 500 et 700 DH. « Sans dédoublement » veut dire avant l'amende doublée pour faute grave.
+@3 chiffres B
+À partir de la date d'infraction, le délai prévu pour le paiement des ATF est de :
+10 jours | 15 jours | 20 jours | 30 jours
+Quinze jours, si l'amende n'est pas payée tout de suite à l'agent.
+@4 faits C
+Le retrait de la carte grise est lié :
+au comportement du conducteur | à l'état d'ivresse du conducteur | à l'état du véhicule | au dépassement de la vitesse
+La carte grise concerne la voiture, donc l'état du véhicule. Le permis concerne la personne, donc son comportement.
+@5 chiffres C
+Dans le cas de conduite d'un véhicule sans disposer du permis de conduire ou du permis adéquat, en plus de l'amende, le conducteur sera privé du permis de conduire pour une durée de :
+1 mois | 2 mois | 3 mois | 4 mois
+Trois mois, en plus d'une amende de 2 000 à 4 000 DH.
+@6 chiffres A
+Les amendes concernant la triche lors de l'examen de permis de conduire sont assorties d'interdiction de repasser l'examen pendant une période variant entre :
+1 et 3 ans | 3 et 4 ans | 2 et 3 ans | 4 et 5 ans
+Entre 1 et 3 ans. Une fourchette se retient par ses deux bornes.
+@7 noms A
+Dans le texte, ITT signifie :
+Interruption temporaire de travail | Incapacité temporaire de taille | Interruption temporaire de taille | Incapacité temporaire de travail
+Le texte écrit « interruption temporaire de travail ». En droit, on dit souvent « incapacité » : la question demande ce que dit le texte, pas ce que l'on sait déjà.
+@8 chiffres D
+Tout conducteur responsable d'un accident de la route entraînant une ITT supérieure à 21 jours encourt une peine de :
+1 à 3 mois | 1 à 6 mois | 1 à 12 mois | 1 à 24 mois
+Le texte dit « de 1 mois à 2 ans » : 2 ans font 24 mois. La réponse change d'unité.
+@9 chiffres D
+En cas d'homicide involontaire, le chauffeur responsable est puni d'une peine de :
+1 mois à 2 ans | 1 mois à 5 ans | 3 mois à 2 ans | 3 mois à 5 ans
+De 3 mois à 5 ans de prison. « 1 mois à 2 ans » est la peine pour un accident avec blessures.
+@10 chiffres D
+Le nouveau code de la route prévoit pour les personnes morales des amendes oscillant entre :
+10 000 DH et 50 000 DH | 10 000 DH et 100 000 DH | 20 000 DH et 50 000 DH | 20 000 DH et 100 000 DH
+De 20 000 à 100 000 DH pour une personne morale, c'est-à-dire une société ou une association.
+@11 noms B
+Le nom de la vague de déréglementation financière des années 80 est :
+à crise de marché, crise boursière | à crise de marché, remède du marché | à crise monétaire, crise économique | à crise de marché, crise monétaire
+« À crise de marché, remèdes de marché ». Seule la réponse B garde le mot « remède ».
+@12 faits C
+La crise financière dans sa 2e étape a dégénéré en :
+crise des subprimes | crise économique | crise bancaire | crise sociale
+En septembre 2008, la crise des subprimes devient une crise bancaire. La réponse A est le point de départ, la crise sociale vient à l'étape suivante.
+@13 dates A
+L'éclatement de la « bulle Internet » a eu lieu en :
+2000 | 2003 | 2005 | 2007
+En 2000. L'année 2007 est la première étape de la crise décrite dans l'article.
+@14 faits B
+Entre la fin de l'année 2008 et le milieu de l'année 2009, la crise de la finance privée s'est convertie en :
+crise monétaire et en crise sociale | gonflement de la dette publique et en crise sociale | crise économique et en crise sociale | gonflement de la dette publique et conflit politique
+Les États s'endettent pour sauver les banques, et le chômage monte : dette publique et crise sociale.
+@15 noms D
+Le maquillage des déficits grecs a été effectué avec l'aide :
+de la banque Lehman Brothers | de l'agence de notation Standard & Poor's | du Fonds monétaire international | de la banque d'affaires Goldman Sachs
+Goldman Sachs. Les trois autres noms sont aussi dans l'article, avec un autre rôle : il faut retenir qui fait quoi.
+@16 faits D
+Une proposition, parmi celles citées ci-dessous, ne figure pas en tant que conséquence des mesures indiquées dans la cinquième étape :
+L'appauvrissement des ménages | L'obscurcissement des perspectives économiques | L'incitation des agences de notation à dégrader les titres de la dette souveraine | L'amélioration de la dette souveraine
+La cinquième étape décrit un cercle vicieux : tout empire. Une amélioration ne peut pas en être une conséquence.
+@17 dates B
+Le plan d'aide à la Grèce a été entériné le :
+11 mars 2010 | 11 avril 2010 | 27 mars 2010 | 27 avril 2010
+Le 11 avril. Le 27 avril est la date où Standard & Poor's a dégradé la dette grecque.
+@18 faits A
+Les articles 123 et 125 du traité de fonctionnement de l'Union européenne :
+interdisent la solidarité financière avec un État membre | autorisent la solidarité économique avec un État membre | interdisent la solidarité financière avec un État non membre | autorisent la solidarité économique avec un État non membre
+Ils interdisent la solidarité financière avec un État membre, ce qui gênait l'aide à la Grèce.
+@19 noms D
+Selon le texte, un des pays suivants n'a pas été cité dans le rapport d'appréciation de l'agence de notation Standard & Poor's :
+La Grèce | L'Espagne | Le Portugal | L'Italie
+Le texte cite la Grèce, le Portugal puis l'Espagne, dès le premier paragraphe. L'Italie n'y est pas.
+@20 chiffres B
+Le montant prévu initialement pour le sauvetage de la Grèce est de l'ordre de :
+15 milliards d'euros | 45 milliards d'euros | 115 milliards d'euros | 145 milliards d'euros
+45 milliards d'euros en tout. Les 15 milliards sont la part du FMI dans ce total.
+=problemes
+@21 suites ?
+Calculez la somme des entiers multiples de 7 qui sont plus grands que 100 et plus petits que 1 000.
+12 400 | 12 000 | 10 054 | 10 048
+Les multiples vont de 105 à 994. Il y en a (994 − 105) ÷ 7 + 1 = 128. Leur somme vaut 128 × (105 + 994) ÷ 2 = 70 336, qui n'est pas proposée. Une somme de 128 nombres plus grands que 100 dépasse forcément 12 800 : aucune réponse du livret n'est possible.
+@22 pourcentages B
+À l'occasion d'une intervention chirurgicale, M. Karimi s'est vu rembourser par la sécurité sociale 77 % du coût de cette intervention. Sa mutuelle lui a remboursé 23 % des frais restants. Quel pourcentage du coût de l'intervention est resté à la charge de M. Karimi ?
+23 % | 17,71 % | 5,29 % | 0 %
+Il reste 23 % après la sécurité sociale. La mutuelle paie 23 % de ce reste, donc M. Karimi garde 77 % de 23 % : 0,77 × 0,23 = 17,71 %. 5,29 % est la part de la mutuelle.
+@23 multiples D
+Si X est le produit des 15 premiers entiers naturels (1, 2, 3, 4, …, 15), alors X ne pourra pas être multiple de :
+84 | 72 | 65 | 57
+57 = 3 × 19. Le nombre premier 19 est plus grand que 15, il n'apparaît dans aucun facteur. 84 = 7 × 12, 72 = 8 × 9 et 65 = 5 × 13 conviennent.
+@24 suites B
+Combien y a-t-il de nombres pairs entre 179 et 1 243 ?
+531 | 532 | 533 | 534
+Ils vont de 180 à 1 242. On en compte (1 242 − 180) ÷ 2 + 1 = 531 + 1 = 532. Le piège est d'oublier le + 1.
+@25 suites D
+Parmi les résultats ci-dessous, lequel est à placer dans la case vide ? // Première ligne : 0 ; 1 ; 2 ; 3 ; 4 ; 5 // Seconde ligne : 1 ; 1 ; 2 ; 3 ; 5 ; ?
+5 | 6 | 7 | 8
+La seconde ligne est la suite de Fibonacci : chaque nombre est la somme des deux précédents. 3 + 5 = 8. La première ligne donne seulement le rang.
+@26 equations D
+Ahmed affirme : « J'ai autant de frères que de sœurs », sa sœur déclare : « J'ai deux fois plus de frères que de sœurs ». Combien y a-t-il d'enfants dans cette famille ?
+5 | 5 | 6 | 7
+G garçons et F filles. Ahmed : G − 1 = F. Sa sœur : G = 2 × (F − 1). Donc F + 1 = 2F − 2, F = 3 et G = 4 : sept enfants. Le livret imprime deux fois la réponse 5.
+@27 pourcentages A
+Une action cotée en bourse a subi les fluctuations suivantes : le 1er jour une baisse de 35 %, le 2e jour une baisse de 20 % et le 3e jour une hausse de 55 %. Quelle a été, au total, la variation de l'action entre le 1er jour et le 3e jour inclus ?
+− 19,4 % | − 9,4 % | 0 % | + 9,4 %
+0,65 × 0,80 × 1,55 = 0,806, soit − 19,4 %. Additionner les taux donne 0 %, la réponse piège.
+@28 multiples C
+Soient x, y, z des entiers naturels tels que 0 < x < y < z. On sait que x est pair, y est impair et z est un nombre premier. Que vaut x + y + z ?
+23 | 27 | 30 | 35
+z est premier et plus grand que 3, donc impair. Pair + impair + impair donne un nombre pair : seul 30 convient, par exemple 2 + 5 + 23.
+@29 pourcentages A
+Chez un concessionnaire automobile, le bénéfice net total résultant des ventes de voitures a augmenté de 12,5 % entre janvier 2008 et janvier 2009. Pourtant, sur la même période, le nombre de voitures vendues a diminué de 10 %. Quelle a été l'augmentation moyenne en pourcentage du bénéfice net par voiture vendue entre janvier 2008 et janvier 2009 ?
+25 % | 23 % | 21 % | 19 %
+Bénéfice par voiture = bénéfice total ÷ nombre de voitures. 1,125 ÷ 0,90 = 1,25, soit + 25 %.
+@30 suffisance D
+A-t-on x > 0 ? // (1) x³ < 0 // (2) 3x + 2 < 0
+L'information (1) suffit seule, l'information (2) seule ne suffit pas | L'information (2) suffit seule, l'information (1) seule ne suffit pas | Les deux informations ensemble suffisent, aucune séparément ne le peut | Chaque information suffit séparément
+(1) : le cube a le même signe que x, donc x est négatif. (2) : x < −2/3, donc x est négatif. Chacune répond « non » à elle seule. Répondre « non » avec certitude, c'est répondre à la question.
+@31 suites B
+Trouvez la valeur qui manque dans la série double de chiffres suivante. // Ligne : 84 ; 35 ; 14 ; ? ; 42 // Colonne : 9 ; 64 ; ? ; 100 ; 81
+21 | 49 | 25 | 7
+La ligne contient des multiples de 7, la colonne des carrés. 49 = 7² est les deux à la fois. 21 et 7 ne sont pas des carrés, 25 n'est pas un multiple de 7.
+@32 suffisance C
+Quelle est la valeur de x ? // (1) x² − 6 = −x // (2) x² = 4
+L'information (1) suffit seule, l'information (2) seule ne suffit pas | L'information (2) suffit seule, l'information (1) seule ne suffit pas | Les deux informations ensemble suffisent, aucune séparément ne le peut | Chaque information suffit séparément
+(1) donne x² + x − 6 = 0, donc x = 2 ou x = −3. (2) donne x = 2 ou x = −2. Seule la valeur 2 est commune : il faut les deux informations.
+@33 suites C
+Trouvez la valeur qui manque dans la série double de chiffres suivante. // Ligne : 64 ; ? ; 91 ; 82 ; 46 // Colonne : 23 ; 17 ; ? ; 71 ; 37
+25 | 55 | 19 | 29
+Sur la ligne, la somme des chiffres vaut toujours 10. Dans la colonne, tous les nombres sont premiers. 19 respecte les deux règles. 55 donne bien 10 mais n'est pas premier.
+@34 pourcentages B
+Une compagnie d'assurance maritime a établi la statistique suivante pour l'année 2009. // Prime inférieure à 20 000 DH : 20 assurés avec au moins un sinistre, 330 sans sinistre // Prime entre 20 000 et 80 000 DH : 10 avec, 90 sans // Prime supérieure à 80 000 DH : 5 avec, 45 sans // Quel est le pourcentage d'assurés qui ont eu une prime entre 20 000 et 80 000 DH ?
+10 % | 20 % | 30 % | 50 %
+Total des assurés : 350 + 100 + 50 = 500. Dans la tranche demandée : 100. 100 ÷ 500 = 20 %. 10 % est la part des sinistrés dans cette tranche.
+@35 partages B
+Trois sportifs se partagent une prime. Le partage doit être fait de façon inversement proportionnelle au score de chacun. Pour parcourir le circuit, Amine a mis 30 minutes, Brahim a mis 25 minutes et Samir 20 minutes. Samir a reçu 600 DH de plus qu'Amine. Calculez la prime revenant à Brahim.
+1 200 DH | 1 440 DH | 1 600 DH | 1 800 DH
+Parts proportionnelles à 1/30, 1/25 et 1/20, soit 10, 12 et 15 en multipliant par 300. Samir a 5 parts de plus qu'Amine : une part vaut 120 DH. Brahim : 12 × 120 = 1 440 DH.
+@36 pourcentages C
+Dans un supermarché, on trouve de la lessive en barils de différents prix et différentes masses. La lessive A : 850 g pour 10,2 DH et la lessive B : 3 kg pour 45 DH. Conditionnée en baril de 3,5 kg, laquelle des affirmations suivantes est correcte ?
+Le baril de la lessive A est 10 % plus économique que celui de la lessive B | Le baril de la lessive A est 15 % plus économique que celui de la lessive B | Le baril de la lessive A est 20 % plus économique que celui de la lessive B | Le baril de la lessive A est 25 % plus économique que celui de la lessive B
+A : 10,2 ÷ 0,85 = 12 DH le kilo. B : 45 ÷ 3 = 15 DH le kilo. L'économie est 3 ÷ 15 = 20 %. La masse de 3,5 kg ne change rien au pourcentage.
+@37 partages C
+Trois associés fondent une entreprise : le 1er verse 200 000 DH, le 2e verse 150 000 DH et le 3e verse 100 000 DH. La 1re année, l'entreprise réalise un bénéfice de 63 000 DH. Ce bénéfice est réparti de la façon suivante : 15 % est versé au 1er associé qui fait fonction de gérant et le reste est partagé entre les trois associés proportionnellement aux mises de chacun. Quelle est la somme reçue par le troisième associé ?
+33 250 DH | 17 850 DH | 11 900 DH | 11 200 DH
+Reste à partager : 63 000 × 0,85 = 53 550 DH. Le troisième a versé 100 000 sur 450 000, soit 2/9 : 53 550 × 2 ÷ 9 = 11 900 DH. 17 850 DH est la part du deuxième.
+@38 pourcentages A
+Le personnel d'une mairie en 2009 est composé de 85 personnes, soit 70 % de plus qu'en 1999. En 2009, il y a autant de personnel de catégorie B que de catégorie C, et le personnel de catégorie A représente 20 % de l'effectif total, soit 2 personnes de plus qu'en 1999. En 1999, il y avait 7 personnes de plus en catégorie C qu'en catégorie B. Quel était l'effectif des personnes de catégorie B en 1999 ?
+14 | 15 | 17 | 20
+1999 : 85 ÷ 1,70 = 50 personnes. Catégorie A : 17 en 2009, donc 15 en 1999. Il reste 35 pour B et C, avec C = B + 7 : 2B = 28, donc B = 14.
+@39 pourcentages ?
+Un employé a un salaire net de 93 360 DH par an en 2009. Il perçoit en outre chaque mois 1 250 DH d'allocations familiales et une prime d'ancienneté égale à 5 % de son salaire. En 2009, son budget, égal à son revenu, se répartit de la façon suivante : loyer 28 800 DH, dépenses domestiques 58 % du total, et le reste est placé sur un compte épargne. La part en pourcentage de son épargne par rapport au revenu total représente approximativement :
+25,5 % | 20,5 % | 17,5 % | 10,5 %
+Revenu : 93 360 + 15 000 + 4 668 = 113 028 DH. Le loyer en représente 25,5 %. Épargne : 100 − 58 − 25,5 = 16,5 %, qui n'est pas proposé. La réponse la plus proche est 17,5 %, sans doute une faute de frappe pour 16,5 %. La réponse A est la part du loyer.
+@40 partages B
+Quatre ouvriers se partagent une somme S. Le premier prend les 4/9 de S, le deuxième prend les 2/3 de ce qui reste et le troisième prend les 3/5 du nouveau reste. Trouvez la fraction de S reçue par le quatrième ouvrier.
+5/27 | 2/27 | 10/27 | 3/27
+On multiplie ce qui reste à chaque étape : 5/9 × 1/3 × 2/5 = 10/135 = 2/27. 5/27 est le reste avant le troisième ouvrier.
+=culture
+@41 actualite A
+Les travaux du 25e sommet France-Afrique se sont déroulés en France à :
+Nice | Paris | Bordeaux | Marseille
+À Nice, le 31 mai et le 1er juin 2010. Il était prévu au Caire, puis a été déplacé en France.
+@42 organisations B!
+Le président actuel de la Commission européenne, M. José Manuel Barroso, est de nationalité :
+italienne | portugaise | espagnole | hongroise
+José Manuel Barroso est portugais. Il a présidé la Commission de 2004 à 2014. Depuis 2019, la présidente est l'Allemande Ursula von der Leyen.
+@43 organisations C
+Le Conseil de sécurité de l'ONU est composé de :
+5 membres | 10 membres | 15 membres | 20 membres
+Quinze : 5 membres permanents (États-Unis, Russie, Chine, France, Royaume-Uni) et 10 membres élus pour deux ans. Les réponses A et B sont ces deux parties.
+@44 actualite D
+L'assaut israélien contre la flottille de la mission humanitaire a eu lieu :
+la 1re semaine de mai 2010 | la 2e semaine de mai 2010 | la 3e semaine de mai 2010 | la dernière semaine de mai 2010
+Le 31 mai 2010, contre des bateaux partis vers Gaza, dont le Mavi Marmara.
+@45 sciences D
+En informatique, les initiales WWW signifient :
+Windows Web Win | World Wide Win | World Wide Windows | World Wide Web
+World Wide Web, « la toile mondiale », inventée par Tim Berners-Lee au CERN en 1989.
+@46 sciences C
+On appelle une erreur de programmation conduisant à un mauvais fonctionnement de logiciel :
+un ver | une IP | un bug | error
+Un bug, ou « bogue » en français. Un ver est un programme malveillant, une adresse IP identifie un appareil sur le réseau.
+@47 arts A
+Al-mansiyoun, « Les Oubliés de l'histoire », est un film réalisé par :
+Hassan Benjelloun | Nabil Ayouch | Noureddine Lakhmari | Saâd Chraïbi
+Hassan Benjelloun. Le film traite de la traite des femmes. Nabil Ayouch a réalisé « Ali Zaoua », Noureddine Lakhmari « Casanegra ».
+@48 sport D
+Le pays qui a organisé la Coupe des confédérations en 2009 est :
+L'Espagne | Le Brésil | L'Angleterre | L'Afrique du Sud
+L'Afrique du Sud, un an avant sa Coupe du monde : ce tournoi servait de répétition. Le Brésil l'a gagné.
+@49 sciences D
+La nationalité du premier chirurgien ayant réalisé une transplantation cardiaque chez l'homme est :
+anglaise | américaine | russe | sud-africaine
+Christiaan Barnard, sud-africain, au Cap, le 3 décembre 1967.
+@50 institutions C
+Le président de la Commission consultative de la régionalisation est :
+Brahim Boutaleb | Mohamed Lyazghi | Omar Azziman | Ahmed Lahlimi
+Omar Azziman, nommé par le Roi en janvier 2010. Ahmed Lahlimi dirigeait le Haut-Commissariat au Plan.
+@51 actualite C
+Le drapeau géant qui a mis le Maroc à l'honneur dans le livre Guinness a été confectionné à :
+Laâyoune | Boujdour | Dakhla | Guelmim
+À Dakhla, en mai 2010 : un drapeau de plus de 60 000 m². Le record a été battu depuis.
+@52 organisations A
+L'OTAN signifie :
+Organisation du traité de l'Atlantique Nord | Organisation du traité de l'association nordique | Organisation du traité de l'association nationale | Organisation du traité de l'association Nord
+Alliance militaire créée à Washington le 4 avril 1949. Son sigle anglais est NATO. Son siège est à Bruxelles.
+@53 institutions A
+Le nouveau code de la route a été entériné par le Parlement en :
+janvier 2010 | février 2010 | mars 2010 | avril 2010
+Le Parlement termine son vote en janvier 2010. La loi 52-05 est promulguée le 11 février et s'applique à partir du 1er octobre 2010.
+@54 arts A
+Le défunt Abid Al Jabri était :
+philosophe | historien | géographe | scientifique
+Mohammed Abed Al-Jabri, philosophe marocain, auteur de « Critique de la raison arabe ». Il est mort en mai 2010.
+@55 actualite D
+Une ville, parmi celles citées ci-dessous, n'a pas été choisie pour célébrer le 40e anniversaire de la Journée de la Terre :
+Buenos Aires | Rabat | Calcutta | Rio de Janeiro
+Six villes étaient choisies en avril 2010 : Rabat, Washington, New York, Buenos Aires, Calcutta et Tokyo. Rio de Janeiro n'y est pas.
+@56 arts D
+L'Allemande Herta Müller, qui a obtenu le prix Nobel de littérature en 2009, est originaire de :
+la Slovénie | la Suisse | la Russie | la Roumanie
+Née en Roumanie, dans la minorité allemande du Banat, elle a quitté le pays pour l'Allemagne en 1987.
+@57 economie D
+En 2010, la société pétrolière responsable du désastre écologique au golfe du Mexique est :
+Shell | Texas | Total | British Petroleum
+BP exploitait la plateforme Deepwater Horizon, qui a explosé le 20 avril 2010.
+@58 economie A
+Le pays arabe qui a participé avec un don important au montage financier du projet TGV Casa-Tanger est :
+L'Arabie saoudite | Le Koweït | Les Émirats arabes unis | Le Qatar
+Un don de 200 millions de dollars, annoncé en mai 2010. Le Koweït a participé aussi, mais par des prêts.
+@59 geographie A
+À l'échelle mondiale, le pays classé en 2e position de par sa superficie est :
+Le Canada | Le Brésil | La Chine | La Russie
+La Russie est première avec 17 millions de km², le Canada deuxième avec près de 10 millions.
+@60 geographie B
+L'éruption du volcan, qui a engendré une crise dans le trafic aérien en 2010, est survenue :
+en Norvège | en Islande | en Irlande | au Danemark
+Le volcan Eyjafjöll, en Islande, en avril 2010. Attention à la ressemblance entre Islande et Irlande.
+@61 histoire B
+La civilisation qui a inventé l'alphabet est :
+romaine | phénicienne | égyptienne | babylonienne
+Les Phéniciens ont diffusé un alphabet de 22 lettres, repris par les Grecs. Les Égyptiens utilisaient les hiéroglyphes, les Babyloniens l'écriture cunéiforme.
+@62 histoire B
+L'édifice « La Koutoubia » a été bâti sous la dynastie des :
+Almoravides | Almohades | Mérinides | Saadiens
+La Koutoubia de Marrakech date des Almohades, au XIIe siècle. Son minaret a servi de modèle à la Giralda de Séville.
+@63 economie A
+SARL signifie :
+Société à responsabilité limitée | Société au revenu limité | Société anonyme à responsabilité limitée | Société anonyme à revenu limité
+Chaque associé ne risque que son apport : sa responsabilité est limitée. La société anonyme est une autre forme, la SA.
+@64 institutions D
+ANAPEC signifie :
+Agence nationale professionnelle de l'emploi des cadres | Agence nationale professionnelle de l'emploi et des compétences | Agence nationale de la promotion de l'emploi des cadres | Agence nationale de la promotion de l'emploi et des compétences
+P pour promotion et C pour compétences. L'agence met en relation les chercheurs d'emploi et les entreprises.
+@65 actualite A
+Le séisme d'Haïti a eu lieu en :
+janvier 2010 | février 2010 | mars 2010 | avril 2010
+Le 12 janvier 2010, près de Port-au-Prince. Celui du Chili a eu lieu le mois suivant, le 27 février.
+@66 organisations D!
+L'actuel directeur du Fonds monétaire international (FMI) est de nationalité :
+anglaise | américaine | russe | française
+En 2010, c'était le Français Dominique Strauss-Kahn. Depuis 2019, la directrice générale est la Bulgare Kristalina Georgieva.
+@67 sport D
+La championne 2010 de Roland-Garros est de nationalité :
+espagnole | américaine | russe | italienne
+Francesca Schiavone, première Italienne à gagner un tournoi du Grand Chelem en simple.
+@68 institutions B
+Pour donner un nouveau souffle à la réforme, le ministère de l'Éducation nationale, de l'Enseignement supérieur et de la Recherche scientifique a élaboré un plan d'urgence qui s'étale sur une période de :
+3 ans | 4 ans | 5 ans | 6 ans
+Le programme d'urgence couvre 2009-2012, soit quatre années : 2009, 2010, 2011 et 2012. Une simple soustraction donnerait 3, le piège.
+@69 sport C
+Les pays européens qui ont participé à la Coupe du monde 2010 sont au nombre de :
+11 | 12 | 13 | 14
+Treize équipes européennes sur 32. La finale en a opposé deux : l'Espagne a battu les Pays-Bas.
+@70 economie B
+La signature du contrat-programme logistique entre l'État et la CGEM a eu lieu en :
+mars 2010 | avril 2010 | mai 2010 | juin 2010
+En avril 2010, à Zenata. Le contrat couvre la période 2010-2015 et prévoit de grandes zones logistiques.
+=francais
+@71 orthographe A
+Pendant le dîner, le chien de Meryem …… avec délices devant le feu de bois.
+se prélassait | prélassait | se prélaçait | prélaçait
+« Se prélasser » est toujours pronominal et s'écrit avec deux s : prendre une pose confortable. Il ne vient pas de « lacer ».
+@72 orthographe A
+Il a éteint …… avant de dormir.
+l'halogène | l'allogène | l'alogène | l'hallogène
+Une lampe halogène, avec un h et un seul l. « Allogène » existe, mais désigne une population venue d'ailleurs.
+@73 vocabulaire C
+Le synonyme du verbe « enseigner » est :
+inculper | incuber | inculquer | acculer
+Inculquer, c'est faire entrer durablement une idée dans l'esprit. Inculper veut dire accuser : les deux mots se ressemblent.
+@74 vocabulaire D
+Lilya a une verve éblouissante. « Verve » désigne :
+le manque de réflexion dans les propos | la modération dont on fait preuve en parlant | une idée farfelue | une inspiration vive, brillante, pleine de fantaisie
+Une personne pleine de verve parle avec brio. L'adjectif « éblouissante » annonce un sens positif.
+@75 vocabulaire A
+L'interjection « Oh » sert à marquer :
+la surprise | la douleur | la colère | l'angoisse
+« Oh » marque la surprise ou l'admiration. La douleur se marque plutôt par « Aïe ».
+@76 vocabulaire B
+J'ai mis une adresse fausse sur mon enveloppe par …… ; je n'ai pas fait attention.
+confusion | inadvertance | égarement | erreur
+« Par inadvertance » signifie par manque d'attention, ce que confirme la fin de la phrase.
+@77 vocabulaire C
+Le verbe qui exprime le cri du corbeau est :
+roasser | broasser | croasser | concasser
+Le corbeau croasse, la grenouille coasse. Une seule lettre change : le r du corbeau.
+@78 expressions D
+L'expression « se mettre sur son trente et un » signifie :
+se mettre sur son cheval de bataille | se mettre en colère | se mettre sur la défensive | être habillé de ses plus beaux vêtements
+Mettre ses plus beaux vêtements pour une grande occasion.
+@79 nombres ?
+Après négociation, il lui a fait un chèque de :
+trente-quatre franc | trente-quatres francs | trentes-quatres francs | trentes-quatre francs
+La bonne écriture est « trente-quatre francs », et elle n'est pas proposée. « Trente » et « quatre » sont invariables, « franc » prend un s. A oublie le s de francs ; B, C et D en ajoutent un à trente ou à quatre.
+@80 vocabulaire B
+La décision que prononce une cour d'assises quand elle reconnaît qu'un accusé est innocent est :
+délivrance | acquittement | jugement | acquisition
+L'acquittement. « Jugement » est trop général : il peut aussi condamner.
+@81 coherence C
+Au style indirect, la phrase : Il m'a dit : « Je m'en vais », sera :
+Il m'a dit qu'il s'en irait | Il m'a dit qu'il s'en ira | Il m'a dit qu'il s'en allait | Il m'a dit qu'il s'en va
+Après un verbe au passé, le présent des paroles devient imparfait : « je m'en vais » devient « il s'en allait ».
+@82 conjugaison D
+Le verbe « coudre » conjugué au passé simple, à la première personne, sera :
+je cousas | je cousus | je couse | je cousis
+Je cousis, tu cousis, il cousit. Le d de l'infinitif disparaît : nous cousons, cousu.
+@83 vocabulaire A
+Entre quelles possibilités doit-on choisir en cas de dilemme ?
+deux options également déplaisantes | deux options également agréables | deux options également déplaisantes ou également agréables | une option déplaisante et une option agréable
+Au sens strict, un dilemme oblige à choisir entre deux solutions qui ont toutes deux des inconvénients.
+@84 vocabulaire B
+Un magasin bien achalandé veut dire :
+qu'il est bien décoré | qu'il a beaucoup de clients | qu'il est bien approvisionné | que ses produits sont bien mis en avant
+Un chaland est un client. Au sens propre, un magasin achalandé attire beaucoup de clients. « Bien approvisionné » est un usage courant, mais critiqué.
+@85 conjugaison A
+Au subjonctif imparfait, le verbe « devoir » à la première personne du singulier se conjuguera :
+que je dusse | que je doive | que je dus | que je dois
+Le subjonctif imparfait se forme sur le passé simple : je dus, que je dusse. « Que je doive » est le subjonctif présent.
+@86 syntaxe D
+Karim, de crainte qu'elle ne soit à découvert, lui a prêté de l'argent. « De crainte qu'elle ne soit à découvert » est une :
+phrase principale | subordonnée circonstancielle de moyen | phrase relative | subordonnée circonstancielle de but
+« De crainte que » exprime un but négatif : pour éviter qu'elle soit à découvert.
+@87 vocabulaire A
+« Plus beau que ce qu'offre la réalité » signifie :
+idéal | absolu | parfait | incroyable
+L'idéal est ce que l'on imagine de plus beau, au-delà du réel. « Parfait » peut décrire une chose qui existe.
+@88 conjugaison B
+Une phrase, parmi celles citées ci-dessous, est correcte :
+Je travaillerai plus ce semestre-là. Je travaillerai encore plus si je t'avais écouté ! | Je travaillerai plus ce semestre-là. Je travaillerais encore plus si je t'avais écouté ! | Je travaillerais plus ce semestre-là. Je travaillerais encore plus si je t'avais écouté ! | Je travaillerais plus ce semestre-là. Je travaillerai encore plus si je t'avais écouté !
+La première phrase est une promesse : futur, « travaillerai ». La seconde dépend d'une condition non réalisée, « si je t'avais écouté » : conditionnel, « travaillerais ».
+@89 vocabulaire C
+Une alternative signifie :
+la deuxième possibilité d'un choix | la première possibilité d'un choix | le choix entre deux possibilités | la dernière possibilité de tous les choix
+Une alternative est une situation où il y a deux possibilités. Dire « une autre alternative » pour « une autre solution » est critiqué.
+@90 syntaxe D
+Quiconque franchira cette porte sera le bienvenu. « Quiconque » est un :
+pronom possessif | pronom démonstratif | n'a pas de fonction | pronom relatif
+« Quiconque » est un pronom relatif indéfini : il signifie « toute personne qui » et relie deux propositions.
+@91 homophones A
+Par quelle formule indique-t-on le destinataire d'une lettre ?
+à l'attention de… | à l'intention de… | dans l'intention de… | dans l'attention de…
+« À l'attention de » se place en tête d'une lettre. « À l'intention de » veut dire « fait pour » quelqu'un, comme un cadeau.
+@92 syntaxe B
+Je le crois intelligent. « Intelligent » est :
+attribut du sujet | attribut du COD | attribut du GN | attribut du COI
+« Intelligent » décrit « le », qui est le COD de « crois » : c'est un attribut du COD.
+@93 vocabulaire C
+Le mot qui signifie qu'un homme en a tué un autre, volontairement mais sans préméditation est :
+un crime | un homicide | un meurtre | un suicide
+Le meurtre est volontaire, sans préméditation. Avec préméditation, c'est un assassinat. L'homicide peut être involontaire.
+@94 orthographe D
+La bonne orthographe du mot ci-dessous est :
+paraléllograme | paraléllogramme | parallélograme | parallélogramme
+Deux l, puis un l, comme dans « parallèle », et -gramme avec deux m, comme « programme ».
+@95 vocabulaire A
+L'appartenance à un État qui comporte une dimension politique est :
+la citoyenneté | la nationalité | l'internationalité | l'interculturalité
+La citoyenneté donne des droits politiques, comme voter. La nationalité est le lien juridique avec l'État : un enfant l'a sans pouvoir voter.
+@96 syntaxe B
+Un verbe intransitif, c'est :
+un verbe qui demande un COD | un verbe qui se construit sans COD | l'autre dénomination d'un verbe du 1er groupe | un verbe défectif
+Dormir, partir, tomber : ces verbes se construisent sans complément d'objet. Un verbe transitif en accepte un.
+@97 syntaxe C
+J'ai la preuve qu'il a bien gagné la course. « Qu'il a bien gagné la course » est une phrase :
+relative | passive | complétive | directive
+« Que » ne remplace pas « la preuve » : il introduit le contenu de la preuve. C'est une complétive, ici complément du nom.
+@98 conjugaison D
+Le verbe « vaincre » dans une phrase interrogative s'écrit :
+vaint-il ? | vinque-t-il ? | vainc-t'il ? | vainc-t-il ?
+Il vainc, sans t final. À la forme interrogative, on ajoute un t entre deux traits d'union : vainc-t-il ?
+@99 vocabulaire A
+Un mot proche d'un autre par sa forme, son orthographe, sa sonorité, c'est un :
+paronyme | patronyme | homonyme | synonyme
+Paronymes : éminent et imminent, inculper et inculquer. Un patronyme est un nom de famille.
+@100 vocabulaire B
+Une épinoche est :
+une petite épine | un petit poisson | une sorte d'épingle | une décoration
+Un petit poisson d'eau douce, qui porte des épines sur le dos : d'où son nom.

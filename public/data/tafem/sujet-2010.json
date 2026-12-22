@@ -1,0 +1,1510 @@
+{
+  "annee": 2010,
+  "questions": [
+    {
+      "id": "2010-1",
+      "n": 1,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Dans le texte, ATF signifie :",
+      "options": [
+        "Amendes techniques forfaitaires",
+        "Amendes transactionnelles forfaitaires",
+        "Amendes techniques fonctionnelles",
+        "Amendes transactionnelles fonctionnelles"
+      ],
+      "bonne": 1,
+      "explication": "Le texte écrit « amendes transactionnelles et forfaitaires (ATF) ». Un sigle expliqué dans l'article tombe presque toujours."
+    },
+    {
+      "id": "2010-2",
+      "n": 2,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Les trois catégories d'amendes ATF, sans dédoublement, varient entre :",
+      "options": [
+        "300 DH et 500 DH",
+        "300 DH et 700 DH",
+        "300 DH et 1 000 DH",
+        "300 DH et 1 500 DH"
+      ],
+      "bonne": 1,
+      "explication": "Trois montants : 300, 500 et 700 DH. « Sans dédoublement » veut dire avant l'amende doublée pour faute grave."
+    },
+    {
+      "id": "2010-3",
+      "n": 3,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "À partir de la date d'infraction, le délai prévu pour le paiement des ATF est de :",
+      "options": [
+        "10 jours",
+        "15 jours",
+        "20 jours",
+        "30 jours"
+      ],
+      "bonne": 1,
+      "explication": "Quinze jours, si l'amende n'est pas payée tout de suite à l'agent."
+    },
+    {
+      "id": "2010-4",
+      "n": 4,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Le retrait de la carte grise est lié :",
+      "options": [
+        "au comportement du conducteur",
+        "à l'état d'ivresse du conducteur",
+        "à l'état du véhicule",
+        "au dépassement de la vitesse"
+      ],
+      "bonne": 2,
+      "explication": "La carte grise concerne la voiture, donc l'état du véhicule. Le permis concerne la personne, donc son comportement."
+    },
+    {
+      "id": "2010-5",
+      "n": 5,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Dans le cas de conduite d'un véhicule sans disposer du permis de conduire ou du permis adéquat, en plus de l'amende, le conducteur sera privé du permis de conduire pour une durée de :",
+      "options": [
+        "1 mois",
+        "2 mois",
+        "3 mois",
+        "4 mois"
+      ],
+      "bonne": 2,
+      "explication": "Trois mois, en plus d'une amende de 2 000 à 4 000 DH."
+    },
+    {
+      "id": "2010-6",
+      "n": 6,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Les amendes concernant la triche lors de l'examen de permis de conduire sont assorties d'interdiction de repasser l'examen pendant une période variant entre :",
+      "options": [
+        "1 et 3 ans",
+        "3 et 4 ans",
+        "2 et 3 ans",
+        "4 et 5 ans"
+      ],
+      "bonne": 0,
+      "explication": "Entre 1 et 3 ans. Une fourchette se retient par ses deux bornes."
+    },
+    {
+      "id": "2010-7",
+      "n": 7,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Dans le texte, ITT signifie :",
+      "options": [
+        "Interruption temporaire de travail",
+        "Incapacité temporaire de taille",
+        "Interruption temporaire de taille",
+        "Incapacité temporaire de travail"
+      ],
+      "bonne": 0,
+      "explication": "Le texte écrit « interruption temporaire de travail ». En droit, on dit souvent « incapacité » : la question demande ce que dit le texte, pas ce que l'on sait déjà."
+    },
+    {
+      "id": "2010-8",
+      "n": 8,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Tout conducteur responsable d'un accident de la route entraînant une ITT supérieure à 21 jours encourt une peine de :",
+      "options": [
+        "1 à 3 mois",
+        "1 à 6 mois",
+        "1 à 12 mois",
+        "1 à 24 mois"
+      ],
+      "bonne": 3,
+      "explication": "Le texte dit « de 1 mois à 2 ans » : 2 ans font 24 mois. La réponse change d'unité."
+    },
+    {
+      "id": "2010-9",
+      "n": 9,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En cas d'homicide involontaire, le chauffeur responsable est puni d'une peine de :",
+      "options": [
+        "1 mois à 2 ans",
+        "1 mois à 5 ans",
+        "3 mois à 2 ans",
+        "3 mois à 5 ans"
+      ],
+      "bonne": 3,
+      "explication": "De 3 mois à 5 ans de prison. « 1 mois à 2 ans » est la peine pour un accident avec blessures."
+    },
+    {
+      "id": "2010-10",
+      "n": 10,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le nouveau code de la route prévoit pour les personnes morales des amendes oscillant entre :",
+      "options": [
+        "10 000 DH et 50 000 DH",
+        "10 000 DH et 100 000 DH",
+        "20 000 DH et 50 000 DH",
+        "20 000 DH et 100 000 DH"
+      ],
+      "bonne": 3,
+      "explication": "De 20 000 à 100 000 DH pour une personne morale, c'est-à-dire une société ou une association."
+    },
+    {
+      "id": "2010-11",
+      "n": 11,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Le nom de la vague de déréglementation financière des années 80 est :",
+      "options": [
+        "à crise de marché, crise boursière",
+        "à crise de marché, remède du marché",
+        "à crise monétaire, crise économique",
+        "à crise de marché, crise monétaire"
+      ],
+      "bonne": 1,
+      "explication": "« À crise de marché, remèdes de marché ». Seule la réponse B garde le mot « remède »."
+    },
+    {
+      "id": "2010-12",
+      "n": 12,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "La crise financière dans sa 2e étape a dégénéré en :",
+      "options": [
+        "crise des subprimes",
+        "crise économique",
+        "crise bancaire",
+        "crise sociale"
+      ],
+      "bonne": 2,
+      "explication": "En septembre 2008, la crise des subprimes devient une crise bancaire. La réponse A est le point de départ, la crise sociale vient à l'étape suivante."
+    },
+    {
+      "id": "2010-13",
+      "n": 13,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "L'éclatement de la « bulle Internet » a eu lieu en :",
+      "options": [
+        "2000",
+        "2003",
+        "2005",
+        "2007"
+      ],
+      "bonne": 0,
+      "explication": "En 2000. L'année 2007 est la première étape de la crise décrite dans l'article."
+    },
+    {
+      "id": "2010-14",
+      "n": 14,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Entre la fin de l'année 2008 et le milieu de l'année 2009, la crise de la finance privée s'est convertie en :",
+      "options": [
+        "crise monétaire et en crise sociale",
+        "gonflement de la dette publique et en crise sociale",
+        "crise économique et en crise sociale",
+        "gonflement de la dette publique et conflit politique"
+      ],
+      "bonne": 1,
+      "explication": "Les États s'endettent pour sauver les banques, et le chômage monte : dette publique et crise sociale."
+    },
+    {
+      "id": "2010-15",
+      "n": 15,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Le maquillage des déficits grecs a été effectué avec l'aide :",
+      "options": [
+        "de la banque Lehman Brothers",
+        "de l'agence de notation Standard & Poor's",
+        "du Fonds monétaire international",
+        "de la banque d'affaires Goldman Sachs"
+      ],
+      "bonne": 3,
+      "explication": "Goldman Sachs. Les trois autres noms sont aussi dans l'article, avec un autre rôle : il faut retenir qui fait quoi."
+    },
+    {
+      "id": "2010-16",
+      "n": 16,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Une proposition, parmi celles citées ci-dessous, ne figure pas en tant que conséquence des mesures indiquées dans la cinquième étape :",
+      "options": [
+        "L'appauvrissement des ménages",
+        "L'obscurcissement des perspectives économiques",
+        "L'incitation des agences de notation à dégrader les titres de la dette souveraine",
+        "L'amélioration de la dette souveraine"
+      ],
+      "bonne": 3,
+      "explication": "La cinquième étape décrit un cercle vicieux : tout empire. Une amélioration ne peut pas en être une conséquence."
+    },
+    {
+      "id": "2010-17",
+      "n": 17,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "Le plan d'aide à la Grèce a été entériné le :",
+      "options": [
+        "11 mars 2010",
+        "11 avril 2010",
+        "27 mars 2010",
+        "27 avril 2010"
+      ],
+      "bonne": 1,
+      "explication": "Le 11 avril. Le 27 avril est la date où Standard & Poor's a dégradé la dette grecque."
+    },
+    {
+      "id": "2010-18",
+      "n": 18,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Les articles 123 et 125 du traité de fonctionnement de l'Union européenne :",
+      "options": [
+        "interdisent la solidarité financière avec un État membre",
+        "autorisent la solidarité économique avec un État membre",
+        "interdisent la solidarité financière avec un État non membre",
+        "autorisent la solidarité économique avec un État non membre"
+      ],
+      "bonne": 0,
+      "explication": "Ils interdisent la solidarité financière avec un État membre, ce qui gênait l'aide à la Grèce."
+    },
+    {
+      "id": "2010-19",
+      "n": 19,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Selon le texte, un des pays suivants n'a pas été cité dans le rapport d'appréciation de l'agence de notation Standard & Poor's :",
+      "options": [
+        "La Grèce",
+        "L'Espagne",
+        "Le Portugal",
+        "L'Italie"
+      ],
+      "bonne": 3,
+      "explication": "Le texte cite la Grèce, le Portugal puis l'Espagne, dès le premier paragraphe. L'Italie n'y est pas."
+    },
+    {
+      "id": "2010-20",
+      "n": 20,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le montant prévu initialement pour le sauvetage de la Grèce est de l'ordre de :",
+      "options": [
+        "15 milliards d'euros",
+        "45 milliards d'euros",
+        "115 milliards d'euros",
+        "145 milliards d'euros"
+      ],
+      "bonne": 1,
+      "explication": "45 milliards d'euros en tout. Les 15 milliards sont la part du FMI dans ce total."
+    },
+    {
+      "id": "2010-21",
+      "n": 21,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Calculez la somme des entiers multiples de 7 qui sont plus grands que 100 et plus petits que 1 000.",
+      "options": [
+        "12 400",
+        "12 000",
+        "10 054",
+        "10 048"
+      ],
+      "bonne": null,
+      "explication": "Les multiples vont de 105 à 994. Il y en a (994 − 105) ÷ 7 + 1 = 128. Leur somme vaut 128 × (105 + 994) ÷ 2 = 70 336, qui n'est pas proposée. Une somme de 128 nombres plus grands que 100 dépasse forcément 12 800 : aucune réponse du livret n'est possible.",
+      "reserve": true
+    },
+    {
+      "id": "2010-22",
+      "n": 22,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "À l'occasion d'une intervention chirurgicale, M. Karimi s'est vu rembourser par la sécurité sociale 77 % du coût de cette intervention. Sa mutuelle lui a remboursé 23 % des frais restants. Quel pourcentage du coût de l'intervention est resté à la charge de M. Karimi ?",
+      "options": [
+        "23 %",
+        "17,71 %",
+        "5,29 %",
+        "0 %"
+      ],
+      "bonne": 1,
+      "explication": "Il reste 23 % après la sécurité sociale. La mutuelle paie 23 % de ce reste, donc M. Karimi garde 77 % de 23 % : 0,77 × 0,23 = 17,71 %. 5,29 % est la part de la mutuelle."
+    },
+    {
+      "id": "2010-23",
+      "n": 23,
+      "epreuve": "problemes",
+      "type": "multiples",
+      "enonce": "Si X est le produit des 15 premiers entiers naturels (1, 2, 3, 4, …, 15), alors X ne pourra pas être multiple de :",
+      "options": [
+        "84",
+        "72",
+        "65",
+        "57"
+      ],
+      "bonne": 3,
+      "explication": "57 = 3 × 19. Le nombre premier 19 est plus grand que 15, il n'apparaît dans aucun facteur. 84 = 7 × 12, 72 = 8 × 9 et 65 = 5 × 13 conviennent."
+    },
+    {
+      "id": "2010-24",
+      "n": 24,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Combien y a-t-il de nombres pairs entre 179 et 1 243 ?",
+      "options": [
+        "531",
+        "532",
+        "533",
+        "534"
+      ],
+      "bonne": 1,
+      "explication": "Ils vont de 180 à 1 242. On en compte (1 242 − 180) ÷ 2 + 1 = 531 + 1 = 532. Le piège est d'oublier le + 1."
+    },
+    {
+      "id": "2010-25",
+      "n": 25,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Parmi les résultats ci-dessous, lequel est à placer dans la case vide ?\nPremière ligne : 0 ; 1 ; 2 ; 3 ; 4 ; 5\nSeconde ligne : 1 ; 1 ; 2 ; 3 ; 5 ; ?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "bonne": 3,
+      "explication": "La seconde ligne est la suite de Fibonacci : chaque nombre est la somme des deux précédents. 3 + 5 = 8. La première ligne donne seulement le rang."
+    },
+    {
+      "id": "2010-26",
+      "n": 26,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Ahmed affirme : « J'ai autant de frères que de sœurs », sa sœur déclare : « J'ai deux fois plus de frères que de sœurs ». Combien y a-t-il d'enfants dans cette famille ?",
+      "options": [
+        "5",
+        "5",
+        "6",
+        "7"
+      ],
+      "bonne": 3,
+      "explication": "G garçons et F filles. Ahmed : G − 1 = F. Sa sœur : G = 2 × (F − 1). Donc F + 1 = 2F − 2, F = 3 et G = 4 : sept enfants. Le livret imprime deux fois la réponse 5."
+    },
+    {
+      "id": "2010-27",
+      "n": 27,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Une action cotée en bourse a subi les fluctuations suivantes : le 1er jour une baisse de 35 %, le 2e jour une baisse de 20 % et le 3e jour une hausse de 55 %. Quelle a été, au total, la variation de l'action entre le 1er jour et le 3e jour inclus ?",
+      "options": [
+        "− 19,4 %",
+        "− 9,4 %",
+        "0 %",
+        "+ 9,4 %"
+      ],
+      "bonne": 0,
+      "explication": "0,65 × 0,80 × 1,55 = 0,806, soit − 19,4 %. Additionner les taux donne 0 %, la réponse piège."
+    },
+    {
+      "id": "2010-28",
+      "n": 28,
+      "epreuve": "problemes",
+      "type": "multiples",
+      "enonce": "Soient x, y, z des entiers naturels tels que 0 < x < y < z. On sait que x est pair, y est impair et z est un nombre premier. Que vaut x + y + z ?",
+      "options": [
+        "23",
+        "27",
+        "30",
+        "35"
+      ],
+      "bonne": 2,
+      "explication": "z est premier et plus grand que 3, donc impair. Pair + impair + impair donne un nombre pair : seul 30 convient, par exemple 2 + 5 + 23."
+    },
+    {
+      "id": "2010-29",
+      "n": 29,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Chez un concessionnaire automobile, le bénéfice net total résultant des ventes de voitures a augmenté de 12,5 % entre janvier 2008 et janvier 2009. Pourtant, sur la même période, le nombre de voitures vendues a diminué de 10 %. Quelle a été l'augmentation moyenne en pourcentage du bénéfice net par voiture vendue entre janvier 2008 et janvier 2009 ?",
+      "options": [
+        "25 %",
+        "23 %",
+        "21 %",
+        "19 %"
+      ],
+      "bonne": 0,
+      "explication": "Bénéfice par voiture = bénéfice total ÷ nombre de voitures. 1,125 ÷ 0,90 = 1,25, soit + 25 %."
+    },
+    {
+      "id": "2010-30",
+      "n": 30,
+      "epreuve": "problemes",
+      "type": "suffisance",
+      "enonce": "A-t-on x > 0 ?\n(1) x³ < 0\n(2) 3x + 2 < 0",
+      "options": [
+        "L'information (1) suffit seule, l'information (2) seule ne suffit pas",
+        "L'information (2) suffit seule, l'information (1) seule ne suffit pas",
+        "Les deux informations ensemble suffisent, aucune séparément ne le peut",
+        "Chaque information suffit séparément"
+      ],
+      "bonne": 3,
+      "explication": "(1) : le cube a le même signe que x, donc x est négatif. (2) : x < −2/3, donc x est négatif. Chacune répond « non » à elle seule. Répondre « non » avec certitude, c'est répondre à la question."
+    },
+    {
+      "id": "2010-31",
+      "n": 31,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Trouvez la valeur qui manque dans la série double de chiffres suivante.\nLigne : 84 ; 35 ; 14 ; ? ; 42\nColonne : 9 ; 64 ; ? ; 100 ; 81",
+      "options": [
+        "21",
+        "49",
+        "25",
+        "7"
+      ],
+      "bonne": 1,
+      "explication": "La ligne contient des multiples de 7, la colonne des carrés. 49 = 7² est les deux à la fois. 21 et 7 ne sont pas des carrés, 25 n'est pas un multiple de 7."
+    },
+    {
+      "id": "2010-32",
+      "n": 32,
+      "epreuve": "problemes",
+      "type": "suffisance",
+      "enonce": "Quelle est la valeur de x ?\n(1) x² − 6 = −x\n(2) x² = 4",
+      "options": [
+        "L'information (1) suffit seule, l'information (2) seule ne suffit pas",
+        "L'information (2) suffit seule, l'information (1) seule ne suffit pas",
+        "Les deux informations ensemble suffisent, aucune séparément ne le peut",
+        "Chaque information suffit séparément"
+      ],
+      "bonne": 2,
+      "explication": "(1) donne x² + x − 6 = 0, donc x = 2 ou x = −3. (2) donne x = 2 ou x = −2. Seule la valeur 2 est commune : il faut les deux informations."
+    },
+    {
+      "id": "2010-33",
+      "n": 33,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Trouvez la valeur qui manque dans la série double de chiffres suivante.\nLigne : 64 ; ? ; 91 ; 82 ; 46\nColonne : 23 ; 17 ; ? ; 71 ; 37",
+      "options": [
+        "25",
+        "55",
+        "19",
+        "29"
+      ],
+      "bonne": 2,
+      "explication": "Sur la ligne, la somme des chiffres vaut toujours 10. Dans la colonne, tous les nombres sont premiers. 19 respecte les deux règles. 55 donne bien 10 mais n'est pas premier."
+    },
+    {
+      "id": "2010-34",
+      "n": 34,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Une compagnie d'assurance maritime a établi la statistique suivante pour l'année 2009.\nPrime inférieure à 20 000 DH : 20 assurés avec au moins un sinistre, 330 sans sinistre\nPrime entre 20 000 et 80 000 DH : 10 avec, 90 sans\nPrime supérieure à 80 000 DH : 5 avec, 45 sans\nQuel est le pourcentage d'assurés qui ont eu une prime entre 20 000 et 80 000 DH ?",
+      "options": [
+        "10 %",
+        "20 %",
+        "30 %",
+        "50 %"
+      ],
+      "bonne": 1,
+      "explication": "Total des assurés : 350 + 100 + 50 = 500. Dans la tranche demandée : 100. 100 ÷ 500 = 20 %. 10 % est la part des sinistrés dans cette tranche."
+    },
+    {
+      "id": "2010-35",
+      "n": 35,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Trois sportifs se partagent une prime. Le partage doit être fait de façon inversement proportionnelle au score de chacun. Pour parcourir le circuit, Amine a mis 30 minutes, Brahim a mis 25 minutes et Samir 20 minutes. Samir a reçu 600 DH de plus qu'Amine. Calculez la prime revenant à Brahim.",
+      "options": [
+        "1 200 DH",
+        "1 440 DH",
+        "1 600 DH",
+        "1 800 DH"
+      ],
+      "bonne": 1,
+      "explication": "Parts proportionnelles à 1/30, 1/25 et 1/20, soit 10, 12 et 15 en multipliant par 300. Samir a 5 parts de plus qu'Amine : une part vaut 120 DH. Brahim : 12 × 120 = 1 440 DH."
+    },
+    {
+      "id": "2010-36",
+      "n": 36,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Dans un supermarché, on trouve de la lessive en barils de différents prix et différentes masses. La lessive A : 850 g pour 10,2 DH et la lessive B : 3 kg pour 45 DH. Conditionnée en baril de 3,5 kg, laquelle des affirmations suivantes est correcte ?",
+      "options": [
+        "Le baril de la lessive A est 10 % plus économique que celui de la lessive B",
+        "Le baril de la lessive A est 15 % plus économique que celui de la lessive B",
+        "Le baril de la lessive A est 20 % plus économique que celui de la lessive B",
+        "Le baril de la lessive A est 25 % plus économique que celui de la lessive B"
+      ],
+      "bonne": 2,
+      "explication": "A : 10,2 ÷ 0,85 = 12 DH le kilo. B : 45 ÷ 3 = 15 DH le kilo. L'économie est 3 ÷ 15 = 20 %. La masse de 3,5 kg ne change rien au pourcentage."
+    },
+    {
+      "id": "2010-37",
+      "n": 37,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Trois associés fondent une entreprise : le 1er verse 200 000 DH, le 2e verse 150 000 DH et le 3e verse 100 000 DH. La 1re année, l'entreprise réalise un bénéfice de 63 000 DH. Ce bénéfice est réparti de la façon suivante : 15 % est versé au 1er associé qui fait fonction de gérant et le reste est partagé entre les trois associés proportionnellement aux mises de chacun. Quelle est la somme reçue par le troisième associé ?",
+      "options": [
+        "33 250 DH",
+        "17 850 DH",
+        "11 900 DH",
+        "11 200 DH"
+      ],
+      "bonne": 2,
+      "explication": "Reste à partager : 63 000 × 0,85 = 53 550 DH. Le troisième a versé 100 000 sur 450 000, soit 2/9 : 53 550 × 2 ÷ 9 = 11 900 DH. 17 850 DH est la part du deuxième."
+    },
+    {
+      "id": "2010-38",
+      "n": 38,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Le personnel d'une mairie en 2009 est composé de 85 personnes, soit 70 % de plus qu'en 1999. En 2009, il y a autant de personnel de catégorie B que de catégorie C, et le personnel de catégorie A représente 20 % de l'effectif total, soit 2 personnes de plus qu'en 1999. En 1999, il y avait 7 personnes de plus en catégorie C qu'en catégorie B. Quel était l'effectif des personnes de catégorie B en 1999 ?",
+      "options": [
+        "14",
+        "15",
+        "17",
+        "20"
+      ],
+      "bonne": 0,
+      "explication": "1999 : 85 ÷ 1,70 = 50 personnes. Catégorie A : 17 en 2009, donc 15 en 1999. Il reste 35 pour B et C, avec C = B + 7 : 2B = 28, donc B = 14."
+    },
+    {
+      "id": "2010-39",
+      "n": 39,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Un employé a un salaire net de 93 360 DH par an en 2009. Il perçoit en outre chaque mois 1 250 DH d'allocations familiales et une prime d'ancienneté égale à 5 % de son salaire. En 2009, son budget, égal à son revenu, se répartit de la façon suivante : loyer 28 800 DH, dépenses domestiques 58 % du total, et le reste est placé sur un compte épargne. La part en pourcentage de son épargne par rapport au revenu total représente approximativement :",
+      "options": [
+        "25,5 %",
+        "20,5 %",
+        "17,5 %",
+        "10,5 %"
+      ],
+      "bonne": null,
+      "explication": "Revenu : 93 360 + 15 000 + 4 668 = 113 028 DH. Le loyer en représente 25,5 %. Épargne : 100 − 58 − 25,5 = 16,5 %, qui n'est pas proposé. La réponse la plus proche est 17,5 %, sans doute une faute de frappe pour 16,5 %. La réponse A est la part du loyer.",
+      "reserve": true
+    },
+    {
+      "id": "2010-40",
+      "n": 40,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Quatre ouvriers se partagent une somme S. Le premier prend les 4/9 de S, le deuxième prend les 2/3 de ce qui reste et le troisième prend les 3/5 du nouveau reste. Trouvez la fraction de S reçue par le quatrième ouvrier.",
+      "options": [
+        "5/27",
+        "2/27",
+        "10/27",
+        "3/27"
+      ],
+      "bonne": 1,
+      "explication": "On multiplie ce qui reste à chaque étape : 5/9 × 1/3 × 2/5 = 10/135 = 2/27. 5/27 est le reste avant le troisième ouvrier."
+    },
+    {
+      "id": "2010-41",
+      "n": 41,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Les travaux du 25e sommet France-Afrique se sont déroulés en France à :",
+      "options": [
+        "Nice",
+        "Paris",
+        "Bordeaux",
+        "Marseille"
+      ],
+      "bonne": 0,
+      "explication": "À Nice, le 31 mai et le 1er juin 2010. Il était prévu au Caire, puis a été déplacé en France."
+    },
+    {
+      "id": "2010-42",
+      "n": 42,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Le président actuel de la Commission européenne, M. José Manuel Barroso, est de nationalité :",
+      "options": [
+        "italienne",
+        "portugaise",
+        "espagnole",
+        "hongroise"
+      ],
+      "bonne": 1,
+      "explication": "José Manuel Barroso est portugais. Il a présidé la Commission de 2004 à 2014. Depuis 2019, la présidente est l'Allemande Ursula von der Leyen.",
+      "reserve": true
+    },
+    {
+      "id": "2010-43",
+      "n": 43,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Le Conseil de sécurité de l'ONU est composé de :",
+      "options": [
+        "5 membres",
+        "10 membres",
+        "15 membres",
+        "20 membres"
+      ],
+      "bonne": 2,
+      "explication": "Quinze : 5 membres permanents (États-Unis, Russie, Chine, France, Royaume-Uni) et 10 membres élus pour deux ans. Les réponses A et B sont ces deux parties."
+    },
+    {
+      "id": "2010-44",
+      "n": 44,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "L'assaut israélien contre la flottille de la mission humanitaire a eu lieu :",
+      "options": [
+        "la 1re semaine de mai 2010",
+        "la 2e semaine de mai 2010",
+        "la 3e semaine de mai 2010",
+        "la dernière semaine de mai 2010"
+      ],
+      "bonne": 3,
+      "explication": "Le 31 mai 2010, contre des bateaux partis vers Gaza, dont le Mavi Marmara."
+    },
+    {
+      "id": "2010-45",
+      "n": 45,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "En informatique, les initiales WWW signifient :",
+      "options": [
+        "Windows Web Win",
+        "World Wide Win",
+        "World Wide Windows",
+        "World Wide Web"
+      ],
+      "bonne": 3,
+      "explication": "World Wide Web, « la toile mondiale », inventée par Tim Berners-Lee au CERN en 1989."
+    },
+    {
+      "id": "2010-46",
+      "n": 46,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "On appelle une erreur de programmation conduisant à un mauvais fonctionnement de logiciel :",
+      "options": [
+        "un ver",
+        "une IP",
+        "un bug",
+        "error"
+      ],
+      "bonne": 2,
+      "explication": "Un bug, ou « bogue » en français. Un ver est un programme malveillant, une adresse IP identifie un appareil sur le réseau."
+    },
+    {
+      "id": "2010-47",
+      "n": 47,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Al-mansiyoun, « Les Oubliés de l'histoire », est un film réalisé par :",
+      "options": [
+        "Hassan Benjelloun",
+        "Nabil Ayouch",
+        "Noureddine Lakhmari",
+        "Saâd Chraïbi"
+      ],
+      "bonne": 0,
+      "explication": "Hassan Benjelloun. Le film traite de la traite des femmes. Nabil Ayouch a réalisé « Ali Zaoua », Noureddine Lakhmari « Casanegra »."
+    },
+    {
+      "id": "2010-48",
+      "n": 48,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Le pays qui a organisé la Coupe des confédérations en 2009 est :",
+      "options": [
+        "L'Espagne",
+        "Le Brésil",
+        "L'Angleterre",
+        "L'Afrique du Sud"
+      ],
+      "bonne": 3,
+      "explication": "L'Afrique du Sud, un an avant sa Coupe du monde : ce tournoi servait de répétition. Le Brésil l'a gagné."
+    },
+    {
+      "id": "2010-49",
+      "n": 49,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "La nationalité du premier chirurgien ayant réalisé une transplantation cardiaque chez l'homme est :",
+      "options": [
+        "anglaise",
+        "américaine",
+        "russe",
+        "sud-africaine"
+      ],
+      "bonne": 3,
+      "explication": "Christiaan Barnard, sud-africain, au Cap, le 3 décembre 1967."
+    },
+    {
+      "id": "2010-50",
+      "n": 50,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Le président de la Commission consultative de la régionalisation est :",
+      "options": [
+        "Brahim Boutaleb",
+        "Mohamed Lyazghi",
+        "Omar Azziman",
+        "Ahmed Lahlimi"
+      ],
+      "bonne": 2,
+      "explication": "Omar Azziman, nommé par le Roi en janvier 2010. Ahmed Lahlimi dirigeait le Haut-Commissariat au Plan."
+    },
+    {
+      "id": "2010-51",
+      "n": 51,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Le drapeau géant qui a mis le Maroc à l'honneur dans le livre Guinness a été confectionné à :",
+      "options": [
+        "Laâyoune",
+        "Boujdour",
+        "Dakhla",
+        "Guelmim"
+      ],
+      "bonne": 2,
+      "explication": "À Dakhla, en mai 2010 : un drapeau de plus de 60 000 m². Le record a été battu depuis."
+    },
+    {
+      "id": "2010-52",
+      "n": 52,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "L'OTAN signifie :",
+      "options": [
+        "Organisation du traité de l'Atlantique Nord",
+        "Organisation du traité de l'association nordique",
+        "Organisation du traité de l'association nationale",
+        "Organisation du traité de l'association Nord"
+      ],
+      "bonne": 0,
+      "explication": "Alliance militaire créée à Washington le 4 avril 1949. Son sigle anglais est NATO. Son siège est à Bruxelles."
+    },
+    {
+      "id": "2010-53",
+      "n": 53,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Le nouveau code de la route a été entériné par le Parlement en :",
+      "options": [
+        "janvier 2010",
+        "février 2010",
+        "mars 2010",
+        "avril 2010"
+      ],
+      "bonne": 0,
+      "explication": "Le Parlement termine son vote en janvier 2010. La loi 52-05 est promulguée le 11 février et s'applique à partir du 1er octobre 2010."
+    },
+    {
+      "id": "2010-54",
+      "n": 54,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Le défunt Abid Al Jabri était :",
+      "options": [
+        "philosophe",
+        "historien",
+        "géographe",
+        "scientifique"
+      ],
+      "bonne": 0,
+      "explication": "Mohammed Abed Al-Jabri, philosophe marocain, auteur de « Critique de la raison arabe ». Il est mort en mai 2010."
+    },
+    {
+      "id": "2010-55",
+      "n": 55,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Une ville, parmi celles citées ci-dessous, n'a pas été choisie pour célébrer le 40e anniversaire de la Journée de la Terre :",
+      "options": [
+        "Buenos Aires",
+        "Rabat",
+        "Calcutta",
+        "Rio de Janeiro"
+      ],
+      "bonne": 3,
+      "explication": "Six villes étaient choisies en avril 2010 : Rabat, Washington, New York, Buenos Aires, Calcutta et Tokyo. Rio de Janeiro n'y est pas."
+    },
+    {
+      "id": "2010-56",
+      "n": 56,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "L'Allemande Herta Müller, qui a obtenu le prix Nobel de littérature en 2009, est originaire de :",
+      "options": [
+        "la Slovénie",
+        "la Suisse",
+        "la Russie",
+        "la Roumanie"
+      ],
+      "bonne": 3,
+      "explication": "Née en Roumanie, dans la minorité allemande du Banat, elle a quitté le pays pour l'Allemagne en 1987."
+    },
+    {
+      "id": "2010-57",
+      "n": 57,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "En 2010, la société pétrolière responsable du désastre écologique au golfe du Mexique est :",
+      "options": [
+        "Shell",
+        "Texas",
+        "Total",
+        "British Petroleum"
+      ],
+      "bonne": 3,
+      "explication": "BP exploitait la plateforme Deepwater Horizon, qui a explosé le 20 avril 2010."
+    },
+    {
+      "id": "2010-58",
+      "n": 58,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Le pays arabe qui a participé avec un don important au montage financier du projet TGV Casa-Tanger est :",
+      "options": [
+        "L'Arabie saoudite",
+        "Le Koweït",
+        "Les Émirats arabes unis",
+        "Le Qatar"
+      ],
+      "bonne": 0,
+      "explication": "Un don de 200 millions de dollars, annoncé en mai 2010. Le Koweït a participé aussi, mais par des prêts."
+    },
+    {
+      "id": "2010-59",
+      "n": 59,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "À l'échelle mondiale, le pays classé en 2e position de par sa superficie est :",
+      "options": [
+        "Le Canada",
+        "Le Brésil",
+        "La Chine",
+        "La Russie"
+      ],
+      "bonne": 0,
+      "explication": "La Russie est première avec 17 millions de km², le Canada deuxième avec près de 10 millions."
+    },
+    {
+      "id": "2010-60",
+      "n": 60,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "L'éruption du volcan, qui a engendré une crise dans le trafic aérien en 2010, est survenue :",
+      "options": [
+        "en Norvège",
+        "en Islande",
+        "en Irlande",
+        "au Danemark"
+      ],
+      "bonne": 1,
+      "explication": "Le volcan Eyjafjöll, en Islande, en avril 2010. Attention à la ressemblance entre Islande et Irlande."
+    },
+    {
+      "id": "2010-61",
+      "n": 61,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "La civilisation qui a inventé l'alphabet est :",
+      "options": [
+        "romaine",
+        "phénicienne",
+        "égyptienne",
+        "babylonienne"
+      ],
+      "bonne": 1,
+      "explication": "Les Phéniciens ont diffusé un alphabet de 22 lettres, repris par les Grecs. Les Égyptiens utilisaient les hiéroglyphes, les Babyloniens l'écriture cunéiforme."
+    },
+    {
+      "id": "2010-62",
+      "n": 62,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "L'édifice « La Koutoubia » a été bâti sous la dynastie des :",
+      "options": [
+        "Almoravides",
+        "Almohades",
+        "Mérinides",
+        "Saadiens"
+      ],
+      "bonne": 1,
+      "explication": "La Koutoubia de Marrakech date des Almohades, au XIIe siècle. Son minaret a servi de modèle à la Giralda de Séville."
+    },
+    {
+      "id": "2010-63",
+      "n": 63,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "SARL signifie :",
+      "options": [
+        "Société à responsabilité limitée",
+        "Société au revenu limité",
+        "Société anonyme à responsabilité limitée",
+        "Société anonyme à revenu limité"
+      ],
+      "bonne": 0,
+      "explication": "Chaque associé ne risque que son apport : sa responsabilité est limitée. La société anonyme est une autre forme, la SA."
+    },
+    {
+      "id": "2010-64",
+      "n": 64,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "ANAPEC signifie :",
+      "options": [
+        "Agence nationale professionnelle de l'emploi des cadres",
+        "Agence nationale professionnelle de l'emploi et des compétences",
+        "Agence nationale de la promotion de l'emploi des cadres",
+        "Agence nationale de la promotion de l'emploi et des compétences"
+      ],
+      "bonne": 3,
+      "explication": "P pour promotion et C pour compétences. L'agence met en relation les chercheurs d'emploi et les entreprises."
+    },
+    {
+      "id": "2010-65",
+      "n": 65,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Le séisme d'Haïti a eu lieu en :",
+      "options": [
+        "janvier 2010",
+        "février 2010",
+        "mars 2010",
+        "avril 2010"
+      ],
+      "bonne": 0,
+      "explication": "Le 12 janvier 2010, près de Port-au-Prince. Celui du Chili a eu lieu le mois suivant, le 27 février."
+    },
+    {
+      "id": "2010-66",
+      "n": 66,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "L'actuel directeur du Fonds monétaire international (FMI) est de nationalité :",
+      "options": [
+        "anglaise",
+        "américaine",
+        "russe",
+        "française"
+      ],
+      "bonne": 3,
+      "explication": "En 2010, c'était le Français Dominique Strauss-Kahn. Depuis 2019, la directrice générale est la Bulgare Kristalina Georgieva.",
+      "reserve": true
+    },
+    {
+      "id": "2010-67",
+      "n": 67,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "La championne 2010 de Roland-Garros est de nationalité :",
+      "options": [
+        "espagnole",
+        "américaine",
+        "russe",
+        "italienne"
+      ],
+      "bonne": 3,
+      "explication": "Francesca Schiavone, première Italienne à gagner un tournoi du Grand Chelem en simple."
+    },
+    {
+      "id": "2010-68",
+      "n": 68,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Pour donner un nouveau souffle à la réforme, le ministère de l'Éducation nationale, de l'Enseignement supérieur et de la Recherche scientifique a élaboré un plan d'urgence qui s'étale sur une période de :",
+      "options": [
+        "3 ans",
+        "4 ans",
+        "5 ans",
+        "6 ans"
+      ],
+      "bonne": 1,
+      "explication": "Le programme d'urgence couvre 2009-2012, soit quatre années : 2009, 2010, 2011 et 2012. Une simple soustraction donnerait 3, le piège."
+    },
+    {
+      "id": "2010-69",
+      "n": 69,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Les pays européens qui ont participé à la Coupe du monde 2010 sont au nombre de :",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "bonne": 2,
+      "explication": "Treize équipes européennes sur 32. La finale en a opposé deux : l'Espagne a battu les Pays-Bas."
+    },
+    {
+      "id": "2010-70",
+      "n": 70,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "La signature du contrat-programme logistique entre l'État et la CGEM a eu lieu en :",
+      "options": [
+        "mars 2010",
+        "avril 2010",
+        "mai 2010",
+        "juin 2010"
+      ],
+      "bonne": 1,
+      "explication": "En avril 2010, à Zenata. Le contrat couvre la période 2010-2015 et prévoit de grandes zones logistiques."
+    },
+    {
+      "id": "2010-71",
+      "n": 71,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Pendant le dîner, le chien de Meryem …… avec délices devant le feu de bois.",
+      "options": [
+        "se prélassait",
+        "prélassait",
+        "se prélaçait",
+        "prélaçait"
+      ],
+      "bonne": 0,
+      "explication": "« Se prélasser » est toujours pronominal et s'écrit avec deux s : prendre une pose confortable. Il ne vient pas de « lacer »."
+    },
+    {
+      "id": "2010-72",
+      "n": 72,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Il a éteint …… avant de dormir.",
+      "options": [
+        "l'halogène",
+        "l'allogène",
+        "l'alogène",
+        "l'hallogène"
+      ],
+      "bonne": 0,
+      "explication": "Une lampe halogène, avec un h et un seul l. « Allogène » existe, mais désigne une population venue d'ailleurs."
+    },
+    {
+      "id": "2010-73",
+      "n": 73,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Le synonyme du verbe « enseigner » est :",
+      "options": [
+        "inculper",
+        "incuber",
+        "inculquer",
+        "acculer"
+      ],
+      "bonne": 2,
+      "explication": "Inculquer, c'est faire entrer durablement une idée dans l'esprit. Inculper veut dire accuser : les deux mots se ressemblent."
+    },
+    {
+      "id": "2010-74",
+      "n": 74,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Lilya a une verve éblouissante. « Verve » désigne :",
+      "options": [
+        "le manque de réflexion dans les propos",
+        "la modération dont on fait preuve en parlant",
+        "une idée farfelue",
+        "une inspiration vive, brillante, pleine de fantaisie"
+      ],
+      "bonne": 3,
+      "explication": "Une personne pleine de verve parle avec brio. L'adjectif « éblouissante » annonce un sens positif."
+    },
+    {
+      "id": "2010-75",
+      "n": 75,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "L'interjection « Oh » sert à marquer :",
+      "options": [
+        "la surprise",
+        "la douleur",
+        "la colère",
+        "l'angoisse"
+      ],
+      "bonne": 0,
+      "explication": "« Oh » marque la surprise ou l'admiration. La douleur se marque plutôt par « Aïe »."
+    },
+    {
+      "id": "2010-76",
+      "n": 76,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "J'ai mis une adresse fausse sur mon enveloppe par …… ; je n'ai pas fait attention.",
+      "options": [
+        "confusion",
+        "inadvertance",
+        "égarement",
+        "erreur"
+      ],
+      "bonne": 1,
+      "explication": "« Par inadvertance » signifie par manque d'attention, ce que confirme la fin de la phrase."
+    },
+    {
+      "id": "2010-77",
+      "n": 77,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Le verbe qui exprime le cri du corbeau est :",
+      "options": [
+        "roasser",
+        "broasser",
+        "croasser",
+        "concasser"
+      ],
+      "bonne": 2,
+      "explication": "Le corbeau croasse, la grenouille coasse. Une seule lettre change : le r du corbeau."
+    },
+    {
+      "id": "2010-78",
+      "n": 78,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "L'expression « se mettre sur son trente et un » signifie :",
+      "options": [
+        "se mettre sur son cheval de bataille",
+        "se mettre en colère",
+        "se mettre sur la défensive",
+        "être habillé de ses plus beaux vêtements"
+      ],
+      "bonne": 3,
+      "explication": "Mettre ses plus beaux vêtements pour une grande occasion."
+    },
+    {
+      "id": "2010-79",
+      "n": 79,
+      "epreuve": "francais",
+      "type": "nombres",
+      "enonce": "Après négociation, il lui a fait un chèque de :",
+      "options": [
+        "trente-quatre franc",
+        "trente-quatres francs",
+        "trentes-quatres francs",
+        "trentes-quatre francs"
+      ],
+      "bonne": null,
+      "explication": "La bonne écriture est « trente-quatre francs », et elle n'est pas proposée. « Trente » et « quatre » sont invariables, « franc » prend un s. A oublie le s de francs ; B, C et D en ajoutent un à trente ou à quatre.",
+      "reserve": true
+    },
+    {
+      "id": "2010-80",
+      "n": 80,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "La décision que prononce une cour d'assises quand elle reconnaît qu'un accusé est innocent est :",
+      "options": [
+        "délivrance",
+        "acquittement",
+        "jugement",
+        "acquisition"
+      ],
+      "bonne": 1,
+      "explication": "L'acquittement. « Jugement » est trop général : il peut aussi condamner."
+    },
+    {
+      "id": "2010-81",
+      "n": 81,
+      "epreuve": "francais",
+      "type": "coherence",
+      "enonce": "Au style indirect, la phrase : Il m'a dit : « Je m'en vais », sera :",
+      "options": [
+        "Il m'a dit qu'il s'en irait",
+        "Il m'a dit qu'il s'en ira",
+        "Il m'a dit qu'il s'en allait",
+        "Il m'a dit qu'il s'en va"
+      ],
+      "bonne": 2,
+      "explication": "Après un verbe au passé, le présent des paroles devient imparfait : « je m'en vais » devient « il s'en allait »."
+    },
+    {
+      "id": "2010-82",
+      "n": 82,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Le verbe « coudre » conjugué au passé simple, à la première personne, sera :",
+      "options": [
+        "je cousas",
+        "je cousus",
+        "je couse",
+        "je cousis"
+      ],
+      "bonne": 3,
+      "explication": "Je cousis, tu cousis, il cousit. Le d de l'infinitif disparaît : nous cousons, cousu."
+    },
+    {
+      "id": "2010-83",
+      "n": 83,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Entre quelles possibilités doit-on choisir en cas de dilemme ?",
+      "options": [
+        "deux options également déplaisantes",
+        "deux options également agréables",
+        "deux options également déplaisantes ou également agréables",
+        "une option déplaisante et une option agréable"
+      ],
+      "bonne": 0,
+      "explication": "Au sens strict, un dilemme oblige à choisir entre deux solutions qui ont toutes deux des inconvénients."
+    },
+    {
+      "id": "2010-84",
+      "n": 84,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Un magasin bien achalandé veut dire :",
+      "options": [
+        "qu'il est bien décoré",
+        "qu'il a beaucoup de clients",
+        "qu'il est bien approvisionné",
+        "que ses produits sont bien mis en avant"
+      ],
+      "bonne": 1,
+      "explication": "Un chaland est un client. Au sens propre, un magasin achalandé attire beaucoup de clients. « Bien approvisionné » est un usage courant, mais critiqué."
+    },
+    {
+      "id": "2010-85",
+      "n": 85,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Au subjonctif imparfait, le verbe « devoir » à la première personne du singulier se conjuguera :",
+      "options": [
+        "que je dusse",
+        "que je doive",
+        "que je dus",
+        "que je dois"
+      ],
+      "bonne": 0,
+      "explication": "Le subjonctif imparfait se forme sur le passé simple : je dus, que je dusse. « Que je doive » est le subjonctif présent."
+    },
+    {
+      "id": "2010-86",
+      "n": 86,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Karim, de crainte qu'elle ne soit à découvert, lui a prêté de l'argent. « De crainte qu'elle ne soit à découvert » est une :",
+      "options": [
+        "phrase principale",
+        "subordonnée circonstancielle de moyen",
+        "phrase relative",
+        "subordonnée circonstancielle de but"
+      ],
+      "bonne": 3,
+      "explication": "« De crainte que » exprime un but négatif : pour éviter qu'elle soit à découvert."
+    },
+    {
+      "id": "2010-87",
+      "n": 87,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "« Plus beau que ce qu'offre la réalité » signifie :",
+      "options": [
+        "idéal",
+        "absolu",
+        "parfait",
+        "incroyable"
+      ],
+      "bonne": 0,
+      "explication": "L'idéal est ce que l'on imagine de plus beau, au-delà du réel. « Parfait » peut décrire une chose qui existe."
+    },
+    {
+      "id": "2010-88",
+      "n": 88,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Une phrase, parmi celles citées ci-dessous, est correcte :",
+      "options": [
+        "Je travaillerai plus ce semestre-là. Je travaillerai encore plus si je t'avais écouté !",
+        "Je travaillerai plus ce semestre-là. Je travaillerais encore plus si je t'avais écouté !",
+        "Je travaillerais plus ce semestre-là. Je travaillerais encore plus si je t'avais écouté !",
+        "Je travaillerais plus ce semestre-là. Je travaillerai encore plus si je t'avais écouté !"
+      ],
+      "bonne": 1,
+      "explication": "La première phrase est une promesse : futur, « travaillerai ». La seconde dépend d'une condition non réalisée, « si je t'avais écouté » : conditionnel, « travaillerais »."
+    },
+    {
+      "id": "2010-89",
+      "n": 89,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Une alternative signifie :",
+      "options": [
+        "la deuxième possibilité d'un choix",
+        "la première possibilité d'un choix",
+        "le choix entre deux possibilités",
+        "la dernière possibilité de tous les choix"
+      ],
+      "bonne": 2,
+      "explication": "Une alternative est une situation où il y a deux possibilités. Dire « une autre alternative » pour « une autre solution » est critiqué."
+    },
+    {
+      "id": "2010-90",
+      "n": 90,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Quiconque franchira cette porte sera le bienvenu. « Quiconque » est un :",
+      "options": [
+        "pronom possessif",
+        "pronom démonstratif",
+        "n'a pas de fonction",
+        "pronom relatif"
+      ],
+      "bonne": 3,
+      "explication": "« Quiconque » est un pronom relatif indéfini : il signifie « toute personne qui » et relie deux propositions."
+    },
+    {
+      "id": "2010-91",
+      "n": 91,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Par quelle formule indique-t-on le destinataire d'une lettre ?",
+      "options": [
+        "à l'attention de…",
+        "à l'intention de…",
+        "dans l'intention de…",
+        "dans l'attention de…"
+      ],
+      "bonne": 0,
+      "explication": "« À l'attention de » se place en tête d'une lettre. « À l'intention de » veut dire « fait pour » quelqu'un, comme un cadeau."
+    },
+    {
+      "id": "2010-92",
+      "n": 92,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Je le crois intelligent. « Intelligent » est :",
+      "options": [
+        "attribut du sujet",
+        "attribut du COD",
+        "attribut du GN",
+        "attribut du COI"
+      ],
+      "bonne": 1,
+      "explication": "« Intelligent » décrit « le », qui est le COD de « crois » : c'est un attribut du COD."
+    },
+    {
+      "id": "2010-93",
+      "n": 93,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Le mot qui signifie qu'un homme en a tué un autre, volontairement mais sans préméditation est :",
+      "options": [
+        "un crime",
+        "un homicide",
+        "un meurtre",
+        "un suicide"
+      ],
+      "bonne": 2,
+      "explication": "Le meurtre est volontaire, sans préméditation. Avec préméditation, c'est un assassinat. L'homicide peut être involontaire."
+    },
+    {
+      "id": "2010-94",
+      "n": 94,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "La bonne orthographe du mot ci-dessous est :",
+      "options": [
+        "paraléllograme",
+        "paraléllogramme",
+        "parallélograme",
+        "parallélogramme"
+      ],
+      "bonne": 3,
+      "explication": "Deux l, puis un l, comme dans « parallèle », et -gramme avec deux m, comme « programme »."
+    },
+    {
+      "id": "2010-95",
+      "n": 95,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "L'appartenance à un État qui comporte une dimension politique est :",
+      "options": [
+        "la citoyenneté",
+        "la nationalité",
+        "l'internationalité",
+        "l'interculturalité"
+      ],
+      "bonne": 0,
+      "explication": "La citoyenneté donne des droits politiques, comme voter. La nationalité est le lien juridique avec l'État : un enfant l'a sans pouvoir voter."
+    },
+    {
+      "id": "2010-96",
+      "n": 96,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Un verbe intransitif, c'est :",
+      "options": [
+        "un verbe qui demande un COD",
+        "un verbe qui se construit sans COD",
+        "l'autre dénomination d'un verbe du 1er groupe",
+        "un verbe défectif"
+      ],
+      "bonne": 1,
+      "explication": "Dormir, partir, tomber : ces verbes se construisent sans complément d'objet. Un verbe transitif en accepte un."
+    },
+    {
+      "id": "2010-97",
+      "n": 97,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "J'ai la preuve qu'il a bien gagné la course. « Qu'il a bien gagné la course » est une phrase :",
+      "options": [
+        "relative",
+        "passive",
+        "complétive",
+        "directive"
+      ],
+      "bonne": 2,
+      "explication": "« Que » ne remplace pas « la preuve » : il introduit le contenu de la preuve. C'est une complétive, ici complément du nom."
+    },
+    {
+      "id": "2010-98",
+      "n": 98,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Le verbe « vaincre » dans une phrase interrogative s'écrit :",
+      "options": [
+        "vaint-il ?",
+        "vinque-t-il ?",
+        "vainc-t'il ?",
+        "vainc-t-il ?"
+      ],
+      "bonne": 3,
+      "explication": "Il vainc, sans t final. À la forme interrogative, on ajoute un t entre deux traits d'union : vainc-t-il ?"
+    },
+    {
+      "id": "2010-99",
+      "n": 99,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Un mot proche d'un autre par sa forme, son orthographe, sa sonorité, c'est un :",
+      "options": [
+        "paronyme",
+        "patronyme",
+        "homonyme",
+        "synonyme"
+      ],
+      "bonne": 0,
+      "explication": "Paronymes : éminent et imminent, inculper et inculquer. Un patronyme est un nom de famille."
+    },
+    {
+      "id": "2010-100",
+      "n": 100,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Une épinoche est :",
+      "options": [
+        "une petite épine",
+        "un petit poisson",
+        "une sorte d'épingle",
+        "une décoration"
+      ],
+      "bonne": 1,
+      "explication": "Un petit poisson d'eau douce, qui porte des épines sur le dos : d'où son nom."
+    }
+  ]
+}

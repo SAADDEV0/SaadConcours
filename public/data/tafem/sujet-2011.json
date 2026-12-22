@@ -1,0 +1,1414 @@
+{
+  "annee": 2011,
+  "manquantes": [
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100
+  ],
+  "questions": [
+    {
+      "id": "2011-1",
+      "n": 1,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "L'adoption du statut de la régionalisation avancée se fera probablement :",
+      "options": [
+        "en juin 2011",
+        "en juillet 2011",
+        "en juin 2012",
+        "en juillet 2012"
+      ],
+      "bonne": 0,
+      "explication": "L'article de mars 2011 parle de « juin prochain », donc de juin 2011. Une date relative se calcule à partir de la date de l'article."
+    },
+    {
+      "id": "2011-2",
+      "n": 2,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Le Roi a voulu que le projet de régionalisation avancée soit instauré par voie :",
+      "options": [
+        "réglementaire",
+        "administrative",
+        "référendaire",
+        "politique"
+      ],
+      "bonne": 3,
+      "explication": "Le texte oppose deux visions : une régionalisation administrative, par voie réglementaire, et une régionalisation politique, inscrite dans la Constitution. Le Roi a choisi la seconde."
+    },
+    {
+      "id": "2011-3",
+      "n": 3,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le nouveau projet de la régionalisation avancée prévoit :",
+      "options": [
+        "12 régions, 18 préfectures et 73 provinces",
+        "16 régions, 16 préfectures et 73 provinces",
+        "12 régions, 12 préfectures et 63 provinces",
+        "16 régions, 9 préfectures et 63 provinces"
+      ],
+      "bonne": 2,
+      "explication": "Le texte dit « douze régions, autant de préfectures et 63 provinces ». « Autant » veut dire le même nombre : 12 et 12."
+    },
+    {
+      "id": "2011-4",
+      "n": 4,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "La commission estime le coût de la régionalisation avancée :",
+      "options": [
+        "entre 125 et 215 milliards de DH",
+        "entre 128 et 215 milliards de DH",
+        "entre 125 et 220 milliards de DH",
+        "entre 128 et 220 milliards de DH"
+      ],
+      "bonne": 1,
+      "explication": "Entre 128 et 215 milliards. La fourchette est donnée deux fois, au début et à la fin : un chiffre répété tombe souvent."
+    },
+    {
+      "id": "2011-5",
+      "n": 5,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "L'enveloppe financière, pour supporter le coût de la régionalisation avancée, sera à débloquer sur :",
+      "options": [
+        "1 mandature",
+        "2 mandatures",
+        "3 mandatures",
+        "4 mandatures"
+      ],
+      "bonne": 1,
+      "explication": "Sur deux mandatures. L'information accompagne le montant : il faut retenir les deux ensemble."
+    },
+    {
+      "id": "2011-6",
+      "n": 6,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Le nouveau conseil régional sera :",
+      "options": [
+        "élu au suffrage direct",
+        "élu au suffrage indirect",
+        "désigné par l'administration territoriale",
+        "désigné par le wali"
+      ],
+      "bonne": 0,
+      "explication": "Élu au suffrage universel direct. Le texte présente ce point comme une rupture avec le passé."
+    },
+    {
+      "id": "2011-7",
+      "n": 7,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Le mode de scrutin pour élire les conseillers régionaux sera proposé par :",
+      "options": [
+        "la commission consultative sur la régionalisation",
+        "le gouvernement",
+        "le gouvernement et les partis politiques",
+        "les partis politiques"
+      ],
+      "bonne": 2,
+      "explication": "La commission ne s'est pas prononcée : elle laisse ce choix au gouvernement et aux partis politiques. B et D ne donnent que la moitié de la réponse."
+    },
+    {
+      "id": "2011-8",
+      "n": 8,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "L'Agence Régionale d'Exécution des Projets (AREP) a pour mission :",
+      "options": [
+        "le suivi des projets et programmes de développement",
+        "la planification des projets et programmes de développement",
+        "la conception des projets et programmes de développement",
+        "l'exécution des projets et programmes de développement"
+      ],
+      "bonne": 3,
+      "explication": "La réponse est dans le nom de l'agence : exécution des projets. Le conseil régional décide, l'agence exécute."
+    },
+    {
+      "id": "2011-9",
+      "n": 9,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Dans le nouveau projet de la régionalisation, l'ordonnateur des recettes et des dépenses de fonctionnement du conseil régional sera :",
+      "options": [
+        "le président du conseil",
+        "le wali",
+        "la délégation régionale du ministère des Finances",
+        "le président du conseil et le wali"
+      ],
+      "bonne": 0,
+      "explication": "Le président de la région. Le texte précise que la tutelle des walis disparaît, ce qui élimine B et D."
+    },
+    {
+      "id": "2011-10",
+      "n": 10,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "L'encouragement de la participation de la femme à la gestion locale est consacré par :",
+      "options": [
+        "un arrêté ministériel",
+        "la Constitution",
+        "un dahir",
+        "un décret"
+      ],
+      "bonne": 1,
+      "explication": "Par la Constitution, le texte le plus élevé des quatre proposés."
+    },
+    {
+      "id": "2011-11",
+      "n": 11,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En combien de phases les augmentations du SMIG seront-elles effectuées ?",
+      "options": [
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "bonne": 2,
+      "explication": "Deux phases : 10 % au 1er juillet 2011, puis 5 % au 1er juillet 2012."
+    },
+    {
+      "id": "2011-12",
+      "n": 12,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "L'accord prévoit une augmentation du SMIG dans les secteurs industriel, commercial et des services de :",
+      "options": [
+        "20 %",
+        "15 %",
+        "10 %",
+        "5 %"
+      ],
+      "bonne": 1,
+      "explication": "15 % au total. Les 10 % et 5 % proposés sont les deux étapes de cette augmentation."
+    },
+    {
+      "id": "2011-13",
+      "n": 13,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "Le dernier round du dialogue social s'est déroulé :",
+      "options": [
+        "du 6 mars au 26 mars 2011",
+        "du 6 avril au 26 avril 2011",
+        "du 6 mai au 26 mai 2011",
+        "du 6 juin au 26 juin 2011"
+      ],
+      "bonne": 1,
+      "explication": "Du 6 au 26 avril 2011. Les jours sont les mêmes partout, seul le mois change. L'article date du 27 avril."
+    },
+    {
+      "id": "2011-14",
+      "n": 14,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le coût annuel de l'augmentation de la pension de retraite versée par la CNSS s'élève à :",
+      "options": [
+        "1 milliard 54 millions de DH",
+        "1 milliard 44 millions de DH",
+        "2 milliards 54 millions de DH",
+        "2 milliards 44 millions de DH"
+      ],
+      "bonne": 1,
+      "explication": "1 milliard 44 millions de dirhams par an. Il fallait retenir les deux parties du nombre."
+    },
+    {
+      "id": "2011-15",
+      "n": 15,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Avant le dialogue social, le quota des bénéficiaires en termes de promotion était de :",
+      "options": [
+        "33 %",
+        "30 %",
+        "28 %",
+        "25 %"
+      ],
+      "bonne": 2,
+      "explication": "28 % au départ, puis 30 % en juillet 2011 et 33 % en janvier 2012. La question porte sur « avant »."
+    },
+    {
+      "id": "2011-16",
+      "n": 16,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "À combien de retraités, en plus des ayants droit, profitera l'augmentation de la pension de retraite versée par la CNSS ?",
+      "options": [
+        "110 380",
+        "111 380",
+        "112 380",
+        "113 380"
+      ],
+      "bonne": 1,
+      "explication": "111 380 retraités. Un seul chiffre change d'une réponse à l'autre : c'est le troisième qu'il fallait retenir."
+    },
+    {
+      "id": "2011-17",
+      "n": 17,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le montant minimal versé par la CNSS aux pensions de retraite s'élève à :",
+      "options": [
+        "600 DH",
+        "800 DH",
+        "1 000 DH",
+        "1 200 DH"
+      ],
+      "bonne": 2,
+      "explication": "1 000 DH à partir du 1er juillet 2011. 600 DH est l'ancien montant."
+    },
+    {
+      "id": "2011-18",
+      "n": 18,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Le SMIG marocain est désormais plus élevé que :",
+      "options": [
+        "le SMIG en Roumanie",
+        "le SMIG au Portugal",
+        "le SMIG en Russie",
+        "le SMIG en France"
+      ],
+      "bonne": 0,
+      "explication": "Le texte cite la Roumanie et la Bulgarie comme pays dépassés. Pour la Russie, il dit seulement que le Maroc est près de l'atteindre."
+    },
+    {
+      "id": "2011-19",
+      "n": 19,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Le « Programme national d'habitat social » destiné aux employés à faible revenu sera élaboré en coordination avec :",
+      "options": [
+        "Al Omrane",
+        "la CDG",
+        "Addoha",
+        "Chaabi Lil Iskane"
+      ],
+      "bonne": 1,
+      "explication": "Avec la CDG, la Caisse de dépôt et de gestion. Les trois autres sont des groupes immobiliers, que le texte ne cite pas."
+    },
+    {
+      "id": "2011-20",
+      "n": 20,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Les conséquences du relèvement du SMIG vont toucher un secteur en particulier :",
+      "options": [
+        "l'automobile",
+        "l'aéronautique",
+        "le textile",
+        "l'offshoring"
+      ],
+      "bonne": 2,
+      "explication": "Le textile et l'habillement. La réponse est déjà dans le titre de l'article : le titre se lit toujours en premier."
+    },
+    {
+      "id": "2011-21",
+      "n": 21,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Mohammed écrit trois fractions et dit à Arwa : « Il existe une seule valeur qu'on peut donner à X pour que chaque fraction puisse être convertie en un entier. »\n(X + 9) / (X − 5) ; (X − 1) / (X − 10) ; (X + 11) / (X − 4)\nQuelle est la valeur de X ?",
+      "options": [
+        "15",
+        "17",
+        "19",
+        "21"
+      ],
+      "bonne": 2,
+      "explication": "On teste les réponses. Avec 19 : 28 ÷ 14 = 2, 18 ÷ 9 = 2 et 30 ÷ 15 = 2. Avec 15, la première donne 24 ÷ 10 ; avec 17, 26 ÷ 12 ; avec 21, 30 ÷ 16."
+    },
+    {
+      "id": "2011-22",
+      "n": 22,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Trouvez le chiffre qui manque dans le dernier nombre de la série suivante :\n1 ; 11 ; 30 ; 22 ; 41 ; 15 ; 4?",
+      "options": [
+        "1",
+        "3",
+        "5",
+        "7"
+      ],
+      "bonne": 1,
+      "explication": "On additionne les chiffres de chaque nombre : 1, 2, 3, 4, 5, 6. Le dernier doit donner 7, donc 4 + 3 : le nombre est 43."
+    },
+    {
+      "id": "2011-23",
+      "n": 23,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Si un commerçant augmente tous ses prix de 10 % puis les baisse de 10 %, ses produits sont vendus :",
+      "options": [
+        "au prix d'origine",
+        "avec une remise réelle de 1 %",
+        "avec une remise réelle de 5 %",
+        "avec une remise réelle de 10 %"
+      ],
+      "bonne": 1,
+      "explication": "1,10 × 0,90 = 0,99 : le prix final est 99 % du prix d'origine, soit 1 % de moins. Une hausse et une baisse du même taux ne s'annulent jamais."
+    },
+    {
+      "id": "2011-24",
+      "n": 24,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Le Maroc achète son pétrole en dollars. Si le prix du baril de pétrole augmentait de 25 % mais que le dollar baissait de 20 %, le pétrole coûterait en dirhams :",
+      "options": [
+        "moins cher qu'avant",
+        "le même prix",
+        "plus cher qu'avant",
+        "le double du prix"
+      ],
+      "bonne": 1,
+      "explication": "1,25 × 0,80 = 1. Les deux variations se compensent exactement. On multiplie les coefficients, on n'additionne pas les taux."
+    },
+    {
+      "id": "2011-25",
+      "n": 25,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Un touriste effectue un circuit dans trois pays d'Asie. Il part de son pays d'origine, passe une fois et une fois seulement dans chaque pays puis revient à son pays d'origine. Au départ, il dispose d'une somme de 1 000 euros. Il change à chaque fois son argent en monnaie locale au cours officiel, moyennant une commission de 10 %. S'il ne dépense rien de cette somme, de combien dispose-t-il au retour ?",
+      "options": [
+        "1 000 euros",
+        "729 euros",
+        "moins de 360 euros",
+        "plus rien du tout"
+      ],
+      "bonne": 1,
+      "explication": "Un change par pays visité : 1 000 × 0,9 × 0,9 × 0,9 = 729 euros. L'énoncé oublie le dernier change, celui du retour en euros : il laisserait 656,10 euros, valeur qui n'est pas proposée.",
+      "reserve": true
+    },
+    {
+      "id": "2011-26",
+      "n": 26,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Un chantier occupe six personnes : un agent de maîtrise, trois agents qualifiés et deux ouvriers. On répartit une prime totale de 3 440 DH entre les six personnes de la manière suivante : la part d'un agent qualifié est le double de celle d'un ouvrier, la part de l'agent de maîtrise est la somme d'une part d'agent qualifié et d'une part d'ouvrier moins 8 DH. Quelle est la part d'un agent qualifié ?",
+      "options": [
+        "313,45 DH",
+        "626,00 DH",
+        "626,90 DH",
+        "932,35 DH"
+      ],
+      "bonne": 2,
+      "explication": "Avec x la part d'un ouvrier : 2x + 3 × 2x + (3x − 8) = 3 440, donc 11x = 3 448 et x = 313,45. L'agent qualifié reçoit le double, 626,90 DH. A est la part de l'ouvrier."
+    },
+    {
+      "id": "2011-27",
+      "n": 27,
+      "epreuve": "problemes",
+      "type": "multiples",
+      "enonce": "Si on groupe les salariés d'une entreprise par 18, par 20 ou par 24, il en reste toujours 9. Le nombre de salariés, compris entre 500 et 1 000, est égal à :",
+      "options": [
+        "900",
+        "889",
+        "789",
+        "729"
+      ],
+      "bonne": 3,
+      "explication": "Le nombre moins 9 est un multiple commun de 18, 20 et 24. Leur PPCM est 360. Entre 500 et 1 000, seul 720 convient, et 720 + 9 = 729."
+    },
+    {
+      "id": "2011-28",
+      "n": 28,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Dans un livre de 357 pages, combien de chiffres a-t-on écrits pour numéroter toutes les pages ?",
+      "options": [
+        "357",
+        "958",
+        "963",
+        "1 263"
+      ],
+      "bonne": 2,
+      "explication": "Pages 1 à 9 : 9 chiffres. Pages 10 à 99 : 90 × 2 = 180. Pages 100 à 357 : 258 × 3 = 774. Total : 9 + 180 + 774 = 963."
+    },
+    {
+      "id": "2011-29",
+      "n": 29,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "Combien y a-t-il de rectangles possibles dans un tableau de 3 lignes et 3 colonnes ?",
+      "options": [
+        "10",
+        "18",
+        "24",
+        "36"
+      ],
+      "bonne": 3,
+      "explication": "Un rectangle est défini par deux lignes verticales et deux lignes horizontales. Il y a 4 lignes dans chaque sens, donc 6 façons d'en choisir deux : 6 × 6 = 36."
+    },
+    {
+      "id": "2011-30",
+      "n": 30,
+      "epreuve": "problemes",
+      "type": "moyennes",
+      "enonce": "Brahim passe le concours de l'ENCG. Il a obtenu une moyenne de 8,5 sur 20 aux 4 épreuves écrites du TAFEM. Quelle devra être la moyenne sur 20 de Brahim aux x épreuves orales du concours pour obtenir la moyenne de 10/20 et être finalement reçu, chaque épreuve ayant le même coefficient ?",
+      "options": [
+        "10 + (6/x)",
+        "10 + (x/4)",
+        "11,5 + (4/x)",
+        "11,5 + (6/x)"
+      ],
+      "bonne": 0,
+      "explication": "À l'écrit, il lui manque 4 × 1,5 = 6 points pour être à 10. Il doit donc les rattraper sur les x épreuves orales : 10 + 6/x."
+    },
+    {
+      "id": "2011-31",
+      "n": 31,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "Un homme est surpris par une panne d'électricité au moment où il va chercher des chaussettes dans un tiroir. Il ne dispose d'aucun moyen d'éclairage, mais il sait que ce tiroir renferme dix chaussettes noires et dix chaussettes bleues. Combien doit-il en prendre pour être sûr d'en avoir deux de la même couleur ?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "bonne": 0,
+      "explication": "Dans le pire cas, les deux premières sont de couleurs différentes. La troisième est forcément de la même couleur que l'une des deux."
+    },
+    {
+      "id": "2011-32",
+      "n": 32,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Un problème d'imprimante a obligé Anass à numéroter à la main les pages d'un document. Il a écrit en tout 3 773 chiffres. Combien de pages ce document comporte-t-il ?",
+      "options": [
+        "1 112",
+        "1 178",
+        "1 220",
+        "1 227"
+      ],
+      "bonne": 2,
+      "explication": "Les pages 1 à 999 demandent 9 + 180 + 2 700 = 2 889 chiffres. Il en reste 884, soit 884 ÷ 4 = 221 pages à quatre chiffres. Total : 999 + 221 = 1 220."
+    },
+    {
+      "id": "2011-33",
+      "n": 33,
+      "epreuve": "problemes",
+      "type": "multiples",
+      "enonce": "Soient a, b et c des entiers naturels tels que 0 < a < b < c. On sait que a est pair, b est impair et c est un nombre premier. Que vaut (a + b + c)² ?",
+      "options": [
+        "81",
+        "144",
+        "225",
+        "289"
+      ],
+      "bonne": 1,
+      "explication": "c est premier et plus grand que 3, donc impair. Pair + impair + impair donne un nombre pair, et son carré est pair. Seul 144 est pair, par exemple avec 2, 3 et 7."
+    },
+    {
+      "id": "2011-34",
+      "n": 34,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Dans une petite ville, la poste assurait la distribution du courrier pour 6 000 familles en 2005, à raison de 400 familles pour un facteur. En 2010, le nombre de facteurs a baissé de 20 % et le nombre de familles a augmenté de 30 % par rapport à 2005. Quel est le pourcentage d'augmentation du nombre de clients par facteur entre 2005 et 2010 ?",
+      "options": [
+        "37,50 %",
+        "42,50 %",
+        "50,00 %",
+        "62,50 %"
+      ],
+      "bonne": 3,
+      "explication": "Le rapport est multiplié par 1,30 ÷ 0,80 = 1,625, soit + 62,5 %. Les nombres 6 000 et 400 ne servent pas."
+    },
+    {
+      "id": "2011-35",
+      "n": 35,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "À l'occasion d'une fête scolaire, on a enregistré 160 entrées à 8 DH, 240 à 6 DH et 180 à 5 DH. On a vendu 450 billets de tombola.\nLa recette est répartie ainsi : 40 % pour la caisse des clubs de l'école, 25 % pour l'association des anciens élèves, 15 % de taxes. Le reste pour l'école est de 1 534 DH.\nQuel est le prix d'un billet de tombola ?",
+      "options": [
+        "8 DH",
+        "9 DH",
+        "10 DH",
+        "11 DH"
+      ],
+      "bonne": 1,
+      "explication": "Le reste est 20 % de la recette, donc la recette vaut 1 534 × 5 = 7 670 DH. Les entrées rapportent 1 280 + 1 440 + 900 = 3 620 DH. La tombola : 4 050 ÷ 450 = 9 DH."
+    },
+    {
+      "id": "2011-36",
+      "n": 36,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Un contremaître reçoit 8 730 DH pour payer deux ouvriers. Le premier a travaillé 7 h par jour pendant 13 jours. Le second a travaillé 10 h par jour pendant 20 jours. Les ouvriers ont le même salaire horaire. Quelle somme sera remise à chacun d'eux ?",
+      "options": [
+        "(2 710 DH ; 6 020 DH)",
+        "(2 700 DH ; 6 030 DH)",
+        "(2 730 DH ; 6 000 DH)",
+        "(2 705 DH ; 6 025 DH)"
+      ],
+      "bonne": 2,
+      "explication": "91 h et 200 h, soit 291 h. 8 730 ÷ 291 = 30 DH l'heure. Le premier reçoit 91 × 30 = 2 730 DH, le second 6 000 DH."
+    },
+    {
+      "id": "2011-37",
+      "n": 37,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Vous possédez une certaine somme d'argent dans votre porte-monnaie, vous dépensez les 3/5 de cette somme dans un premier magasin, puis les 4/7 de ce qui vous reste dans un autre magasin. Vous souhaiteriez ensuite acheter deux CD à 86,50 DH l'un, mais il vous manque 11 DH. Calculez la somme d'argent que vous possédiez au départ.",
+      "options": [
+        "980 DH",
+        "970 DH",
+        "960 DH",
+        "945 DH"
+      ],
+      "bonne": 3,
+      "explication": "Il reste 2/5 × 3/7 = 6/35 de la somme. Ce reste vaut 173 − 11 = 162 DH. La somme de départ est 162 × 35 ÷ 6 = 945 DH."
+    },
+    {
+      "id": "2011-38",
+      "n": 38,
+      "epreuve": "problemes",
+      "type": "ensembles",
+      "enonce": "Parmi 45 étudiants d'une classe d'une grande école, 26 apprennent l'espagnol, 15 l'allemand dont 8 apprennent aussi l'espagnol. Quel est le nombre d'étudiants de cette classe qui n'apprennent aucune de ces langues ?",
+      "options": [
+        "4",
+        "7",
+        "10",
+        "12"
+      ],
+      "bonne": 3,
+      "explication": "Au moins une langue : 26 + 15 − 8 = 33 étudiants. Aucune : 45 − 33 = 12. Sans retirer les 8 comptés deux fois, on trouve 4, la réponse piège."
+    },
+    {
+      "id": "2011-39",
+      "n": 39,
+      "epreuve": "problemes",
+      "type": "moyennes",
+      "enonce": "Un élève passe un examen comportant 4 matières de coefficients respectifs 2, 3, 6, 2. Il a obtenu les notes 12, 6, 9 dans les 3 premières matières. Quelle est la note minimale qu'il doit avoir dans la dernière pour obtenir comme moyenne 10 et être reçu ?",
+      "options": [
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "bonne": 2,
+      "explication": "Total des coefficients : 13, il faut donc 130 points. Il en a déjà 24 + 18 + 54 = 96. Il manque 34 points au coefficient 2, soit une note de 17."
+    },
+    {
+      "id": "2011-40",
+      "n": 40,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Trouvez le nombre manquant dans la série suivante :\n11 ; 13 ; 10 ; 12 ; 9 ; ?",
+      "options": [
+        "7",
+        "9",
+        "11",
+        "13"
+      ],
+      "bonne": 2,
+      "explication": "On ajoute 2, puis on retire 3, et on recommence : 11, 13, 10, 12, 9, puis 9 + 2 = 11."
+    },
+    {
+      "id": "2011-41",
+      "n": 41,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Le gouvernement de l'alternance au Maroc a été nommé en :",
+      "options": [
+        "1996",
+        "1998",
+        "2000",
+        "2002"
+      ],
+      "bonne": 1,
+      "explication": "Abderrahman Youssoufi, premier secrétaire de l'USFP, est nommé Premier ministre par Hassan II en février 1998 ; son gouvernement est formé en mars 1998."
+    },
+    {
+      "id": "2011-42",
+      "n": 42,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "La Constitution de 2011 au Maroc sera la :",
+      "options": [
+        "4e",
+        "5e",
+        "6e",
+        "7e"
+      ],
+      "bonne": 2,
+      "explication": "Les Constitutions marocaines datent de 1962, 1970, 1972, 1992, 1996 et 2011 : celle de 2011 est la sixième."
+    },
+    {
+      "id": "2011-43",
+      "n": 43,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "La journée nationale de la femme au Maroc est célébrée le :",
+      "options": [
+        "27 novembre",
+        "10 octobre",
+        "3 avril",
+        "8 mars"
+      ],
+      "bonne": 1,
+      "explication": "Le 10 octobre, en souvenir du discours royal de 2003 annonçant la réforme du Code de la famille. Le 8 mars est la journée internationale."
+    },
+    {
+      "id": "2011-44",
+      "n": 44,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Qui est le réalisateur du film « Les Ailes de l'amour » ?",
+      "options": [
+        "Hassan Benjelloun",
+        "Laïla Marrakchi",
+        "Abdelhaï Laraki",
+        "Farida Belyazid"
+      ],
+      "bonne": 2,
+      "explication": "Abdelhaï Laraki, réalisateur aussi de « Mona Saber » et « Parfum de mer ». Le film venait de sortir au moment du concours."
+    },
+    {
+      "id": "2011-45",
+      "n": 45,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Le programme Moukawalati est un programme destiné à :",
+      "options": [
+        "développer les ressources humaines de la petite entreprise",
+        "créer des petites entreprises",
+        "renforcer la compétitivité des petites entreprises",
+        "mettre à niveau les petites entreprises"
+      ],
+      "bonne": 1,
+      "explication": "Moukawalati, « mon entreprise », aidait les jeunes à créer leur petite entreprise. Les trois autres réponses parlent d'entreprises qui existent déjà."
+    },
+    {
+      "id": "2011-46",
+      "n": 46,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Le Conseil de la concurrence existe depuis :",
+      "options": [
+        "2006",
+        "2008",
+        "2010",
+        "2011"
+      ],
+      "bonne": 1,
+      "explication": "2008 est l'année où le Conseil est réactivé, avec la nomination de son président ; ses membres sont installés en janvier 2009. En droit, il existe depuis la loi 06-99, promulguée en 2000 : l'énoncé est imprécis.",
+      "reserve": true
+    },
+    {
+      "id": "2011-47",
+      "n": 47,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "La Cour internationale de justice siège à :",
+      "options": [
+        "La Haye",
+        "New York",
+        "Genève",
+        "Stockholm"
+      ],
+      "bonne": 0,
+      "explication": "Au palais de la Paix, à La Haye, aux Pays-Bas. C'est le seul des six organes principaux de l'ONU qui n'est pas à New York."
+    },
+    {
+      "id": "2011-48",
+      "n": 48,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "La roupie est l'unité monétaire de :",
+      "options": [
+        "la Chine",
+        "la Russie",
+        "la Malaisie",
+        "l'Inde"
+      ],
+      "bonne": 3,
+      "explication": "La roupie est la monnaie de l'Inde, mais aussi du Pakistan, du Népal et du Sri Lanka. Chine : yuan. Russie : rouble. Malaisie : ringgit."
+    },
+    {
+      "id": "2011-49",
+      "n": 49,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "L'Algérie a obtenu son indépendance en :",
+      "options": [
+        "1958",
+        "1960",
+        "1962",
+        "1964"
+      ],
+      "bonne": 2,
+      "explication": "Le 5 juillet 1962, après les accords d'Évian de mars 1962. Le Maroc et la Tunisie sont indépendants depuis 1956."
+    },
+    {
+      "id": "2011-50",
+      "n": 50,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Le mur de Berlin est tombé en :",
+      "options": [
+        "1987",
+        "1989",
+        "1991",
+        "1993"
+      ],
+      "bonne": 1,
+      "explication": "Dans la nuit du 9 novembre 1989. L'Allemagne est réunifiée le 3 octobre 1990. 1991 est la fin de l'URSS."
+    },
+    {
+      "id": "2011-51",
+      "n": 51,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Un tsunami est :",
+      "options": [
+        "une éruption volcanique",
+        "un ouragan",
+        "une tempête",
+        "un raz-de-marée"
+      ],
+      "bonne": 3,
+      "explication": "Une série de vagues géantes, provoquée le plus souvent par un séisme sous la mer. Celui du Japon, en mars 2011, était dans l'actualité."
+    },
+    {
+      "id": "2011-52",
+      "n": 52,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "L'ONU a succédé à quelle organisation ?",
+      "options": [
+        "La Société des Nations",
+        "L'Union interparlementaire",
+        "Le Bureau national de la paix",
+        "La Cour d'arbitrage internationale de La Haye"
+      ],
+      "bonne": 0,
+      "explication": "La SDN, créée après la Première Guerre mondiale, n'a pas empêché la Seconde. L'ONU la remplace en 1945."
+    },
+    {
+      "id": "2011-53",
+      "n": 53,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Le premier salon international du sport s'est déroulé au stade de :",
+      "options": [
+        "Casablanca",
+        "Fès",
+        "Marrakech",
+        "Tanger"
+      ],
+      "bonne": 2,
+      "explication": "Au grand stade de Marrakech, en mars 2011. Le stade venait d'être inauguré, en janvier de la même année."
+    },
+    {
+      "id": "2011-54",
+      "n": 54,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Le discours historique de SM le Roi Mohammed VI sur la réforme constitutionnelle a été prononcé le :",
+      "options": [
+        "20 février 2011",
+        "3 mars 2011",
+        "9 mars 2011",
+        "4 avril 2011"
+      ],
+      "bonne": 2,
+      "explication": "Le 9 mars 2011. Le 20 février est la date des premières manifestations. La Constitution est adoptée par référendum le 1er juillet 2011."
+    },
+    {
+      "id": "2011-55",
+      "n": 55,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "L'Instance centrale pour la prévention de la corruption au Maroc a été créée en :",
+      "options": [
+        "2004",
+        "2006",
+        "2008",
+        "2010"
+      ],
+      "bonne": 2,
+      "explication": "2008 est l'année où l'Instance commence à travailler. Le décret qui la crée date de mars 2007, année qui n'est pas proposée. Elle est devenue l'INPPLC, inscrite dans la Constitution de 2011.",
+      "reserve": true
+    },
+    {
+      "id": "2011-56",
+      "n": 56,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Que désigne le CES au Maroc ?",
+      "options": [
+        "Conseil économique et social",
+        "Conseil des économistes et sociologues",
+        "Conférence économique et sociale",
+        "Conseil économique et stratégique"
+      ],
+      "bonne": 0,
+      "explication": "Le Conseil économique et social, installé en février 2011. La Constitution de 2011 a ajouté l'environnement : c'est aujourd'hui le CESE."
+    },
+    {
+      "id": "2011-57",
+      "n": 57,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "La CAN 2015 sera organisée :",
+      "options": [
+        "au Maroc",
+        "au Soudan",
+        "en Guinée",
+        "en Algérie"
+      ],
+      "bonne": 0,
+      "explication": "En 2011, la réponse était le Maroc, désigné par la CAF. Le Maroc a ensuite demandé un report à cause d'Ebola, et le tournoi de 2015 s'est joué en Guinée équatoriale. Le Maroc a accueilli la CAN 2025.",
+      "reserve": true
+    },
+    {
+      "id": "2011-58",
+      "n": 58,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Qui a remporté la Coupe de la CAF 2010 ?",
+      "options": [
+        "le FUS de Rabat",
+        "le Sfax de Tunisie",
+        "le Mazembe du Congo",
+        "la Jeunesse sportive de Kabylie (Algérie)"
+      ],
+      "bonne": 0,
+      "explication": "Le FUS de Rabat, vainqueur en finale du CS Sfaxien. Le TP Mazembe a gagné la Ligue des champions la même année."
+    },
+    {
+      "id": "2011-59",
+      "n": 59,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Al-Naqba (exode massif du peuple palestinien) a eu lieu en :",
+      "options": [
+        "1922",
+        "1948",
+        "1967",
+        "1973"
+      ],
+      "bonne": 1,
+      "explication": "En 1948, année de la création d'Israël. « Nakba » signifie catastrophe. 1967 est la guerre des Six Jours, 1973 la guerre d'octobre."
+    },
+    {
+      "id": "2011-60",
+      "n": 60,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Le printemps arabe a débuté en Tunisie en :",
+      "options": [
+        "décembre 2010",
+        "janvier 2011",
+        "février 2011",
+        "mars 2011"
+      ],
+      "bonne": 0,
+      "explication": "Le 17 décembre 2010, avec le geste de Mohamed Bouazizi à Sidi Bouzid. Janvier 2011 est le départ du président Ben Ali."
+    },
+    {
+      "id": "2011-61",
+      "n": 61,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Sur quel continent y a-t-il le plus grand nombre de pays ?",
+      "options": [
+        "L'Afrique",
+        "L'Amérique",
+        "L'Asie",
+        "L'Europe"
+      ],
+      "bonne": 0,
+      "explication": "L'Afrique, avec 54 États membres de l'ONU. L'Asie est le continent le plus grand et le plus peuplé, mais compte moins de pays."
+    },
+    {
+      "id": "2011-62",
+      "n": 62,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "En quelle année le Maroc a-t-il présenté le texte intégral du projet d'autonomie du Sahara marocain à l'ONU ?",
+      "options": [
+        "2006",
+        "2007",
+        "2008",
+        "2009"
+      ],
+      "bonne": 1,
+      "explication": "Le 11 avril 2007, l'Initiative marocaine pour la négociation d'un statut d'autonomie est remise au secrétaire général de l'ONU."
+    },
+    {
+      "id": "2011-63",
+      "n": 63,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "La journée mondiale de lutte contre le cancer est célébrée le :",
+      "options": [
+        "1er décembre",
+        "4 février",
+        "8 mars",
+        "22 avril"
+      ],
+      "bonne": 1,
+      "explication": "Le 4 février. Le 1er décembre est la journée contre le sida, le 8 mars celle des femmes, le 22 avril celle de la Terre."
+    },
+    {
+      "id": "2011-64",
+      "n": 64,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Qui est l'auteur de « La Boîte à merveilles » ?",
+      "options": [
+        "Ahmed Sefrioui",
+        "Tahar Benjelloun",
+        "Driss Chraïbi",
+        "Abdellatif Laâbi"
+      ],
+      "bonne": 0,
+      "explication": "Ahmed Sefrioui, en 1954. Le roman, étudié en première année du Bac, raconte l'enfance de Sidi Mohammed à Fès."
+    },
+    {
+      "id": "2011-65",
+      "n": 65,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quelle est la capitale administrative de la Côte d'Ivoire ?",
+      "options": [
+        "Abidjan",
+        "Yamoussoukro",
+        "Daloa",
+        "Bouaké"
+      ],
+      "bonne": 1,
+      "explication": "Yamoussoukro est la capitale officielle depuis 1983. Abidjan reste la plus grande ville et la capitale économique."
+    },
+    {
+      "id": "2011-66",
+      "n": 66,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Quelle était la capitale culturelle arabe en 2010 ?",
+      "options": [
+        "Al Qods",
+        "Doha",
+        "Oman",
+        "Rabat"
+      ],
+      "bonne": 1,
+      "explication": "Doha, au Qatar, en 2010. Al Qods l'était en 2009. Rabat l'avait été en 2003."
+    },
+    {
+      "id": "2011-67",
+      "n": 67,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Où a lieu la 4e édition du Festival national de l'équitation traditionnelle (Tborida) ?",
+      "options": [
+        "El Jadida",
+        "Kénitra",
+        "Settat",
+        "Témara"
+      ],
+      "bonne": null,
+      "explication": "Aucune source de l'époque retrouvée ne permet de confirmer la ville. La question porte sur une actualité locale de 2011 et ne peut plus tomber sous cette forme.",
+      "reserve": true
+    },
+    {
+      "id": "2011-68",
+      "n": 68,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "En 2011, la 20e édition du Forum international de l'étudiant a été organisée à Casablanca en :",
+      "options": [
+        "février",
+        "mars",
+        "avril",
+        "mai"
+      ],
+      "bonne": 2,
+      "explication": "Du 21 au 24 avril 2011, à la Foire internationale de Casablanca. Ce salon d'orientation se tient chaque printemps."
+    },
+    {
+      "id": "2011-69",
+      "n": 69,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Qui était l'invité d'honneur du 6e Salon du SIAM organisé à Meknès du 27 avril au 1er mai 2011 ?",
+      "options": [
+        "L'Algérie",
+        "L'Espagne",
+        "La France",
+        "La Hollande"
+      ],
+      "bonne": 2,
+      "explication": "La France était l'invitée d'honneur du Salon international de l'agriculture de Meknès en 2011."
+    },
+    {
+      "id": "2011-70",
+      "n": 70,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Les premières Assises nationales de la jeunesse ont été organisées en :",
+      "options": [
+        "2008",
+        "2009",
+        "2010",
+        "2011"
+      ],
+      "bonne": 3,
+      "explication": "Elles étaient prévues à Bouznika les 23 et 24 mai 2011, pour préparer une stratégie nationale de la jeunesse."
+    },
+    {
+      "id": "2011-71",
+      "n": 71,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Dans la phrase suivante, quel est le nom principal du groupe sujet ? « Dans le ciel maculé de petits nuages blancs, passe en direction du sud, un vol de cigognes. »",
+      "options": [
+        "ciel",
+        "nuages",
+        "vol",
+        "cigognes"
+      ],
+      "bonne": 2,
+      "explication": "Qui est-ce qui passe ? « Un vol de cigognes ». Le sujet est placé après le verbe. Son nom principal est « vol » ; « de cigognes » le complète."
+    },
+    {
+      "id": "2011-72",
+      "n": 72,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Dans la phrase « Ce matin, Rania a été élue déléguée du personnel par ses collègues », la fonction du groupe « par ses collègues » est :",
+      "options": [
+        "attribut du sujet",
+        "complément d'objet direct",
+        "complément d'agent",
+        "complément circonstanciel"
+      ],
+      "bonne": 2,
+      "explication": "La phrase est passive : « par ses collègues » indique qui fait l'action. À l'actif : ses collègues ont élu Rania."
+    },
+    {
+      "id": "2011-73",
+      "n": 73,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "La phrase « Ce savant aurait trouvé la formule par le plus grand des hasards » est :",
+      "options": [
+        "négative",
+        "passive",
+        "active",
+        "subordonnée"
+      ],
+      "bonne": 2,
+      "explication": "Le sujet « ce savant » fait l'action de trouver : la phrase est active. « Par le plus grand des hasards » exprime la manière, ce n'est pas un complément d'agent."
+    },
+    {
+      "id": "2011-74",
+      "n": 74,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Ces fleurs, on les leur …… avec plaisir.",
+      "options": [
+        "avait offert",
+        "avaient offert",
+        "avait offertes",
+        "avaient offertes"
+      ],
+      "bonne": 2,
+      "explication": "Le sujet « on » demande le singulier : « avait ». Le COD « les », placé avant le verbe, reprend « ces fleurs » : le participe s'accorde, « offertes »."
+    },
+    {
+      "id": "2011-75",
+      "n": 75,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Quelle est la réponse correcte à la phrase suivante : « Tu sais, elle m'énerve cette journaliste ! Ses articles sont très tendancieux ! »",
+      "options": [
+        "Eh bien, écris-le-lui !",
+        "Eh bien, écris-lui-le !",
+        "Eh bien, écris-le à elle !",
+        "Eh bien, écris-elle-le !"
+      ],
+      "bonne": 0,
+      "explication": "À l'impératif affirmatif, le COD « le » vient avant le COI « lui », avec deux traits d'union : écris-le-lui."
+    },
+    {
+      "id": "2011-76",
+      "n": 76,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Quelle est la phrase correcte ?",
+      "options": [
+        "Quelle joie que ce test a terminé !",
+        "Quelle joie que ce test soit terminé !",
+        "Quelle joie que ce test est terminé !",
+        "Quelle joie que ce test ait terminé !"
+      ],
+      "bonne": 1,
+      "explication": "Un sentiment suivi de « que » demande le subjonctif : « soit terminé ». « Ait terminé » ne convient pas : le test ne termine rien, il est terminé."
+    },
+    {
+      "id": "2011-77",
+      "n": 77,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "À quel temps est conjugué le verbe « regarde » dans la phrase suivante : « Ce cheval est un futur gagnant, regarde-le bien » ?",
+      "options": [
+        "indicatif présent",
+        "subjonctif présent",
+        "conditionnel présent",
+        "impératif présent"
+      ],
+      "bonne": 3,
+      "explication": "C'est un ordre, sans sujet exprimé, avec le pronom placé après le verbe : impératif présent."
+    },
+    {
+      "id": "2011-78",
+      "n": 78,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "L'infinitif de la forme verbale « il tint » est :",
+      "options": [
+        "teindre",
+        "tinter",
+        "tenter",
+        "tenir"
+      ],
+      "bonne": 3,
+      "explication": "« Il tint » est le passé simple de tenir, comme « il vint » pour venir. Teindre donne « il teignit », tinter « il tinta »."
+    },
+    {
+      "id": "2011-79",
+      "n": 79,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Les supporters répétaient en chœur : « C'est nous qui … »",
+      "options": [
+        "on a gagné",
+        "avons gagné",
+        "ont gagné",
+        "avont gagné"
+      ],
+      "bonne": 1,
+      "explication": "Le verbe après « qui » s'accorde avec le mot que « qui » reprend : « nous », donc « avons gagné »."
+    },
+    {
+      "id": "2011-80",
+      "n": 80,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "Je vous …… gré de bien vouloir me faire parvenir la lettre dûment signée.",
+      "options": [
+        "saurais",
+        "serai",
+        "serais",
+        "saurai"
+      ],
+      "bonne": 0,
+      "explication": "L'expression est « savoir gré », et non « être gré ». Dans une lettre, on emploie le conditionnel de politesse : je vous saurais gré."
+    },
+    {
+      "id": "2011-81",
+      "n": 81,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Identifiez le verbe conjugué au conditionnel passé :",
+      "options": [
+        "Vous diriez",
+        "Tu auras dit",
+        "Nous aurions dit",
+        "Ils se diraient"
+      ],
+      "bonne": 2,
+      "explication": "Auxiliaire au conditionnel présent et participe passé : « aurions dit ». A et D sont au conditionnel présent, B au futur antérieur."
+    },
+    {
+      "id": "2011-82",
+      "n": 82,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Le soleil …… couché dans le ciel rouge.",
+      "options": [
+        "c'est",
+        "sait",
+        "s'est",
+        "ses"
+      ],
+      "bonne": 2,
+      "explication": "Verbe pronominal « se coucher » au passé composé : il s'est couché. On vérifie avec « je » : je me suis couché."
+    },
+    {
+      "id": "2011-83",
+      "n": 83,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Une critique fondée sur la raillerie et l'ironie est :",
+      "options": [
+        "une satire",
+        "une satyre",
+        "une sattire",
+        "une sattyre"
+      ],
+      "bonne": 0,
+      "explication": "« Satire », avec un i et un seul t. Un « satyre », avec un y, est un personnage de la mythologie grecque."
+    },
+    {
+      "id": "2011-84",
+      "n": 84,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Quel est le pluriel de « ayant droit » ?",
+      "options": [
+        "des ayant droit",
+        "des ayants droit",
+        "des ayants droits",
+        "des ayant droits"
+      ],
+      "bonne": 1,
+      "explication": "« Ayant » prend un s, « droit » reste invariable : des ayants droit, des personnes qui ont droit à quelque chose."
+    },
+    {
+      "id": "2011-85",
+      "n": 85,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Quelle est l'orthographe correcte ?",
+      "options": [
+        "Il y a quelque cinq cents ans",
+        "Il y a quelques cinq cent ans",
+        "Il y a quelque cinq cent ans",
+        "Il y a quelques cinq cents ans"
+      ],
+      "bonne": 0,
+      "explication": "« Quelque » devant un nombre signifie « environ » : il est invariable. « Cent » multiplié et non suivi d'un autre nombre prend un s : cinq cents."
+    },
+    {
+      "id": "2011-86",
+      "n": 86,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Les mots « chêne » et « chaîne » sont :",
+      "options": [
+        "des homophones",
+        "des synonymes",
+        "des pseudonymes",
+        "des homographes"
+      ],
+      "bonne": 0,
+      "explication": "Même prononciation, sens et orthographe différents : homophones. Des homographes s'écrivent de la même façon."
+    },
+    {
+      "id": "2011-87",
+      "n": 87,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Tous ces noms s'écrivent toujours au pluriel sauf un, lequel ?",
+      "options": [
+        "annales",
+        "archives",
+        "armoiries",
+        "arpèges"
+      ],
+      "bonne": 3,
+      "explication": "On dit « un arpège », en musique. Annales, archives et armoiries s'emploient au pluriel."
+    },
+    {
+      "id": "2011-88",
+      "n": 88,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Quelqu'un qui extériorise ses sentiments ou sensations est un être :",
+      "options": [
+        "exhubérent",
+        "exhubérant",
+        "exubérant",
+        "exubérent"
+      ],
+      "bonne": 2,
+      "explication": "« Exubérant » s'écrit sans h et se termine par -ant. Le h est l'erreur la plus courante, par confusion avec « exhiber »."
+    },
+    {
+      "id": "2011-89",
+      "n": 89,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel est le synonyme de « éluder » ?",
+      "options": [
+        "éloigner",
+        "élucider",
+        "éviter",
+        "élucubrer"
+      ],
+      "bonne": 2,
+      "explication": "Éluder une question, c'est l'éviter avec adresse. Élucider veut dire rendre clair : presque le contraire."
+    },
+    {
+      "id": "2011-90",
+      "n": 90,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Donnez l'antonyme du mot suivant : économique",
+      "options": [
+        "cabalistique",
+        "hépatique",
+        "onéreux",
+        "coléreux"
+      ],
+      "bonne": 2,
+      "explication": "« Économique » veut dire ici qui coûte peu. Son contraire est « onéreux », qui coûte cher."
+    },
+    {
+      "id": "2011-91",
+      "n": 91,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "La 3e personne du singulier du présent de l'indicatif du verbe « appeler » est :",
+      "options": [
+        "il appelé",
+        "il apelé",
+        "il appelle",
+        "il apelle"
+      ],
+      "bonne": 2,
+      "explication": "Appeler double le l devant un e muet : il appelle, mais nous appelons. Les deux p restent partout."
+    },
+    {
+      "id": "2011-92",
+      "n": 92,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "À mon avis, il faut que :",
+      "options": [
+        "nous trouverons une solution.",
+        "nous trouvons une solution.",
+        "nous trouvions une solution.",
+        "nous trouverions une solution."
+      ],
+      "bonne": 2,
+      "explication": "« Il faut que » est suivi du subjonctif : que nous trouvions. Le i distingue le subjonctif du présent « nous trouvons »."
+    },
+    {
+      "id": "2011-93",
+      "n": 93,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel est le synonyme du mot « éthique » ?",
+      "options": [
+        "héréditaire",
+        "moral",
+        "alcoolique",
+        "sévère"
+      ],
+      "bonne": 1,
+      "explication": "L'éthique concerne la morale. Attention au paronyme « éthylique », qui veut dire alcoolique."
+    }
+  ]
+}
