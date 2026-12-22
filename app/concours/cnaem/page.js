@@ -81,7 +81,7 @@ function buildFaq({ total, anneeMin, anneeMax, options }) {
     },
     {
       question: "Quels sujets trouve-t-on ici ?",
-      answer: `${total} sujets des sessions ${anneeMin} à ${anneeMax}, ${options}, avec leurs annexes et leurs tableaux. En option ECT : économie-droit, mathématiques et gestion, management et informatique. En option ECS : mathématiques et informatique, l'entreprise et son environnement, histoire, géographie et géopolitique. Les articles de presse et les extraits d'ouvrages des dossiers sont résumés, avec leur référence.`,
+      answer: `${total} sujets des sessions ${anneeMin} à ${anneeMax}, ${options}, avec leurs annexes et leurs tableaux. En option ECT : économie-droit, mathématiques et gestion, management et informatique. En option ECS : mathématiques et informatique, l'entreprise et son environnement, histoire, géographie et géopolitique. Épreuve commune : anglais. Les articles de presse et les extraits d'ouvrages des dossiers sont résumés, avec leur référence.`,
     },
     {
       question: "Comment les corrigés sont-ils rédigés ?",
@@ -103,8 +103,12 @@ export default async function CnaemPage() {
   const anneeMin = annees.length ? Math.min(...annees) : "";
   const anneeMax = annees.length ? Math.max(...annees) : "";
   const epreuves = compte(concours, (c) => c.epreuve);
-  const options = compte(concours, (c) => optionCnaem(c).court);
-  const optionsTexte = options.map(([o, n]) => `${n} en option ${o}`).join(" et ");
+  const options = compte(concours, (c) => (optionCnaem(c).commune ? null : optionCnaem(c).court));
+  const nbCommuns = concours.filter((c) => optionCnaem(c).commune).length;
+  const parOption = options.map(([o, n]) => `${n} en option ${o}`);
+  const optionsTexte = nbCommuns
+    ? `${parOption.join(", ")} et ${nbCommuns} commun${nbCommuns > 1 ? "s" : ""} aux deux options`
+    : parOption.join(" et ");
   const faqs = buildFaq({ total: concours.length, anneeMin, anneeMax, options: optionsTexte });
   // Cours de la prépa (lib/prepa.js), une liste par option, séparés des cours de la Licence : la page n'envoie pas vers /cours.
   const prepa = (await getAllPrepa()).filter(isPrepaPublie);

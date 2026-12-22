@@ -236,7 +236,9 @@ ECT économie-droit 2015.
 6. Écriture par script (fiches en fin de tableau + miroirs `extraits/` et `corriges/`), contrôles de C1
    (rendu `marked`, `$` appariés, `formatQCM` sans `<!--c-->`, `git diff --numstat` = ajouts seuls), puis
    `npm run check`. Mettre à jour la ligne CNAEM de `public/llms.txt` (sessions et épreuves couvertes).
-   Sujets disponibles à la source, pas encore en ligne (relevé du 2026-12-22) : anglais 2014, 2015 et 2019
-   seulement, en attente d'une décision. L'épreuve est commune aux deux options, alors que `optionCnaem`
-   (`lib/concoursNiveaux.js`) range chaque sujet dans une seule ; et la version porte sur un article de presse
-   protégé, qu'on ne recopie ni ne traduit en entier (la moitié des points en 2015). Le sujet 2019 saute la question 1.2.
+   Sujets relevés à la source (éco-droit, gestion, maths, entreprise, anglais) : tous en ligne au 2026-12-22, sauf
+   l'éco-droit 2016 (écarté), les maths ECT 2013 (PDF presque vide) et l'anglais 2018 (scan, non lu).
+   **Épreuve commune ECT et ECS** (anglais 2014, 2015, 2019 ; id `<année>_CNAEM_Anglais`) : filière « Options ECT et
+   ECS (épreuve commune) », reconnue par `optionCnaem` ; la fiche n'est liée à aucun cours d'une option. Article
+   résumé, jamais recopié ni traduit en entier : vocabulaire, pièges, puis un texte d'entraînement rédigé par
+   nous et traduit ; réponses de compréhension et essai rédigés. Contrôle : aucune suite de 5 mots de l'article.
