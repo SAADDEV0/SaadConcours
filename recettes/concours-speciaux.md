@@ -161,7 +161,8 @@ avec le tableau des épreuves et coefficients de la notice CNAEM 2026), onglet o
 (`concours-cnaem`, `lib/contenusPublies.mjs`). Le CNAEM ouvre les 12 ENCG, l'ESCA et Rabat Business School
 (1 240 places en 2026) ; l'ISCAE n'y est plus. Précédent : 10 sujets ECT (2026-11-15) — économie-droit 2017
 à 2020, maths 2014, 2015, 2017 et 2019, gestion-management-informatique 2019 et 2020 ; puis 6 sujets ECS (2026-12-21) — maths 2014,
-2017 et 2020, entreprise 2019 et 2020, HGGMC 2019.
+2017 et 2020, entreprise 2019 et 2020, HGGMC 2019 ; puis 6 sujets (2026-12-22) — ECS entreprise 2015, 2017 et 2018, ECT gestion 2017 et 2018,
+ECT économie-droit 2015.
 1. **Fiche** (`concours.json`, schéma de la section C avec ces valeurs) : `id` `<annee>_CNAEM_<ECT|ECS>_<EcoDroit|Maths|Gestion>`,
    `ville: ""` (concours national : aucun hub de ville), `etablissement: "CNAEM"`, `filiere`
    `"Option technologique (ECT)"` ou `"Option scientifique (ECS)"`, `categorie: "CPGE"` (`lib/taxonomy.js`),
@@ -209,6 +210,12 @@ avec le tableau des épreuves et coefficients de la notice CNAEM 2026), onglet o
    (pas de texte) ; `maths-ect-2013` est presque vide. Sur ce poste, `pdftotext` (xpdf) n'a ni `-bbox` ni
    `pdftoppm` : les fractions et matrices se reconstituent avec `pdftotext -raw` (ordre des glyphes) et se
    vérifient par le calcul (produits de matrices, totaux d'un bilan qui doivent boucler).
+   Tableaux brouillés par `pdftotext` : rendre la page en image avec `Windows.Data.Pdf` (PowerShell 5.1, sans
+   rien installer) et lire les chiffres dessus. **Lire l'en-tête de chaque PDF** : `eco-droit-ect-2016` est un
+   sujet français (cas Colette Albé, INPI), pas le CNAEM, et son corrigé porte sur un autre sujet : **écarté**.
+   Les corrigés de la source servent de piste, jamais de référence (erreurs trouvées : variation du fonds de
+   roulement et délai fournisseurs en gestion 2017, compte 6331 au lieu de 6311 en ECS 2018, transaction de
+   fin de contrat jugée valable en éco-droit 2015 alors que l'article 73 du Code du travail l'annule).
 3. **Droits d'auteur** : les articles de presse et extraits d'ouvrages des dossiers documentaires (note de
    synthèse, annexes de gestion) ne sont **pas recopiés** : référence complète + résumé « ce que dit
    l'article (résumé SaadConcours) » avec ses idées et chiffres, dans l'ordre du texte. Le cas de droit, les
@@ -221,11 +228,12 @@ avec le tableau des épreuves et coefficients de la notice CNAEM 2026), onglet o
 5. **Corrigés** : note de synthèse = problématique, introduction rédigée, plan à deux parties avec renvois
    « (doc. N) », conclusion de 2-3 lignes, sans connaissance extérieure ; réflexion argumentée = plan détaillé avec
    auteurs et exemples marocains ; droit = faits, problème, règles avec articles vérifiés sur le texte officiel
-   (Code du travail, DOC, lois 17-97, 104-12, 15-95…), application, conclusion. Gestion : tableaux de calcul,
+   (Code du travail, DOC, lois 17-97, 104-12, 15-95…), application, conclusion. Textes officiels en PDF lisible :
+   adala.justice.gov.ma. Procédure civile : le code de 1974 est remplacé depuis août 2026 par la loi 58-25 ; citer
+   le texte applicable à la date du sujet et le signaler. Gestion : tableaux de calcul,
    écritures au CGNC avec les comptes du sujet.
 6. Écriture par script (fiches en fin de tableau + miroirs `extraits/` et `corriges/`), contrôles de C1
    (rendu `marked`, `$` appariés, `formatQCM` sans `<!--c-->`, `git diff --numstat` = ajouts seuls), puis
    `npm run check`. Mettre à jour la ligne CNAEM de `public/llms.txt` (sessions et épreuves couvertes).
-   Sujets disponibles à la source, pas encore en ligne (relevé du 2026-12-21) : ECS maths 2013, 2016 et 2019 (scans),
-   ECS entreprise 2015, 2017 et 2018, ECT éco-droit 2012 à 2016, ECT gestion 2012 à 2018, maths ECT 2018 (scan),
-   anglais 2014, 2015 et 2019.
+   Sujets disponibles à la source, pas encore en ligne (relevé du 2026-12-22) : ECT éco-droit 2012 à 2014, ECT gestion
+   2012 à 2016, ECS maths 2013, 2016 et 2019 (scans), maths ECT 2018 (scan), anglais 2014, 2015 et 2019.
