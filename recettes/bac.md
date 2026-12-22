@@ -25,6 +25,16 @@ chiffres inventés.
 **QCM** : pas de formule `$…$` dans les questions ni les réponses. Le QCM ne passe pas par KaTeX (`$A$1` y est une adresse
 Excel) : écrire `(1 + t)ⁿ`, `A₁`, `×`.
 
+**Comptabilité : les règles du corrigé officiel** (cadres 2014 et corrigés nationaux 2018-2025, relevées le 2026-12-22).
+Elles priment sur les manuels et sur le cours FSJES :
+- TVA des régularisations en **3458** (achats, RRR à obtenir) et **4458** (ventes), pas 34552/4455 ;
+- stocks : SI annulé au début, SF constaté au 31/12 ; provision sur stocks = création + annulation totale ;
+- amortissement au 1er jour du mois, mois de cession compris ; dégressif : base figée après le passage au taux constant ;
+- créance irrécouvrable : 6182 si elle était provisionnée, 6585 sinon ; provision calculée sur le HT ;
+- IS : son montant est donné en comptabilité (le calcul est en droit) ; trop versé en 3458 ;
+- bilan financier : 4 masses à l'actif, 3 au passif (trésorerie-passif dans les DCT) ; CAF par la méthode additive seulement ;
+- seuil de rentabilité : CF × CA / M/CV quand le taux de marge a plusieurs décimales.
+
 ### B1 — Rédiger des chapitres Bac
 > **Avant d'écrire** : check programme marocain, check comptabilité marocaine, check SEO et minimums
 > d'exercices et de détails du [§1.9 0)](controle-cours.md#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06) (règle du 2026-12-07).
