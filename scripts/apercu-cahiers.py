@@ -149,6 +149,9 @@ def choisir_pages(doc):
         # Les signets commencent par le numéro du bloc (« 8Cas corrigés ») : pas de \b avant.
         cas = next(((e, p) for e, p in enfants if re.search(r"(?<![a-zà-ÿ])cas\b|exercice|نازل|حال|تطبيق|تمارين", e, re.I)), None)
         if cas:
+            # Jamais le corrigé des QCM : s'il est sur la page où commence le TD, la page suivante.
+            if re.search(r"corrige des qcm", plat(doc[cas[1] - 1].get_text())) and cas[1] < doc.page_count:
+                cas = (cas[0], cas[1] + 1)
             ajoute("exercice" if re.search(r"exercice", cas[0], re.I) else "cas", cas[1])
         break
     return pages
