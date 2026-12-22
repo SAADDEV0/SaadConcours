@@ -64,18 +64,19 @@ Plan, sources et niveaux de preuve : `PLAN_TAFEM.md`. L'espace Taalim reste supp
 - Pages : `app/tafem/` (guide, `[epreuve]`, `sujets/[annee]`, `generateur`).
 
 **« ajoute le sujet TAFEM <année> »**
-1. Trouver le livret (tableau des annales de `PLAN_TAFEM.md` ; 2020 et 2024 à 2026 n'y sont pas), le lire page par
+1. Trouver le livret (17 sujets sont déjà en ligne ; il manque 2020, 2025 et 2026), le lire page par
    page. Un scan flou se zoome ; un mot illisible n'est jamais deviné.
 2. Écrire `scripts/tafem/<année>.txt` au format décrit en tête de `construire.mjs` : `@n type lettre`, énoncé,
    quatre propositions, une explication qui **justifie** la réponse et écarte le piège. Refaire chaque calcul.
 3. `!` après la lettre si l'énoncé est fautif ou la réponse périmée : l'explication le dit en une phrase et donne la
-   réponse la plus défendable ; la question sort alors du générateur.
+   réponse la plus défendable ; la question sort alors du générateur. `?` à la place de la lettre si aucune réponse
+   n'est sûre (plusieurs justes, aucune juste, sources qui se contredisent) : la question est neutralisée.
 4. Une réponse d'actualité porte sa date. Les articles de presse de la mémorisation **ne sont pas reproduits** :
    journal, date et sujet seulement, plus les faits utiles dans les explications.
 5. Ajouter l'année dans `SUJETS` (`lib/tafemDonnees.js`) et dans `DUREES` (`lib/tafem.js`) avec les durées du livret :
    le générateur les lit là, `tester.mjs` les contrôle. Les années et les totaux affichés se calculent tout seuls.
    Restent à la main : `public/llms.txt` et le tableau d'état de `PLAN_TAFEM.md`.
-6. **Page absente du livret** (2019, questions 31 à 34) : on n'invente pas et on ne reprend pas un énoncé sans origine
+6. **Page absente du livret** (2019, questions 31 à 34 ; 2011, questions 94 à 100) : on n'invente pas et on ne reprend pas un énoncé sans origine
    sûre. Première ligne du fichier : `%manquantes 31 32 33 34` ; la page du sujet et le générateur le disent tout seuls.
 
 **« ajoute des questions TAFEM »** : `inedites.txt` (bonne réponse **en premier**, le script mélange), faits stables,

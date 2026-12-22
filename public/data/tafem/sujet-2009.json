@@ -1,0 +1,1519 @@
+{
+  "annee": 2009,
+  "questions": [
+    {
+      "id": "2009-1",
+      "n": 1,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Pour la période 2008-2009, le Maroc a perdu dans l'index de compétitivité mondiale :",
+      "options": [
+        "3 places",
+        "6 places",
+        "9 places",
+        "12 places"
+      ],
+      "bonne": 2,
+      "explication": "Neuf places, du 64e au 73e rang. La soustraction 73 − 64 permet de vérifier."
+    },
+    {
+      "id": "2009-2",
+      "n": 2,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Selon le rapport de compétitivité émanant du Forum économique mondial, l'un des indicateurs suivants a contribué à la chute de classement du Maroc :",
+      "options": [
+        "Temps requis pour démarrer une activité commerciale",
+        "Environnement sécuritaire",
+        "Procédures de création d'entreprises",
+        "Environnement macroéconomique"
+      ],
+      "bonne": 1,
+      "explication": "Deux causes sont citées : le système éducatif et l'environnement sécuritaire. Les trois autres réponses sont des points forts dans le texte."
+    },
+    {
+      "id": "2009-3",
+      "n": 3,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Parmi les facteurs qui entravent le développement des affaires au Maroc, le taux d'imposition arrive en :",
+      "options": [
+        "tête de liste",
+        "2e position",
+        "3e position",
+        "4e position"
+      ],
+      "bonne": 3,
+      "explication": "Ordre du texte : corruption, réglementation fiscale, accès au financement, puis taux d'imposition en quatrième."
+    },
+    {
+      "id": "2009-4",
+      "n": 4,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Les rédacteurs du rapport de compétitivité émanant du Forum économique mondial ont considéré, pour l'Algérie, « d'inefficace et instable » :",
+      "options": [
+        "La capacité d'innovation",
+        "La confiance envers les politiciens",
+        "Le marché du travail",
+        "Le système financier"
+      ],
+      "bonne": 3,
+      "explication": "C'est le système financier qui reçoit ces deux adjectifs. Les trois autres sont aussi critiqués, mais avec d'autres mots."
+    },
+    {
+      "id": "2009-5",
+      "n": 5,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Le pays ayant l'un des environnements macroéconomiques les plus favorables du monde (6e place) est :",
+      "options": [
+        "L'Algérie",
+        "La Libye",
+        "Le Maroc",
+        "La Tunisie"
+      ],
+      "bonne": 1,
+      "explication": "La Libye, grâce à ses exportations d'hydrocarbures et à sa faible dette extérieure."
+    },
+    {
+      "id": "2009-6",
+      "n": 6,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "La Tunisie, qui se place au top de la région Nord-Afrique, occupe dans l'index de compétitivité mondiale la :",
+      "options": [
+        "18e place",
+        "27e place",
+        "36e place",
+        "45e place"
+      ],
+      "bonne": 2,
+      "explication": "36e place. Pour les quatre pays : Tunisie 36e, Maroc 73e, Libye 91e, Algérie 99e."
+    },
+    {
+      "id": "2009-7",
+      "n": 7,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Pour améliorer son classement de compétitivité mondiale, la Tunisie devra se focaliser notamment sur :",
+      "options": [
+        "Les dépenses gouvernementales",
+        "La transparence des politiques",
+        "La rationalisation du management macroéconomique",
+        "Les systèmes éducatifs"
+      ],
+      "bonne": 2,
+      "explication": "Le texte garde ce conseil pour la fin du paragraphe. Les trois autres points sont, eux, des atouts de la Tunisie."
+    },
+    {
+      "id": "2009-8",
+      "n": 8,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le nombre de piliers d'évaluation de compétitivité d'un pays retenu par les rédacteurs du rapport est de :",
+      "options": [
+        "9",
+        "12",
+        "15",
+        "18"
+      ],
+      "bonne": 1,
+      "explication": "Douze piliers. L'innovation est le douzième, les institutions le premier."
+    },
+    {
+      "id": "2009-9",
+      "n": 9,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Pour la période 2008-2009, le rapport de compétitivité mondiale classe le Maroc au :",
+      "options": [
+        "64e rang",
+        "73e rang",
+        "91e rang",
+        "99e rang"
+      ],
+      "bonne": 1,
+      "explication": "73e. Le 64e rang est celui de l'année précédente, 91e celui de la Libye et 99e celui de l'Algérie."
+    },
+    {
+      "id": "2009-10",
+      "n": 10,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le rapport de compétitivité émanant du Forum économique mondial, pour la période 2008-2009, a porté sur :",
+      "options": [
+        "128 pays",
+        "134 pays",
+        "140 pays",
+        "146 pays"
+      ],
+      "bonne": 1,
+      "explication": "134 pays. Le nombre 128 est aussi dans le texte : c'est le rang du marché du travail marocain."
+    },
+    {
+      "id": "2009-11",
+      "n": 11,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Aujourd'hui, la proportion de la population de la planète vivant dans des conditions misérables qualifiées d'extrême pauvreté par la Banque mondiale est inférieure à :",
+      "options": [
+        "25 %",
+        "35 %",
+        "40 %",
+        "45 %"
+      ],
+      "bonne": 0,
+      "explication": "Moins de 25 %. Les 40 % sont le chiffre de 1981."
+    },
+    {
+      "id": "2009-12",
+      "n": 12,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Depuis 1981, le nombre de personnes vivant dans l'extrême pauvreté a diminué, passant de :",
+      "options": [
+        "1,9 milliard à 1,8 milliard",
+        "1,9 milliard à 1,6 milliard",
+        "1,9 milliard à 1,4 milliard",
+        "1,9 milliard à 1,2 milliard"
+      ],
+      "bonne": 2,
+      "explication": "De 1,9 à 1,4 milliard. Le départ est le même partout : il fallait retenir l'arrivée, citée deux fois dans l'article."
+    },
+    {
+      "id": "2009-13",
+      "n": 13,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "La réduction de la pauvreté a été particulièrement spectaculaire en :",
+      "options": [
+        "Chine et aux pays du Maghreb",
+        "Chine et au Brésil",
+        "Chine et en Inde",
+        "Inde et au Mexique"
+      ],
+      "bonne": 2,
+      "explication": "En Chine et en Inde. Seule cette réponse donne les deux bons pays."
+    },
+    {
+      "id": "2009-14",
+      "n": 14,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Aux États-Unis, parmi les personnes considérées officiellement comme pauvres, la part de celles qui ont une TV couleur et une voiture est de :",
+      "options": [
+        "67 %",
+        "77 %",
+        "87 %",
+        "97 %"
+      ],
+      "bonne": 3,
+      "explication": "97 %. L'auteur veut montrer qu'on est pauvre par comparaison dans un pays riche. Un chiffre surprenant tombe souvent."
+    },
+    {
+      "id": "2009-15",
+      "n": 15,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Une partie de l'opinion des pays en développement considère que la cause de la pauvreté est due à :",
+      "options": [
+        "La mondialisation",
+        "La conjoncture économique",
+        "La crise financière",
+        "La croissance démographique mondiale"
+      ],
+      "bonne": 0,
+      "explication": "La mondialisation : sans commerce avec les pays riches, ces pays ne subiraient pas la récession. L'auteur discute ensuite cet argument."
+    },
+    {
+      "id": "2009-16",
+      "n": 16,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Le prétexte des pays riches pour faire machine arrière dans leur aide aux pays pauvres est dû :",
+      "options": [
+        "aux problèmes politiques",
+        "à la crise actuelle",
+        "à la lutte contre le terrorisme",
+        "à la dégradation des relations politiques"
+      ],
+      "bonne": 1,
+      "explication": "L'article dit qu'ils seront tentés de prendre la crise actuelle comme prétexte."
+    },
+    {
+      "id": "2009-17",
+      "n": 17,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Barack Obama veut reporter son engagement d'aide aux pays pauvres à cause de :",
+      "options": [
+        "La crise financière",
+        "La crise économique",
+        "La récession",
+        "La situation au Proche-Orient"
+      ],
+      "bonne": 2,
+      "explication": "Le mot du texte est « récession », et il est aussi dans le titre. A et B sont proches, mais ce ne sont pas les mots de l'auteur."
+    },
+    {
+      "id": "2009-18",
+      "n": 18,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le budget consacré à la défense aux États-Unis en 2008 est de :",
+      "options": [
+        "500 milliards de dollars",
+        "585 milliards de dollars",
+        "685 milliards de dollars",
+        "785 milliards de dollars"
+      ],
+      "bonne": 2,
+      "explication": "685 milliards de dollars, chiffre que l'auteur compare aux 50 milliards d'aide."
+    },
+    {
+      "id": "2009-19",
+      "n": 19,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Même si elle doublait, l'aide des États-Unis aux pays en voie de développement n'atteindrait pas :",
+      "options": [
+        "50 milliards de dollars",
+        "55 milliards de dollars",
+        "60 milliards de dollars",
+        "65 milliards de dollars"
+      ],
+      "bonne": 0,
+      "explication": "50 milliards de dollars par an. Le nombre est répété à la phrase suivante."
+    },
+    {
+      "id": "2009-20",
+      "n": 20,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Le titre de ce texte est :",
+      "options": [
+        "Les grands noms analysent la crise",
+        "Le fardeau de la récession doit être partagé",
+        "Les grands noms analysent la crise : le fardeau de la récession doit être partagé",
+        "Le fardeau de la récession doit être partagé : les grands noms analysent la crise"
+      ],
+      "bonne": 2,
+      "explication": "Le titre complet a deux parties, dans cet ordre. Il faut toujours lire le titre en entier."
+    },
+    {
+      "id": "2009-21",
+      "n": 21,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Dans une grille de cinq colonnes, Hajar écrit les nombres ainsi :\nLigne 1 : case vide ; 1 ; 4 ; 7 ; 10\nLigne 2 : 13 ; 16 ; 19 ; 22 ; 25\nLigne 3 : 28 ; 31 ; 34 ; 37 ; 40\nLigne 4 : 43 ; 46 ; 49 ; 52 ; 55\nDans une grille 4 × 4 qui suit la même logique, la case en bas à droite contient 97. Quel nombre doit apparaître dans la case du coin supérieur gauche ?",
+      "options": [
+        "40",
+        "43",
+        "46",
+        "49"
+      ],
+      "bonne": 1,
+      "explication": "Dans le tableau, on ajoute 3 d'une case à la suivante et 15 d'une ligne à l'autre. Du coin inférieur droit au coin supérieur gauche, on remonte 3 lignes et 3 cases : 97 − 3 × 15 − 3 × 3 = 43."
+    },
+    {
+      "id": "2009-22",
+      "n": 22,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Complétez la suite logique (construite à partir d'opérations algébriques) :\n4 ; 12 ; 8 ; 10 ; 9 ; ?",
+      "options": [
+        "7",
+        "8,5",
+        "9,5",
+        "11"
+      ],
+      "bonne": 2,
+      "explication": "Chaque terme est la moyenne des deux précédents : (4 + 12) ÷ 2 = 8, (12 + 8) ÷ 2 = 10, (8 + 10) ÷ 2 = 9. Le suivant : (10 + 9) ÷ 2 = 9,5."
+    },
+    {
+      "id": "2009-23",
+      "n": 23,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Othmane a fait quatre multiplications avec des 9 :\n9³ = 729\n99³ = 970 299\n999³ = 997 002 999\n9 999³ = 999 700 029 999\nEn vous basant sur ces résultats, trouvez combien de 9 il y a dans le résultat de 999 999³.",
+      "options": [
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "bonne": 0,
+      "explication": "On compte les 9 : 1, 3, 5, 7. Avec n chiffres 9 au départ, il y en a 2n − 1 dans le résultat. Pour 999 999, n = 6 : 11."
+    },
+    {
+      "id": "2009-24",
+      "n": 24,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Nadia a disposé huit dominos selon une certaine logique, deux par ligne :\n(2 ; 1) et (3 ; 1)\n(? ; ?) et (5 ; 1)\n(3 ; 0) et (3 ; 3)\n(4 ; 1) et (5 ; 3)\nTrouvez les chiffres manquants du domino.",
+      "options": [
+        "(2 ; 3)",
+        "(3 ; 2)",
+        "(3 ; 4)",
+        "(4 ; 3)"
+      ],
+      "bonne": 1,
+      "explication": "Le domino de gauche donne la moitié de la somme et la moitié de la différence du domino de droite. Pour (5 ; 3) : 8 ÷ 2 = 4 et 2 ÷ 2 = 1. Pour (5 ; 1) : 6 ÷ 2 = 3 et 4 ÷ 2 = 2."
+    },
+    {
+      "id": "2009-25",
+      "n": 25,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Dans un livre de 357 pages, combien de chiffres a-t-on écrits pour numéroter toutes les pages ?",
+      "options": [
+        "357",
+        "963",
+        "1 263",
+        "1 264"
+      ],
+      "bonne": 1,
+      "explication": "Pages 1 à 9 : 9 chiffres. Pages 10 à 99 : 180. Pages 100 à 357 : 258 × 3 = 774. Total : 963."
+    },
+    {
+      "id": "2009-26",
+      "n": 26,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Trouvez le nombre qui devrait apparaître à la place du point d'interrogation, commun à la colonne et à la ligne.\nColonne : 30 ; 33 ; 69 ; 84 ; ?\nLigne : 805 ; ? ; 875 ; 540 ; 25",
+      "options": [
+        "40",
+        "43",
+        "45",
+        "49"
+      ],
+      "bonne": 2,
+      "explication": "La colonne contient des multiples de 3, la ligne des multiples de 5. Seul 45 est multiple des deux."
+    },
+    {
+      "id": "2009-27",
+      "n": 27,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "Farid est plus grand que Karim. Jawad est plus grand que Karim. Souâd est plus grande que Jawad. Tarik est plus grand que Farid. Si l'on suppose que les informations ci-dessus sont vraies, laquelle des propositions est vraie ?",
+      "options": [
+        "Farid est plus grand que Jawad",
+        "Tarik est plus grand que Karim",
+        "Souâd est plus petite que Tarik",
+        "Tarik est plus petit que Jawad"
+      ],
+      "bonne": 1,
+      "explication": "Tarik > Farid > Karim, donc Tarik > Karim. Rien ne permet de comparer Farid ou Tarik avec Jawad ou Souâd."
+    },
+    {
+      "id": "2009-28",
+      "n": 28,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "Soit trois droites du plan D, D' et D''. Lequel des énoncés ci-dessous est vrai ? (Le signe ∥ se lit « parallèle à ».)",
+      "options": [
+        "D ∥ D' ⇒ D ∥ D''",
+        "D ∥ D' et D ∥ D''",
+        "D ∥ D' et D' ∥ D'' ⇒ D ∥ D''",
+        "D ∥ D'' ⇒ D ∥ D' et D' ∥ D''"
+      ],
+      "bonne": 2,
+      "explication": "Deux droites parallèles à une même troisième sont parallèles entre elles. Dans A et D, on conclut sur une droite dont on ne sait rien. B n'est vrai que dans certains cas."
+    },
+    {
+      "id": "2009-29",
+      "n": 29,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Si la somme de deux nombres est 10, leur produit maximum est :",
+      "options": [
+        "5",
+        "10",
+        "15",
+        "25"
+      ],
+      "bonne": 3,
+      "explication": "À somme fixée, le produit est le plus grand quand les deux nombres sont égaux : 5 × 5 = 25."
+    },
+    {
+      "id": "2009-30",
+      "n": 30,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "L'équation x² − (m + 1)x + 1 = 0, où m est un réel, a deux solutions distinctes. Laquelle des affirmations suivantes est juste ?",
+      "options": [
+        "m > 1",
+        "m ∈ [−3 ; 1]",
+        "m ≤ −3",
+        "m ∈ ]−∞ ; −3[ ∪ ]1 ; +∞["
+      ],
+      "bonne": 3,
+      "explication": "Le discriminant (m + 1)² − 4 doit être strictement positif : m + 1 > 2 ou m + 1 < −2, donc m > 1 ou m < −3. A n'en donne qu'une partie."
+    },
+    {
+      "id": "2009-31",
+      "n": 31,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Un menuisier construit une échelle dont les montants latéraux mesurent 3 m de longueur. Les échelons extrêmes se trouvent à 13,5 cm des extrémités des montants. Le menuisier veut placer 15 échelons, quel sera l'écartement entre deux échelons consécutifs ?",
+      "options": [
+        "13,5 cm",
+        "14,5 cm",
+        "19,5 cm",
+        "20,5 cm"
+      ],
+      "bonne": 2,
+      "explication": "Longueur entre le premier et le dernier échelon : 300 − 27 = 273 cm. Avec 15 échelons, il y a 14 intervalles : 273 ÷ 14 = 19,5 cm."
+    },
+    {
+      "id": "2009-32",
+      "n": 32,
+      "epreuve": "problemes",
+      "type": "intervalles",
+      "enonce": "Un camion vide pèse 1,8 tonne. Combien pourra-t-il transporter de barres de fer (1 dm³ de fer pèse 7,8 kg) de 20 m de long et de section carrée de 10 cm de côté, sachant que ce véhicule doit emprunter un pont ne pouvant pas supporter plus de 20 tonnes ?",
+      "options": [
+        "10 barres",
+        "11 barres",
+        "12 barres",
+        "13 barres"
+      ],
+      "bonne": 1,
+      "explication": "Une barre : 1 × 1 × 200 = 200 dm³, soit 1 560 kg. Charge possible : 20 000 − 1 800 = 18 200 kg. 18 200 ÷ 1 560 = 11,67 : on arrondit en dessous, 11 barres."
+    },
+    {
+      "id": "2009-33",
+      "n": 33,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Dans un avion qui va de Casa à Paris, un quart des passagers gagnent moins de 18 000 DH. Si cinq septièmes du reste des passagers gagnent entre 18 000 DH et 24 000 DH par mois, quelle partie (fraction) des passagers gagne plus de 24 000 DH par mois ?",
+      "options": [
+        "11/14",
+        "3/28",
+        "3/14",
+        "1/7"
+      ],
+      "bonne": 2,
+      "explication": "Reste : 3/4 des passagers. Parmi eux, 2/7 gagnent plus de 24 000 DH : 3/4 × 2/7 = 6/28 = 3/14."
+    },
+    {
+      "id": "2009-34",
+      "n": 34,
+      "epreuve": "problemes",
+      "type": "multiples",
+      "enonce": "Si le produit de deux entiers naturels est impair, laquelle des propositions suivantes est toujours vraie ?",
+      "options": [
+        "La somme des deux entiers est impaire",
+        "La différence des deux entiers est impaire",
+        "Le carré de chacun des entiers est impair",
+        "La somme des carrés des entiers est impaire"
+      ],
+      "bonne": 2,
+      "explication": "Un produit impair demande deux nombres impairs. Leur somme et leur différence sont alors paires, mais chaque carré reste impair. Test : 3 et 5."
+    },
+    {
+      "id": "2009-35",
+      "n": 35,
+      "epreuve": "problemes",
+      "type": "moyennes",
+      "enonce": "Sachant que la moyenne arithmétique de a, b et 7 est égale à 13, quelle est la moyenne de (a + 3), (b − 5) et 6 ?",
+      "options": [
+        "16",
+        "12",
+        "10",
+        "9"
+      ],
+      "bonne": 1,
+      "explication": "a + b + 7 = 39, donc a + b = 32. Nouveau total : 32 + 3 − 5 + 6 = 36, et 36 ÷ 3 = 12. Il est inutile de connaître a et b."
+    },
+    {
+      "id": "2009-36",
+      "n": 36,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "Un programme informatique a été conçu pour générer 2 nombres selon le principe suivant : le premier nombre généré est compris entre 0 et 99 et il est généré au hasard. Le second nombre doit être un nombre entier naturel strictement inférieur au carré du chiffre des unités du premier nombre généré. Quel couple de nombres ne peut être généré par ce programme informatique ?",
+      "options": [
+        "(99 ; 10)",
+        "(12 ; 3)",
+        "(16 ; 12)",
+        "(13 ; 11)"
+      ],
+      "bonne": 3,
+      "explication": "Pour 13, le chiffre des unités est 3 et son carré 9 : 11 n'est pas inférieur à 9. Les autres respectent la règle : 10 < 81, 3 < 4 et 12 < 36."
+    },
+    {
+      "id": "2009-37",
+      "n": 37,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Partagez une somme S entre 3 personnes proportionnellement à 8, 9 et 5, sachant que la 2e reçoit 120 DH de plus que la 3e. Quelle est la somme partagée ?",
+      "options": [
+        "660 DH",
+        "680 DH",
+        "690 DH",
+        "700 DH"
+      ],
+      "bonne": 0,
+      "explication": "L'écart entre la 2e et la 3e est de 9 − 5 = 4 parts : une part vaut 30 DH. Total : 22 parts, soit 660 DH."
+    },
+    {
+      "id": "2009-38",
+      "n": 38,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Les 2/5 d'un capital sont placés à 8 % ; le 1/5 de ce capital à 12 % et le reste à 6 %. Au bout d'un an, les intérêts acquis s'élèvent à 760 DH. Quel est ce capital ?",
+      "options": [
+        "8 500 DH",
+        "9 500 DH",
+        "10 500 DH",
+        "11 500 DH"
+      ],
+      "bonne": 1,
+      "explication": "Taux moyen : (2 × 8 + 1 × 12 + 2 × 6) ÷ 5 = 40 ÷ 5 = 8 %. Capital : 760 ÷ 0,08 = 9 500 DH."
+    },
+    {
+      "id": "2009-39",
+      "n": 39,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Une voiture perd la 1re année 1/4 de sa valeur d'achat ; la 2e année elle perd 1/5 de sa nouvelle valeur et la 3e année 1/10 de sa valeur à la fin de la 2e année. La cote de cette voiture à la fin de la 3e année est 24 840 DH. Quel est le prix de la voiture neuve ?",
+      "options": [
+        "46 000 DH",
+        "48 000 DH",
+        "50 000 DH",
+        "52 000 DH"
+      ],
+      "bonne": 0,
+      "explication": "Il reste 3/4 × 4/5 × 9/10 = 0,54 du prix. 24 840 ÷ 0,54 = 46 000 DH."
+    },
+    {
+      "id": "2009-40",
+      "n": 40,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "Autour d'une table, on peut placer 5 personnes. De combien de manières peut-on les disposer ?",
+      "options": [
+        "80",
+        "100",
+        "120",
+        "140"
+      ],
+      "bonne": 2,
+      "explication": "Cinq choix pour la première place, puis 4, 3, 2 et 1 : 5 × 4 × 3 × 2 × 1 = 120. On considère ici que les places sont différentes les unes des autres."
+    },
+    {
+      "id": "2009-41",
+      "n": 41,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Le taux de croissance en % annoncé par le Haut-Commissariat au Plan au titre de l'exercice 2008 est compris entre :",
+      "options": [
+        "3 et 4",
+        "4 et 5",
+        "5 et 6",
+        "6 et 7"
+      ],
+      "bonne": 2,
+      "explication": "Le HCP annonçait 5,6 % pour 2008. Le HCP publie les comptes nationaux, dont la croissance du PIB."
+    },
+    {
+      "id": "2009-42",
+      "n": 42,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "La HACA signifie :",
+      "options": [
+        "Haute Autorité de la communication audiovisuelle",
+        "Haute Autorité de certification et accréditation",
+        "Haute Autorité de coopération audiovisuelle",
+        "Haute Autorité de confirmation audiovisuelle"
+      ],
+      "bonne": 0,
+      "explication": "La HACA, créée en 2002, surveille les radios et les télévisions au Maroc, par exemple le temps de parole des partis."
+    },
+    {
+      "id": "2009-43",
+      "n": 43,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Au Maroc, en quelle année a été créé le Conseil de la concurrence ?",
+      "options": [
+        "2005",
+        "2006",
+        "2007",
+        "2008"
+      ],
+      "bonne": 3,
+      "explication": "2008 est l'année où le Conseil est réactivé, avec un nouveau président. En droit, il est créé par la loi 06-99, promulguée en 2000 : l'énoncé est imprécis.",
+      "reserve": true
+    },
+    {
+      "id": "2009-44",
+      "n": 44,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Le taux de participation de l'élément féminin aux épreuves du baccalauréat session juin 2009 était de :",
+      "options": [
+        "45 %",
+        "49 %",
+        "51 %",
+        "59 %"
+      ],
+      "bonne": 1,
+      "explication": "154 521 candidates sur 315 718 inscrits, soit 48,94 %, arrondi à 49 %."
+    },
+    {
+      "id": "2009-45",
+      "n": 45,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Le protocole de Kyoto avait pour but :",
+      "options": [
+        "La réduction des émissions de gaz à effet de serre",
+        "La réduction de la dépendance énergétique du monde",
+        "La réduction de la grippe porcine",
+        "Le raffermissement des relations Nord-Sud"
+      ],
+      "bonne": 0,
+      "explication": "Signé en 1997 au Japon, il fixait des objectifs aux pays industrialisés. L'accord de Paris a pris la suite en 2015."
+    },
+    {
+      "id": "2009-46",
+      "n": 46,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Barack Obama a adressé son discours au monde musulman en :",
+      "options": [
+        "mars 2009",
+        "avril 2009",
+        "mai 2009",
+        "juin 2009"
+      ],
+      "bonne": 3,
+      "explication": "Le 4 juin 2009, à l'université du Caire."
+    },
+    {
+      "id": "2009-47",
+      "n": 47,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Le plus grand pays pollueur dans le monde est :",
+      "options": [
+        "Le Japon",
+        "La Chine",
+        "Les États-Unis",
+        "L'Inde"
+      ],
+      "bonne": 1,
+      "explication": "La Chine est le premier émetteur de CO2 depuis le milieu des années 2000, devant les États-Unis. Par habitant, les États-Unis émettent davantage."
+    },
+    {
+      "id": "2009-48",
+      "n": 48,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "La grippe porcine a été déclarée pour la première fois :",
+      "options": [
+        "au Brésil",
+        "au Mexique",
+        "aux États-Unis",
+        "au Canada"
+      ],
+      "bonne": 1,
+      "explication": "L'épidémie de grippe A/H1N1 s'est déclarée au Mexique au printemps 2009, puis s'est étendue au monde entier."
+    },
+    {
+      "id": "2009-49",
+      "n": 49,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Le directeur du Fonds monétaire international est :",
+      "options": [
+        "Dominique Strauss-Kahn",
+        "Jacques Delors",
+        "Kofi Annan",
+        "José Manuel Barroso"
+      ],
+      "bonne": 0,
+      "explication": "En 2009, c'était Dominique Strauss-Kahn. Depuis 2019, c'est la Bulgare Kristalina Georgieva.",
+      "reserve": true
+    },
+    {
+      "id": "2009-50",
+      "n": 50,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Le secrétaire général de l'ONU est originaire :",
+      "options": [
+        "de la Corée du Nord",
+        "de la Corée du Sud",
+        "de la Chine",
+        "du Japon"
+      ],
+      "bonne": 1,
+      "explication": "En 2009, c'était le Sud-Coréen Ban Ki-moon, en poste de 2007 à 2016. Le Portugais António Guterres lui a succédé en 2017.",
+      "reserve": true
+    },
+    {
+      "id": "2009-51",
+      "n": 51,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Le nombre de victimes provoquées par les accidents de circulation au Maroc en 2008 est entre :",
+      "options": [
+        "2 000 et 3 000",
+        "3 000 et 4 000",
+        "4 000 et 5 000",
+        "5 000 et 6 000"
+      ],
+      "bonne": 2,
+      "explication": "4 162 personnes tuées sur les routes en 2008 : la barre des 4 000 morts était dépassée pour la première fois."
+    },
+    {
+      "id": "2009-52",
+      "n": 52,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "En 2008, l'augmentation du SMIG a été de :",
+      "options": [
+        "3 %",
+        "5 %",
+        "8 %",
+        "6 %"
+      ],
+      "bonne": 1,
+      "explication": "5 % en juillet 2008, puis encore 5 % en juillet 2009, après le dialogue social d'avril 2008."
+    },
+    {
+      "id": "2009-53",
+      "n": 53,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Le Maroc comme destination offshore occupe la :",
+      "options": [
+        "20e position",
+        "25e position",
+        "30e position",
+        "40e position"
+      ],
+      "bonne": 2,
+      "explication": "30e au classement 2009 du cabinet A.T. Kearney, paru en mai 2009. Ce rang change à chaque édition.",
+      "reserve": true
+    },
+    {
+      "id": "2009-54",
+      "n": 54,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "La prison de Guantanamo se trouve :",
+      "options": [
+        "à la vallée du Mississippi",
+        "à la base de Bagram",
+        "à l'île de Cuba",
+        "aux îles Caraïbes"
+      ],
+      "bonne": 2,
+      "explication": "Sur une base militaire américaine, au sud-est de Cuba. Cuba est dans les Caraïbes, mais C est la réponse précise. Bagram est en Afghanistan."
+    },
+    {
+      "id": "2009-55",
+      "n": 55,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Le premier cas de la grippe « A/H1N1 » au Maroc a été détecté chez un ressortissant marocain revenant :",
+      "options": [
+        "du Canada",
+        "des États-Unis",
+        "du Mexique",
+        "de France"
+      ],
+      "bonne": 0,
+      "explication": "Une étudiante de 18 ans, arrivée de Montréal en juin 2009. Le Mexique était le foyer mondial, d'où le piège."
+    },
+    {
+      "id": "2009-56",
+      "n": 56,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Sur l'ensemble du territoire national, le taux de participation aux élections communales du 12 juin 2009 était de :",
+      "options": [
+        "49 %",
+        "51 %",
+        "53 %",
+        "55 %"
+      ],
+      "bonne": null,
+      "explication": "Le taux définitif est de 52,4 %, et il n'est pas proposé. Le soir du vote, le ministre de l'Intérieur annonçait une estimation de 51 % : le jury attendait sans doute ce chiffre.",
+      "reserve": true
+    },
+    {
+      "id": "2009-57",
+      "n": 57,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "La Coupe du monde accueille 32 nations depuis :",
+      "options": [
+        "1986",
+        "1990",
+        "1994",
+        "1998"
+      ],
+      "bonne": 3,
+      "explication": "Depuis 1998, en France. Avant, elles étaient 24. Le nombre est passé à 48 équipes avec l'édition 2026.",
+      "reserve": true
+    },
+    {
+      "id": "2009-58",
+      "n": 58,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Le prix Nobel 2008 en économie a été décerné à :",
+      "options": [
+        "Paul Krugman",
+        "Jean-Marie Gustave Le Clézio",
+        "Roger Tsien",
+        "Martin Chalfie"
+      ],
+      "bonne": 0,
+      "explication": "Paul Krugman, pour ses travaux sur le commerce international. La même année, Le Clézio reçoit le Nobel de littérature, Tsien et Chalfie celui de chimie."
+    },
+    {
+      "id": "2009-59",
+      "n": 59,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Quelle est la périodicité de la Coupe d'Afrique des nations ?",
+      "options": [
+        "Tous les ans",
+        "Tous les 2 ans",
+        "Tous les 3 ans",
+        "Tous les 4 ans"
+      ],
+      "bonne": 1,
+      "explication": "Tous les deux ans depuis 1968. La CAF a annoncé en décembre 2025 que la CAN se jouera tous les quatre ans à partir de 2028.",
+      "reserve": true
+    },
+    {
+      "id": "2009-60",
+      "n": 60,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "L'intronisation de Sa Majesté le Roi Mohammed VI était en :",
+      "options": [
+        "1997",
+        "1998",
+        "1999",
+        "2000"
+      ],
+      "bonne": 2,
+      "explication": "En juillet 1999, après la mort de Hassan II le 23 juillet. La fête du Trône est célébrée le 30 juillet."
+    },
+    {
+      "id": "2009-61",
+      "n": 61,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Le plus grand barrage du Maroc en production énergétique est :",
+      "options": [
+        "Al Massira",
+        "Bin El Ouidane",
+        "Al Wahda",
+        "19 Avril"
+      ],
+      "bonne": 2,
+      "explication": "Le barrage Al Wahda, sur l'oued Ouergha, est aussi le plus grand du pays par sa retenue d'eau."
+    },
+    {
+      "id": "2009-62",
+      "n": 62,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Quel organe, dans le corps humain, contient la plus grande quantité d'eau ?",
+      "options": [
+        "Le cœur",
+        "Le foie",
+        "Les poumons",
+        "Le cerveau"
+      ],
+      "bonne": null,
+      "explication": "Les sources ne sont pas d'accord. Le cerveau, avec environ 75 % à 80 % d'eau, est la réponse la plus citée dans les livres de culture générale. D'autres tableaux donnent un taux plus élevé aux poumons, environ 83 %.",
+      "reserve": true
+    },
+    {
+      "id": "2009-63",
+      "n": 63,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Quel est le pourcentage de la surface de notre planète que couvrent les mers, les océans, les lacs, les rivières, les canaux ?",
+      "options": [
+        "51 %",
+        "61 %",
+        "71 %",
+        "81 %"
+      ],
+      "bonne": 2,
+      "explication": "Environ 71 % de la surface de la Terre est couverte d'eau, d'où son nom de « planète bleue »."
+    },
+    {
+      "id": "2009-64",
+      "n": 64,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "À quel âge la tête d'un enfant atteint-elle la taille de celle d'un adulte ?",
+      "options": [
+        "5 ans",
+        "6 ans",
+        "7 ans",
+        "8 ans"
+      ],
+      "bonne": null,
+      "explication": "Aucun âge précis ne se vérifie : vers 7 ans, le cerveau atteint environ 90 % de sa taille adulte, et la tête grandit encore un peu ensuite.",
+      "reserve": true
+    },
+    {
+      "id": "2009-65",
+      "n": 65,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "La capitale administrative de l'Afrique du Sud est :",
+      "options": [
+        "Pretoria",
+        "Johannesburg",
+        "Le Cap",
+        "Luanda"
+      ],
+      "bonne": 0,
+      "explication": "L'Afrique du Sud a trois capitales : Pretoria pour le gouvernement, Le Cap pour le Parlement, Bloemfontein pour la justice. Luanda est en Angola."
+    },
+    {
+      "id": "2009-66",
+      "n": 66,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quel est le lac le plus grand du monde ?",
+      "options": [
+        "Le lac Léman",
+        "Le lac Supérieur",
+        "Le Grand Lac",
+        "Le lac de Genève"
+      ],
+      "bonne": 1,
+      "explication": "Le lac Supérieur, entre le Canada et les États-Unis, est le plus grand lac d'eau douce par la surface. Le lac Léman et le lac de Genève sont le même lac."
+    },
+    {
+      "id": "2009-67",
+      "n": 67,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Quel est le langage informatique le plus couramment utilisé pour développer les pages web ?",
+      "options": [
+        "HTML",
+        "Visual Basic",
+        "JavaScript",
+        "HTTP"
+      ],
+      "bonne": 0,
+      "explication": "HTML décrit le contenu de toute page web. JavaScript ajoute les actions, et HTTP n'est pas un langage : c'est le protocole qui transporte les pages."
+    },
+    {
+      "id": "2009-68",
+      "n": 68,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Le cerveau humain pèse environ :",
+      "options": [
+        "1,2 kg",
+        "1,4 kg",
+        "1,6 kg",
+        "1,8 kg"
+      ],
+      "bonne": 1,
+      "explication": "Entre 1,3 et 1,4 kg en moyenne chez l'adulte, soit environ 2 % du poids du corps."
+    },
+    {
+      "id": "2009-69",
+      "n": 69,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "La loi n° 65-99 relative au code du travail est entrée en application en :",
+      "options": [
+        "2003",
+        "2004",
+        "2005",
+        "2006"
+      ],
+      "bonne": 1,
+      "explication": "Le code du travail est promulgué en septembre 2003 et s'applique à partir de juin 2004. La question porte sur l'application."
+    },
+    {
+      "id": "2009-70",
+      "n": 70,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Que signifie CJD ?",
+      "options": [
+        "Club des jeunes dirigeants",
+        "Commission des jeunes dévoués",
+        "Collège des jeunes dévoués",
+        "Comité des jeunes directeurs"
+      ],
+      "bonne": 0,
+      "explication": "Le nom exact est « Centre des jeunes dirigeants », association de chefs d'entreprise. Le livret écrit « Club » : seule la réponse A parle de jeunes dirigeants.",
+      "reserve": true
+    },
+    {
+      "id": "2009-71",
+      "n": 71,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Il a cédé …… sa place à sa femme.",
+      "options": [
+        "galamment",
+        "ultérieurement",
+        "volontairement",
+        "difficilement"
+      ],
+      "bonne": 0,
+      "explication": "« Galamment » veut dire avec politesse et délicatesse envers une femme : c'est l'adverbe qui convient le mieux."
+    },
+    {
+      "id": "2009-72",
+      "n": 72,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Il est d'origine eurasienne. « Eurasienne » signifie :",
+      "options": [
+        "métis d'Européen et d'Africain",
+        "métis d'Européen et d'Asiatique",
+        "métis d'Européen et d'Arabe",
+        "métis d'Européen et d'Américain"
+      ],
+      "bonne": 1,
+      "explication": "Eur- pour Europe, -asienne pour Asie. Le mot se lit en deux morceaux."
+    },
+    {
+      "id": "2009-73",
+      "n": 73,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Pierre est frustré, il a laissé sa cymbale à la maison. « Cymbale » signifie :",
+      "options": [
+        "canne à pêche",
+        "carabine",
+        "instrument de musique à percussion",
+        "calculatrice"
+      ],
+      "bonne": 2,
+      "explication": "Les cymbales sont des disques de métal que l'on frappe. À ne pas confondre avec « timbale »."
+    },
+    {
+      "id": "2009-74",
+      "n": 74,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Cette annonce parue dans la presse lui a valu une avalanche de lettres. « Avalanche » signifie :",
+      "options": [
+        "rédaction",
+        "variété",
+        "réception",
+        "masse"
+      ],
+      "bonne": 3,
+      "explication": "Au sens figuré, une avalanche est une très grande quantité qui arrive d'un coup : une masse de lettres."
+    },
+    {
+      "id": "2009-75",
+      "n": 75,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Nous ne l'avons jamais vu comme cela, aujourd'hui il manque de punch. « Punch » signifie :",
+      "options": [
+        "dynamisme",
+        "tonus",
+        "sérieux",
+        "rigueur"
+      ],
+      "bonne": 0,
+      "explication": "Au sens figuré, « punch » veut dire énergie, dynamisme. « Tonus » a presque le même sens : la question propose deux réponses très proches.",
+      "reserve": true
+    },
+    {
+      "id": "2009-76",
+      "n": 76,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "On dirait une artiste, elle a une façon de …… les fruits incroyable.",
+      "options": [
+        "dénoyauer",
+        "dénoyauter",
+        "dénauter",
+        "dénoter"
+      ],
+      "bonne": 1,
+      "explication": "Dénoyauter : enlever le noyau. Le t apparaît dans la famille du verbe, comme « tuyau » donne « tuyauterie »."
+    },
+    {
+      "id": "2009-77",
+      "n": 77,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "…… soit le motif, je serai présente.",
+      "options": [
+        "Quelqu'en",
+        "Qui",
+        "Quel qu'en",
+        "Quel qu'il"
+      ],
+      "bonne": 2,
+      "explication": "« Quel que » en deux mots devant le verbe être au subjonctif, accordé avec « motif ». « En » s'ajoute devant « soit » : quel qu'en soit le motif."
+    },
+    {
+      "id": "2009-78",
+      "n": 78,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Les habitants de ce village se servent des …… pour dégager la route.",
+      "options": [
+        "perce-neige",
+        "perces-neiges",
+        "perce-neiges",
+        "perces-neige"
+      ],
+      "bonne": 0,
+      "explication": "« Perce-neige » est traditionnellement invariable. L'orthographe de 1990 accepte aussi « des perce-neiges ». La phrase est mal choisie : un perce-neige est une fleur, on dégage une route avec un chasse-neige.",
+      "reserve": true
+    },
+    {
+      "id": "2009-79",
+      "n": 79,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Un …… de lumière jaillit.",
+      "options": [
+        "rai",
+        "raie",
+        "ré",
+        "rez"
+      ],
+      "bonne": 0,
+      "explication": "Un rai est un rayon de lumière. Une raie est une ligne ou un poisson, ré une note, « rez » n'existe que dans « rez-de-chaussée »."
+    },
+    {
+      "id": "2009-80",
+      "n": 80,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Peu …… dans la chorale.",
+      "options": [
+        "d'enfant chante",
+        "d'enfants chantent",
+        "d'enfants chante",
+        "d'enfant chantent"
+      ],
+      "bonne": 1,
+      "explication": "« Peu de » est suivi du pluriel pour ce qui se compte, et le verbe s'accorde avec ce nom : peu d'enfants chantent."
+    },
+    {
+      "id": "2009-81",
+      "n": 81,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Ils portaient des chemises ……",
+      "options": [
+        "roses pâle",
+        "roses pâles",
+        "rose pâle",
+        "rose pâles"
+      ],
+      "bonne": 2,
+      "explication": "Une couleur précisée par un autre mot reste invariable : des chemises rose pâle, des yeux bleu clair."
+    },
+    {
+      "id": "2009-82",
+      "n": 82,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Elles se sont …… les mains.",
+      "options": [
+        "lavée",
+        "lavées",
+        "lavés",
+        "lavé"
+      ],
+      "bonne": 3,
+      "explication": "Le COD « les mains » est placé après le verbe : pas d'accord. Mais « elles se sont lavées », sans COD après."
+    },
+    {
+      "id": "2009-83",
+      "n": 83,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Tu ne peux imaginer les choses que je me suis ……",
+      "options": [
+        "dites",
+        "dite",
+        "dit",
+        "dits"
+      ],
+      "bonne": 0,
+      "explication": "Le COD « que », placé avant le verbe, reprend « les choses », féminin pluriel : dites."
+    },
+    {
+      "id": "2009-84",
+      "n": 84,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Elle mange goulûment. « Goulûment » est un complément :",
+      "options": [
+        "d'objet direct",
+        "circonstanciel de manière",
+        "d'objet indirect",
+        "d'objet second"
+      ],
+      "bonne": 1,
+      "explication": "Elle mange comment ? Goulûment. L'adverbe en -ment indique la manière."
+    },
+    {
+      "id": "2009-85",
+      "n": 85,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Elle rêvait d'un ailleurs qui les accueillerait. « D'un ailleurs » est un complément :",
+      "options": [
+        "circonstanciel de manière",
+        "d'objet direct",
+        "d'objet indirect",
+        "circonstanciel de cause"
+      ],
+      "bonne": 2,
+      "explication": "Rêver de quelque chose : la préposition « de » introduit un complément d'objet indirect."
+    },
+    {
+      "id": "2009-86",
+      "n": 86,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "L'enfant affamé dévora le gâteau qui était sur la table. Parmi les phrases ponctuées ci-dessous, quelle est celle qui est grammaticalement correcte ?",
+      "options": [
+        "L'enfant, affamé dévora le gâteau qui était sur la table",
+        "L'enfant affamé, dévora le gâteau qui était sur la table",
+        "L'enfant affamé, dévora le gâteau, qui était sur la table",
+        "L'enfant, affamé, dévora le gâteau qui était sur la table"
+      ],
+      "bonne": 3,
+      "explication": "Un mot détaché se place entre deux virgules. Une virgule seule, comme dans A, B et C, sépare le sujet de son verbe : c'est une faute."
+    },
+    {
+      "id": "2009-87",
+      "n": 87,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Ils ouvrent la porte. À l'imparfait du subjonctif, le verbe « ouvrir » sera :",
+      "options": [
+        "qu'ils ouvrissent",
+        "qu'ils ouvraient",
+        "qu'ils ouvriraient",
+        "qu'ils ouvrent"
+      ],
+      "bonne": 0,
+      "explication": "Passé simple : il ouvrit. Imparfait du subjonctif : qu'ils ouvrissent. Le livret écrit « à l'impératif du subjonctif », temps qui n'existe pas : il faut lire « imparfait ».",
+      "reserve": true
+    },
+    {
+      "id": "2009-88",
+      "n": 88,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "En ayant fini de travailler, je sortirai. « En ayant fini » est :",
+      "options": [
+        "le présent du gérondif",
+        "le passé du gérondif",
+        "le participe passé",
+        "le passé de l'indicatif"
+      ],
+      "bonne": 1,
+      "explication": "« En » suivi du participe présent forme le gérondif : en finissant. Avec l'auxiliaire et le participe passé, c'est le gérondif passé."
+    },
+    {
+      "id": "2009-89",
+      "n": 89,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Qu'ils eussent haï ses parents à ce point est anormal. « Qu'ils eussent haï » est le verbe haïr conjugué au :",
+      "options": [
+        "imparfait du subjonctif",
+        "passé du subjonctif",
+        "plus-que-parfait du subjonctif",
+        "présent du subjonctif"
+      ],
+      "bonne": 2,
+      "explication": "Auxiliaire à l'imparfait du subjonctif, « eussent », et participe passé : plus-que-parfait du subjonctif. Le passé serait « qu'ils aient haï »."
+    },
+    {
+      "id": "2009-90",
+      "n": 90,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Mon meilleur ami est le président du bureau des élèves. « Le président du bureau des élèves » est :",
+      "options": [
+        "adjectif attribut",
+        "COD attribut",
+        "GN non attribut",
+        "GN attribut"
+      ],
+      "bonne": 3,
+      "explication": "Un groupe nominal relié au sujet par le verbe être : c'est un groupe nominal attribut du sujet."
+    },
+    {
+      "id": "2009-91",
+      "n": 91,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "La maison de la culture est construite par des ouvriers étrangers. « Des ouvriers étrangers » est :",
+      "options": [
+        "un complément d'agent",
+        "un complément d'objet indirect",
+        "un complément d'attribution",
+        "à la voix passive"
+      ],
+      "bonne": 0,
+      "explication": "La phrase est au passif : le complément introduit par « par » fait l'action. À l'actif : des ouvriers étrangers construisent la maison."
+    },
+    {
+      "id": "2009-92",
+      "n": 92,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Personne ne peut négliger l'orthographe. « Personne » est un :",
+      "options": [
+        "pronom défini",
+        "pronom indéfini",
+        "sujet",
+        "participe invariable"
+      ],
+      "bonne": 1,
+      "explication": "La question demande la nature du mot : pronom indéfini. « Sujet » est sa fonction dans la phrase."
+    },
+    {
+      "id": "2009-93",
+      "n": 93,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Si j'avais eu de l'argent, je t'en (donner). Conjugué au conditionnel passé, le verbe « donner » sera :",
+      "options": [
+        "aurai donné",
+        "donnerais",
+        "aurais donné",
+        "donnais"
+      ],
+      "bonne": 2,
+      "explication": "Auxiliaire au conditionnel présent et participe passé : aurais donné. « Aurai donné », sans s, est le futur antérieur."
+    },
+    {
+      "id": "2009-94",
+      "n": 94,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Il sera sorti dès qu'il aura eu fini. Le verbe « finir » ici est conjugué au :",
+      "options": [
+        "passé composé surcomposé",
+        "futur surcomposé",
+        "plus-que-parfait surcomposé",
+        "futur antérieur surcomposé"
+      ],
+      "bonne": 3,
+      "explication": "« Aura fini » est le futur antérieur. Avec un auxiliaire de plus, « aura eu fini », c'est le futur antérieur surcomposé."
+    },
+    {
+      "id": "2009-95",
+      "n": 95,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Je cherche dans ce village une maison qui …… une tourelle.",
+      "options": [
+        "ait",
+        "est",
+        "a",
+        "soit"
+      ],
+      "bonne": 0,
+      "explication": "Après « chercher », on emploie le subjonctif quand on ne sait pas si la chose existe : une maison qui ait une tourelle."
+    },
+    {
+      "id": "2009-96",
+      "n": 96,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Je pense partir demain. Le « je » est sujet de :",
+      "options": [
+        "penser",
+        "penser et partir",
+        "partir",
+        "ni de penser ni de partir"
+      ],
+      "bonne": 1,
+      "explication": "La même personne fait les deux actions : c'est moi qui pense et c'est moi qui pars. Au sens strict, « je » n'est le sujet grammatical que du verbe conjugué, « pense » : l'énoncé est discutable.",
+      "reserve": true
+    },
+    {
+      "id": "2009-97",
+      "n": 97,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Son fils ayant été arrêté, Mohamed s'est ruiné en frais de justice. « Son fils ayant été arrêté » est une :",
+      "options": [
+        "subordonnée complétive à valeur de complément de cause",
+        "phrase relative à valeur de complément de cause",
+        "proposition participiale à valeur de complément de cause",
+        "phrase à la voix passive"
+      ],
+      "bonne": 2,
+      "explication": "Elle a son propre sujet, « son fils », et un verbe au participe : c'est une participiale. Elle donne la cause : parce que son fils a été arrêté."
+    },
+    {
+      "id": "2009-98",
+      "n": 98,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "Il pleut des hallebardes. « Hallebardes » signifie :",
+      "options": [
+        "doucement",
+        "la pluie accompagnée de la neige",
+        "de temps en temps",
+        "très fort"
+      ],
+      "bonne": 3,
+      "explication": "Pleuvoir des hallebardes, c'est pleuvoir très fort. Une hallebarde est une arme ancienne, longue et pointue."
+    },
+    {
+      "id": "2009-99",
+      "n": 99,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Elle allait de temps en temps à ce square comme si elle allait le revoir une autre fois. « Square » signifie :",
+      "options": [
+        "petit jardin public",
+        "cimetière",
+        "maison abandonnée",
+        "forêt"
+      ],
+      "bonne": 0,
+      "explication": "Un square est un petit jardin public, souvent entouré d'une grille. Le mot vient de l'anglais."
+    },
+    {
+      "id": "2009-100",
+      "n": 100,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "La …… du jeudi saint.",
+      "options": [
+        "saine",
+        "cène",
+        "scène",
+        "seine"
+      ],
+      "bonne": 1,
+      "explication": "La Cène est le dernier repas de Jésus avec ses apôtres. Scène : théâtre. Saine : en bonne santé. Une seine est un filet de pêche."
+    }
+  ]
+}

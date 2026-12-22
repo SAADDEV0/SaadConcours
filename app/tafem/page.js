@@ -14,8 +14,8 @@ export const revalidate = false;
 
 const PATH = "/tafem";
 const TITRE = "TAFEM : réussir le concours des ENCG, méthode et sujets corrigés";
-const ANNEES = [...SUJETS].map((s) => s.annee).sort().join(", ").replace(/, (\d+)$/, " et $1");
-const DESCRIPTION = `Le TAFEM expliqué : format, barème, durées, méthode pour chaque type de question, sujets de ${ANNEES} corrigés et générateur de tests.`;
+const ANNEES = `${Math.min(...SUJETS.map((s) => s.annee))} à ${Math.max(...SUJETS.map((s) => s.annee))}`;
+const DESCRIPTION = `Le TAFEM expliqué : format, barème, durées, méthode pour chaque type de question, ${SUJETS.length} sujets corrigés de ${ANNEES} et générateur de tests.`;
 
 export const metadata = {
   // absolute : le gabarit du site ajouterait son nom et dépasserait 65 caractères.

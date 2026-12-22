@@ -1,0 +1,1521 @@
+{
+  "annee": 2008,
+  "questions": [
+    {
+      "id": "2008-1",
+      "n": 1,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En termes d'importation d'énergie, la dépendance du Maroc de l'extérieur est estimée à :",
+      "options": [
+        "86 %",
+        "90 %",
+        "92 %",
+        "96 %"
+      ],
+      "bonne": 3,
+      "explication": "96 %. C'est le premier chiffre de l'article, donné dès la deuxième phrase."
+    },
+    {
+      "id": "2008-2",
+      "n": 2,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En 2006, le taux de croissance des besoins en énergie électrique a été de :",
+      "options": [
+        "8,1 %",
+        "9,1 %",
+        "10,1 %",
+        "11,1 %"
+      ],
+      "bonne": 0,
+      "explication": "8,1 %, juste après la demande de 21,1 TWh. Les quatre réponses finissent par « ,1 » : il fallait retenir le chiffre avant la virgule."
+    },
+    {
+      "id": "2008-3",
+      "n": 3,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Selon le texte, le « Cred » désigne :",
+      "options": [
+        "Centre de recherche et de développement des énergies",
+        "Centre de développement des énergies renouvelables",
+        "Centre de recherche en énergie et développement",
+        "Conseil du développement des énergies renouvelables"
+      ],
+      "bonne": 1,
+      "explication": "Le texte donne le nom complet avant le sigle. Le R est celui de « renouvelables », pas de « recherche »."
+    },
+    {
+      "id": "2008-4",
+      "n": 4,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En 2020, la capacité prévisionnelle de la production du Maroc en énergies renouvelables par rapport à la production énergétique globale sera de :",
+      "options": [
+        "12 %",
+        "19 %",
+        "25 %",
+        "30 %"
+      ],
+      "bonne": 1,
+      "explication": "Le texte donne trois étapes : 12 % en 2011, 19 % en 2020 et plus de 25 % en 2030. Il faut lier chaque taux à son année."
+    },
+    {
+      "id": "2008-5",
+      "n": 5,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "À l'horizon 2010, les prévisions situent le coût du kWh pour l'éolien à :",
+      "options": [
+        "0,12 DH",
+        "0,22 DH",
+        "0,32 DH",
+        "0,42 DH"
+      ],
+      "bonne": 1,
+      "explication": "0,22 DH, soit 0,02 euro. Le texte donne les deux monnaies."
+    },
+    {
+      "id": "2008-6",
+      "n": 6,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Selon le texte, TEP désigne :",
+      "options": [
+        "Terminal équivalent pétrole",
+        "Tonne énergie pétrole",
+        "Tonne équivalent pétrole",
+        "Terminal énergie pétrole"
+      ],
+      "bonne": 2,
+      "explication": "La tonne équivalent pétrole sert à comparer toutes les énergies entre elles. Le mot « terminal » vient du passage sur le gaz."
+    },
+    {
+      "id": "2008-7",
+      "n": 7,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Selon des sources proches du dossier de l'énergie, les charges de compensation concernant les importations pétrolières dépasseraient en 2007 :",
+      "options": [
+        "7 milliards de dirhams",
+        "8 milliards de dirhams",
+        "9 milliards de dirhams",
+        "10 milliards de dirhams"
+      ],
+      "bonne": 3,
+      "explication": "10 milliards de dirhams. Le piège est B : 8 milliards est le montant prévu par le budget."
+    },
+    {
+      "id": "2008-8",
+      "n": 8,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Selon le texte, « Onhym » signifie :",
+      "options": [
+        "Office national des hydrocarbures et des mines",
+        "Organisation nationale des hydrocarbures et des mines",
+        "Office national des hydrocarbures et des matériaux",
+        "Organisation nationale des hydrocarbures et des matériaux"
+      ],
+      "bonne": 0,
+      "explication": "« Office » et « mines ». Cet établissement public existe toujours et cherche le pétrole, le gaz et les minerais."
+    },
+    {
+      "id": "2008-9",
+      "n": 9,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le potentiel des réserves du Maroc en schistes bitumineux, pouvant receler du pétrole, est estimé à :",
+      "options": [
+        "30 milliards de barils",
+        "40 milliards de barils",
+        "50 milliards de barils",
+        "60 milliards de barils"
+      ],
+      "bonne": 2,
+      "explication": "50 milliards de barils, répartis sur trois sites. Ce potentiel place le Maroc au 6e rang mondial dans l'article."
+    },
+    {
+      "id": "2008-10",
+      "n": 10,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Selon le texte, PERG désigne :",
+      "options": [
+        "Programme d'énergie renouvelable globale",
+        "Programme d'électrification rurale généralisée",
+        "Programme d'expansion rurale généralisée",
+        "Plan d'électrification rurale généralisée"
+      ],
+      "bonne": 1,
+      "explication": "Programme d'électrification rurale généralisée, lancé par l'ONE. D est presque identique, mais il commence par « Plan »."
+    },
+    {
+      "id": "2008-11",
+      "n": 11,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En novembre 2006, Pékin a organisé le sommet Afrique qui avait rassemblé :",
+      "options": [
+        "42 dirigeants d'États africains",
+        "44 dirigeants d'États africains",
+        "46 dirigeants d'États africains",
+        "48 dirigeants d'États africains"
+      ],
+      "bonne": 3,
+      "explication": "Quarante-huit chefs d'État ou de gouvernement. À Yokohama, en 2008, 52 pays étaient représentés."
+    },
+    {
+      "id": "2008-12",
+      "n": 12,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Selon le texte, Ticad signifie :",
+      "options": [
+        "Third International Conference on African Development",
+        "Tokyo International Conference on African Development",
+        "Taiwan International Conference on African Development",
+        "Tokyo International Congress on African Development"
+      ],
+      "bonne": 1,
+      "explication": "Le T est celui de Tokyo et le C celui de « Conference ». Il faut vérifier les deux mots."
+    },
+    {
+      "id": "2008-13",
+      "n": 13,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "À l'horizon 2012, l'aide publique du Japon au développement de l'Afrique s'élèvera à :",
+      "options": [
+        "1,2 milliard d'euros",
+        "1,4 milliard d'euros",
+        "1,6 milliard d'euros",
+        "1,8 milliard d'euros"
+      ],
+      "bonne": 0,
+      "explication": "1,2 milliard d'euros : le gouvernement japonais voulait doubler son aide."
+    },
+    {
+      "id": "2008-14",
+      "n": 14,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le fonds de soutien aux entreprises nippones voulant investir sur le continent africain est doté de 5 milliards d'euros sur une période de :",
+      "options": [
+        "4 ans",
+        "5 ans",
+        "6 ans",
+        "7 ans"
+      ],
+      "bonne": 1,
+      "explication": "Cinq milliards sur cinq ans : deux fois le même nombre, facile à retenir."
+    },
+    {
+      "id": "2008-15",
+      "n": 15,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "En quelle période l'Inde a-t-elle tenu son premier sommet africain ?",
+      "options": [
+        "Du 4 au 8 février 2008",
+        "Du 4 au 8 mars 2008",
+        "Du 4 au 8 avril 2008",
+        "Du 4 au 8 mai 2008"
+      ],
+      "bonne": 2,
+      "explication": "En avril. Les jours sont les mêmes partout, il fallait retenir le mois. Le sommet japonais, lui, a lieu fin mai."
+    },
+    {
+      "id": "2008-16",
+      "n": 16,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Les échanges commerciaux indo-africains sont deux fois :",
+      "options": [
+        "plus importants que ceux sino-africains",
+        "moins importants que ceux sino-africains",
+        "plus importants que ceux nippo-africains",
+        "moins importants que ceux nippo-africains"
+      ],
+      "bonne": 1,
+      "explication": "L'Inde échange deux fois moins que la Chine avec l'Afrique. « Sino- » veut dire chinois, « nippo- » japonais."
+    },
+    {
+      "id": "2008-17",
+      "n": 17,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "L'Inde et la Chine concentrent leurs relations économiques sur cinq pays africains. Parmi les pays ci-dessous, un ne figure pas parmi les cinq :",
+      "options": [
+        "Zambie",
+        "Mozambique",
+        "Zimbabwe",
+        "Malawi"
+      ],
+      "bonne": 3,
+      "explication": "Les cinq pays sont l'Afrique du Sud, l'Angola, le Mozambique, la Zambie et le Zimbabwe. Le Malawi n'y est pas."
+    },
+    {
+      "id": "2008-18",
+      "n": 18,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "En 2005, des réactions vives antichinoises ont éclaté en Zambie suite à :",
+      "options": [
+        "une exploitation massive des ressources naturelles",
+        "un accident minier",
+        "un afflux important d'ouvriers chinois",
+        "un non-respect du code du travail"
+      ],
+      "bonne": 1,
+      "explication": "Un accident dans une mine, qui a fait cinquante morts. Les autres réponses sont possibles dans la réalité, mais pas dans le texte."
+    },
+    {
+      "id": "2008-19",
+      "n": 19,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Quel est le titre de l'ouvrage écrit par Michel Beuret et Serge Michel en 2008 ?",
+      "options": [
+        "Chinafrique",
+        "Les relations sino-africaines",
+        "Nippo-Afrique",
+        "Les relations nippo-africaines"
+      ],
+      "bonne": 0,
+      "explication": "« La Chinafrique », cité dans le dernier paragraphe : un mot formé avec « Chine » et « Afrique »."
+    },
+    {
+      "id": "2008-20",
+      "n": 20,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Quel est le titre du texte n° 2 ?",
+      "options": [
+        "Les relations Asie-Afrique",
+        "Les relations Sino-Afrique",
+        "Les relations Nippo-Afrique",
+        "La course à l'Afrique"
+      ],
+      "bonne": 3,
+      "explication": "« La course à l'Afrique ». Le titre est souvent demandé : il faut le lire avant de commencer l'article."
+    },
+    {
+      "id": "2008-21",
+      "n": 21,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Un étudiant achète 2 livres dont le coût est identique. Il revend le premier au bout d'un an avec 25 % de perte et le deuxième au bout de deux ans avec 40 % de perte. La revente des 2 livres lui a alors rapporté 675 DH. Quel était le prix d'achat de l'un d'entre eux ?",
+      "options": [
+        "450 DH",
+        "500 DH",
+        "550 DH",
+        "600 DH"
+      ],
+      "bonne": 1,
+      "explication": "Il récupère 75 % et 60 % du même prix, soit 1,35 fois ce prix. 675 ÷ 1,35 = 500 DH."
+    },
+    {
+      "id": "2008-22",
+      "n": 22,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Dans un groupe de X ouvriers, Y ouvriers gagnent Z dirhams par semaine et les autres ouvriers gagnent chacun la moitié. Quel est le salaire de tous les ouvriers sur un mois de 4 semaines ?",
+      "options": [
+        "ZY + X",
+        "2Z(Y + X)",
+        "4(YZ + 1/2 X)",
+        "ZY + 2X"
+      ],
+      "bonne": 1,
+      "explication": "Par semaine : YZ + (X − Y) × Z/2 = Z(X + Y)/2. Sur 4 semaines : 2Z(X + Y). Test avec X = 2, Y = 1, Z = 10 : 15 par semaine, donc 60, et 2 × 10 × 3 = 60."
+    },
+    {
+      "id": "2008-23",
+      "n": 23,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Dans un restaurant, un cinquième des clients a moins de 18 ans. Si cinq sixièmes du reste des clients ont entre 19 et 45 ans, quelle partie (fraction) des clients a 46 ans et plus ?",
+      "options": [
+        "2/15",
+        "1/16",
+        "3/5",
+        "2/3"
+      ],
+      "bonne": 0,
+      "explication": "Reste : 4/5. Le sixième de ce reste a 46 ans et plus : 4/5 × 1/6 = 4/30 = 2/15."
+    },
+    {
+      "id": "2008-24",
+      "n": 24,
+      "epreuve": "problemes",
+      "type": "vitesse",
+      "enonce": "Le tuyau A peut remplir un seau en entier en 3 heures. Le tuyau B peut remplir le même seau en entier en 2 heures. Si j'utilise les deux tuyaux A et B à la fois, combien de minutes faut-il pour remplir les deux tiers du seau ?",
+      "options": [
+        "72 min",
+        "48 min",
+        "56 min",
+        "60 min"
+      ],
+      "bonne": 1,
+      "explication": "En une heure : 1/3 + 1/2 = 5/6 du seau. Le seau entier demande 72 minutes. Les deux tiers : 48 minutes. La réponse A oublie les deux tiers."
+    },
+    {
+      "id": "2008-25",
+      "n": 25,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Sous un panneau, Fatima a caché un nombre de trois chiffres. Je prends un quinzième de ce nombre, auquel je soustrais 46. Je prends un douzième du même nombre, auquel je soustrais 55. Je prends un dixième toujours du même nombre, auquel je soustrais 65. En multipliant ensemble les trois résultats précédents, je retrouve mon nombre. Quel est ce nombre ?",
+      "options": [
+        "720",
+        "780",
+        "840",
+        "900"
+      ],
+      "bonne": 1,
+      "explication": "On teste les réponses. Pour 780 : 52 − 46 = 6 ; 65 − 55 = 10 ; 78 − 65 = 13. Et 6 × 10 × 13 = 780."
+    },
+    {
+      "id": "2008-26",
+      "n": 26,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "Karim est né le 30 juin 1980. Il commença ses cours de piano le 10 septembre 1983. Rhita a eu un an le 10 mars 1981. Elle commença ses cours de piano le 22 mai 1983. Laquelle des affirmations suivantes est juste ?",
+      "options": [
+        "Rhita est plus âgée que Karim quand ils ont commencé leurs cours de piano",
+        "Karim est plus âgé que Rhita quand ils ont commencé leurs cours de piano",
+        "Karim et Rhita ont le même âge quand ils ont commencé leurs cours de piano",
+        "La différence des âges de Karim et de Rhita quand ils ont commencé leurs cours de piano est de 5 jours"
+      ],
+      "bonne": 0,
+      "explication": "Rhita est née le 10 mars 1980. Karim commence à 3 ans et 72 jours, Rhita à 3 ans et 73 jours : elle a un jour de plus. Il faut compter les jours un par un."
+    },
+    {
+      "id": "2008-27",
+      "n": 27,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Yassine a acheté 12 pommes un vendredi 2 mai ; puis il en a donné deux à une amie. Il a acheté 11 pommes le jour suivant, puis il en a donné trois à un autre ami. Le dimanche, il en a acheté 10, puis il en a donné quatre à une autre amie. Il continue de même chaque jour en achetant une pomme de moins et en donnant une pomme de plus à l'un ou l'autre de ses amis. Quel est le jour où Yassine n'aura plus de pommes ?",
+      "options": [
+        "10 mai",
+        "11 mai",
+        "12 mai",
+        "13 mai"
+      ],
+      "bonne": 2,
+      "explication": "Pommes gardées chaque jour : +10, +8, +6, +4, +2, 0, −2, −4, −6, −8, −10. Tout s'annule après 11 jours. Du 2 mai, le 11e jour est le 12 mai."
+    },
+    {
+      "id": "2008-28",
+      "n": 28,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Un théâtre propose deux tarifs. Pour le premier, le spectateur paye la place à 80 DH pour chaque spectacle. Pour le deuxième, il acquitte un abonnement de 100 DH et paye alors sa place à 40 DH pour chaque spectacle. À partir de combien de spectacles le tarif avec abonnement devient-il intéressant pour le spectateur ?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "bonne": 2,
+      "explication": "On gagne 40 DH par spectacle, il faut couvrir 100 DH : 100 ÷ 40 = 2,5. Donc à partir de 3 spectacles : 220 DH contre 240 DH."
+    },
+    {
+      "id": "2008-29",
+      "n": 29,
+      "epreuve": "problemes",
+      "type": "moyennes",
+      "enonce": "Un concours d'entrée dans une grande école de commerce comporte la passation d'un test et un entretien oral. Le test, évalué sur 20, compte pour un coefficient 3 et l'entretien, évalué sur 20 aussi, pour un coefficient 2. La note moyenne que doit atteindre un candidat pour être admis est 12/20. Une candidate a obtenu la note de 10,5 au test, quelle est la note minimale qu'elle doit obtenir à son entretien pour être admise ?",
+      "options": [
+        "13",
+        "13,5",
+        "14,25",
+        "14,75"
+      ],
+      "bonne": 2,
+      "explication": "Il faut 12 × 5 = 60 points. Le test en donne 10,5 × 3 = 31,5. Il en manque 28,5, avec un coefficient 2 : 14,25."
+    },
+    {
+      "id": "2008-30",
+      "n": 30,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "Rachid a un véhicule plus puissant que celui de Marwan. Nabil a un véhicule plus puissant que celui de Karim. Karim a un véhicule moins puissant que celui de Brahim. Marwan et Brahim ont deux véhicules de puissance strictement identique. Laquelle de ces 4 propositions est exacte ?",
+      "options": [
+        "Marwan a un véhicule moins puissant que celui de Nabil",
+        "Rachid a un véhicule plus puissant que celui de Karim",
+        "Nabil a un véhicule plus puissant que celui de Brahim",
+        "Marwan a un véhicule moins puissant que celui de Karim"
+      ],
+      "bonne": 1,
+      "explication": "Rachid > Marwan = Brahim > Karim, donc Rachid > Karim. De Nabil, on sait seulement qu'il dépasse Karim."
+    },
+    {
+      "id": "2008-31",
+      "n": 31,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "La solution X est composée de 25 % de mercure et la solution Y est composée de 10 % de mercure. Le mélange Z est composé de 12 cl de solution X et de 13 cl de solution Y. Quel pourcentage (approximativement) de mercure y a-t-il dans cette solution ?",
+      "options": [
+        "17 %",
+        "19 %",
+        "21 %",
+        "23 %"
+      ],
+      "bonne": 0,
+      "explication": "Mercure : 12 × 25 % + 13 × 10 % = 3 + 1,3 = 4,3 cl, dans 25 cl. 4,3 ÷ 25 = 17,2 %."
+    },
+    {
+      "id": "2008-32",
+      "n": 32,
+      "epreuve": "problemes",
+      "type": "multiples",
+      "enonce": "Un rectangle dont la longueur et la largeur sont des nombres entiers a un périmètre égal à 10 cm. Quel est le plus grand nombre de rectangles de ce type pouvant être obtenu à partir du découpage d'une feuille de papier rectangulaire dont la longueur est égale à 60 cm et la largeur 24 cm ?",
+      "options": [
+        "160",
+        "200",
+        "240",
+        "360"
+      ],
+      "bonne": 3,
+      "explication": "Longueur + largeur = 5 : le rectangle fait 3 × 2 ou 4 × 1. Le plus petit, 4 cm², en donne le plus : (60 × 24) ÷ 4 = 360. Le découpage tombe juste. C correspond au rectangle 3 × 2."
+    },
+    {
+      "id": "2008-33",
+      "n": 33,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Quatre amis ont 45 DH. Si l'on augmente la somme du premier de 2 DH, si l'on réduit celle du deuxième de 2 DH, si l'on double celle du troisième et si l'on diminue de moitié celle du quatrième, chacun d'eux aura la même somme. Que vaut le produit (la multiplication) des sommes d'argent individuelles des amis ?",
+      "options": [
+        "9 711",
+        "9 500",
+        "9 600",
+        "9 400"
+      ],
+      "bonne": 2,
+      "explication": "Soit k la somme commune : (k − 2) + (k + 2) + k/2 + 2k = 45, donc 4,5k = 45 et k = 10. Les sommes sont 8, 12, 5 et 20 : leur produit est 9 600."
+    },
+    {
+      "id": "2008-34",
+      "n": 34,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "En 1966, on a compté 8,1 cas sur 100 de mortalité infantile au Pakistan. En 1974, on ne comptait plus que 4,8 cas sur 100. Sachant que le taux de mortalité infantile a diminué de 20 % entre 1973 et 1974, de combien, approximativement, ce taux a-t-il diminué entre 1966 et 1973 ?",
+      "options": [
+        "6 %",
+        "21 %",
+        "26 %",
+        "41 %"
+      ],
+      "bonne": 2,
+      "explication": "Taux de 1973 : 4,8 ÷ 0,8 = 6. De 8,1 à 6, la baisse est de 2,1 ÷ 8,1, soit environ 26 %."
+    },
+    {
+      "id": "2008-35",
+      "n": 35,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Chez le concessionnaire automobile X, le bénéfice net total résultant des ventes de voitures a augmenté de 10 % entre janvier 2003 et janvier 2004. Pourtant, sur la même période, le nombre de voitures vendues a diminué de 10 %. Quelle a été approximativement l'augmentation moyenne en % du bénéfice net par voiture vendue entre janvier 2003 et janvier 2004 ?",
+      "options": [
+        "20",
+        "22",
+        "23",
+        "25"
+      ],
+      "bonne": 1,
+      "explication": "Bénéfice par voiture : 1,10 ÷ 0,90 = 1,222, soit + 22 %. On divise les coefficients, on n'ajoute pas les pourcentages."
+    },
+    {
+      "id": "2008-36",
+      "n": 36,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Votre employeur vous charge de répartir une somme de 6 000 DH de façon directement proportionnelle à l'ancienneté de 3 employés : 12, 9 et 3 ans, et à leurs charges de famille, respectivement : 3, 2 et 2 enfants. Quelle est la part la plus faible reçue par l'un des 3 employés ?",
+      "options": [
+        "400",
+        "600",
+        "800",
+        "1 000"
+      ],
+      "bonne": 1,
+      "explication": "On multiplie ancienneté et enfants : 36, 18 et 6, total 60. Une part vaut 6 000 ÷ 60 = 100 DH. La plus faible : 6 × 100 = 600 DH."
+    },
+    {
+      "id": "2008-37",
+      "n": 37,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Ali place une somme de 20 000 DH à un taux de x % d'intérêt par an. Au bout d'un an, son banquier lui propose de placer le capital et les intérêts acquis à un taux meilleur, égal aux 5/4 du taux x. Au bout de la deuxième année, Ali reçoit la somme totale de 24 750 DH. Quel a été le taux d'intérêt x ?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "bonne": 2,
+      "explication": "On teste 10 % : 20 000 × 1,10 = 22 000. Le second taux est 12,5 % : 22 000 × 1,125 = 24 750 DH."
+    },
+    {
+      "id": "2008-38",
+      "n": 38,
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Votre employeur a augmenté votre salaire de 16 %. Votre nouveau salaire brut est 6 575 DH. Trouvez parmi les propositions ci-dessous l'augmentation de votre salaire net en DH si les retenues représentent 18 % du salaire brut.",
+      "options": [
+        "733,66",
+        "743,66",
+        "753,67",
+        "763,67"
+      ],
+      "bonne": 1,
+      "explication": "Ancien brut : 6 575 ÷ 1,16 = 5 668,10 DH. Hausse du brut : 906,90 DH. Hausse du net : 906,90 × 0,82 = 743,66 DH."
+    },
+    {
+      "id": "2008-39",
+      "n": 39,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "La production totale des récoltes de 3 exploitations est de 65 800 tonnes. Le triple de la production de la deuxième est égal aux 7/5 de celle de la première et aux 9/4 de celle de la troisième. Quelle est la production la plus importante des 3 exploitations ?",
+      "options": [
+        "41 500 tonnes",
+        "35 500 tonnes",
+        "31 500 tonnes",
+        "25 500 tonnes"
+      ],
+      "bonne": 2,
+      "explication": "Les productions sont dans le rapport 5/7, 1/3 et 4/9, soit 45, 21 et 28 sur 63. Total : 94 parts de 700 tonnes. La plus grande : 45 × 700 = 31 500 tonnes."
+    },
+    {
+      "id": "2008-40",
+      "n": 40,
+      "epreuve": "problemes",
+      "type": "vitesse",
+      "enonce": "Trois ouvriers de la compagnie « Maxi » travaillant à un même rythme chargent trois camions en trois heures. Combien de camions un ouvrier chargera-t-il en une heure ?",
+      "options": [
+        "1",
+        "1/3",
+        "1/6",
+        "1/9"
+      ],
+      "bonne": 1,
+      "explication": "Trois ouvriers chargent trois camions en trois heures : chacun charge un camion en trois heures, donc 1/3 de camion en une heure."
+    },
+    {
+      "id": "2008-41",
+      "n": 41,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "La tour Hassan a été construite au :",
+      "options": [
+        "10e siècle",
+        "11e siècle",
+        "12e siècle",
+        "13e siècle"
+      ],
+      "bonne": 2,
+      "explication": "Le sultan almohade Yacoub El Mansour lance le chantier à Rabat à la fin du 12e siècle. Sa mort, en 1199, arrête les travaux."
+    },
+    {
+      "id": "2008-42",
+      "n": 42,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "La durée hebdomadaire légale du travail appliquée au Maroc est de :",
+      "options": [
+        "40 heures",
+        "42 heures",
+        "44 heures",
+        "48 heures"
+      ],
+      "bonne": 2,
+      "explication": "44 heures par semaine, ou 2 288 heures par an, dans les activités non agricoles. C'était 48 heures avant le code du travail de 2004."
+    },
+    {
+      "id": "2008-43",
+      "n": 43,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "La présidence de l'Union européenne est assurée actuellement par :",
+      "options": [
+        "l'Espagne",
+        "la France",
+        "l'Italie",
+        "l'Allemagne"
+      ],
+      "bonne": 1,
+      "explication": "En juillet 2008, c'était la France, jusqu'en décembre. La présidence change tous les six mois : la réponse dépend de la date.",
+      "reserve": true
+    },
+    {
+      "id": "2008-44",
+      "n": 44,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Que signifie CJD ?",
+      "options": [
+        "Club des jeunes dirigeants",
+        "Commission des jeunes dévoués",
+        "Collège des jeunes dévoués",
+        "Comité des jeunes directeurs"
+      ],
+      "bonne": 0,
+      "explication": "Le nom exact est « Centre des jeunes dirigeants », association de chefs d'entreprise. Le livret écrit « Club » : seule la réponse A parle de jeunes dirigeants.",
+      "reserve": true
+    },
+    {
+      "id": "2008-45",
+      "n": 45,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "La date de la création de « l'Association marocaine des professionnels des télécommunications et de l'information » a été en :",
+      "options": [
+        "avril 2008",
+        "mai 2008",
+        "juin 2008",
+        "juillet 2008"
+      ],
+      "bonne": 2,
+      "explication": "Maroc Telecom, Méditel et Wana ont annoncé la création de cette association, la MATI, le 16 juin 2008 à Casablanca."
+    },
+    {
+      "id": "2008-46",
+      "n": 46,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Quel est le produit issu du commerce équitable (labellisé) ?",
+      "options": [
+        "Le lait",
+        "La confiture",
+        "Le café",
+        "La farine"
+      ],
+      "bonne": 2,
+      "explication": "Le café est le produit le plus connu du commerce équitable, avec le cacao et la banane. Le but : un prix juste pour les petits producteurs du Sud."
+    },
+    {
+      "id": "2008-47",
+      "n": 47,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "À quel âge cesse le développement du cerveau humain ?",
+      "options": [
+        "4 ans",
+        "6 ans",
+        "8 ans",
+        "10 ans"
+      ],
+      "bonne": null,
+      "explication": "Aucune réponse n'est juste : le cerveau continue de se développer jusqu'à environ 25 ans. À 6 ans, il a déjà atteint à peu près 90 % de sa taille adulte.",
+      "reserve": true
+    },
+    {
+      "id": "2008-48",
+      "n": 48,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Le président actuel du Liban est :",
+      "options": [
+        "Michel Aoun",
+        "Michel Sleiman",
+        "Émile Lahoud",
+        "Amine Gemayel"
+      ],
+      "bonne": 1,
+      "explication": "En 2008, c'était Michel Sleiman, élu en mai. Depuis janvier 2025, c'est Joseph Aoun.",
+      "reserve": true
+    },
+    {
+      "id": "2008-49",
+      "n": 49,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Que signifie la CAF ?",
+      "options": [
+        "Compétition africaine de football",
+        "Commission africaine de football",
+        "Confédération africaine de football",
+        "Confédération des amateurs de football"
+      ],
+      "bonne": 2,
+      "explication": "La Confédération africaine de football organise la Coupe d'Afrique des nations. Son siège est au Caire."
+    },
+    {
+      "id": "2008-50",
+      "n": 50,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Galilée, savant qui a étudié la chute des corps, est :",
+      "options": [
+        "britannique",
+        "grec",
+        "français",
+        "italien"
+      ],
+      "bonne": 3,
+      "explication": "Galileo Galilei est né à Pise en 1564. Le Britannique est Newton, qui a formulé ensuite la loi de la gravitation."
+    },
+    {
+      "id": "2008-51",
+      "n": 51,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "La crise du Darfour sévit dans quel pays ?",
+      "options": [
+        "Éthiopie",
+        "Somalie",
+        "Tchad",
+        "Soudan"
+      ],
+      "bonne": 3,
+      "explication": "Le Darfour est une région de l'ouest du Soudan. Le Tchad est le pays voisin, où beaucoup de réfugiés sont partis."
+    },
+    {
+      "id": "2008-52",
+      "n": 52,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Le nombre de partis politiques éligibles aux élections présidentielles aux États-Unis d'Amérique est de :",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "bonne": null,
+      "explication": "La loi américaine ne fixe aucun nombre. Deux partis dominent, les démocrates et les républicains : le jury attendait sans doute 2. Mais d'autres partis présentent aussi un candidat, comme les libertariens et les verts.",
+      "reserve": true
+    },
+    {
+      "id": "2008-53",
+      "n": 53,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Le nombre des Écoles nationales de commerce et de gestion (ENCG) au Maroc est de :",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "bonne": 2,
+      "explication": "En 2008 : Settat, Agadir, Tanger, Marrakech, Oujda, Fès, Kénitra, El Jadida et Casablanca, soit 9. Aujourd'hui, le réseau en compte 12, avec Dakhla, Béni Mellal et Meknès.",
+      "reserve": true
+    },
+    {
+      "id": "2008-54",
+      "n": 54,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Ibn Rochd est un :",
+      "options": [
+        "navigateur arabe du 10e siècle",
+        "mathématicien arabe du 11e siècle",
+        "philosophe et médecin arabe du 10e siècle",
+        "poète andalou du 11e siècle"
+      ],
+      "bonne": 2,
+      "explication": "Philosophe et médecin, il est connu en Europe sous le nom d'Averroès. L'énoncé se trompe de siècle : né à Cordoue en 1126 et mort à Marrakech en 1198, il est du 12e siècle.",
+      "reserve": true
+    },
+    {
+      "id": "2008-55",
+      "n": 55,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Le port Tanger Med est entré en service en :",
+      "options": [
+        "avril 2007",
+        "mai 2007",
+        "juin 2007",
+        "juillet 2007"
+      ],
+      "bonne": 3,
+      "explication": "En juillet 2007, sur le détroit de Gibraltar. C'est aujourd'hui le premier port à conteneurs d'Afrique et de Méditerranée."
+    },
+    {
+      "id": "2008-56",
+      "n": 56,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "La ville abritant le plus grand nombre d'habitants en Afrique est :",
+      "options": [
+        "Le Caire",
+        "Johannesburg",
+        "Abidjan",
+        "Lomé"
+      ],
+      "bonne": 0,
+      "explication": "Le Caire est la plus peuplée des quatre villes proposées. Lagos et Kinshasa lui disputent la première place, selon la façon de compter la banlieue.",
+      "reserve": true
+    },
+    {
+      "id": "2008-57",
+      "n": 57,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Mazagan est le nom que portait la ville de :",
+      "options": [
+        "Essaouira",
+        "El Jadida",
+        "Larache",
+        "Salé"
+      ],
+      "bonne": 1,
+      "explication": "Mazagan est le nom d'El Jadida à l'époque portugaise. Essaouira s'appelait Mogador."
+    },
+    {
+      "id": "2008-58",
+      "n": 58,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Le fondateur de la dynastie almohade est :",
+      "options": [
+        "Mahdi Ibn Toumart",
+        "Youssef Ibn Tachfine",
+        "Abd El Moumen El Goumi",
+        "Yacoub El Mansour"
+      ],
+      "bonne": 0,
+      "explication": "Ibn Toumart fonde le mouvement almohade vers 1121. Abd El Moumen, son successeur, est le premier calife de la dynastie : les deux noms se défendent. Youssef Ibn Tachfine est almoravide.",
+      "reserve": true
+    },
+    {
+      "id": "2008-59",
+      "n": 59,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Sous quel règne a eu lieu la bataille des trois rois ?",
+      "options": [
+        "les Almoravides",
+        "les Almohades",
+        "les Saadiens",
+        "les Mérinides"
+      ],
+      "bonne": 2,
+      "explication": "La bataille de l'oued El Makhazine a lieu le 4 août 1578, sous les Saadiens. Le Maroc y bat le Portugal."
+    },
+    {
+      "id": "2008-60",
+      "n": 60,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "La première ligne TGV prévue au Maroc reliera l'axe :",
+      "options": [
+        "Casa-Marrakech",
+        "Casa-Fès",
+        "Casa-Tanger",
+        "Marrakech-Tanger"
+      ],
+      "bonne": 2,
+      "explication": "La ligne Al Boraq relie Tanger à Casablanca depuis novembre 2018."
+    },
+    {
+      "id": "2008-61",
+      "n": 61,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "L'Espagne a remporté la Coupe d'Europe des nations de football :",
+      "options": [
+        "1 fois",
+        "2 fois",
+        "3 fois",
+        "4 fois"
+      ],
+      "bonne": 1,
+      "explication": "En juillet 2008, elle avait deux titres : 1964 et 2008. Elle a gagné encore en 2012 et en 2024 : elle en a quatre aujourd'hui.",
+      "reserve": true
+    },
+    {
+      "id": "2008-62",
+      "n": 62,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "La capitale du royaume de Bahreïn est :",
+      "options": [
+        "Manama",
+        "Mascate",
+        "Sanaa",
+        "Doha"
+      ],
+      "bonne": 0,
+      "explication": "Manama. Mascate est la capitale d'Oman, Sanaa celle du Yémen, Doha celle du Qatar."
+    },
+    {
+      "id": "2008-63",
+      "n": 63,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "La capitale nationale du 7e art est :",
+      "options": [
+        "Agadir",
+        "Marrakech",
+        "Rabat",
+        "Ouarzazate"
+      ],
+      "bonne": 3,
+      "explication": "Le 7e art est le cinéma. Ouarzazate a de grands studios et beaucoup de films étrangers y sont tournés. Marrakech a le festival, d'où le piège."
+    },
+    {
+      "id": "2008-64",
+      "n": 64,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quel est le sommet culminant au Maroc ?",
+      "options": [
+        "Hebri",
+        "Saghro",
+        "Tidghine",
+        "Toubkal"
+      ],
+      "bonne": 3,
+      "explication": "Le Toubkal, dans le Haut Atlas, monte à 4 167 mètres. Le Tidghine est le plus haut sommet du Rif."
+    },
+    {
+      "id": "2008-65",
+      "n": 65,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Le Maroc a remporté la Coupe d'Afrique des nations de football :",
+      "options": [
+        "aucune fois",
+        "une fois",
+        "deux fois",
+        "trois fois"
+      ],
+      "bonne": 1,
+      "explication": "Une seule fois, en 1976 en Éthiopie. Pour la CAN 2025, le Tribunal arbitral du sport a rendu le titre au Sénégal en novembre 2026."
+    },
+    {
+      "id": "2008-66",
+      "n": 66,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Dans quelle ville le président français Sarkozy a-t-il annoncé pour la première fois son projet de l'Union euro-méditerranéenne ?",
+      "options": [
+        "Alger",
+        "Paris",
+        "Rabat",
+        "Tanger"
+      ],
+      "bonne": 3,
+      "explication": "Il présente le projet dans son discours de Tanger, le 23 octobre 2007. Il en avait déjà parlé avant d'être président, à Toulon en février 2007, mais Toulon n'est pas proposé.",
+      "reserve": true
+    },
+    {
+      "id": "2008-67",
+      "n": 67,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "« Samarcande » est un roman écrit par :",
+      "options": [
+        "Amin Maalouf",
+        "Driss Chraïbi",
+        "Tahar Ben Jelloun",
+        "Fouad Laroui"
+      ],
+      "bonne": 0,
+      "explication": "Amin Maalouf, écrivain franco-libanais, publie « Samarcande » en 1988. Le roman suit le manuscrit du poète Omar Khayyam."
+    },
+    {
+      "id": "2008-68",
+      "n": 68,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Le dernier sommet de la Conférence des pays islamiques s'est tenu :",
+      "options": [
+        "en Syrie",
+        "en Jordanie",
+        "en Égypte",
+        "au Sénégal"
+      ],
+      "bonne": 3,
+      "explication": "En juillet 2008, le dernier était celui de Dakar, au Sénégal, en mars 2008. D'autres ont eu lieu depuis. L'organisation s'appelle maintenant Organisation de la coopération islamique.",
+      "reserve": true
+    },
+    {
+      "id": "2008-69",
+      "n": 69,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "La dernière édition du tournoi de Wimbledon a été remportée par :",
+      "options": [
+        "Roger Federer",
+        "Rafael Nadal",
+        "Marat Safin",
+        "Lleyton Hewitt"
+      ],
+      "bonne": 1,
+      "explication": "Le 6 juillet 2008, Rafael Nadal bat Roger Federer en finale, après cinq victoires de suite du Suisse. La réponse vaut pour l'édition 2008.",
+      "reserve": true
+    },
+    {
+      "id": "2008-70",
+      "n": 70,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Le championnat de basket-ball (hommes) de la saison 2007-2008 a été remporté par :",
+      "options": [
+        "le MAS de Fès",
+        "le Raja de Casablanca",
+        "le FUS de Rabat",
+        "l'IRT de Tanger"
+      ],
+      "bonne": 3,
+      "explication": "L'Ittihad de Tanger est champion du Maroc cette saison-là. Le MAS, lui, gagne la Coupe du Trône 2008 : c'est le piège."
+    },
+    {
+      "id": "2008-71",
+      "n": 71,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Dans sa cellule, le prisonnier lit tous les jours la nécrologie sur le journal. « Nécrologie » signifie :",
+      "options": [
+        "petit écrit dans lequel est rappelée la vie d'une célébrité",
+        "avis de décès publié par un journal",
+        "liste de naissances publiée par un journal",
+        "avis des perdus de vue publié par un journal"
+      ],
+      "bonne": 1,
+      "explication": "Nécro- vient du grec et veut dire « mort ». La rubrique nécrologie d'un journal annonce les décès."
+    },
+    {
+      "id": "2008-72",
+      "n": 72,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Le défilé du carnaval se déroule dans une atmosphère d'allégresse. « Allégresse » signifie :",
+      "options": [
+        "joie vive et légère",
+        "monotone",
+        "calme et paisible",
+        "tristesse"
+      ],
+      "bonne": 0,
+      "explication": "L'allégresse est une grande joie que tout le monde montre. Le mot est de la famille d'« allègre »."
+    },
+    {
+      "id": "2008-73",
+      "n": 73,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "L'annonce des licenciements a jeté la consternation parmi les membres du personnel. « Consternation » signifie :",
+      "options": [
+        "regret",
+        "doute",
+        "soulagement",
+        "tristesse"
+      ],
+      "bonne": 3,
+      "explication": "La consternation est une grande tristesse mêlée de surprise, après une mauvaise nouvelle. « Regret » est trop faible."
+    },
+    {
+      "id": "2008-74",
+      "n": 74,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Des groupes extrémistes expriment ouvertement leur xénophobie. « Xénophobie » signifie :",
+      "options": [
+        "rancune",
+        "frustration",
+        "intolérance",
+        "mépris"
+      ],
+      "bonne": 2,
+      "explication": "Xéno- : étranger ; -phobie : peur, rejet. La xénophobie est le rejet des étrangers, une forme d'intolérance."
+    },
+    {
+      "id": "2008-75",
+      "n": 75,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Le témoin apporta des preuves accablantes : le suspect fut inculpé de ……",
+      "options": [
+        "manque de reconnaissance",
+        "homicide",
+        "manque de sérieux",
+        "amertume"
+      ],
+      "bonne": 1,
+      "explication": "On est inculpé d'un crime ou d'un délit. Seul l'homicide, le fait de tuer quelqu'un, en est un."
+    },
+    {
+      "id": "2008-76",
+      "n": 76,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Ses tableaux sont vraiment originaux, il est dilettante. « Dilettante » signifie :",
+      "options": [
+        "amateur",
+        "ambitieux",
+        "professionnel",
+        "courageux"
+      ],
+      "bonne": 0,
+      "explication": "Un dilettante pratique un art pour le plaisir, sans en faire son métier : un amateur. « Professionnel » est le contraire."
+    },
+    {
+      "id": "2008-77",
+      "n": 77,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Ce couple est en désaccord, il n'est plus en ……",
+      "options": [
+        "consentement",
+        "discordance",
+        "concorde",
+        "communion"
+      ],
+      "bonne": 2,
+      "explication": "« Concorde » est le contraire de « désaccord » : la bonne entente. « En communion » se dit aussi pour des idées partagées, ce qui rend la question discutable.",
+      "reserve": true
+    },
+    {
+      "id": "2008-78",
+      "n": 78,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Dans la tempête, le vent hurle, le tonnerre ……, la pluie cingle les voiles du bateau.",
+      "options": [
+        "crie",
+        "explose",
+        "gronde",
+        "parle"
+      ],
+      "bonne": 2,
+      "explication": "Le verbe habituel pour le tonnerre est « gronder », comme « hurler » pour le vent."
+    },
+    {
+      "id": "2008-79",
+      "n": 79,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "La grippe fait parfois des ravages, car elle s'attrape par ……",
+      "options": [
+        "infection",
+        "contagion",
+        "inflammation",
+        "épidémie"
+      ],
+      "bonne": 1,
+      "explication": "La contagion est le passage d'une maladie d'une personne à une autre. L'épidémie en est le résultat, quand beaucoup de gens sont malades."
+    },
+    {
+      "id": "2008-80",
+      "n": 80,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Il y a une évidente …… entre les succès scolaires de Nadia et son travail.",
+      "options": [
+        "corrélation",
+        "analogie",
+        "conjonction",
+        "adjonction"
+      ],
+      "bonne": 0,
+      "explication": "Une corrélation est un lien entre deux choses qui varient ensemble. Une analogie est une ressemblance."
+    },
+    {
+      "id": "2008-81",
+      "n": 81,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "« Un homme est bon s'il rend les autres meilleurs. » La fonction de l'adjectif qualificatif « meilleurs » est :",
+      "options": [
+        "attribut du sujet",
+        "attribut du COI",
+        "épithète",
+        "attribut du COD"
+      ],
+      "bonne": 3,
+      "explication": "Il rend qui ? « Les autres » : c'est le COD. « Meilleurs » dit comment ils deviennent : attribut du COD."
+    },
+    {
+      "id": "2008-82",
+      "n": 82,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Je t'ai dit : « Il reviendra. » Au style indirect, la phrase sera :",
+      "options": [
+        "Je t'ai dit qu'il reviendra",
+        "Je t'avais dit qu'il reviendra",
+        "Je t'ai dit qu'il reviendrait",
+        "Je t'avais dit qu'il reviendrait"
+      ],
+      "bonne": 2,
+      "explication": "Le verbe principal reste « je t'ai dit ». Comme il est au passé, le futur devient conditionnel présent : reviendrait."
+    },
+    {
+      "id": "2008-83",
+      "n": 83,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Les tisseuses travaillent tôt. À la voix passive, la phrase sera :",
+      "options": [
+        "Les tisseuses travaillèrent tôt",
+        "Transformation impossible",
+        "Tôt, les tisseuses eurent travaillé",
+        "Tôt fut travaillé par les tisseuses"
+      ],
+      "bonne": 1,
+      "explication": "Pour passer au passif, il faut un COD. Ici, « tôt » est un adverbe de temps : la transformation est impossible."
+    },
+    {
+      "id": "2008-84",
+      "n": 84,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Êtes-vous persuadé qu'il est intéressant de toujours être à jour ? En remplaçant « qu'il est intéressant de toujours être à jour » par un groupe prépositionnel, la phrase sera :",
+      "options": [
+        "Êtes-vous persuadé de l'intérêt de toujours être à jour ?",
+        "Êtes-vous persuadé à propos de l'intérêt de toujours être à jour ?",
+        "Êtes-vous persuadé qu'être toujours à jour est très intéressant ?",
+        "De l'intérêt d'être toujours à jour, êtes-vous persuadé ?"
+      ],
+      "bonne": 0,
+      "explication": "On dit « persuadé de » : le groupe commence par « de ». Dans C, il reste une subordonnée ; dans D, l'ordre de la phrase change."
+    },
+    {
+      "id": "2008-85",
+      "n": 85,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Même si tu me ……, je n'accepterais pas.",
+      "options": [
+        "supplieras",
+        "supplierais",
+        "supplies",
+        "suppliais"
+      ],
+      "bonne": 3,
+      "explication": "Après « même si », avec un conditionnel présent ensuite, on met l'imparfait. Jamais de conditionnel juste après « si »."
+    },
+    {
+      "id": "2008-86",
+      "n": 86,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Il a agi conformément à la loi. Dans la phrase, « la loi » est un :",
+      "options": [
+        "complément du nom",
+        "complément du pronom",
+        "complément de l'adverbe",
+        "complément du verbe"
+      ],
+      "bonne": 2,
+      "explication": "« À la loi » complète « conformément », qui est un adverbe : on dit « conformément à »."
+    },
+    {
+      "id": "2008-87",
+      "n": 87,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "« Il faut battre le fer pendant qu'il est chaud. » « Il faut » est un verbe :",
+      "options": [
+        "pronominal",
+        "impersonnel",
+        "d'état",
+        "auxiliaire être"
+      ],
+      "bonne": 1,
+      "explication": "« Falloir » s'emploie seulement avec « il », qui ne représente personne : c'est un verbe impersonnel."
+    },
+    {
+      "id": "2008-88",
+      "n": 88,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Si tu m'eusses tout raconté, je t'…… aidé.",
+      "options": [
+        "eusse",
+        "aurais",
+        "eu",
+        "aurais eu"
+      ],
+      "bonne": 0,
+      "explication": "Dans cette tournure littéraire, les deux verbes se mettent au plus-que-parfait du subjonctif : je t'eusse aidé. « Je t'aurais aidé » a le même sens et se rencontre aussi, d'où la réserve.",
+      "reserve": true
+    },
+    {
+      "id": "2008-89",
+      "n": 89,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Voyant ce qui se passait, je (déguerpir) en vitesse. Au passé simple, le verbe sera :",
+      "options": [
+        "déguerpissas",
+        "déguerpissais",
+        "déguerpissa",
+        "déguerpis"
+      ],
+      "bonne": 3,
+      "explication": "Déguerpir se conjugue comme finir : je déguerpis. « Déguerpissais » est l'imparfait ; les deux autres formes n'existent pas."
+    },
+    {
+      "id": "2008-90",
+      "n": 90,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Que nous (céder) ne signifie pas que nous partagions votre point de vue, nous l'avons fait beaucoup plus par amour à notre mère. Le verbe « céder » au plus-que-parfait du subjonctif sera :",
+      "options": [
+        "cédassions",
+        "ayons cédé",
+        "eussions cédé",
+        "cédions"
+      ],
+      "bonne": 2,
+      "explication": "Auxiliaire avoir à l'imparfait du subjonctif, « eussions », et participe passé. « Ayons cédé » est le passé du subjonctif, « cédassions » l'imparfait."
+    },
+    {
+      "id": "2008-91",
+      "n": 91,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "« Qui ne connaît pas la voisine de la chambre en face, elle a le cœur sur la main. » L'expression « a le cœur sur la main » signifie :",
+      "options": [
+        "a le cœur malade",
+        "très généreuse",
+        "est trop sentimentale",
+        "est toujours sur la défensive"
+      ],
+      "bonne": 1,
+      "explication": "Avoir le cœur sur la main, c'est être très généreux et donner facilement."
+    },
+    {
+      "id": "2008-92",
+      "n": 92,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "Elle est passionnée pour cela, elle est toujours à la recherche de talents ……",
+      "options": [
+        "en herbe",
+        "aiguilles",
+        "fins",
+        "aptes"
+      ],
+      "bonne": 0,
+      "explication": "Un talent en herbe est un jeune qui promet, comme le blé qui n'est pas encore mûr."
+    },
+    {
+      "id": "2008-93",
+      "n": 93,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Le mot « inconstitutionnellement » est formé :",
+      "options": [
+        "d'un radical et de plusieurs suffixes",
+        "d'un radical, d'un préfixe et d'un suffixe",
+        "d'un radical et de plusieurs préfixes",
+        "d'un radical, d'un préfixe et de plusieurs suffixes"
+      ],
+      "bonne": 3,
+      "explication": "In- (préfixe) + constitution (radical) + -nel + -ment (deux suffixes)."
+    },
+    {
+      "id": "2008-94",
+      "n": 94,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "« Le temps est un grand maître, il règle bien des choses, use l'erreur et …… la vérité. »",
+      "options": [
+        "dit",
+        "cache",
+        "polit",
+        "retarde"
+      ],
+      "bonne": 2,
+      "explication": "« User » et « polir » vont ensemble : le frottement abîme l'erreur, mais fait briller la vérité."
+    },
+    {
+      "id": "2008-95",
+      "n": 95,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Les douaniers nous ont contrôlés à la frontière. La fonction grammaticale de « nous » dans la phrase est :",
+      "options": [
+        "pronom personnel",
+        "COD de « ont contrôlés »",
+        "sujet de douaniers",
+        "COI de « ont contrôlés »"
+      ],
+      "bonne": 1,
+      "explication": "Contrôler quelqu'un : pas de préposition, donc COD. L'accord de « contrôlés » le confirme. A donne la nature du mot, pas sa fonction."
+    },
+    {
+      "id": "2008-96",
+      "n": 96,
+      "epreuve": "francais",
+      "type": "coherence",
+      "enonce": "Un des éléments suivants ne doit pas figurer dans une fiche de lecture d'un roman :",
+      "options": [
+        "un récit détaillé de la vie de l'auteur",
+        "la date de la parution du livre",
+        "l'analyse des thèmes importants",
+        "un résumé de l'histoire"
+      ],
+      "bonne": 0,
+      "explication": "La fiche porte sur le livre. Quelques lignes sur l'auteur suffisent, pas le récit détaillé de sa vie."
+    },
+    {
+      "id": "2008-97",
+      "n": 97,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Parmi les quatre phrases, quelle est celle qui ne forme pas une phrase correcte ?",
+      "options": [
+        "Au complexe, des voix se sont élevées pour encourager et admirer le chanteur.",
+        "Que vous ne vouliez pas, ou pire, que vous n'assumiez pas, peu importe !",
+        "Parce qu'elle croit qu'il a le niveau demandé, la maman a décidé de l'envoyer à l'étranger.",
+        "Quoiqu'il ne soit pas raisonnable de tenir ce genre de discours avec le public."
+      ],
+      "bonne": 3,
+      "explication": "La phrase D commence par « quoique » et s'arrête sans proposition principale : elle est incomplète."
+    },
+    {
+      "id": "2008-98",
+      "n": 98,
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "Le proverbe « Un homme averti en vaut deux » veut dire :",
+      "options": [
+        "Deux hommes qui s'entraident valent mieux qu'un seul",
+        "Un homme sage n'a pas de valeur",
+        "Quand on a été prévenu de ce que l'on doit craindre, on se tient doublement sur ses gardes",
+        "L'homme est une valeur sûre"
+      ],
+      "bonne": 2,
+      "explication": "« Averti » veut dire prévenu : celui qui connaît le danger s'y prépare mieux."
+    },
+    {
+      "id": "2008-99",
+      "n": 99,
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "« Écouter ce chœur fait vraiment chaud au cœur. » Dans la phrase, les mots « chœur » et « cœur » sont des :",
+      "options": [
+        "synonymes",
+        "homonymes",
+        "antonymes",
+        "homographes"
+      ],
+      "bonne": 1,
+      "explication": "Ils se prononcent de la même façon, avec un sens différent : homonymes. Ils ne s'écrivent pas pareil, donc pas homographes."
+    },
+    {
+      "id": "2008-100",
+      "n": 100,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "« Si jeunesse savait, si vieillesse pouvait » est une proposition :",
+      "options": [
+        "juxtaposée",
+        "principale",
+        "coordonnée",
+        "subordonnée"
+      ],
+      "bonne": null,
+      "explication": "Deux réponses se défendent. Les deux propositions sont séparées par une simple virgule : elles sont juxtaposées. Mais chacune commence par « si », comme une subordonnée dont la principale n'est pas dite.",
+      "reserve": true
+    }
+  ]
+}

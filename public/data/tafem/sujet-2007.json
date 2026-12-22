@@ -1,0 +1,1515 @@
+{
+  "annee": 2007,
+  "questions": [
+    {
+      "id": "2007-1",
+      "n": 1,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "GIEC signifie :",
+      "options": [
+        "Groupe d'experts intergouvernemental sur l'évolution du climat",
+        "Groupe d'experts international sur l'évolution du climat",
+        "Groupe d'experts international de l'environnement climatique",
+        "Groupe d'experts intergouvernemental de l'environnement climatique"
+      ],
+      "bonne": 0,
+      "explication": "Deux mots font la différence : « intergouvernemental » et « évolution ». Le GIEC a été créé en 1988."
+    },
+    {
+      "id": "2007-2",
+      "n": 2,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "D'après les estimations du GIEC, il y aura une augmentation probable de la moyenne mondiale des températures d'ici 2100 de :",
+      "options": [
+        "1 à 2 °C",
+        "2 à 4 °C",
+        "4 à 6 °C",
+        "6 à 8 °C"
+      ],
+      "bonne": 1,
+      "explication": "De 2 à 4 °C. Le texte ajoute que la hausse peut aller jusqu'à 6,4 °C selon les scénarios."
+    },
+    {
+      "id": "2007-3",
+      "n": 3,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "OMM signifie :",
+      "options": [
+        "L'Organisation mondiale météorologique",
+        "L'Organisation météorologique mondiale",
+        "L'Organisation mondiale des météorologues",
+        "L'Organisation marocaine des météorologues"
+      ],
+      "bonne": 1,
+      "explication": "L'ordre des mots compte : « météorologique » vient avant « mondiale ». Son siège est à Genève."
+    },
+    {
+      "id": "2007-4",
+      "n": 4,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Selon les prévisions, au cours du siècle à venir, la hausse du niveau de la mer sera de :",
+      "options": [
+        "5 à 10 cm",
+        "10 à 20 cm",
+        "20 à 50 cm",
+        "50 à 70 cm"
+      ],
+      "bonne": 2,
+      "explication": "De 20 à 50 cm. Ce chiffre est dans le même paragraphe que celui des températures."
+    },
+    {
+      "id": "2007-5",
+      "n": 5,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "La tenue de la réunion des coprésidents du GIEC à Casa s'inscrit dans le cadre de :",
+      "options": [
+        "La stratégie de communication de l'OMM",
+        "La stratégie de communication du GIEC",
+        "La stratégie de communication de la Direction de la météorologie nationale",
+        "La sensibilisation des partenaires régionaux sur la problématique"
+      ],
+      "bonne": 1,
+      "explication": "Le président du GIEC parle de « notre stratégie de communication » : celle du GIEC."
+    },
+    {
+      "id": "2007-6",
+      "n": 6,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "PNUE désigne :",
+      "options": [
+        "Programme national unique pour l'environnement",
+        "Programme des Nations unies pour l'environnement",
+        "Programme non unifié de l'environnement",
+        "Programme national unifié de l'environnement"
+      ],
+      "bonne": 1,
+      "explication": "NU veut dire Nations unies, comme dans PNUD, le programme pour le développement."
+    },
+    {
+      "id": "2007-7",
+      "n": 7,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "L'organisation de cette journée à Casablanca vient à la suite de la demande du président :",
+      "options": [
+        "du GIEC",
+        "de l'OMM",
+        "du PNUE",
+        "du PNUD"
+      ],
+      "bonne": 0,
+      "explication": "Le président du GIEC, Rajendra Pachauri, l'a demandée. Le PNUD n'est même pas cité dans le texte."
+    },
+    {
+      "id": "2007-8",
+      "n": 8,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "La rencontre internationale organisée à Casa par la Direction de la météorologie nationale et le GIEC avait pour objectif de :",
+      "options": [
+        "Dresser un bilan sur les changements climatiques dans la région Afrique du Nord",
+        "Élaborer un programme de prévisions",
+        "Rétablir un état des lieux sur les changements climatiques",
+        "Restituer les synthèses des rapports des trois groupes de travail du GIEC"
+      ],
+      "bonne": 3,
+      "explication": "Il s'agissait de présenter les synthèses des trois groupes, avant la synthèse finale prévue à Valence."
+    },
+    {
+      "id": "2007-9",
+      "n": 9,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Le XVe congrès de l'Organisation météorologique mondiale s'est tenu en mai dernier à :",
+      "options": [
+        "Genève",
+        "Valence",
+        "Paris",
+        "Bangkok"
+      ],
+      "bonne": 0,
+      "explication": "À Genève. Paris et Bangkok ont accueilli les réunions du GIEC, et Valence devait accueillir la synthèse finale."
+    },
+    {
+      "id": "2007-10",
+      "n": 10,
+      "epreuve": "memorisation",
+      "type": "dates",
+      "enonce": "Depuis quand la communauté scientifique tire-t-elle la sonnette d'alarme sur la problématique du réchauffement global du climat ?",
+      "options": [
+        "1/4 de siècle",
+        "1/2 siècle",
+        "3/4 de siècle",
+        "1 siècle"
+      ],
+      "bonne": 0,
+      "explication": "Plus d'un quart de siècle, dit l'article dans son dernier paragraphe, soit plus de 25 ans."
+    },
+    {
+      "id": "2007-11",
+      "n": 11,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Le taux de croissance enregistré par le continent africain est de :",
+      "options": [
+        "6,2 %",
+        "5,5 %",
+        "5,2 %",
+        "4,5 %"
+      ],
+      "bonne": 1,
+      "explication": "5,5 % est le taux enregistré. Le piège est A : 6,2 % est le taux attendu pour 2007."
+    },
+    {
+      "id": "2007-12",
+      "n": 12,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Dans le top ten africain, en termes de compétitivité, la Mauritanie occupe le :",
+      "options": [
+        "3e rang",
+        "4e rang",
+        "5e rang",
+        "6e rang"
+      ],
+      "bonne": 0,
+      "explication": "Ordre du texte : Tunisie, Afrique du Sud, puis Mauritanie avec 4,22 points. Il fallait compter dans la liste."
+    },
+    {
+      "id": "2007-13",
+      "n": 13,
+      "epreuve": "memorisation",
+      "type": "noms",
+      "enonce": "Selon le texte, WEF signifie :",
+      "options": [
+        "Forum économique mondial",
+        "Forum des entreprises mondiales",
+        "Force économique mondiale",
+        "Financement des entreprises mondiales"
+      ],
+      "bonne": 0,
+      "explication": "World Economic Forum en anglais. C'est lui qui organise la réunion de Davos."
+    },
+    {
+      "id": "2007-14",
+      "n": 14,
+      "epreuve": "memorisation",
+      "type": "faits",
+      "enonce": "Dans le continent africain, le principal obstacle à surmonter par les entreprises est :",
+      "options": [
+        "Les infrastructures déficientes",
+        "La difficulté d'accéder aux services financiers",
+        "La corruption",
+        "La faiblesse des institutions"
+      ],
+      "bonne": 1,
+      "explication": "L'accès aux services financiers est « le principal obstacle ». Les trois autres sont cités juste après, comme des problèmes qui s'ajoutent."
+    },
+    {
+      "id": "2007-15",
+      "n": 15,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En matière de compétitivité, le Maroc et l'Égypte sont classés respectivement aux rangs :",
+      "options": [
+        "(72 ; 29)",
+        "(72 ; 65)",
+        "(76 ; 29)",
+        "(76 ; 65)"
+      ],
+      "bonne": 1,
+      "explication": "Maroc 72e, Égypte 65e. Le 29e rang est celui de la Tunisie et le 76e celui de l'Algérie."
+    },
+    {
+      "id": "2007-16",
+      "n": 16,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Selon les auteurs du rapport, le volet le plus mal classé pour le Maroc est :",
+      "options": [
+        "La santé et l'éducation primaire",
+        "L'infrastructure",
+        "L'enseignement supérieur",
+        "Le rendement du marché"
+      ],
+      "bonne": 0,
+      "explication": "89e pour la santé et l'éducation primaire, juste derrière l'enseignement supérieur, 87e. Le plus grand rang est le plus mauvais."
+    },
+    {
+      "id": "2007-17",
+      "n": 17,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En termes d'innovation, la Tunisie est classée en :",
+      "options": [
+        "31e rang",
+        "30e rang",
+        "29e rang",
+        "28e rang"
+      ],
+      "bonne": 3,
+      "explication": "28e pour l'innovation. Le piège est C : 29e est son rang général."
+    },
+    {
+      "id": "2007-18",
+      "n": 18,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En matière de business, le facteur qui pose le moins de difficulté pour le Maroc est :",
+      "options": [
+        "Le crime et le vol",
+        "L'instabilité gouvernementale",
+        "L'accès au financement",
+        "La corruption"
+      ],
+      "bonne": 0,
+      "explication": "Le crime et le vol, avec 1,4 %, dernier de la liste. L'instabilité gouvernementale est juste avant, avec 1,5 %."
+    },
+    {
+      "id": "2007-19",
+      "n": 19,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "Au Maroc, le pourcentage des entrepreneurs qui ont rencontré des difficultés pour l'acquisition des terrains est :",
+      "options": [
+        "Exactement 80 %",
+        "Plus de 40 %",
+        "Près de 60 %",
+        "Moins de 30 %"
+      ],
+      "bonne": 1,
+      "explication": "Trois taux dans la même phrase : 80 % pour le financement, 60 % pour les taxes, plus de 40 % pour les terrains."
+    },
+    {
+      "id": "2007-20",
+      "n": 20,
+      "epreuve": "memorisation",
+      "type": "chiffres",
+      "enonce": "En termes de compétitivité, le score de la Tunisie est de :",
+      "options": [
+        "5,72 points",
+        "5 points",
+        "4,72 points",
+        "4,42 points"
+      ],
+      "bonne": 2,
+      "explication": "4,72 points. Le 4,42 est le score de l'Afrique du Sud, deuxième du classement."
+    },
+    {
+      "id": "2007-21",
+      "n": 21,
+      "epreuve": "problemes",
+      "type": "ensembles",
+      "enonce": "Fatima agence les nombres 1, 2, 3 et 4 de façon à former deux groupes de deux nombres dont la somme est 5. Elle trouve deux solutions : 1 + 4 et 2 + 3. Elle utilise maintenant les nombres de 1 à 12. Elle veut former des groupes de trois nombres dont la somme est 15. Elle ne doit pas placer deux nombres identiques dans le même groupe. Combien trouve-t-elle de solutions ?",
+      "options": [
+        "5",
+        "9",
+        "11",
+        "12"
+      ],
+      "bonne": 3,
+      "explication": "On classe par le plus petit nombre. Avec 1 : 5 groupes (2-12, 3-11, 4-10, 5-9, 6-8). Avec 2 : 4 groupes. Avec 3 : 2 groupes (4-8, 5-7). Avec 4 : 1 groupe (5-6). Total : 12."
+    },
+    {
+      "id": "2007-22",
+      "n": 22,
+      "epreuve": "problemes",
+      "type": "multiples",
+      "enonce": "Aicha cueille entre 200 et 255 tomates. Elle veut faire des paniers contenant le même nombre de tomates. Pour elle, c'est important qu'il n'y ait qu'une seule façon de répartir les tomates. Combien y aura-t-il de tomates par panier ?",
+      "options": [
+        "16",
+        "15",
+        "14",
+        "13"
+      ],
+      "bonne": 1,
+      "explication": "Le jury attend un carré : 15 × 15 = 225 est le seul carré entre 200 et 255. Mais l'énoncé est imprécis, car 225 tomates se répartissent aussi en 9 paniers de 25.",
+      "reserve": true
+    },
+    {
+      "id": "2007-23",
+      "n": 23,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Omar gagne huit dirhams par jour en livrant les journaux. Quand Khawla commence le même travail, Omar a déjà travaillé 12 jours. Toutefois, Khawla gagne 10 dirhams par jour. Au bout de combien de jours Omar et Khawla auront-ils gagné le même montant ?",
+      "options": [
+        "96",
+        "48",
+        "42",
+        "40"
+      ],
+      "bonne": 1,
+      "explication": "Omar a 12 × 8 = 96 DH d'avance. Khawla rattrape 2 DH par jour : 96 ÷ 2 = 48 jours."
+    },
+    {
+      "id": "2007-24",
+      "n": 24,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Lors d'un voyage, Souâd a expédié 135 cartes postales en six mois, soit de janvier à juin. Chaque mois, elle a expédié sept cartes de plus que le mois précédent. Combien Souâd a-t-elle expédié de cartes postales en juin ?",
+      "options": [
+        "36",
+        "40",
+        "42",
+        "48"
+      ],
+      "bonne": 1,
+      "explication": "Soit x les cartes de janvier : 6x + 7 × (1 + 2 + 3 + 4 + 5) = 135, donc 6x = 30 et x = 5. En juin : 5 + 5 × 7 = 40."
+    },
+    {
+      "id": "2007-25",
+      "n": 25,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Laila sait planter les choux. Elle plante trois choux dans une première rangée horizontale. Elle augmente de deux choux d'une rangée à l'autre. Combien Laila plantera-t-elle de choux en tout si elle fait 49 rangées ?",
+      "options": [
+        "2 303",
+        "2 400",
+        "2 499",
+        "2 600"
+      ],
+      "bonne": 2,
+      "explication": "Dernière rangée : 3 + 48 × 2 = 99 choux. Moyenne d'une rangée : (3 + 99) ÷ 2 = 51. Total : 49 × 51 = 2 499."
+    },
+    {
+      "id": "2007-26",
+      "n": 26,
+      "epreuve": "problemes",
+      "type": "ensembles",
+      "enonce": "Nadia et Jawad reçoivent leurs quatre enfants à l'occasion d'une fête. Deux des enfants sont accompagnés chacun d'un ami. Les deux autres sont accompagnés chacun de deux amis. Toutes les personnes présentes, sauf les parents, s'échangent une seule poignée de mains. Toutefois, aucune personne ne donne la main à son ou à ses amis. Combien de poignées de mains seront échangées ?",
+      "options": [
+        "29",
+        "33",
+        "35",
+        "39"
+      ],
+      "bonne": 3,
+      "explication": "Il y a 4 enfants et 6 amis, soit 10 personnes : 10 × 9 ÷ 2 = 45 poignées. On retire les 6 entre un enfant et son ami : 39."
+    },
+    {
+      "id": "2007-27",
+      "n": 27,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Sous un panneau, Imane a caché un nombre de trois chiffres. Je prends un quinzième de ce nombre, auquel je soustrais 46. Je prends un douzième du même nombre, auquel je soustrais 55. Je prends un dixième toujours du même nombre, auquel je soustrais 65. En multipliant ensemble les trois résultats précédents, je retrouve mon nombre. Quel est-il ?",
+      "options": [
+        "690",
+        "720",
+        "780",
+        "840"
+      ],
+      "bonne": 2,
+      "explication": "On teste les réponses. Pour 780 : 52 − 46 = 6 ; 65 − 55 = 10 ; 78 − 65 = 13. Et 6 × 10 × 13 = 780."
+    },
+    {
+      "id": "2007-28",
+      "n": 28,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Fatima Zahra a acheté un certain nombre de pêches un vendredi ; puis elle en a donné quatre. Elle a acheté cinq pêches le jour suivant ; puis elle en a donné trois. Le dimanche, elle en a acheté sept ; puis elle en a donné encore trois. Le dimanche au soir, elle a huit pêches. Combien Fatima Zahra a-t-elle acheté de pêches le vendredi ?",
+      "options": [
+        "10",
+        "8",
+        "7",
+        "6"
+      ],
+      "bonne": 3,
+      "explication": "On remonte depuis la fin : 8 + 3 − 7 + 3 − 5 + 4 = 6 pêches."
+    },
+    {
+      "id": "2007-29",
+      "n": 29,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Hajar a gagné trois boîtes de disquettes contenant la même quantité. Elle propose ceci à Ghita : « Si je te donnais mes trois boîtes plus cinq disquettes, tu en aurais 29. » Combien Hajar possède-t-elle de disquettes par boîte ?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "bonne": 3,
+      "explication": "Les trois boîtes contiennent 29 − 5 = 24 disquettes, donc 8 par boîte."
+    },
+    {
+      "id": "2007-30",
+      "n": 30,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "Rachid est plus petit que Malika. Ahmed est plus grand que Karima. Malika est plus petite qu'Ahmed. Lequel des enfants est le plus grand ?",
+      "options": [
+        "Ahmed",
+        "Malika",
+        "Karima",
+        "Rachid"
+      ],
+      "bonne": 0,
+      "explication": "Ahmed dépasse Malika et Karima, et Malika dépasse Rachid. Ahmed est donc le plus grand."
+    },
+    {
+      "id": "2007-31",
+      "n": 31,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Siham a écrit cinq mots en respectant une même disposition de certaines lettres : Brigade, Cigale, Brigand, Intrigant, Fatigant. Quel mot, parmi les quatre suivants, respecte la règle choisie ?",
+      "options": [
+        "Bocage",
+        "Ermitage",
+        "Fringant",
+        "Manigance"
+      ],
+      "bonne": 3,
+      "explication": "Les cinq mots contiennent « iga » : brIGAde, cIGAle, fatIGAnt. ManIGAnce aussi. Dans « fringant », un n sépare le i du g."
+    },
+    {
+      "id": "2007-32",
+      "n": 32,
+      "epreuve": "problemes",
+      "type": "logique",
+      "enonce": "Quatre jeunes ont participé à un tournoi de tennis. Younes a battu Hicham. Karim a perdu contre Hicham. Mounir a perdu contre Younes. Qui a gagné le tournoi ?",
+      "options": [
+        "Younes",
+        "Karim",
+        "Hicham",
+        "Mounir"
+      ],
+      "bonne": 0,
+      "explication": "Hicham, Karim et Mounir ont tous perdu un match. Younes est le seul à n'avoir jamais perdu."
+    },
+    {
+      "id": "2007-33",
+      "n": 33,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Les nombres sont placés selon un ordre logique d'un bonhomme à l'autre.\n1er bonhomme : tête 4, pieds 6 et 10\n2e bonhomme : tête 7, pieds ? et ?\n3e bonhomme : tête 11, pieds 20 et 24\nTrouvez les deux nombres qui manquent.",
+      "options": [
+        "(18 ; 16)",
+        "(16 ; 18)",
+        "(12 ; 18)",
+        "(12 ; 16)"
+      ],
+      "bonne": 3,
+      "explication": "Les pieds valent le double de la tête, moins 2 et plus 2 : 4 donne 6 et 10, 11 donne 20 et 24. Donc 7 donne 12 et 16."
+    },
+    {
+      "id": "2007-34",
+      "n": 34,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Les nombres manquants à la série suivante : 5 ; 8 ; 12 ; 17 ; 23 ; 30 ; 38 ; 47 ; … ; … sont :",
+      "options": [
+        "56 ; 68",
+        "57 ; 69",
+        "57 ; 68",
+        "56 ; 69"
+      ],
+      "bonne": 2,
+      "explication": "Les écarts augmentent de 1 : 3, 4, 5, 6, 7, 8, 9, puis 10 et 11. 47 + 10 = 57 et 57 + 11 = 68."
+    },
+    {
+      "id": "2007-35",
+      "n": 35,
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Dans un livre de 357 pages, combien de chiffres a-t-on écrits pour numéroter toutes les pages ?",
+      "options": [
+        "357",
+        "958",
+        "963",
+        "1 263"
+      ],
+      "bonne": 2,
+      "explication": "Pages 1 à 9 : 9 chiffres. Pages 10 à 99 : 180. Pages 100 à 357 : 258 × 3 = 774. Total : 963."
+    },
+    {
+      "id": "2007-36",
+      "n": 36,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "L'âge d'Ahmed est le double de celui de Karim. Dans x années, son âge sera une fois et demie celui de Karim. Actuellement, quel est l'âge de Karim en fonction de x ?",
+      "options": [
+        "x/2",
+        "2x/3",
+        "3x/2",
+        "x"
+      ],
+      "bonne": 3,
+      "explication": "Soit k l'âge de Karim : 2k + x = 1,5 × (k + x), donc 0,5k = 0,5x et k = x. Exemple : 10 et 20 ans ; dans 10 ans, 20 et 30 ans."
+    },
+    {
+      "id": "2007-37",
+      "n": 37,
+      "epreuve": "problemes",
+      "type": "vitesse",
+      "enonce": "Deux machines M1 et M2 embouteillent de l'eau. M1 travaille 7 fois plus vite que M2. M1 remplit x bouteilles par minute ; les deux machines sont utilisées pendant 3 heures. Combien de bouteilles a-t-on remplies ?",
+      "options": [
+        "(8/7)x",
+        "(x + 1/7)180",
+        "(1440/7)x",
+        "(180/7)x"
+      ],
+      "bonne": 2,
+      "explication": "Par minute : x + x/7 = 8x/7. En 180 minutes : 180 × 8x/7 = 1440x/7. La réponse B oublie de diviser x par 7."
+    },
+    {
+      "id": "2007-38",
+      "n": 38,
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "x et y possèdent les propriétés suivantes : x² + y² = 208 et x·y = 58. Quelle est la valeur de x + y ?",
+      "options": [
+        "13",
+        "18",
+        "19",
+        "29"
+      ],
+      "bonne": 1,
+      "explication": "(x + y)² = x² + y² + 2xy = 208 + 116 = 324, et 18² = 324. Il est inutile de chercher x et y."
+    },
+    {
+      "id": "2007-39",
+      "n": 39,
+      "epreuve": "problemes",
+      "type": "moyennes",
+      "enonce": "La moyenne arithmétique de 6 nombres positifs est égale à 5. Sachant que la moyenne du plus grand de ces nombres et du plus petit de ces nombres est égale à 7, quelle est la moyenne des 4 autres nombres ?",
+      "options": [
+        "7",
+        "6",
+        "5",
+        "4"
+      ],
+      "bonne": 3,
+      "explication": "Total : 6 × 5 = 30. Les deux nombres font 2 × 7 = 14. Il reste 16 pour 4 nombres : moyenne 4."
+    },
+    {
+      "id": "2007-40",
+      "n": 40,
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "La moitié des souris blanches du laboratoire K représente un huitième de toutes les souris du laboratoire. Quant aux souris grises, un tiers d'entre elles représente un neuvième de toutes les souris du laboratoire. Que vaut la proportion souris blanches / souris grises ?",
+      "options": [
+        "4/3",
+        "2/3",
+        "5/4",
+        "3/4"
+      ],
+      "bonne": 3,
+      "explication": "Blanches : 2 × 1/8 = 1/4 du total. Grises : 3 × 1/9 = 1/3. Rapport : 1/4 ÷ 1/3 = 3/4. A est le rapport inverse."
+    },
+    {
+      "id": "2007-41",
+      "n": 41,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Que signifie IER au Maroc ?",
+      "options": [
+        "Institut des études régionales",
+        "Instance de l'égalité et de réconciliation",
+        "Instance équité et réconciliation",
+        "Instance de l'égalité et de rassemblement"
+      ],
+      "bonne": 2,
+      "explication": "L'Instance équité et réconciliation, créée en 2004, a enquêté sur les années de plomb et indemnisé les victimes."
+    },
+    {
+      "id": "2007-42",
+      "n": 42,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Quel est le nom du Premier ministre français actuel ?",
+      "options": [
+        "Dominique de Villepin",
+        "François Fillon",
+        "Jean-Pierre Raffarin",
+        "Alain Juppé"
+      ],
+      "bonne": 1,
+      "explication": "En juillet 2007, c'était François Fillon, nommé en mai par Nicolas Sarkozy et resté jusqu'en 2012. Il remplaçait Dominique de Villepin.",
+      "reserve": true
+    },
+    {
+      "id": "2007-43",
+      "n": 43,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Rachida Dati, ministre française de la Justice, est d'origine :",
+      "options": [
+        "marocaine",
+        "algérienne",
+        "maroco-algérienne",
+        "maroco-tunisienne"
+      ],
+      "bonne": 2,
+      "explication": "Son père est marocain et sa mère algérienne. Elle a été ministre de la Justice de 2007 à 2009."
+    },
+    {
+      "id": "2007-44",
+      "n": 44,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "En quelle année l'Américain Neil Armstrong a-t-il foulé la surface de la Lune ?",
+      "options": [
+        "1967",
+        "1968",
+        "1969",
+        "1970"
+      ],
+      "bonne": 2,
+      "explication": "En juillet 1969, avec la mission Apollo 11."
+    },
+    {
+      "id": "2007-45",
+      "n": 45,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Les Jeux olympiques 2012 seront organisés à :",
+      "options": [
+        "Madrid",
+        "Paris",
+        "Rome",
+        "Londres"
+      ],
+      "bonne": 3,
+      "explication": "Londres, choisie en 2005 devant Paris. Paris a organisé les Jeux de 2024."
+    },
+    {
+      "id": "2007-46",
+      "n": 46,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Quel est le pays qui a signé avec le Maroc en 2004 l'accord de libre-échange ?",
+      "options": [
+        "États-Unis",
+        "Turquie",
+        "Royaume-Uni",
+        "Égypte"
+      ],
+      "bonne": null,
+      "explication": "Trois réponses sont justes. En 2004, le Maroc signe avec les États-Unis, avec la Turquie, et avec l'Égypte dans l'accord d'Agadir. Le jury attendait sans doute les États-Unis, l'accord le plus connu.",
+      "reserve": true
+    },
+    {
+      "id": "2007-47",
+      "n": 47,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Quelle est la graduation de l'échelle de Richter ?",
+      "options": [
+        "de 1 à 8",
+        "de 1 à 9",
+        "de 1 à 10",
+        "de 1 à 12"
+      ],
+      "bonne": 1,
+      "explication": "On la présente souvent de 1 à 9, mais elle n'a pas de limite supérieure : le séisme du Chili de 1960 a atteint 9,5. L'échelle de 1 à 12 est celle de Mercalli, qui mesure les dégâts.",
+      "reserve": true
+    },
+    {
+      "id": "2007-48",
+      "n": 48,
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Quel est l'oiseau le plus grand au monde ?",
+      "options": [
+        "Le cygne",
+        "La cigogne",
+        "L'albatros",
+        "L'autruche"
+      ],
+      "bonne": 3,
+      "explication": "L'autruche dépasse deux mètres et ne vole pas. L'albatros a la plus grande envergure, d'où le piège."
+    },
+    {
+      "id": "2007-49",
+      "n": 49,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Quelle épreuve sportive n'est pas dans le programme des Jeux olympiques d'été ?",
+      "options": [
+        "Badminton",
+        "Rugby",
+        "Lutte",
+        "Judo"
+      ],
+      "bonne": 1,
+      "explication": "En 2007, le rugby n'y était pas. Le rugby à sept est entré au programme aux Jeux de Rio, en 2016.",
+      "reserve": true
+    },
+    {
+      "id": "2007-50",
+      "n": 50,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Le salaire minimum interprofessionnel garanti (SMIG) en vigueur au Maroc est environ de :",
+      "options": [
+        "1 500 dirhams",
+        "1 600 dirhams",
+        "1 700 dirhams",
+        "1 800 dirhams"
+      ],
+      "bonne": 3,
+      "explication": "En 2007, le SMIG était de 9,66 DH l'heure, soit environ 1 840 DH par mois. Il a beaucoup augmenté depuis.",
+      "reserve": true
+    },
+    {
+      "id": "2007-51",
+      "n": 51,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Quel est le seul pays qui ne célèbre pas la fête du Travail le 1er mai ?",
+      "options": [
+        "France",
+        "Canada",
+        "États-Unis d'Amérique",
+        "Japon"
+      ],
+      "bonne": 2,
+      "explication": "Aux États-Unis, la fête du Travail est le premier lundi de septembre. L'énoncé est imprécis : le Canada la célèbre le même jour qu'eux, et le 1er mai n'est pas férié au Japon.",
+      "reserve": true
+    },
+    {
+      "id": "2007-52",
+      "n": 52,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Le plan Émergence a été publiquement dévoilé en :",
+      "options": [
+        "2003",
+        "2004",
+        "2005",
+        "2006"
+      ],
+      "bonne": 2,
+      "explication": "Le 21 décembre 2005 à Casablanca. Ce plan industriel misait sur l'offshoring, l'automobile, l'aéronautique et l'électronique."
+    },
+    {
+      "id": "2007-53",
+      "n": 53,
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Le siège du CORCAS se trouve à :",
+      "options": [
+        "Laâyoune",
+        "Dakhla",
+        "Rabat",
+        "Guelmim"
+      ],
+      "bonne": 2,
+      "explication": "Le Conseil royal consultatif pour les affaires sahariennes a son siège à Rabat. Laâyoune est la réponse à laquelle on pense trop vite."
+    },
+    {
+      "id": "2007-54",
+      "n": 54,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Les négociations directes à propos du projet de l'autonomie du Sahara marocain ont eu lieu à :",
+      "options": [
+        "New York",
+        "Washington",
+        "Genève",
+        "La Haye"
+      ],
+      "bonne": 0,
+      "explication": "À Manhasset, près de New York, en juin 2007, sous l'égide de l'ONU."
+    },
+    {
+      "id": "2007-55",
+      "n": 55,
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Les pays en compétition avec le Maroc pour l'organisation de l'Expo 2012 sont :",
+      "options": [
+        "Corée du Sud - Pologne",
+        "Corée du Sud - Suisse",
+        "Pologne - Corée du Nord",
+        "Suisse - Pologne"
+      ],
+      "bonne": 0,
+      "explication": "Tanger était en compétition avec Yeosu, en Corée du Sud, et Wroclaw, en Pologne. Yeosu a gagné."
+    },
+    {
+      "id": "2007-56",
+      "n": 56,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Les zones dédiées à l'offshoring dans le cadre du plan Émergence sont :",
+      "options": [
+        "3 zones",
+        "4 zones",
+        "5 zones",
+        "6 zones"
+      ],
+      "bonne": null,
+      "explication": "Les sources ne donnent pas toutes le même nombre. En 2006, on citait quatre sites : Casablanca, Rabat, Tanger et Marrakech. Fès, Oujda et Tétouan ont été ajoutés ensuite.",
+      "reserve": true
+    },
+    {
+      "id": "2007-57",
+      "n": 57,
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Le gouvernement marocain s'est engagé en 2007 dans le programme « Rawaj », qui consiste à développer le :",
+      "options": [
+        "commerce intérieur",
+        "commerce extérieur",
+        "commerce équitable",
+        "commerce électronique"
+      ],
+      "bonne": 0,
+      "explication": "Le plan Rawaj modernise le commerce intérieur : petits commerces, grandes surfaces et marchés de gros."
+    },
+    {
+      "id": "2007-58",
+      "n": 58,
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "L'élargissement de l'Union européenne avec le passage de 15 à 25 États membres a eu lieu en :",
+      "options": [
+        "2001",
+        "2002",
+        "2003",
+        "2004"
+      ],
+      "bonne": 3,
+      "explication": "Le 1er mai 2004, dix pays sont entrés, surtout d'Europe centrale. L'Union compte 27 membres depuis le départ du Royaume-Uni."
+    },
+    {
+      "id": "2007-59",
+      "n": 59,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Dans quel pays se trouve le mont Kilimandjaro ?",
+      "options": [
+        "Éthiopie",
+        "Tanzanie",
+        "Botswana",
+        "Kenya"
+      ],
+      "bonne": 1,
+      "explication": "En Tanzanie, tout près de la frontière du Kenya. C'est le plus haut sommet d'Afrique, avec 5 895 mètres environ."
+    },
+    {
+      "id": "2007-60",
+      "n": 60,
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Lors de la Coupe du monde de football, Italie 1990, le Cameroun a été éliminé par l'Angleterre en :",
+      "options": [
+        "1/16 de finale",
+        "1/8 de finale",
+        "1/4 de finale",
+        "1/2 finale"
+      ],
+      "bonne": 2,
+      "explication": "En quart de finale, 3 à 2 après prolongation. C'était la première équipe africaine à ce niveau."
+    },
+    {
+      "id": "2007-61",
+      "n": 61,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Quel est le pays africain qui a été fondé au 19e siècle par des esclaves noirs américains affranchis ?",
+      "options": [
+        "Sierra Leone",
+        "Liberia",
+        "Ghana",
+        "Botswana"
+      ],
+      "bonne": 1,
+      "explication": "Le Liberia, indépendant en 1847 : son nom vient de « liberté ». La Sierra Leone a une histoire proche, mais avec les Britanniques."
+    },
+    {
+      "id": "2007-62",
+      "n": 62,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Le traité de Versailles a marqué la fin d'une grande guerre, il s'agit de :",
+      "options": [
+        "la Première Guerre mondiale",
+        "la Seconde Guerre mondiale",
+        "la guerre froide",
+        "la guerre des Six Jours"
+      ],
+      "bonne": 0,
+      "explication": "Signé le 28 juin 1919 entre l'Allemagne et les Alliés, dans la galerie des Glaces."
+    },
+    {
+      "id": "2007-63",
+      "n": 63,
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Qu'appelle-t-on le huitième art ?",
+      "options": [
+        "La peinture",
+        "Le cinéma",
+        "La télévision",
+        "La musique"
+      ],
+      "bonne": 2,
+      "explication": "Le 8e art regroupe la télévision, la radio et la photographie. Le cinéma est le 7e et la bande dessinée le 9e."
+    },
+    {
+      "id": "2007-64",
+      "n": 64,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Le pays du Soleil-Levant est :",
+      "options": [
+        "l'Angleterre",
+        "le Japon",
+        "la Chine",
+        "les États-Unis"
+      ],
+      "bonne": 1,
+      "explication": "Le nom japonais du pays, Nihon, veut dire « origine du soleil ». Le disque rouge du drapeau le rappelle."
+    },
+    {
+      "id": "2007-65",
+      "n": 65,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "En 1975, le nombre de participants à la Marche verte était à peu près de :",
+      "options": [
+        "250 000",
+        "300 000",
+        "350 000",
+        "400 000"
+      ],
+      "bonne": 2,
+      "explication": "350 000 volontaires, le 6 novembre 1975, à l'appel de Hassan II."
+    },
+    {
+      "id": "2007-66",
+      "n": 66,
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Le plus grand barrage au Maroc est :",
+      "options": [
+        "Al Wahda",
+        "Bin El Ouidane",
+        "Oum Rabiâ",
+        "El Mansour Eddahbi"
+      ],
+      "bonne": 0,
+      "explication": "Le barrage Al Wahda, sur l'oued Ouergha, est le plus grand du pays par sa retenue. L'Oum Er-Rbia est un fleuve."
+    },
+    {
+      "id": "2007-67",
+      "n": 67,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "La ville de Tanger a été déclarée « ville internationale » par le traité de :",
+      "options": [
+        "Rome",
+        "Algésiras",
+        "Versailles",
+        "Madrid"
+      ],
+      "bonne": null,
+      "explication": "Le statut international de Tanger vient de la convention de Paris de décembre 1923, et Paris n'est pas proposé. Le jury attendait sans doute Algésiras, conférence de 1906 sur le Maroc, mais elle ne crée pas ce statut.",
+      "reserve": true
+    },
+    {
+      "id": "2007-68",
+      "n": 68,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "En quelle année le Russe Youri Gagarine a-t-il fait le tour de la Terre à bord du vaisseau spatial Vostok 1 ?",
+      "options": [
+        "1959",
+        "1960",
+        "1961",
+        "1962"
+      ],
+      "bonne": 2,
+      "explication": "Le 12 avril 1961 : c'est le premier homme dans l'espace. Le vol a duré moins de deux heures."
+    },
+    {
+      "id": "2007-69",
+      "n": 69,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "La ville de Fès a été fondée par la dynastie :",
+      "options": [
+        "idrisside",
+        "almohade",
+        "almoravide",
+        "mérinide"
+      ],
+      "bonne": 0,
+      "explication": "Par les Idrissides, à la fin du 8e siècle. Idriss II en fait sa capitale. Les Mérinides y ont ensuite construit les médersas."
+    },
+    {
+      "id": "2007-70",
+      "n": 70,
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "La guerre du Rif s'est déroulée entre :",
+      "options": [
+        "1915 - 1921",
+        "1921 - 1926",
+        "1926 - 1930",
+        "1930 - 1935"
+      ],
+      "bonne": 1,
+      "explication": "Elle commence avec la victoire d'Abdelkrim El Khattabi à Anoual, en juillet 1921, et finit avec sa reddition, en mai 1926."
+    },
+    {
+      "id": "2007-71",
+      "n": 71,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Il l'a vu à travers une vitre translucide. « Translucide » signifie :",
+      "options": [
+        "laisse passer la lumière sans qu'on puisse distinguer les formes",
+        "totalement transparente",
+        "peinte en blanc",
+        "opaque"
+      ],
+      "bonne": 0,
+      "explication": "Translucide : la lumière passe, mais l'image est floue. Transparent : on voit tout. Opaque : rien ne passe."
+    },
+    {
+      "id": "2007-72",
+      "n": 72,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Le conférencier est prolixe et ses auditeurs sont en train de s'endormir. « Prolixe » signifie :",
+      "options": [
+        "qui parle en faveur d'une cause",
+        "trop long dans ses discours ou ses écrits",
+        "dont les propos dérangent",
+        "manque d'intérêt au public"
+      ],
+      "bonne": 1,
+      "explication": "Une personne prolixe parle ou écrit trop longuement. Le contraire est « concis »."
+    },
+    {
+      "id": "2007-73",
+      "n": 73,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "L'application d'alcool à 90° sur une plaie exacerbe la douleur. « Exacerbe » signifie :",
+      "options": [
+        "limite",
+        "fait disparaître",
+        "intensifie et irrite",
+        "apaise et atténue"
+      ],
+      "bonne": 2,
+      "explication": "Exacerber, c'est rendre plus fort, plus vif. L'alcool sur une plaie fait plus mal, pas moins."
+    },
+    {
+      "id": "2007-74",
+      "n": 74,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "L'allemand et l'arabe sont des langues qui ont des sonorités gutturales. « Gutturales » signifie :",
+      "options": [
+        "rythmées",
+        "non rythmées",
+        "qui sont produites par le nez",
+        "qui sont produites par la gorge"
+      ],
+      "bonne": 3,
+      "explication": "Le mot vient du latin « guttur », la gorge. Un son produit par le nez est nasal."
+    },
+    {
+      "id": "2007-75",
+      "n": 75,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Il ne faut pas oublier de respecter l'alinéa en rédigeant votre texte. « L'alinéa » signifie :",
+      "options": [
+        "la ponctuation",
+        "la disposition des lignes",
+        "l'enchaînement logique des idées",
+        "le retrait laissé avant le premier mot d'une ligne"
+      ],
+      "bonne": 3,
+      "explication": "C'est le petit espace blanc au début d'un paragraphe."
+    },
+    {
+      "id": "2007-76",
+      "n": 76,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Gustave Flaubert fut contemporain de Napoléon III. « Contemporain » signifie :",
+      "options": [
+        "vécut avant cet empereur",
+        "vécut après lui",
+        "vécut à la même époque que lui",
+        "condisciple"
+      ],
+      "bonne": 2,
+      "explication": "Con- : avec ; tempor- : temps. Contemporain : du même temps. Un condisciple est un camarade d'études."
+    },
+    {
+      "id": "2007-77",
+      "n": 77,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Mon chat est friand de poisson. « Est friand de » signifie :",
+      "options": [
+        "a peur",
+        "aime particulièrement",
+        "déteste",
+        "aime jouer avec"
+      ],
+      "bonne": 1,
+      "explication": "Être friand de quelque chose, c'est l'aimer beaucoup, surtout pour la nourriture."
+    },
+    {
+      "id": "2007-78",
+      "n": 78,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "L'histoire respecte la chronologie. « La chronologie » signifie :",
+      "options": [
+        "la recherche sur l'origine des familles",
+        "l'actualité",
+        "l'ordre des événements dans le temps",
+        "le passé"
+      ],
+      "bonne": 2,
+      "explication": "Chrono- veut dire temps. La recherche sur les familles est la généalogie."
+    },
+    {
+      "id": "2007-79",
+      "n": 79,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Nous visitons les vestiges du château. « Les vestiges » signifie :",
+      "options": [
+        "ce qu'il en reste",
+        "ses parties modernes",
+        "les parties qu'on est en train de refaire",
+        "les monuments"
+      ],
+      "bonne": 0,
+      "explication": "Des vestiges sont les restes d'une construction ou d'une civilisation ancienne."
+    },
+    {
+      "id": "2007-80",
+      "n": 80,
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Elle a manifesté beaucoup d'exubérance en voyant son ancienne collègue. « Exubérance » signifie :",
+      "options": [
+        "réserve",
+        "mépris",
+        "affection",
+        "insolence"
+      ],
+      "bonne": 2,
+      "explication": "L'exubérance est une façon très vive de montrer ses sentiments. « Affection » est la réponse la plus proche ; « réserve » est le contraire."
+    },
+    {
+      "id": "2007-81",
+      "n": 81,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Il faut que je …… avec la personne concernée.",
+      "options": [
+        "vois",
+        "voie",
+        "voiye",
+        "voille"
+      ],
+      "bonne": 1,
+      "explication": "« Il faut que » demande le subjonctif de voir : que je voie, avec un e. « Vois » est l'indicatif."
+    },
+    {
+      "id": "2007-82",
+      "n": 82,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Nul n'est censé ignorer la loi. « Nul » est :",
+      "options": [
+        "pronom personnel",
+        "pronom relatif",
+        "pronom interrogatif",
+        "pronom indéfini"
+      ],
+      "bonne": 3,
+      "explication": "« Nul » veut dire « personne » et ne désigne personne de précis : pronom indéfini. On écrit « censé », supposé, et non « sensé »."
+    },
+    {
+      "id": "2007-83",
+      "n": 83,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Les soupçons qu'il a ……",
+      "options": [
+        "fait naître",
+        "faits naître",
+        "fais naître",
+        "fait nés"
+      ],
+      "bonne": 0,
+      "explication": "« Fait » suivi d'un infinitif est toujours invariable : les soupçons qu'il a fait naître."
+    },
+    {
+      "id": "2007-84",
+      "n": 84,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "La journée étant belle, la vieille dame prend son café dans le jardin. « La journée étant belle » est :",
+      "options": [
+        "complément circonstanciel de cause",
+        "complément circonstanciel de but",
+        "complément circonstanciel de manière",
+        "complément circonstanciel de conséquence"
+      ],
+      "bonne": 0,
+      "explication": "On peut dire : parce que la journée est belle. C'est donc la cause."
+    },
+    {
+      "id": "2007-85",
+      "n": 85,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "L'orage, qui fut d'une rare violence, a nui à tous les agriculteurs. Le groupe sujet est :",
+      "options": [
+        "l'orage",
+        "qui fut d'une rare violence",
+        "l'orage, qui fut d'une rare violence",
+        "rare violence"
+      ],
+      "bonne": 2,
+      "explication": "La relative « qui fut d'une rare violence » complète « l'orage » et fait partie du groupe. A donne seulement le nom principal."
+    },
+    {
+      "id": "2007-86",
+      "n": 86,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Soudain, le ciel fut rayé d'éclairs fulgurants. Cette phrase est à la voix passive, à la voix active elle sera :",
+      "options": [
+        "soudain, des éclairs fulgurants rayeraient le ciel",
+        "soudain, des éclairs fulgurants rayèrent le ciel",
+        "soudain, des éclairs fulgurants rayeront le ciel",
+        "soudain, le ciel raya d'éclairs fulgurants"
+      ],
+      "bonne": 1,
+      "explication": "« Fut rayé » est au passé simple passif : l'actif garde le passé simple, « rayèrent ». Le temps ne change pas."
+    },
+    {
+      "id": "2007-87",
+      "n": 87,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Toutes ces choses …… il avait songé lui paraissent inutiles maintenant.",
+      "options": [
+        "desquelles",
+        "pour lesquelles",
+        "à qui",
+        "à quoi"
+      ],
+      "bonne": 3,
+      "explication": "On songe à quelque chose : il faut « à ». « À qui » est réservé aux personnes. On dirait plus souvent « auxquelles », qui n'est pas proposé."
+    },
+    {
+      "id": "2007-88",
+      "n": 88,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Elle est amoureuse comme …… de Pierre.",
+      "options": [
+        "l'a été",
+        "l'ait été",
+        "l'est été",
+        "l'était"
+      ],
+      "bonne": null,
+      "explication": "La phrase est mal construite : il manque le sujet du second verbe, par exemple « comme elle l'était de Pierre ». « L'a été » et « l'était » sont tous les deux des formes correctes.",
+      "reserve": true
+    },
+    {
+      "id": "2007-89",
+      "n": 89,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Je désire que tu te …… à nous.",
+      "options": [
+        "joints",
+        "joins",
+        "joignes",
+        "joindras"
+      ],
+      "bonne": 2,
+      "explication": "« Désirer que » demande le subjonctif : que tu te joignes."
+    },
+    {
+      "id": "2007-90",
+      "n": 90,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "La plupart …… de voir se concrétiser leurs désirs.",
+      "options": [
+        "s'était étonné",
+        "s'étaient étonnés",
+        "s'étaient étonné",
+        "s'était étonnée"
+      ],
+      "bonne": 1,
+      "explication": "« La plupart » seul demande le pluriel. Le participe de « s'étonner » s'accorde avec le sujet : étonnés. « Leurs désirs » confirme le pluriel."
+    },
+    {
+      "id": "2007-91",
+      "n": 91,
+      "epreuve": "francais",
+      "type": "orthographe",
+      "enonce": "Il secoua la table ……",
+      "options": [
+        "bruyamment",
+        "bruyament",
+        "bruyemment",
+        "bruyement"
+      ],
+      "bonne": 0,
+      "explication": "Bruyant donne bruyamment : les adjectifs en -ant font -amment, avec deux m. Ceux en -ent font -emment."
+    },
+    {
+      "id": "2007-92",
+      "n": 92,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "La personne qui, vraisemblablement, me remplacera saura vous orienter. « Vraisemblablement » est un adverbe de :",
+      "options": [
+        "conséquence",
+        "comparaison",
+        "doute",
+        "manière"
+      ],
+      "bonne": 2,
+      "explication": "Il veut dire « probablement » : celui qui parle n'est pas sûr. La terminaison -ment fait penser à la manière, c'est le piège."
+    },
+    {
+      "id": "2007-93",
+      "n": 93,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Les deux filles se sont …… des difficultés.",
+      "options": [
+        "ri",
+        "rie",
+        "ris",
+        "ries"
+      ],
+      "bonne": 0,
+      "explication": "On rit de quelque chose, jamais « quelqu'un » : le participe « ri » est invariable."
+    },
+    {
+      "id": "2007-94",
+      "n": 94,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Tous les droits qu'elle …… ne se comptent plus.",
+      "options": [
+        "s'est arrogée",
+        "a arrogé",
+        "a arrogés",
+        "s'est arrogés"
+      ],
+      "bonne": 3,
+      "explication": "On dit « s'arroger un droit », toujours avec « se ». Le participe s'accorde avec le COD placé avant, « les droits » : arrogés."
+    },
+    {
+      "id": "2007-95",
+      "n": 95,
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Nous nous étions …… tout ce que nous avions pu trouver.",
+      "options": [
+        "partagé",
+        "partagée",
+        "partagés",
+        "partagées"
+      ],
+      "bonne": 0,
+      "explication": "Le COD « tout ce que nous avions pu trouver » est placé après le verbe : pas d'accord. « Nous » est ici un COI."
+    },
+    {
+      "id": "2007-96",
+      "n": 96,
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Alors que l'hiver multipliait les journées glaciales, certains …… de ne pouvoir skier.",
+      "options": [
+        "craignent",
+        "craignaient",
+        "craignirent",
+        "craindraient"
+      ],
+      "bonne": 1,
+      "explication": "Deux faits qui durent en même temps dans le passé : imparfait et imparfait."
+    },
+    {
+      "id": "2007-97",
+      "n": 97,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Parmi les quatre phrases, quelle est celle qui ne forme pas une phrase correcte ?",
+      "options": [
+        "À Montréal, des voix se sont élevées pour protester.",
+        "Quoiqu'il ne soit pas habituel d'entretenir des controverses avec la presse.",
+        "Que vous ne l'aimiez pas, ou pire, que vous le méprisiez, peu m'importe !",
+        "Parce qu'il pense qu'elle a la mémoire courte, Jean a décidé de lui faire une cassette de sa voix."
+      ],
+      "bonne": 1,
+      "explication": "La phrase B commence par « quoique » et s'arrête sans proposition principale : elle est incomplète."
+    },
+    {
+      "id": "2007-98",
+      "n": 98,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Myriam, que nous aimons bien, nous a parlé d'une nouvelle amie fort sympathique. Le groupe verbal est :",
+      "options": [
+        "Myriam, que nous aimons bien",
+        "nous a parlé d'une nouvelle amie fort sympathique",
+        "nous aimons bien",
+        "nous a parlé"
+      ],
+      "bonne": 1,
+      "explication": "Le groupe verbal est le verbe avec tous ses compléments. A est le groupe sujet ; D oublie un complément."
+    },
+    {
+      "id": "2007-99",
+      "n": 99,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Il souhaitait, coincé dans l'embouteillage de cinq heures, retrouver au plus tôt le confort de son appartement. « Le confort de son appartement » est :",
+      "options": [
+        "COD du verbe souhaitait",
+        "COD du verbe retrouver",
+        "complément de nom",
+        "complément circonstanciel de lieu"
+      ],
+      "bonne": 1,
+      "explication": "Retrouver quoi ? Le confort de son appartement. Le COD de « souhaitait » est tout le groupe « retrouver… »."
+    },
+    {
+      "id": "2007-100",
+      "n": 100,
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Elle fut passionnée par le livre, mais aussi profondément déçue par la fin, qu'elle jugea follement sentimentale. « Sentimentale » est un :",
+      "options": [
+        "attribut du sujet",
+        "attribut du COD",
+        "attribut de l'adverbe",
+        "attribut du verbe"
+      ],
+      "bonne": 1,
+      "explication": "Elle jugea la fin comment ? Sentimentale. « Qu' », mis pour « la fin », est le COD : l'adjectif en est l'attribut."
+    }
+  ]
+}

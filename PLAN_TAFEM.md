@@ -2,13 +2,13 @@
 
 Établi le 2026-12-22. **Construit le même jour** à la demande de Saad (« ajoute tout ce qui est nécessaire de A à Z et
 aussi le générateur ») : guide, 4 pages de méthode (33 types), sujets 2023, 2022 et 2018, générateur.
-Sujets 2021 et 2019 ajoutés ensuite, le même jour. Mode d'emploi :
+Tous les autres sujets retrouvés (2024, 2021, 2019 et 2017 à 2007) ajoutés ensuite, le même jour. Mode d'emploi :
 recette X2 (`recettes/site.md`). Les sections 6 et 7 gardent le plan d'origine ; l'état réel est ci-dessous.
 
 | Fait | Reste à faire |
 |---|---|
-| `/tafem`, `/tafem/<épreuve>` (4), `/tafem/sujets/2023`, `2022`, `2021`, `2019`, `2018`, `/tafem/generateur` | Sujets 2017 à 2007 ; questions 31 à 34 de 2019 |
-| 496 questions réelles expliquées, 209 inédites, 6 textes de mémorisation (60 questions), 34 modèles de problèmes | Plus d'inédites sur les types courts : problèmes, institutions, expressions |
+| `/tafem`, `/tafem/<épreuve>` (4), `/tafem/sujets/<année>` : 17 sujets, 2007 à 2019, 2021 à 2024 ; `/tafem/generateur` | Sujets 2020, 2025 et 2026 (livrets introuvables) ; questions 31 à 34 de 2019 et 94 à 100 de 2011 |
+| 1 689 questions réelles expliquées, 209 inédites, 6 textes de mémorisation (60 questions), 34 modèles de problèmes | Plus d'inédites sur les types courts : problèmes, institutions, expressions |
 | Calculateurs de score et de présélection | Points de la section 8, cahier TAFEM, vidéos, calendrier 2027 |
 
 Écarts avec le plan : pas de niveau `post_bac` ni de drapeau `TAFEM_LANCE` (la section s'ouvre quand
@@ -57,6 +57,7 @@ le même sujet pour tout le réseau. Calculatrice et téléphone interdits. Pas 
 | 4. Linguistique (français) | 30 | 20 min | 20 min | 20 min | 20 min | 20 min | 20 min |
 | **Total** | **100** | **2 h** | **2 h** | **2 h 15** | **2 h 15** | **2 h 15** | **2 h** |
 
+De 2007 à 2017, les durées de chaque livret sont dans `DUREES` (`lib/tafem.js`) : de 2 h à 2 h 35.
 Pour 2025 et 2026, aucune durée officielle retrouvée. Référence d'entraînement : **2024**, la plus serrée.
 
 **Admission** :
@@ -167,7 +168,8 @@ Lecture des sujets 2018 (partielle), 2022 (complète) et 2023 (questions 1 à 78
 | [Forum Tawjihnet](https://www.tawjihnet.net/vb/t16747) | Sujets 2007 à 2019, 2021, 2023 (Drive, archive.org) | Liens non testés |
 | [dreamjob.ma](https://www.dreamjob.ma/orientation/exemple-concours-encg/) | Sujets et corrigés | Refuse la lecture automatique, à ouvrir à la main |
 
-**2019 est incomplet partout** : les questions 31 à 34 sont à demander aux abonnés, livret en main.
+**2019 et 2011 sont incomplets partout** : les questions 31 à 34 de 2019 et 94 à 100 de 2011 (dernière page) sont à demander
+aux abonnés, livret en main.
 
 **2024 retrouvé (2026-12-22)** : [concoursmedecine.ma](https://concoursmedecine.ma/concours-encg-tafem-2024-2025/tafem-encg-resolution-de-problemes/epreuve), 14 pages, 100 questions, livret **ressaisi** et non scanné. Durées identiques aux instructions officielles 2024 ; textes : Le Figaro du 28 mai 2024 et L'Opinion du 1er juin 2024 (article retrouvé). Leur 2023 correspond à notre livret sur les questions 21 à 39. Questions 35 et 40 douteuses : à comparer au PDF de [prepaenpoche](https://prepaenpoche.com/concoursencg/), réservé aux inscrits. Ne pas copier leurs corrigés.
 

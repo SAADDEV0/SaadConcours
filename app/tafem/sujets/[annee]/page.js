@@ -161,7 +161,7 @@ export default async function SujetTafemPage(props) {
                   ) : (
                     <p>
                       {e.nb} questions en {duree[e.key]} minutes
-                      {e.key === "problemes" && manquantes.length > 0
+                      {manquantes.length > 0 && questions.filter((q) => q.epreuve === e.key).length < e.nb
                         ? `, dont ${e.nb - manquantes.length} ici (page des questions ${manquantes[0]} à ${manquantes[manquantes.length - 1]} introuvable)`
                         : ""}
                       . <a href={`/tafem/${e.slug}`}>Méthode de cette épreuve</a>
