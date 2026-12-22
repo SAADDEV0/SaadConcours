@@ -90,6 +90,12 @@ def trouver_pdf(p, pdfs):
     return meilleur, score
 
 
+def corrige_qcm(doc, page):
+    """La page porte-t-elle le corrigé des QCM ? (pymupdf rend l'arabe en ordre visuel : « األسئلة تصحيح »)"""
+    t = doc[page - 1].get_text()
+    return bool(re.search(r"corrige des qcm", plat(t)) or re.search(r"سئلة\s+تصحيح|تصحيح\s+ال?[اأ]?سئلة", t))
+
+
 def choisir_pages(doc):
     """Pages (numéros 1..n) à montrer, d'après les signets du PDF."""
     toc = doc.get_toc()
@@ -144,13 +150,19 @@ def choisir_pages(doc):
         for j, (e, pq) in enumerate(enfants):
             if re.search(r"qcm|متعدد", e, re.I):
                 suivant = enfants[j + 1][1] if j + 1 < len(enfants) else pq
-                ajoute("qcm", pq if pq not in [x[1] for x in pages] else (pq + 1 if pq + 1 < suivant else None))
+                pq = pq if pq not in [x[1] for x in pages] else (pq + 1 if pq + 1 < suivant else None)
+                # Jamais le corrigé des QCM : si une courte série tient sur une page avec son corrigé,
+                # montrer les définitions à la place.
+                if pq and corrige_qcm(doc, pq):
+                    ajoute("definitions", cherche(r"d[ée]finitions|تعريفات"))
+                else:
+                    ajoute("qcm", pq)
                 break
         # Les signets commencent par le numéro du bloc (« 8Cas corrigés ») : pas de \b avant.
         cas = next(((e, p) for e, p in enfants if re.search(r"(?<![a-zà-ÿ])cas\b|exercice|نازل|حال|تطبيق|تمارين", e, re.I)), None)
         if cas:
             # Jamais le corrigé des QCM : s'il est sur la page où commence le TD, la page suivante.
-            if re.search(r"corrige des qcm", plat(doc[cas[1] - 1].get_text())) and cas[1] < doc.page_count:
+            if corrige_qcm(doc, cas[1]) and cas[1] < doc.page_count:
                 cas = (cas[0], cas[1] + 1)
             ajoute("exercice" if re.search(r"exercice", cas[0], re.I) else "cas", cas[1])
         break

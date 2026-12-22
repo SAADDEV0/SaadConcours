@@ -1578,5 +1578,75 @@
       "legende": "Un exercice corrigé pas à pas",
       "page": 12
     }
+  ],
+  "cahier-introduction-etude-droit-arabe-s1": [
+    {
+      "image": "images/boutique/cahier-introduction-etude-droit-arabe-s1/apercu-v1-1.webp",
+      "mini": "images/boutique/cahier-introduction-etude-droit-arabe-s1/apercu-v1-1-mini.webp",
+      "legende": "الفهرس",
+      "page": 4
+    },
+    {
+      "image": "images/boutique/cahier-introduction-etude-droit-arabe-s1/apercu-v1-2.webp",
+      "mini": "images/boutique/cahier-introduction-etude-droit-arabe-s1/apercu-v1-2-mini.webp",
+      "legende": "المصطلحات بالعربية والفرنسية",
+      "page": 5
+    },
+    {
+      "image": "images/boutique/cahier-introduction-etude-droit-arabe-s1/apercu-v1-3.webp",
+      "mini": "images/boutique/cahier-introduction-etude-droit-arabe-s1/apercu-v1-3-mini.webp",
+      "legende": "خلاصة المحور الأول",
+      "page": 7
+    },
+    {
+      "image": "images/boutique/cahier-introduction-etude-droit-arabe-s1/apercu-v1-4.webp",
+      "mini": "images/boutique/cahier-introduction-etude-droit-arabe-s1/apercu-v1-4-mini.webp",
+      "legende": "الخطاطة التي يجب تذكرها",
+      "page": 9
+    },
+    {
+      "image": "images/boutique/cahier-introduction-etude-droit-arabe-s1/apercu-v1-5.webp",
+      "mini": "images/boutique/cahier-introduction-etude-droit-arabe-s1/apercu-v1-5-mini.webp",
+      "legende": "أسئلة متعددة الاختيارات",
+      "page": 10
+    }
+  ],
+  "cahier-introduction-economie-gestion-arabe-s1": [
+    {
+      "image": "images/boutique/cahier-introduction-economie-gestion-arabe-s1/apercu-v1-1.webp",
+      "mini": "images/boutique/cahier-introduction-economie-gestion-arabe-s1/apercu-v1-1-mini.webp",
+      "legende": "الفهرس",
+      "page": 4
+    },
+    {
+      "image": "images/boutique/cahier-introduction-economie-gestion-arabe-s1/apercu-v1-2.webp",
+      "mini": "images/boutique/cahier-introduction-economie-gestion-arabe-s1/apercu-v1-2-mini.webp",
+      "legende": "المصطلحات بالعربية والفرنسية",
+      "page": 5
+    },
+    {
+      "image": "images/boutique/cahier-introduction-economie-gestion-arabe-s1/apercu-v1-3.webp",
+      "mini": "images/boutique/cahier-introduction-economie-gestion-arabe-s1/apercu-v1-3-mini.webp",
+      "legende": "خلاصة المحور الأول",
+      "page": 7
+    },
+    {
+      "image": "images/boutique/cahier-introduction-economie-gestion-arabe-s1/apercu-v1-4.webp",
+      "mini": "images/boutique/cahier-introduction-economie-gestion-arabe-s1/apercu-v1-4-mini.webp",
+      "legende": "الخطاطة التي يجب تذكرها",
+      "page": 9
+    },
+    {
+      "image": "images/boutique/cahier-introduction-economie-gestion-arabe-s1/apercu-v1-5.webp",
+      "mini": "images/boutique/cahier-introduction-economie-gestion-arabe-s1/apercu-v1-5-mini.webp",
+      "legende": "تعريفات يجب حفظها",
+      "page": 8
+    },
+    {
+      "image": "images/boutique/cahier-introduction-economie-gestion-arabe-s1/apercu-v1-6.webp",
+      "mini": "images/boutique/cahier-introduction-economie-gestion-arabe-s1/apercu-v1-6-mini.webp",
+      "legende": "تطبيق محلول خطوة بخطوة",
+      "page": 11
+    }
   ]
 }
