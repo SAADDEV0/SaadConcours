@@ -79,8 +79,8 @@
 70. B — un nom de cellule (ex. TVA) agit comme une référence absolue automatique : =TVA*B1.
 71. B — NB.SI(Notes;"<10") est correct si « Notes » est le nom d'une plage.
 72. C — =SI(A1>1,65;"Bon";"Mauvais") (guillemets obligatoires autour du texte).
-73. B — $1 fixe la ligne (reste 1), B1 (référence relative) devient B2 en passant de C3 à C4 : résultat A$1+B2.
-74. C — pour garder une référence totalement fixe lors d'une recopie multi-directionnelle, il faut la rendre absolue en ligne et colonne : =total*$C$7.
+73. B — <code>&#36;1</code> fixe la ligne (reste 1), B1 (référence relative) devient B2 en passant de C3 à C4 : résultat <code>A&#36;1+B2</code>.
+74. C — pour garder une référence totalement fixe lors d'une recopie multi-directionnelle, il faut la rendre absolue en ligne et colonne : <code>=total*&#36;C&#36;7</code>.
 75. A — ####### signale que la colonne est trop étroite pour afficher le nombre.
 76. A — #VALEUR! apparaît lorsqu'un argument/opérande est d'un type incompatible avec la fonction.
 77. A — un graphique incorporé est placé directement dans la feuille de calcul (par opposition à une feuille graphique séparée).

@@ -60,7 +60,7 @@
 
 **29. c) Subjectif.** La perception du temps varie d'un individu à l'autre selon son vécu, son état émotionnel et son contexte culturel : elle est intrinsèquement subjective.
 
-**30. a) Un ensemble de caractéristiques psychologiques distinctives qui engendrent un mode de réponse stable et cohérent à l'environnement.** C'est la définition académique standard de la personnalité en psychologie ; b) décrit plutôt l'empathie/la connaissance d'autrui, et c) décrit une valeur sociale (le savoir-vivre) et non le concept de personnalité lui-même.
+**30. a) Un ensemble de caractéristiques psychologiques distinctives qui engendrent un mode de réponse stable et cohérent à l'environnement.** C'est la définition académique standard de la personnalité en psychologie ; l'option b décrit plutôt l'empathie/la connaissance d'autrui, et l'option c décrit une valeur sociale (le savoir-vivre) et non le concept de personnalité lui-même.
 
 **31. a) Respecter les autres en veillant à l'application des règles de bienséance et de politesse.** Définition du savoir-vivre comme ensemble de règles de politesse et d'étiquette sociale.
 

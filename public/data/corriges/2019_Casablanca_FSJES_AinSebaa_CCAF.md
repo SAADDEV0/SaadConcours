@@ -28,11 +28,11 @@ Aucune proposition ne vaut 42,24 : en toute rigueur il faudrait cocher **E**. La
 **Q7 — C. −57,12.**
 `Cov(X,Y) = Σxy/n − x̄ȳ = −77/5 − (1,4 × 29,8) = −15,4 − 41,72 = −57,12` (avec `ȳ = 149/5 = 29,8`).
 
-**Q8 — B. Y = −1,32X + 31,65 *(réponse du barème)*.**
+**Q8 — B. Y = −1,32X + 31,65** *(réponse du barème)*.
 Avec la variance du sujet : `b = Cov/V(X) = −57,12/43,2 = −1,322` et `a = ȳ − b·x̄ = 29,8 + 1,322 × 1,4 = 31,65`.
 Avec la variance exacte (42,24) : `b = −1,352` et `a = 31,69`, soit `Y = −1,352X + 31,69` — aucune proposition exacte, donc **E**. B reste la réponse la plus proche et la seule cohérente avec le barème.
 
-**Q9 — C. −0,987 *(calcul exact)* / D. −0,975 *(cohérent avec la variance du sujet)*.**
+**Q9 — C. −0,987** *(calcul exact)* **/ D. −0,975** *(cohérent avec la variance du sujet)*.
 `V(Y) = 4 837/5 − 29,8² = 967,4 − 888,04 = 79,36` → `σ_Y = 8,908`.
 - Avec `σ_X = √42,24 = 6,499` : `r = −57,12 / (6,499 × 8,908) = −0,9866` → **C**.
 - Avec `σ_X = √43,2 = 6,573` : `r = −57,12 / (6,573 × 8,908) = −0,9755` → **D**.

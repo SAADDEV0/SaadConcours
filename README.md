@@ -9,7 +9,7 @@ Application Next.js multi-pages :
 - `/cours` — Cours de la Licence FSJES par module et chapitre
 - `/droit` — Cours de la licence de Droit (FSJES) par semestre, tronc commun puis filières, en français et en arabe (`public/data/droit.json`), lancé le 2026-10-17
 - `/concours` — Concours (filtres, recherche, rendu Markdown/LaTeX, galerie d'images, export PDF, corrigé quand disponible)
-- `/evaluation` — QCM d'auto-évaluation par module ; **caché depuis le 2026-10-28** (`QCM_LANCE = false`, `lib/contenusPublies.mjs`, recette E), `/evaluation` redirige en 302 vers `/concours`
+- `/evaluation` — Séries d'exercices corrigés et concours blancs en QCM par module ; relancé le 2026-12-12 (`QCM_LANCE = true`, `lib/contenusPublies.mjs`, recette E1)
 - `/blog` — Articles de méthode et d'orientation
 - `/boutique` — Cahiers de préparation commandés sur WhatsApp (le site présente ; paiement et envoi du PDF à la main sur WhatsApp, jamais de PDF sur le site) ; absente du menu tant qu'aucun cahier n'est publié
 - `/admin` — Console d'administration v7 (voir « La console d'administration » plus bas), protégée par mot de passe
@@ -50,7 +50,7 @@ une page liée est vue. Règles détaillées : `BANQUE_PROMPTS.md`, section 1.6.
 - `public/data/news.json` — mis à jour à la fois par `scripts/fetch_almaster.py` (scraping, lancé à la main depuis l'onglet Actions) et par `/admin` (ajout/suppression manuelle) : les deux écrivent dans le même fichier. N'est plus affiché sur le site public (voir plus haut).
 - `public/images/` — extraits réels scannés des sujets, organisés par ville puis par concours
 
-**Corrigés.** Un corrigé, quand il existe, est rédigé par IA (relecture croisée entre le scan réel et une transcription texte de la source citée dans `source`, avec vérification par recoupement des chiffres donnés dans l'énoncé) — pas une correction officielle. Le site le présente comme « Corrigé proposé par SaadConcours, pas une correction officielle de la faculté » (bandeau en tête du corrigé) et **ne mentionne jamais l'IA**, nulle part sur les pages publiques (décision du 2026-10-10, voir `BANQUE_PROMPTS.md` §1.3). Chaque sujet de faculté porte la ligne « Sujet officiel du concours de la <établissement> », sauf les concours blancs et reconstitutions de SaadConcours. Toute donnée manquante ou illisible dans les sources disponibles est signalée explicitement dans le corrigé plutôt qu'inventée.
+**Corrigés.** Un corrigé, quand il existe, est établi par relecture croisée entre le scan réel et une transcription texte de la source citée dans `source`, avec vérification par recoupement des chiffres donnés dans l'énoncé : ce n'est pas une correction officielle. Le site le présente comme « Corrigé proposé par SaadConcours, pas une correction officielle de la faculté » (bandeau en tête du corrigé ; règles de rédaction : `BANQUE_PROMPTS.md` §1.3). Chaque sujet de faculté porte la ligne « Sujet officiel du concours de la <établissement> », sauf les concours blancs et reconstitutions de SaadConcours. Toute donnée manquante ou illisible dans les sources disponibles est signalée explicitement dans le corrigé plutôt qu'inventée.
 
 ## Application mobile
 

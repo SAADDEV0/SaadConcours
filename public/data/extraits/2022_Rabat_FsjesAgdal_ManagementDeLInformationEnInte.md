@@ -413,7 +413,7 @@ D. Une valeur numérique et affiche 1/2
 **70. La cellule A1 est nommée TVA. Je veux recopier la formule =A1*B1 dans une cellule quelconque tout en gardant la même valeur de A1. Je peux modifier la formule comme suit :**
 A. ="A1"*B1
 B. =TVA*B1
-C. =$TVA*B1
+C. <code>=&#36;TVA*B1</code>
 D. =A1*B1
 
 **71. L'expression =NB.SI(Notes;"<10") est une écriture :**
@@ -428,16 +428,16 @@ B. =SI(A1=>1,65;Bon;Mauvais)
 C. =SI(A1>1,65;"Bon";"Mauvais")
 D. =SI(A1<1,65;"Bon";"Mauvais")
 
-**73. La formule =A$1+B1, stockée en C3, est recopiée en C4. C4 contiendra la formule :**
+**73. La formule <code>=A&#36;1+B1</code>, stockée en C3, est recopiée en C4. C4 contiendra la formule :**
 A. A1+B1
-B. A$1+B2
-C. A$2+B1
-D. A$1+B4
+B. <code>A&#36;1+B2</code>
+C. <code>A&#36;2+B1</code>
+D. <code>A&#36;1+B4</code>
 
 **74. Je souhaite recopier la formule =total*C7 n'importe où, en conservant sa valeur d'origine. Je dois modifier la formule de la manière suivante :**
-A. =total*C$7
-B. =total*$C7
-C. =total*$C$7
+A. <code>=total*C&#36;7</code>
+B. <code>=total*&#36;C7</code>
+C. <code>=total*&#36;C&#36;7</code>
 
 **75. Que signifie l'affichage des signes ####### dans la cellule ?**
 A. La largeur de la colonne est trop étroite
