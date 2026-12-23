@@ -117,6 +117,7 @@ If it still pays under ~150 DH after 60 days, remove Ezoic: the speed and rankin
 | 2026-12-19 | **Deployed** `3c352a8`: adsProvider = ezoic, pilot `maths_cours, comptagen1_cours`, placeholder **101 provisional** (real number to set once Ezoic opens Placeholders). Live check: maths chapter has the slot + Ezoic scripts, no adsbygoogle.js; probas and home have no Ezoic; page still static (no x-opennext). Ezoic setup now « **Pending, no action required** »: Incubator review, up to 2 weeks, result by email | — |
 | 2026-12-19 | Real-user speed: `app/_shared/WebVitals.js` (Next's built-in `useReportWebVitals`, no new dependency) sends GA4 events `LCP` / `INP` / `CLS` (`value` in ms, CLS × 1000; `metric_rating`). Live after next deploy; read after 7 days | — |
 | 2026-12-19 | **Lab baseline, PageSpeed Insights mobile** (pagespeed.web.dev, before any Ezoic code). Pilot split proposed: test = maths, comptagen1; control = probas, micro | see table below |
+| 2026-12-23 | **Incubator refused the site** (told by Saad, reason not given); a refused site cannot reapply. `adsProvider` set back to `adsense`: no Ezoic script, slot or privacy section left on the site. Ezoic code kept, inactive | — |
 
 **PSI mobile baseline, 19 Dec 2026** (score · LCP · TBT · CLS · Speed Index). All pages: FCP 1.2 s.
 
