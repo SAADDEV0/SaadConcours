@@ -26,7 +26,7 @@ export async function GET(req) {
   }
 }
 
-// POST { path, name, body, token, lang, site (piège) }
+// POST { path, name, body, token, lang, site (piège), why (raison d'un 👎) }
 export async function POST(req) {
   const fakeOk = () => NextResponse.json({ ok: true, pending: true }, { headers: NO_STORE });
   const fail = (error, status = 400) => NextResponse.json({ error }, { status, headers: NO_STORE });
@@ -56,7 +56,7 @@ export async function POST(req) {
   if (!shortOk || !dayOk) return fail("Tu as envoyé beaucoup de commentaires : réessaie un peu plus tard.", 429);
 
   try {
-    const r = await addPending({ path, name: v.name, body: v.body, lang: body.lang, ip });
+    const r = await addPending({ path, name: v.name, body: v.body, lang: body.lang, ip, why: body.why });
     if (r.full) return fail("Les commentaires sont momentanément fermés, réessaie demain.", 503);
     if (r.duplicate) return NextResponse.json({ ok: true, pending: true }, { headers: NO_STORE });
     return NextResponse.json({ ok: true, pending: true, id: r.id }, { headers: NO_STORE });

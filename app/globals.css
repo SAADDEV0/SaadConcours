@@ -931,6 +931,27 @@ body:has(.wa-fab:not(.wa-fab-apercu)) footer.site-footer{padding-bottom:calc(22p
 .avis-utile-btn:focus-visible{outline:2px solid var(--accent); outline-offset:2px;}
 .avis-utile-up[aria-pressed="true"]{border-color:var(--green); background:var(--green-dim); color:var(--green);}
 .avis-utile-down[aria-pressed="true"]{border-color:var(--amber); background:var(--amber-dim); color:var(--amber);}
+/* Pop-up « Pourquoi ? » après un 👎 (<dialog> natif : focus, Échap et fond gérés par le navigateur). */
+.avis-pq{width:min(440px, calc(100vw - 32px)); max-height:calc(100dvh - 32px); margin:auto; padding:0; overflow:auto; border:1px solid var(--border); border-radius:var(--radius-lg); background:var(--bg-card); color:var(--text); box-shadow:var(--shadow-pop); text-align:start;}
+.avis-pq::backdrop{background:rgba(8,10,14,.6);}
+.avis-pq-box{padding:22px 20px 18px;}
+.avis-pq-t{margin:0 0 4px; font-size:1.2rem; font-weight:700; line-height:1.3; color:var(--text);}
+.avis-pq-aide{margin:0 0 14px; font-size:var(--fs-sm); line-height:1.5; color:var(--text-dim);}
+.avis-pq-choix{display:flex; flex-direction:column; gap:8px;}
+.avis-pq-raison{display:flex; align-items:center; gap:10px; min-height:44px; padding:8px 14px; border:1px solid var(--border-strong); border-radius:var(--radius); font-size:.95rem; font-weight:500; line-height:1.4; color:var(--text); cursor:pointer;}
+.avis-pq-raison input{flex:none; width:18px; height:18px; margin:0; accent-color:var(--accent-fill);}
+.avis-pq-raison:hover{border-color:var(--accent);}
+.avis-pq-raison:has(:checked){border-color:var(--accent); background:var(--accent-dim); color:var(--accent-ink);}
+/* 16px : en dessous, Safari iOS zoome sur le champ. */
+.avis-pq-txt{display:block; width:100%; box-sizing:border-box; margin:12px 0 0; padding:10px 14px; border:1px solid var(--border-strong); border-radius:var(--radius); background:var(--bg); color:var(--text); font:inherit; font-size:16px; line-height:1.4; resize:none;}
+.avis-pq-note, .avis-pq-err{margin:8px 0 0; font-size:var(--fs-sm); line-height:1.5; color:var(--text-dim);}
+.avis-pq-err{color:var(--red);}
+.avis-pq-bas{display:flex; justify-content:space-between; gap:10px; margin-top:14px;}
+.avis-pq-passer, .avis-pq-envoyer{min-height:44px; padding:0 20px; border:1px solid transparent; border-radius:var(--radius); font:inherit; font-size:.95rem; font-weight:600; cursor:pointer;}
+.avis-pq-passer{border-color:var(--border-strong); background:transparent; color:var(--text);}
+.avis-pq-passer:hover{border-color:var(--accent);}
+.avis-pq-envoyer{background:var(--accent-fill); color:#fff;}
+.avis-pq-envoyer:disabled{opacity:.45; cursor:not-allowed;}
 /* Questions et commentaires en bas des chapitres, sujets, articles, cahiers (Commentaires.js). */
 /* Questions fréquentes sous un chapitre (app/_shared/FaqChapitre.js) */
 .faq-ch{margin:28px 0 0; padding:20px; border:1px solid var(--border); border-radius:var(--radius); background:var(--bg-card); scroll-margin-top:calc(var(--header-h) + 16px);}

@@ -9,6 +9,7 @@ import {
   trackSearchMiss,
   trackEngagement,
   trackVote,
+  trackVoteWhy,
   checkRateLimitBulk,
   checkRateLimitLocal,
   getClientIp,
@@ -34,8 +35,14 @@ const MAX_EVENTS = 40;
 
 const SOURCE_RE = /^[a-z0-9._-]{1,32}$/;
 const PATH_RE = /^\/[a-zA-Z0-9\-_/]{0,180}$/;
-// Chapitres : /cours|droit/<module>/<chapitre> et /bac/<niveau>/<matière>/<chapitre>.
-const VOTE_PATH_RE = /^\/(?:(?:cours|droit)\/[^/]+\/[^/]+|bac\/[^/]+\/[^/]+\/[^/]+)$/;
+// Chapitres : /cours|droit/<module>/<chapitre>, /master/cours/<module>/<chapitre>,
+// /bac/<niveau>/<matière>/<chapitre> et /prepa/<option>/<module>/<chapitre>.
+const VOTE_PATH_RE = /^\/(?:(?:cours|droit|master\/cours)\/[^/]+\/[^/]+|(?:bac|prepa)\/[^/]+\/[^/]+\/[^/]+)$/;
+
+function votePath(raw) {
+  const path = sanitizePath(raw);
+  return path && VOTE_PATH_RE.test(path) ? path : null;
+}
 const AD_TYPES = ["view", "click"];
 const PDF_KINDS = ["concours", "cours", "evaluation"];
 // Appareil de la première page de session : m = mobile, t = tablette, d = ordinateur.
@@ -145,8 +152,17 @@ const HANDLERS = {
     limit: ["vote", 30, 3600],
     sharedLimit: true,
     run: (e) => {
-      const path = sanitizePath(e.path);
-      return path && VOTE_PATH_RE.test(path) ? trackVote(path, e.v, e.prev) : null;
+      const path = votePath(e.path);
+      return path ? trackVote(path, e.v, e.prev, e.why) : null;
+    },
+  },
+  // Raison d'un 👎 (pop-up « Pourquoi ? »), mêmes limites que le vote.
+  "vote-why": {
+    limit: ["vote-why", 30, 3600],
+    sharedLimit: true,
+    run: (e) => {
+      const path = votePath(e.path);
+      return path ? trackVoteWhy(path, e.why) : null;
     },
   },
   "search-miss": {

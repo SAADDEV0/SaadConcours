@@ -772,6 +772,7 @@
       "files": [
         "lib/comments.js",
         "app/_shared/Commentaires.js",
+        "lib/avisRaisons.js",
         "app/admin/_features/Comments.js",
         "app/_shared/FaqChapitre.js"
       ],
@@ -801,6 +802,7 @@
       ],
       "rules": [
         "Anti-spam (lib/comments.js header): bot filter, honeypot, signed form token (>= 4 s), 3/10 min + 10/day per IP, no links / phone numbers, duplicate check, pending queue capped at 300, moderation before publication.",
+        "Detail written in the \"Pourquoi ?\" pop-up after a 👎 (AvisUtile.js, reasons in lib/avisRaisons.js) is a comment by \"Un élève\": pending until approved in /admin/commentaires; the reason alone is only a counter (Statistiques › Avis).",
         "New page type with comments: add <Commentaires /> AND extend PATH_RE in lib/comments.js.",
         "FAQ entries are keyed by the chapter's path: when a chapter title (slug) changes, move its faq.json entries (recipe K6)."
       ]

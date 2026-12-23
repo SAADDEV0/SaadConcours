@@ -102,6 +102,8 @@ cachés, sans `extraits/` ni `news.json` (le dépôt, lui, reste complet).
   (statistiques) reste appelé par les visiteurs. Les avis 👍/👎 en bas des
   chapitres (`app/_shared/AvisUtile.js`) voyagent dans ce même lot : un vote
   = quelques lignes écrites dans la base KV (D1), résultats dans la console (Statistiques › Avis).
+  Un 👎 ouvre un pop-up « Pourquoi ? » que l'élève peut passer (raisons :
+  `lib/avisRaisons.js`) ; le détail qu'il écrit est un commentaire, à valider dans `/admin/commentaires`.
 
 En pratique, quand tu touches à une page publique :
 

@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import Icon from "../_ui/Icon";
 import { Alert, Empty, ErrorState, Hero, Skeleton, Tabs } from "../_ui/kit";
 import { useConfirm, useToast } from "../_ui/feedback";
+import { RAISONS } from "@/lib/avisRaisons";
 import { api } from "../_lib/api";
 import { useJson } from "../_lib/content";
 import { mutateJson } from "../_lib/repo";
@@ -97,6 +98,11 @@ function CommentCard({ c, pending, busy, inFaq, onApprove, onDelete, onReply, on
         <strong dir="auto">{c.name}</strong>
         <span className="ax-muted">{dateTimeFr(c.at)}</span>
         <span className="ax-pill">{sectionOf(c.path)}</span>
+        {c.why && (
+          <span className="ax-pill amber" title="Écrit dans le pop-up « Pourquoi ? » après un 👎 (raison visible ici seulement)">
+            👎 {RAISONS.find((r) => r.code === c.why)?.court || c.why}
+          </span>
+        )}
         <a href={`${c.path}#commentaires`} target="_blank" rel="noreferrer" className="ax-muted" style={{ overflowWrap: "anywhere" }}>
           {pageLabel(c.path)} <Icon name="external" size="sm" />
         </a>
@@ -265,7 +271,7 @@ export default function Comments() {
         title="Commentaires"
         stats={data ? [{ value: num(nPending), label: "en attente" }, { value: num(nPublished), label: "publiés" }] : []}
       >
-        Les questions des élèves sous les chapitres, sujets de concours, articles, cahiers et QCM. Rien n&apos;apparaît sur le site avant que tu cliques sur « Publier ».
+        Les questions des élèves sous les chapitres, sujets de concours, articles, cahiers et QCM, et les détails écrits après un 👎. Rien n&apos;apparaît sur le site avant que tu cliques sur « Publier ».
       </Hero>
 
       <Alert tone="info" title="Anti-spam déjà appliqué avant d'arriver ici">

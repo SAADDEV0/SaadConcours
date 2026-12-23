@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import Icon from "../../_ui/Icon";
 import { Seg, SectionTitle } from "../../_ui/kit";
 import { downloadText } from "../../_lib/api";
+import { RAISONS } from "@/lib/avisRaisons";
 import { matchQuery, num } from "../../_lib/format";
 import { labelForPath } from "../../_lib/labels";
 import { SITE, toCsv } from "./shared";
@@ -12,6 +13,8 @@ import { SITE, toCsv } from "./shared";
 // (app/_shared/AvisUtile.js). Compteurs depuis le lancement, sans période :
 // un avis vaut pour le chapitre tel qu'il est, pas pour un jour donné.
 // « À revoir d'abord » met en tête les chapitres où les 👎 pèsent le plus.
+// Sous un chapitre : les raisons données dans le pop-up « Pourquoi ? ». Les
+// détails écrits par les élèves arrivent dans /admin/commentaires, à valider.
 
 // En dessous, trop peu d'avis pour conclure (pastille grise).
 const MIN_AVIS = 3;
@@ -24,6 +27,16 @@ function pireDabord(a, b) {
   if (sa !== sb) return sa ? -1 : 1;
   if (sa && a.rate !== b.rate) return a.rate - b.rate;
   return b.down - a.down || b.total - a.total;
+}
+
+const COURT = Object.fromEntries(RAISONS.map((r) => [r.code, r.court]));
+
+// { erreur: 2, difficile: 1 } → « erreur 2 · difficile 1 »
+function raisonsTexte(why) {
+  return Object.entries(why || {})
+    .sort((a, b) => b[1] - a[1])
+    .map(([code, n]) => `${COURT[code] || code} ${num(n)}`)
+    .join(" · ");
 }
 
 export function VotesTab({ votes, content }) {
@@ -50,7 +63,7 @@ export function VotesTab({ votes, content }) {
   const down = rows.reduce((s, r) => s + r.down, 0);
 
   function exportCsv() {
-    downloadText(`avis-chapitres-${new Date().toISOString().slice(0, 10)}.csv`, toCsv(["chapitre", "adresse", "utile", "pas vraiment", "% utile"], list.map((r) => [r.label, `${SITE}${r.path}`, r.up, r.down, Math.round(r.rate * 100)])), "text/csv");
+    downloadText(`avis-chapitres-${new Date().toISOString().slice(0, 10)}.csv`, toCsv(["chapitre", "adresse", "utile", "pas vraiment", "% utile", "raisons"], list.map((r) => [r.label, `${SITE}${r.path}`, r.up, r.down, Math.round(r.rate * 100), raisonsTexte(r.why)])), "text/csv");
   }
 
   return (
@@ -82,6 +95,11 @@ export function VotesTab({ votes, content }) {
               <span className="ax-list-main">
                 <span className="ax-list-title">{r.label || r.path}</span>
                 <span className="ax-list-meta">{r.path}</span>
+                {r.why && (
+                  <span className="ax-list-meta" style={{ whiteSpace: "normal" }}>
+                    Pourquoi 👎 : {raisonsTexte(r.why)}
+                  </span>
+                )}
               </span>
               <span className={`ax-pill ${r.total < MIN_AVIS ? "" : r.rate >= 0.8 ? "green" : r.rate >= 0.5 ? "amber" : "red"}`} title={r.total < MIN_AVIS ? "Trop peu d'avis pour conclure" : undefined}>
                 {Math.round(r.rate * 100)} % utile

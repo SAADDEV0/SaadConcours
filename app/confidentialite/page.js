@@ -38,7 +38,7 @@ export default async function ConfidentialitePage() {
         <a href="/">Accueil</a> <span>/</span> <span>Confidentialité</span>
       </nav>
       <h1 style={{ fontSize: "1.5rem" }}>Confidentialité</h1>
-      <p style={{ ...P, fontSize: ".85rem" }}>Dernière mise à jour : 19 décembre 2026</p>
+      <p style={{ ...P, fontSize: ".85rem" }}>Dernière mise à jour : 23 décembre 2026</p>
       <p style={P}>
         SaadConcours est un site indépendant, sans compte utilisateur, édité par Saad (voir les{" "}
         <a href="/mentions-legales">mentions légales</a>), responsable des données décrites ici. Voici, précisément, ce
@@ -52,6 +52,13 @@ export default async function ConfidentialitePage() {
         dans la recherche qui ne donnent aucun résultat sont également comptés, afin de repérer les concours qui
         manquent au catalogue. Ces compteurs sont des totaux : ils ne contiennent ni nom, ni email, ni identifiant
         de compte.
+      </p>
+      <p style={P}>
+        En bas d&apos;un chapitre, tu peux dire s&apos;il t&apos;a été utile et, si ce n&apos;est pas le cas, pourquoi.
+        Ces réponses sont comptées sous forme de totaux. Si tu ajoutes un détail par écrit, il est traité comme un
+        commentaire, sans ton prénom : l&apos;administrateur le relit et peut le publier sous le chapitre. Il est
+        enregistré avec une adresse IP tronquée (voir ci-dessous), jamais affichée. N&apos;y écris pas
+        d&apos;informations personnelles.
       </p>
 
       <h2 style={H2}>Adresse IP et ville</h2>

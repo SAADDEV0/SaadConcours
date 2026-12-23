@@ -59,7 +59,7 @@ const TEXTES = {
   },
 };
 
-function cleanPath() {
+export function cleanPath() {
   let p = location.pathname;
   if (p.length > 1 && p.endsWith("/")) p = p.slice(0, -1);
   return p;
@@ -80,6 +80,15 @@ function writeMine(update) {
     const next = update(Array.isArray(all) ? all.filter((c) => c && Date.now() - c.at < MINE_TTL) : []);
     localStorage.setItem("sc_comments_mine", JSON.stringify(next.slice(-30)));
   } catch {}
+}
+
+// Détail écrit après un 👎 (AvisUtile.js) : même file de validation, affiché
+// « en attente » pour son auteur comme un commentaire envoyé d'ici.
+const MIEN_EVT = "sc-commentaire-mien";
+
+export function ajouterMien(c) {
+  writeMine((all) => [...all, c]);
+  window.dispatchEvent(new Event(MIEN_EVT));
 }
 
 function initiale(name) {
@@ -170,6 +179,12 @@ export default function Commentaires({ lang = "fr", type = "chapitre" }) {
     );
     io.observe(el);
     return () => io.disconnect();
+  }, []);
+
+  useEffect(() => {
+    const maj = () => setMine(readMine(cleanPath()));
+    window.addEventListener(MIEN_EVT, maj);
+    return () => window.removeEventListener(MIEN_EVT, maj);
   }, []);
 
   async function envoyer(e) {
