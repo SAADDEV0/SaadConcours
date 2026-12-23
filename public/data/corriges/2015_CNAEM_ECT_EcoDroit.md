@@ -1,4 +1,4 @@
-> Barème du sujet : 20 points pour l'économie (10 par partie) et 20 points pour le droit (8, 4 et 8). Le droit est traité avec le Dahir des obligations et contrats (DOC), le Code du travail (loi 65-99) et la loi 53-95 sur les juridictions de commerce.
+> Barème du sujet : 20 points pour l'économie (10 par partie) et 20 points pour le droit (8, 4 et 8). Le droit est traité avec le Dahir des obligations et contrats (DOC), le Code du travail (loi 65-99) et la loi 53-95 sur les juridictions de commerce, en vigueur en 2015. Depuis le 24 août 2026, la loi 58-25 la remplace : le tribunal de commerce juge les demandes de plus de **80 000 DH** (article 35), contre 20 000 DH auparavant. La réponse de la situation n° 2 reste la même.
 
 ## ÉPREUVE D'ÉCONOMIE
 

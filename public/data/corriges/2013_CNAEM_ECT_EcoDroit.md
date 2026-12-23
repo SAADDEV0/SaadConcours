@@ -1,4 +1,4 @@
-> Le droit est traité avec les textes applicables en 2013 : Code du travail, décret 2-04-469 sur le préavis, Dahir des obligations et contrats (DOC) et Code de procédure civile de 1974 (remplacé en août 2026 par la loi 58-25).
+> Le droit est traité avec les textes applicables en 2013 : Code du travail, décret 2-04-469 sur le préavis, Dahir des obligations et contrats (DOC), Code de procédure civile de 1974 et loi 53-95. Depuis le 24 août 2026, la loi 58-25 remplace ces deux derniers textes : litiges du travail (articles 33 et 67), tribunal de commerce au-delà de **80 000 DH** (article 35), contre 20 000 DH en 2013.
 
 ## ÉPREUVE D'ÉCONOMIE
 

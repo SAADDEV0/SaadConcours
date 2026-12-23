@@ -150,7 +150,15 @@ sujets en base (formats, langues, matières, facultés) : rien à retoucher quan
    ×2), puis `filigrane-scans.mjs`. Avec le canal max au lieu du gris, la même méthode efface aussi le
    surligneur jaune et le filigrane rose de fsjesmaster ; la ligne noire « www.fsjesmaster.com » se
    blanchit par un rectangle. Une photo de moins de 500 px trop dégradée : texte seul, `images: []`.
-5. Contrôles et fin de recette comme C1 (`audit-qcm.mjs`, miroirs, rendu, `npm run check`).
+5. **Texte abrogé depuis l'épreuve** (2026-12-23, loi 58-25 sur la procédure civile) : l'énoncé ne change jamais. Le corrigé
+   d'une épreuve passée garde le droit de sa date et reçoit, en dernier paragraphe du bandeau, une note
+   « **القانون الجاري به العمل اليوم :** … » (« **Droit en vigueur aujourd'hui :** … » en français) avec les articles actuels et
+   les règles qui ont changé. Un sujet de la session 2026-2027 se corrige avec la loi 58-25 : à la faculté de Charia de Fès
+   2026, la question 33 devient A et B (article 76 : requête écrite ou voie électronique ; la déclaration orale ne vaut plus
+   que devant le juge de proximité, article 332). Correspondances vérifiées, ancien CPC → loi 58-25 : 1 → 11, 16 → 27 et 28,
+   27 → 66, 28 → 67, 31 → 76, 37 → 83, 50 → 109, 55 → 117, 71 → 135, 111 → 181, 143 → 219, 212 → 274, 303 → 346, 335 → 358,
+   359 → 381, 379 → 402, 402 → 429, 448 → 470. Un numéro voisin ne suffit pas : la 274 change la règle du tribunal compétent.
+6. Contrôles et fin de recette comme C1 (`audit-qcm.mjs`, miroirs, rendu, `npm run check`).
    Commit : « Ajoute N concours de Masters de droit … ».
 
 ### C13 — Sujets du CNAEM (classes prépa ECT / ECS)

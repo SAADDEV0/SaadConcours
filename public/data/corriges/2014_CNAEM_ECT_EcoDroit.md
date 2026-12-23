@@ -1,4 +1,4 @@
-> Le droit est traité avec les textes applicables en 2014 : loi 17-97 sur la propriété industrielle, Dahir des obligations et contrats (DOC) et Code du travail. Depuis septembre 2025, la grève est aussi encadrée par la loi organique 97-15.
+> Le droit est traité avec les textes applicables en 2014 : loi 17-97 sur la propriété industrielle, Dahir des obligations et contrats (DOC) et Code du travail. Depuis septembre 2025, la grève est aussi encadrée par la loi organique 97-15. Depuis le 24 août 2026, l'article 35 de la loi 58-25 remplace l'article 5 de la loi 53-95 : le tribunal de commerce reste compétent.
 
 ## ÉPREUVE D'ÉCONOMIE
 

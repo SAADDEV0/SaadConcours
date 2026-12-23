@@ -1,4 +1,6 @@
 > Voici un plan détaillé, avec les textes à citer, et non une copie rédigée.
+>
+> **Droit en vigueur aujourd'hui :** depuis le 24 août 2026, la loi 58-25 relative à la procédure civile remplace la loi 53-95. Les juridictions de commerce existent toujours, et leur compétence est fixée par l'article 35 : l'argument de l'autonomie reste valable.
 
 ## 1. L'autonomie du droit commercial
 

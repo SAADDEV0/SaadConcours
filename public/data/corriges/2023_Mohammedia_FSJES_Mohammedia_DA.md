@@ -1,4 +1,6 @@
 > Le candidat traite une seule question : voici un plan détaillé de chacune.
+>
+> **Droit en vigueur aujourd'hui :** depuis le 24 août 2026, la loi 58-25 relative à la procédure civile remplace la loi 53-95. Son article 35 fixe la compétence des tribunaux de commerce, pour les demandes de plus de 80 000 DH.
 
 ## Question 1 : l'encadrement juridique de l'entreprise
 

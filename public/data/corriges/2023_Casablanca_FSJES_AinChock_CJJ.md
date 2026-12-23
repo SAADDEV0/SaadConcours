@@ -1,4 +1,6 @@
-> Voici un plan détaillé de dissertation ; il est écrit à la date de l'épreuve (2023), le projet de loi ayant évolué depuis.
+> Voici un plan détaillé de dissertation ; il est écrit à la date de l'épreuve (2023).
+>
+> **Droit en vigueur aujourd'hui :** le projet 02-23, censuré en partie par la Cour constitutionnelle en août 2025, a été suivi de la loi 58-25, publiée au Bulletin officiel du 23 février 2026 et en vigueur depuis le 24 août 2026. Elle abroge le Code de 1974. À citer : dépôt de la requête par voie électronique (article 76), notification à l'adresse de la carte nationale (article 86), pas de pourvoi en cassation jusqu'à 30 000 DH (article 375), juge de l'exécution (articles 474 et 476).
 
 ## Introduction
 

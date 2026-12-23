@@ -1,4 +1,4 @@
-> Le droit est traité avec les textes applicables en 2012 : Code du travail, Dahir des obligations et contrats (DOC), loi 17-97 sur la propriété industrielle et Code de procédure civile de 1974 (remplacé en août 2026 par la loi 58-25).
+> Le droit est traité avec les textes applicables en 2012 : Code du travail, Dahir des obligations et contrats (DOC), loi 17-97 sur la propriété industrielle, Code de procédure civile de 1974 et loi 53-95. Depuis le 24 août 2026, la loi 58-25 remplace ces deux derniers textes : litiges du travail (articles 33 et 67), tribunal de commerce (article 35).
 
 ## ÉPREUVE D'ÉCONOMIE
 
