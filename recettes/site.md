@@ -67,6 +67,8 @@ Plan, sources et niveaux de preuve : `PLAN_TAFEM.md`. L'espace Taalim reste supp
 - `node scripts/tafem/tester.mjs` : recalcule chaque modèle par une autre voie, 1 500 tirages. **Obligatoire** après
   toute modification des deux fichiers ci-dessus ou de la banque. Il vérifie aussi que « tout juste » donne le maximum
   affiché (une question neutralisée sort du total) et que le nombre de questions annoncé est bien celui du test.
+- Les 4 épreuves restent toujours séparées à l'écran (demande du 2026-12-23) : bandeau de couleur `TeteEpreuve.js`
+  (sujet et générateur) et menu collant `MenuEpreuves.js` (sujet). Jamais 100 questions à la suite sans titre.
 - Pages : `app/tafem/` (guide, `[epreuve]`, `sujets/[annee]`, `generateur`). PDF d'un sujet ou d'un test :
   `app/tafem/pdfTafem.js`, bouton `BoutonPdf.js` (fabriqué dans le navigateur, rien à déposer), sous la fenêtre commune « Ton PDF se prépare… » (`app/_shared/pdfPrepa.js`).
 

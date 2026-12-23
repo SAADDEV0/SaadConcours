@@ -5,6 +5,7 @@ import { mmss } from "../../_shared/genCommun";
 import { Icon } from "../../_shared/icons";
 import { EPREUVES, LETTRES, epreuveParCle, lienMethode, reponseDe, typeParCle, typesDe } from "../../../lib/tafem";
 import { pdfTafem } from "../pdfTafem";
+import TeteEpreuve, { plageDe } from "../TeteEpreuve";
 import { avecFenetrePdf } from "../../_shared/pdfPrepa";
 import { ORIGINES, construireTest, depuisHash, maximum, minutesPour, noter, versHash } from "../../../lib/tafemTirage";
 
@@ -333,6 +334,9 @@ export default function TafemClient({ stock, annees, manquantes = {} }) {
   // Un vrai sujet garde les numéros du livret, même quand des questions manquent.
   const vraiSujet = test?.reglages.mode === "sujet" && !test.revision;
   const debut = test ? test.etapes.slice(0, etape).reduce((n, e) => n + (e.questions?.length || 0), 0) : 0;
+  // Questions affichées, rangées par épreuve : la correction d'un sujet entier en compte 100.
+  const affichees = !test ? [] : (fini ? questions : courante.questions || []).map((q, i) => ({ q, n: vraiSujet ? q.n : (fini ? 0 : debut) + i + 1 }));
+  const groupes = EPREUVES.map((e) => ({ e, questions: affichees.filter(({ q }) => q.epreuve === e.key) })).filter((g) => g.questions.length);
   const nbFaits = (courante?.questions || []).filter((q) => reponses[q.id] !== undefined).length;
   const faibles = score ? Object.entries(score.parType).filter(([, s]) => s.total > 0).map(([k, s]) => ({ k, ...s, taux: s.justes / s.total })).sort((a, b) => a.taux - b.taux) : [];
 
@@ -608,8 +612,17 @@ export default function TafemClient({ stock, annees, manquantes = {} }) {
               </details>
             ))}
 
-          {(fini ? questions : courante.questions || []).map((q, i) => (
-            <CarteQuestion key={q.id} q={q} n={vraiSujet ? q.n : (fini ? 0 : debut) + i + 1} reponse={reponses[q.id]} corrige={fini || (immediat && reponses[q.id] !== undefined)} choisir={choisir} />
+          {groupes.map((g) => (
+            <section key={g.e.key} className={`tf-ep esp-c-${g.e.c}`}>
+              {(groupes.length > 1 || test.etapes.length > 1) && (
+                <TeteEpreuve e={g.e}>
+                  {g.questions.length > 1 ? `Questions ${plageDe(g.questions)}` : `Question ${g.questions[0].n}`}
+                </TeteEpreuve>
+              )}
+              {g.questions.map(({ q, n }) => (
+                <CarteQuestion key={q.id} q={q} n={n} reponse={reponses[q.id]} corrige={fini || (immediat && reponses[q.id] !== undefined)} choisir={choisir} />
+              ))}
+            </section>
           ))}
 
           {!fini && (

@@ -12,6 +12,8 @@ import { DUREES, EPREUVES, LETTRES } from "../../../../lib/tafem";
 import { SUJETS, lecturesDe, lireSujet, manquantesDe } from "../../../../lib/tafemDonnees";
 import Question from "../../Question";
 import BoutonPdf from "../../BoutonPdf";
+import MenuEpreuves from "../../MenuEpreuves";
+import TeteEpreuve, { plageDe } from "../../TeteEpreuve";
 
 export const dynamic = "force-static";
 export const revalidate = false;
@@ -54,6 +56,7 @@ export default async function SujetTafemPage(props) {
   const manque = s.manque || "leur page est absente de toutes les copies du livret que nous avons trouvées";
   const lectures = lecturesDe(s.annee);
   const autres = SUJETS.filter((x) => x.annee !== s.annee);
+  const parEpreuve = EPREUVES.map((e) => ({ ...e, questions: questions.filter((q) => q.epreuve === e.key) }));
 
   return (
     <>
@@ -87,7 +90,7 @@ export default async function SujetTafemPage(props) {
               <div className="bac-eyebrow">Concours d&apos;accès aux ENCG · Session {s.annee}</div>
               <h1>Sujet du TAFEM {s.annee} corrigé</h1>
               <p>
-                {manquantes.length ? `${questions.length} des 100 questions` : "Les 100 questions"} du test, dans l&apos;ordre du livret. Réponds d&apos;abord, puis ouvre la réponse : elle donne
+                {manquantes.length ? `${questions.length} des 100 questions` : "Les 100 questions"} du test, épreuve par épreuve, dans l&apos;ordre du livret. Réponds d&apos;abord, puis ouvre la réponse : elle donne
                 l&apos;explication et la méthode du type de question. Durée de cette session : {duree.total}.
               </p>
               {s.note && <p>{s.note}</p>}
@@ -118,56 +121,58 @@ export default async function SujetTafemPage(props) {
           </div>
 
           <main className="bac-main">
-            {EPREUVES.map((e) => (
-              <section key={e.key} id={e.slug} className="tf-type">
-                <div className="cd-card tf-prose">
-                  <h2>
-                    Épreuve {e.n} : {e.label}
-                  </h2>
-                  {e.key === "memorisation" && !lectures.length ? (
-                    <p>
-                      Le jour du test : {minLecture} minutes de lecture, puis {minReponses} minutes pour répondre à {e.nb} questions. Les
-                      deux textes portaient sur {s.textes[0].sujet}, et sur {s.textes[1].sujet}. Nous n&apos;avons pas ces questions.
-                      Pour t&apos;exercer : <a href="/tafem/generateur#e=memorisation">un texte au hasard</a> ou{" "}
-                      <a href={`/tafem/${e.slug}`}>la méthode de cette épreuve</a>.
-                    </p>
-                  ) : e.key === "memorisation" ? (
-                    <>
+            <MenuEpreuves epreuves={parEpreuve.map((e) => ({ slug: e.slug, court: e.court, c: e.c, plage: plageDe(e.questions) }))} />
+            {parEpreuve.map((e) => (
+              <section key={e.key} id={e.slug} className={`tf-type tf-ep esp-c-${e.c}`}>
+                <TeteEpreuve e={e}>
+                  {e.questions.length > 0 && `Questions ${plageDe(e.questions)} · `}
+                  {e.key === "memorisation" ? `${minLecture} min de lecture + ${minReponses} min de réponses` : `${duree[e.key]} minutes`} ·{" "}
+                  <a href={`/tafem/${e.slug}`}>Méthode de cette épreuve</a>
+                </TeteEpreuve>
+                {e.key === "memorisation" && (
+                  <div className="cd-card tf-prose">
+                    {!lectures.length ? (
                       <p>
-                        Le jour du test : {minLecture} minutes pour lire deux textes, puis {minReponses} minutes pour répondre à{" "}
-                        {e.nb} questions sans les revoir. Lis donc chaque texte ci-dessous, puis réponds sans remonter.
+                        Le jour du test : {minLecture} minutes de lecture, puis {minReponses} minutes pour répondre à {e.nb} questions. Les
+                        deux textes portaient sur {s.textes[0].sujet}, et sur {s.textes[1].sujet}. Nous n&apos;avons pas ces questions.
+                        Pour t&apos;exercer : <a href="/tafem/generateur#e=memorisation">un texte au hasard</a> ou{" "}
+                        <a href={`/tafem/${e.slug}`}>la méthode de cette épreuve</a>.
                       </p>
-                      <p>
-                        Les questions sont celles du concours. Les textes, eux, sont réécrits par nous à partir des faits demandés,
-                        car les articles d&apos;origine sont protégés par le droit d&apos;auteur :
-                      </p>
-                      <ul>
-                        {s.textes.map((t, i) => (
-                          <li key={i}>
-                            <strong>
-                              Texte {i + 1} (questions {i * 10 + 1} à {i * 10 + 10}) :
-                            </strong>{" "}
-                            {t.journal ? <cite>{t.journal}</cite> : "journal non indiqué"}
-                            {t.date ? `, ${t.date}` : ""}, sur {t.sujet}.
-                          </li>
-                        ))}
-                      </ul>
-                      <p>
-                        Pour t&apos;exercer dans les vraies conditions, avec un texte qui disparaît :{" "}
-                        <a href={`/tafem/generateur#e=${s.annee}`}>ce sujet avec chrono</a> ou{" "}
-                        <a href="/tafem/generateur#e=memorisation">un texte au hasard</a>.
-                      </p>
-                    </>
-                  ) : (
-                    <p>
-                      {e.nb} questions en {duree[e.key]} minutes
-                      {manquantes.length > 0 && questions.filter((q) => q.epreuve === e.key).length < e.nb
-                        ? `, dont ${e.nb - manquantes.length} ici (page des questions ${manquantes[0]} à ${manquantes[manquantes.length - 1]} introuvable)`
-                        : ""}
-                      . <a href={`/tafem/${e.slug}`}>Méthode de cette épreuve</a>
-                    </p>
-                  )}
-                </div>
+                    ) : (
+                      <>
+                        <p>
+                          Le jour du test : {minLecture} minutes pour lire deux textes, puis {minReponses} minutes pour répondre à{" "}
+                          {e.nb} questions sans les revoir. Lis donc chaque texte ci-dessous, puis réponds sans remonter.
+                        </p>
+                        <p>
+                          Les questions sont celles du concours. Les textes, eux, sont réécrits par nous à partir des faits demandés,
+                          car les articles d&apos;origine sont protégés par le droit d&apos;auteur :
+                        </p>
+                        <ul>
+                          {s.textes.map((t, i) => (
+                            <li key={i}>
+                              <strong>
+                                Texte {i + 1} (questions {i * 10 + 1} à {i * 10 + 10}) :
+                              </strong>{" "}
+                              {t.journal ? <cite>{t.journal}</cite> : "journal non indiqué"}
+                              {t.date ? `, ${t.date}` : ""}, sur {t.sujet}.
+                            </li>
+                          ))}
+                        </ul>
+                        <p>
+                          Pour t&apos;exercer dans les vraies conditions, avec un texte qui disparaît :{" "}
+                          <a href={`/tafem/generateur#e=${s.annee}`}>ce sujet avec chrono</a> ou{" "}
+                          <a href="/tafem/generateur#e=memorisation">un texte au hasard</a>.
+                        </p>
+                      </>
+                    )}
+                  </div>
+                )}
+                {e.key !== "memorisation" && e.questions.length < e.nb && (
+                  <p className="tf-note">
+                    {e.questions.length} questions sur {e.nb} : les questions {manquantes[0]} à {manquantes[manquantes.length - 1]} sont introuvables.
+                  </p>
+                )}
                 {e.key === "memorisation"
                   ? lectures.map((t, i) => (
                       <Fragment key={t.id}>
@@ -183,35 +188,33 @@ export default async function SujetTafemPage(props) {
                             livret.
                           </p>
                         </div>
-                        {questions
-                          .filter((q) => q.epreuve === e.key && (q.n <= 10 ? 0 : 1) === i)
+                        {e.questions
+                          .filter((q) => (q.n <= 10 ? 0 : 1) === i)
                           .map((q) => (
                             <Question key={q.id} q={q} titre={`Question ${q.n}`} />
                           ))}
                       </Fragment>
                     ))
-                  : questions.filter((q) => q.epreuve === e.key).map((q) => <Question key={q.id} q={q} titre={`Question ${q.n}`} />)}
+                  : e.questions.map((q) => <Question key={q.id} q={q} titre={`Question ${q.n}`} />)}
               </section>
             ))}
 
             <section id="grille" className="cd-card tf-prose tf-type">
               <h2>Grille des réponses</h2>
-              {EPREUVES.filter((e) => questions.some((q) => q.epreuve === e.key)).map((e) => (
+              {parEpreuve.filter((e) => e.questions.length).map((e) => (
                 <div key={e.key} className="tf-grille-bloc">
                   <h3>
                     <a href={`#${e.slug}`}>{e.label}</a>
                   </h3>
                   <ol className="tf-grille">
-                    {questions
-                      .filter((q) => q.epreuve === e.key)
-                      .map((q) => (
-                        <li key={q.n}>
-                          <a href={`#q${q.n}`}>
-                            {q.n} <strong>{q.bonne === null ? "–" : LETTRES[q.bonne]}</strong>
-                            {q.reserve ? "*" : ""}
-                          </a>
-                        </li>
-                      ))}
+                    {e.questions.map((q) => (
+                      <li key={q.n}>
+                        <a href={`#q${q.n}`}>
+                          {q.n} <strong>{q.bonne === null ? "–" : LETTRES[q.bonne]}</strong>
+                          {q.reserve ? "*" : ""}
+                        </a>
+                      </li>
+                    ))}
                   </ol>
                 </div>
               ))}
