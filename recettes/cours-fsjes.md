@@ -498,6 +498,9 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   gardés avec leurs identifiants, 34 points nouveaux tirés des polycopiés et TD de la FSJES Aïn Chock (fdc.ma), puis le cahier
   (V2, 2e édition). Pièges de comptes trouvés dans l'ancienne version : amende à moins d'un an en 4505 (et non 4508), terrain en
   2930, reprise sur titres en 7392, ristourne sur services en 7129. Chaque numéro se vérifie dans le PCGE, puis dans le cahier.
+  `Analyse Financière S4 refaits et fais cahier de preparation` (2026-12-23) → `analysefin_cours` (commit 716a07f), 10 chapitres
+  gardés avec leurs identifiants, puis le premier cahier du module (V2). Le cahier reprend les chapitres du cours et y renvoie,
+  avec des entreprises et des chiffres nouveaux.
 - Modifier : éditer `content` (respecter la convention), ou le fichier de compléments, puis
   contrôle [§1.9](controle-cours.md#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06)
   (`node scripts/controle-cours.mjs <id>`) : une réécriture est l'occasion de remettre les chiffres
