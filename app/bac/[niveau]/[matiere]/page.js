@@ -9,6 +9,8 @@ import { BAC_MATIERES_PUBLIEES, bacNiveauInfo, findBacMatiere, bacMatiereHref, b
 import { NATIONAL_SOURCES, bacNationauxSeries, bacNationalPdf, bacNationalDocLabel } from "../../../../lib/bacNationaux";
 import { Icon } from "../../../_shared/icons";
 import BacFiliereChoix from "../../BacFiliereChoix";
+import { Bareme, Chiffres, Partie, PastilleMatiere } from "../../BacUi";
+import { bacMatStyle } from "../../../_shared/categoryStyle";
 import ChaineWhatsapp from "../../../_shared/ChaineWhatsapp";
 import { getSettings } from "@/lib/store";
 
@@ -17,8 +19,6 @@ const SITE_URL = "https://www.saadconcours.space";
 export const dynamic = "force-static";
 export const revalidate = false;
 export const dynamicParams = false;
-
-const RESSOURCES = ["Cours", "Exercices", "Résumé", "QCM"];
 
 export function generateStaticParams() {
   return BAC_MATIERES_PUBLIEES.map((m) => ({ niveau: m.niveau, matiere: m.slug }));
@@ -42,39 +42,6 @@ function docCourt(d) {
   return [d.type === "sujet" ? "Sujet" : "Corrigé", d.part, d.langue?.toUpperCase()].filter(Boolean).join(" ");
 }
 
-const points = (n) => `${String(n).replace(".", ",")} point${n >= 2 ? "s" : ""}`;
-
-// Un chapitre pas encore rédigé n'a pas de page (voir generateStaticParams du
-// chapitre) : titre seul, sans lien ni badge « Bientôt ».
-function ListeChapitres({ m, chapitres, contenu }) {
-  return (
-    <ol className="bac-chap-list">
-      {chapitres.map((c) => (
-        <li key={c.slug}>
-          {contenu[c.slug] ? (
-            <a className="bac-chap-row" href={bacChapitreHref(m, c)}>
-              <span className="bac-chap-num">{c.numero}</span>
-              <span className="bac-chap-title">{c.titre}</span>
-              <span className="bac-chap-res">
-                {RESSOURCES.map((r) => (
-                  <span key={r} className="bac-res-chip on">
-                    {r}
-                  </span>
-                ))}
-              </span>
-            </a>
-          ) : (
-            <div className="bac-chap-row">
-              <span className="bac-chap-num">{c.numero}</span>
-              <span className="bac-chap-title">{c.titre}</span>
-            </div>
-          )}
-        </li>
-      ))}
-    </ol>
-  );
-}
-
 const SESSION_LABEL = { normale: "Normale", rattrapage: "Rattrapage" };
 
 export default async function BacMatierePage(props) {
@@ -89,7 +56,8 @@ export default async function BacMatierePage(props) {
   // (/bac/.../examens/<id>) : 289 pages de ~90 mots autour d'un seul PDF,
   // le profil exact du « low value content » refusé par AdSense.
   const series = bacNationauxSeries(niveau, matiere);
-  const nbExamens = new Set(series.flatMap((s) => s.annees.flatMap((a) => [a.normale, a.rattrapage].filter(Boolean)))).size;
+  const sessions = (serie) => serie.annees.reduce((n, a) => n + (a.normale ? 1 : 0) + (a.rattrapage ? 1 : 0), 0);
+  const nbExamens = series.reduce((n, serie) => n + sessions(serie), 0);
   const sourcesCorriges = [
     ...new Set(series.flatMap((s) => s.annees.flatMap((a) => [a.normale, a.rattrapage].filter(Boolean).flatMap((e) => e.docs.map((d) => d.src))))),
   ]
@@ -132,200 +100,155 @@ export default async function BacMatierePage(props) {
       <ChromeInit />
       <div dangerouslySetInnerHTML={{ __html: chromeHtml({ active: "bac" }) }} />
 
-      <div className="bac-space" data-fil={m.plans ? "se" : undefined} suppressHydrationWarning>
+      <div className={`bac-space b2 b2-matiere esp-c-${bacMatStyle(m.slug).couleur}`} data-fil={m.plans ? "se" : undefined} suppressHydrationWarning>
         <div className="bac-wrap">
-          <nav className="cd-breadcrumb">
+          <nav className="cd-breadcrumb" aria-label="Fil d'Ariane">
             <a href="/">Accueil</a> <span>/</span> <a href={`/bac/${niveau}`}>Cours Bac · {niv.label}</a> <span>/</span>{" "}
             <span {...bacTextDir(m)}>{m.court}</span>
           </nav>
 
-          <div className="bac-mat-hero">
-            <div className="bac-mat-hero-body">
-              <div className="bac-eyebrow">
-                {niv.label} · {niv.filieres.map((f) => f.code.toUpperCase()).join(" & ")}
+          <section className="b2-hero">
+            <div className="b2-hero-texte">
+              <div className="b2-hero-titre">
+                <PastilleMatiere m={m} size={28} />
+                <h1 {...bacTextDir(m)}>{m.nom}</h1>
               </div>
-              <h1 {...bacTextDir(m)}>{m.nom}</h1>
               <p {...bacTextDir(m)}>{m.description}</p>
-              <div className="bac-hero-stats">
-                {vues.map((v) => (
-                  <span key={v.classe} className={`bac-stat ${v.classe}`}>
-                    <strong>{v.chapitres.length}</strong> chapitres{v.f ? ` en ${v.f.court}` : ""}
-                  </span>
-                ))}
-                {!m.plans && (
-                  <span className="bac-stat">
-                    <strong>{m.nbUnites}</strong> unité{m.nbUnites > 1 ? "s" : ""}
-                  </span>
-                )}
-                {nbExamens > 0 &&
-                  series.map((s) => (
-                    <span key={s.filiere.code} className={`bac-stat${m.plans ? ` bac-fil-${s.filiere.code}` : ""}`}>
-                      <strong>{s.annees.reduce((n, a) => n + (a.normale ? 1 : 0) + (a.rattrapage ? 1 : 0), 0)}</strong> {examen.pluriel.toLowerCase()}
-                    </span>
-                  ))}
-              </div>
+            </div>
+            <div className="b2-panneau">
+              {m.plans && <BacFiliereChoix filieres={niv.filieres.map(({ code, court, label }) => ({ code, court, label }))} defaut="se" />}
               {vues.map((v) => {
                 const premier = v.chapitres.find((c) => contenu[c.slug]);
-                return premier ? (
-                  <div key={v.classe} className={`sp-hero-actions ${v.classe}`}>
-                    {/* Devient « Reprendre : … » si l'élève a déjà lu un chapitre
-                       de cette matière (chromeScript, progression locale). */}
-                    <a className="sp-btn primary" href={bacChapitreHref(m, premier)} data-resume-link={bacMatiereHref(m)}>
-                      Commencer le chapitre {premier.numero} <Icon name="arrow-right" size={18} />
-                    </a>
+                const nbSujets = series.filter((serie) => !v.f || serie.filiere.code === v.f.code).reduce((n, serie) => n + sessions(serie), 0);
+                return (
+                  <div key={v.classe} className={v.classe}>
+                    <Chiffres
+                      items={[
+                        [v.chapitres.filter((c) => contenu[c.slug]).length, "chapitres"],
+                        v.f ? [m.plans[v.f.code].length, "parties"] : [m.nbUnites, m.nbUnites > 1 ? "unités" : "unité"],
+                        ...(nbSujets > 0 ? [[nbSujets, "sujets nationaux"]] : []),
+                      ]}
+                    />
+                    <div className="b2-actions">
+                      {/* Devient « Reprendre : … » si l'élève a déjà lu un chapitre
+                         de cette matière (chromeScript, progression locale). */}
+                      {premier && (
+                        <a className="sp-btn primary" href={bacChapitreHref(m, premier)} data-resume-link={bacMatiereHref(m)}>
+                          Commencer le chapitre {premier.numero} <Icon name="arrow-right" size={18} />
+                        </a>
+                      )}
+                      {nbSujets > 0 && (
+                        <a className="sp-btn" href="#examens">
+                          <Icon name="file-pen" size={18} /> {examen.pluriel}
+                        </a>
+                      )}
+                    </div>
                   </div>
-                ) : null;
+                );
               })}
             </div>
-          </div>
+          </section>
 
-          {m.plans && <BacFiliereChoix filieres={niv.filieres.map(({ code, court, label }) => ({ code, court, label }))} defaut="se" />}
-
-          <div className="bac-mat-layout">
-            <aside className="bac-side">
-              <div className="bac-side-card">
-                <div className="bac-side-title">Sommaire</div>
-                {m.plans
-                  ? vues.map(({ f, classe }) =>
-                      m.plans[f.code].map((p) => (
-                        <a key={`${f.code}-${p.numero}`} href={`#${f.code}-${p.numero}`} className={`bac-side-link ${classe}`}>
-                          {p.titre}
-                          <span>{p.chapitres.length} ch.</span>
-                        </a>
-                      )),
-                    )
-                  : m.semestres.map((s) => (
-                      <a key={s.code} href={`#${s.code}`} className="bac-side-link">
-                        {s.label}
-                        <span>{s.unites.reduce((n, u) => n + u.chapitres.length, 0)} ch.</span>
-                      </a>
-                    ))}
-                {nbExamens > 0 && (
-                  <a href="#examens" className="bac-side-link">
-                    {examen.pluriel}
-                    <span>{nbExamens}</span>
-                  </a>
-                )}
-              </div>
-            </aside>
-
-            <main className="bac-main">
-              {m.plans
-                ? vues.map(({ f, classe }) => (
-                    <section key={f.code} className={`bac-semestre ${classe}`} aria-label={`Programme ${f.label}`}>
-                      <h2 className="bac-semestre-title">
-                        <span className="bac-semestre-code">{f.court}</span>
-                        Programme {f.label}
-                      </h2>
-                      <p className="bac-nat-note">
-                        Parties et barème du cadre de référence de l&apos;examen national {f.court}, sur 20.{" "}
-                        <a href={bacFiliereHref(niveau, f.code)}>Voir toutes les matières de la filière {f.court}</a>.
-                      </p>
+          <main>
+            {m.plans
+              ? vues.map(({ f, classe }) => (
+                  <section key={f.code} className={`b2-section ${classe}`} aria-label={`Programme ${f.label}`}>
+                    <h2>Programme {f.label}</h2>
+                    <p className="b2-intro">
+                      Parties et barème du cadre de référence de l&apos;examen national {f.court}.{" "}
+                      <a href={bacFiliereHref(niveau, f.code)}>Voir toutes les matières de la filière {f.court}</a>
+                    </p>
+                    <div className="b2-programme">
+                      <Bareme parties={m.plans[f.code]} titre={`Barème du national ${f.court}, sur 20`} ancre={(p) => `#${f.code}-${p.numero}`} />
                       {m.plans[f.code].map((p) => (
-                        <div key={p.numero} id={`${f.code}-${p.numero}`} className="bac-unite bac-partie">
-                          <div className="bac-unite-head">
-                            <span className="bac-unite-num">
-                              Partie {p.numero}
-                              {p.points && ` · ${points(p.points)}${p.avec ? ` (${p.avec})` : ""}`}
-                            </span>
-                            <h3>{p.titre}</h3>
-                          </div>
-                          <ListeChapitres m={m} chapitres={p.chapitres} contenu={contenu} />
-                        </div>
+                        <Partie
+                          key={p.numero}
+                          m={m}
+                          id={`${f.code}-${p.numero}`}
+                          surtitre={`Partie ${p.numero}`}
+                          titre={p.titre}
+                          note={p.points}
+                          avec={p.avec}
+                          chapitres={p.chapitres}
+                          contenu={contenu}
+                          propre={(c) => c.filieres.length === 1 && `${f.court} seulement`}
+                        />
                       ))}
-                    </section>
-                  ))
-                : m.semestres.map((s) => (
-                    <section key={s.code} id={s.code} className="bac-semestre">
-                      <h2 className="bac-semestre-title">
-                        <span className="bac-semestre-code">{s.code}</span>
-                        {s.label}
-                      </h2>
-
+                    </div>
+                  </section>
+                ))
+              : m.semestres.map((s) => (
+                  <section key={s.code} id={s.code} className="b2-section">
+                    <h2>{s.label}</h2>
+                    <div className="b2-programme">
                       {s.unites.map((u) => (
-                        <div key={u.numero} className="bac-unite" {...bacTextDir(m)}>
-                          <div className="bac-unite-head">
-                            {m.lang !== "ar" && <span className="bac-unite-num">Unité {u.numero}</span>}
-                            <h3>{u.titre}</h3>
-                          </div>
-                          <ListeChapitres m={m} chapitres={u.chapitres} contenu={contenu} />
-                        </div>
+                        <Partie key={u.numero} m={m} surtitre={m.lang !== "ar" ? `Unité ${u.numero}` : null} titre={u.titre} chapitres={u.chapitres} contenu={contenu} />
                       ))}
-                    </section>
-                  ))}
+                    </div>
+                  </section>
+                ))}
 
-              {nbExamens > 0 && (
-                <section id="examens" className="bac-semestre">
-                  <h2 className="bac-semestre-title">
-                    <span className="bac-semestre-code">
-                    <Icon name="trophy" size={16} />
-                  </span>
-                    {examen.label}
-                  </h2>
-                  <p className="bac-nat-note">
-                    Les sujets de l&apos;examen national des sessions précédentes, en PDF, avec leur corrigé quand il est
-                    disponible. Traite le sujet en temps limité avant d&apos;ouvrir le corrigé.
-                  </p>
-                  {series.map((serie) => (
-                    <div key={serie.filiere.code} className={`bac-nat-serie${m.plans ? ` bac-fil-${serie.filiere.code}` : ""}`}>
-                      <h3 className="bac-nat-serie-title">
-                        <span className="bac-nat-fil">{serie.filiere.court}</span> {serie.filiere.label}
-                      </h3>
-                      {serie.note && <p className="bac-nat-note">{serie.note}</p>}
-                      <div className="bac-exam-grid bac-exam-grid-docs">
-                        {serie.annees.map((a) => (
-                          <div key={a.annee} className="bac-exam">
-                            <div className="bac-exam-year">{a.annee}</div>
-                            <div className="bac-exam-sessions">
-                              {["normale", "rattrapage"].map((ses) =>
-                                a[ses] ? (
-                                  <div key={ses} className="bac-exam-ses">
-                                    <div className="bac-exam-ses-label">{SESSION_LABEL[ses]}</div>
-                                    <div className="bac-exam-ses-links">
-                                      {a[ses].docs.map((d) => (
-                                        <a
-                                          key={d.file}
-                                          href={bacNationalPdf(d)}
-                                          target="_blank"
-                                          rel="noopener"
-                                          className="on"
-                                          title={`${bacNationalDocLabel(d)} — ${m.court} ${a.annee}, session ${SESSION_LABEL[ses].toLowerCase()} (PDF)`}
-                                        >
-                                          {docCourt(d)}
-                                        </a>
-                                      ))}
-                                    </div>
-                                  </div>
-                                ) : (
-                                  <span key={ses}>{SESSION_LABEL[ses]} —</span>
-                                )
+            {nbExamens > 0 && (
+              <section id="examens" className="b2-section">
+                <h2>{examen.label}</h2>
+                <p className="b2-intro">
+                  Les sujets des sessions précédentes, en PDF, avec leur corrigé quand il est disponible. Traite le sujet en
+                  temps limité avant d&apos;ouvrir le corrigé.
+                </p>
+                {series.map((serie) => (
+                  <div key={serie.filiere.code} className={`b2-serie${m.plans ? ` bac-fil-${serie.filiere.code}` : ""}`}>
+                    <h3>
+                      <span className={`b2-code b2-code-${serie.filiere.code}`}>{serie.filiere.court}</span> {serie.filiere.label}
+                    </h3>
+                    {serie.note && <p className="b2-intro">{serie.note}</p>}
+                    <ul className="b2-sujets">
+                      {serie.annees.map((a) => (
+                        <li key={a.annee}>
+                          <strong className="b2-annee">{a.annee}</strong>
+                          {["normale", "rattrapage"].map((ses) => (
+                            <div key={ses} className="b2-session">
+                              <span className="b2-session-nom">{SESSION_LABEL[ses]}</span>
+                              {a[ses] ? (
+                                a[ses].docs.map((d) => (
+                                  <a
+                                    key={d.file}
+                                    href={bacNationalPdf(d)}
+                                    target="_blank"
+                                    rel="noopener"
+                                    className={`b2-pdf${d.type === "sujet" ? "" : " corrige"}`}
+                                    title={`${bacNationalDocLabel(d)} — ${m.court} ${a.annee}, session ${SESSION_LABEL[ses].toLowerCase()} (PDF)`}
+                                  >
+                                    {docCourt(d)}
+                                  </a>
+                                ))
+                              ) : (
+                                <span className="b2-absent">Non publiée en ligne</span>
                               )}
                             </div>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
+                          ))}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+                <p className="bac-nat-source">
+                  Sujets : Ministère de l&apos;Éducation nationale, Centre national des examens. PDF et corrigés (éléments de
+                  réponse officiels ou corrigés d&apos;enseignants) :{" "}
+                  {sourcesCorriges.map((s, k) => (
+                    <span key={s.nom}>
+                      {k > 0 && ", "}
+                      <a href={s.url} target="_blank" rel="noopener nofollow">
+                        {s.nom}
+                      </a>
+                    </span>
                   ))}
-                  <p className="bac-nat-legend">Les sessions grisées ne sont pas publiées en ligne.</p>
-                  <p className="bac-nat-source">
-                    Sujets : Ministère de l&apos;Éducation nationale, Centre national des examens. PDF et corrigés
-                    (éléments de réponse officiels ou corrigés d&apos;enseignants) :{" "}
-                    {sourcesCorriges.map((s, k) => (
-                      <span key={s.nom}>
-                        {k > 0 && ", "}
-                        <a href={s.url} target="_blank" rel="noopener nofollow">
-                          {s.nom}
-                        </a>
-                      </span>
-                    ))}
-                    .
-                  </p>
-                </section>
-              )}
+                  .
+                </p>
+              </section>
+            )}
 
-              <ChaineWhatsapp settings={settings} ar={m.lang === "ar"} />
-            </main>
-          </div>
+            <ChaineWhatsapp settings={settings} ar={m.lang === "ar"} />
+          </main>
         </div>
       </div>
 

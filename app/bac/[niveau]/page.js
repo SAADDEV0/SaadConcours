@@ -1,13 +1,16 @@
 import { notFound } from "next/navigation";
 import { chromeHtml, footerHtml } from "../../_shared/chrome";
 import ChromeInit from "../../_shared/ChromeInit";
-import { BAC_NIVEAUX, BAC_GROUPES, bacNiveauInfo, bacMatieres, bacMatiereHref, bacFiliereHref, bacChapitresFiliere, bacTextDir } from "../../../lib/bacProgramme";
+import { BAC_NIVEAUX, bacNiveauInfo, bacMatieres, bacMatiereHref, bacFiliereHref, bacChapitresFiliere, bacTextDir } from "../../../lib/bacProgramme";
 import { breadcrumbJsonLd, collectionJsonLd } from "../../_shared/listingSchema";
 import JsonLd from "../../_shared/JsonLd";
 import { clampDescription } from "../../_shared/seoText";
 import { Icon } from "../../_shared/icons";
 import { contenuOuvert } from "../../../lib/espaces";
 import { getBacMatiereEffectif } from "../../../lib/bacContenuEffectif";
+import { bacNationauxSeries } from "../../../lib/bacNationaux";
+import { MarquerFiliere } from "../BacFiliereChoix";
+import { PastilleMatiere, partiePrincipale, pluriel, points } from "../BacUi";
 
 export const dynamic = "force-static";
 export const revalidate = false;
@@ -34,27 +37,40 @@ function descriptionDe(info) {
   );
 }
 
-function MatiereCard({ m, nb }) {
+// Carte d'une matière. Quand son programme change avec la filière, une ligne
+// par filière : ses chapitres et la partie la plus notée au national.
+function MatiereCard({ m, nb, filieres }) {
   return (
-    <a className="bac-mat-card" href={bacMatiereHref(m)}>
-      <span className="bac-mat-body">
-        <span className="bac-mat-name" {...bacTextDir(m)}>
+    <a className={`b2-mat${m.plans ? " b2-mat-double" : ""}`} href={bacMatiereHref(m)}>
+      <span className="b2-mat-tete">
+        <PastilleMatiere m={m} />
+        <span className="b2-mat-nom" {...bacTextDir(m)}>
           {m.nom}
         </span>
-        <span className="bac-mat-desc" {...bacTextDir(m)}>
-          {m.description}
-        </span>
-        <span className="bac-mat-meta">
-          {m.plans ? (
-            <span>
-              {nb(m, "se")} chapitres en SE · {nb(m, "sgc")} en SGC
-            </span>
-          ) : (
-            <span>{m.chapitres.length} chapitres · commun SE et SGC</span>
-          )}
-          {m.examen && <span className="bac-badge">{m.examen.badge}</span>}
-        </span>
       </span>
+      <span className="b2-mat-desc" {...bacTextDir(m)}>
+        {m.description}
+      </span>
+      {m.plans ? (
+        <span className="b2-mat-plans">
+          {filieres.map((f) => {
+            const forte = partiePrincipale(m.plans[f.code]);
+            return (
+              <span key={f.code} className="b2-mat-plan">
+                <span className={`b2-code b2-code-${f.code}`}>{f.court}</span>
+                <span>
+                  <strong>{nb(m, f.code)} chapitres</strong>
+                  <span>
+                    Le plus noté : {forte.titre} ({points(forte.points)})
+                  </span>
+                </span>
+              </span>
+            );
+          })}
+        </span>
+      ) : (
+        <span className="b2-mat-pied">{pluriel(nb(m), "chapitre")}</span>
+      )}
     </a>
   );
 }
@@ -69,6 +85,22 @@ export default async function BacNiveauPage(props) {
   const contenus = Object.fromEntries(await Promise.all(matieres.map(async (m) => [m.slug, await getBacMatiereEffectif(niveau, m.slug)])));
   const nb = (m, filiere) => (filiere ? bacChapitresFiliere(m, filiere) : m.chapitres).filter((c) => contenus[m.slug][c.slug]).length;
   const totalChapitres = matieres.reduce((n, m) => n + nb(m), 0);
+  const propres = matieres.filter((m) => m.plans);
+  const communes = matieres.filter((m) => !m.plans);
+  // Sujets de l'examen national : par matière, une série par filière (ou commune).
+  const examens = matieres
+    .map((m) => {
+      const series = bacNationauxSeries(niveau, m.slug).map((serie) => ({
+        filiere: serie.filiere,
+        nb: serie.annees.reduce((n, a) => n + (a.normale ? 1 : 0) + (a.rattrapage ? 1 : 0), 0),
+        annees: serie.annees.map((a) => Number(a.annee)),
+      }));
+      const annees = series.flatMap((x) => x.annees);
+      return { m, series, de: Math.min(...annees), a: Math.max(...annees) };
+    })
+    .filter((x) => x.series.length);
+  const nbSujets = (filiere) =>
+    examens.reduce((n, x) => n + x.series.filter((serie) => !filiere || serie.filiere.code === filiere || serie.filiere.code === "commun").reduce((k, serie) => k + serie.nb, 0), 0);
   const niveauxPublies = BAC_NIVEAUX.filter((n) => n.available);
 
   return (
@@ -87,77 +119,123 @@ export default async function BacNiveauPage(props) {
       <ChromeInit />
       <div dangerouslySetInnerHTML={{ __html: chromeHtml({ active: "bac" }) }} />
 
-      <div className="bac-space">
+      <MarquerFiliere />
+      <div className="bac-space b2">
         <div className="bac-wrap">
-
-          <section className="bac-hero">
-            <h1>Cours {info.label} Sciences Économiques & Gestion</h1>
-            <p>Chaque matière est découpée en chapitres, comme en classe. Pour chaque chapitre : le cours, des exercices, un résumé et un QCM, et pour les matières de l'examen national, les sujets des sessions précédentes.</p>
-            <div className="bac-hero-stats">
-              <span className="bac-stat">
-                <strong>{matieres.length}</strong> matières
-              </span>
-              <span className="bac-stat">
-                <strong>{totalChapitres}</strong> chapitres
-              </span>
-              <span className="bac-stat">
-                <strong>{info.filieres.length}</strong> filière{info.filieres.length > 1 ? "s" : ""}
-              </span>
+          <section className="b2-hero b2-hero-accueil">
+            <div className="b2-hero-texte">
+              <h1>Cours {info.label} Sciences Économiques & Gestion</h1>
+              <p>
+                Chaque matière est découpée en chapitres, comme en classe : le cours, des exercices corrigés, un résumé et un
+                QCM. Et pour les matières du national, les sujets des sessions précédentes.
+              </p>
+              <div className="bac-hero-stats">
+                <span className="bac-stat">
+                  <strong>{matieres.length}</strong> matières
+                </span>
+                <span className="bac-stat">
+                  <strong>{totalChapitres}</strong> chapitres
+                </span>
+                <a className="bac-stat" href="#examens">
+                  <strong>{nbSujets()}</strong> sujets nationaux
+                </a>
+              </div>
             </div>
+
+            {/* La 2ème Bac se divise en deux filières : on choisit d'abord la sienne. */}
+            {info.filieres.length > 1 && (
+              <div className="b2-filieres">
+                <h2>Choisis ta filière</h2>
+                {info.filieres.map((f) => (
+                  <a key={f.code} className={`b2-filiere b2-filiere-${f.code}`} href={bacFiliereHref(niveau, f.code)}>
+                    <span className="b2-filiere-code" aria-hidden="true">
+                      {f.court}
+                    </span>
+                    <span className="b2-filiere-corps">
+                      <strong>
+                        {f.label} <em>Ta filière</em>
+                      </strong>
+                      <span>{f.accroche}</span>
+                      <span className="b2-filiere-nb">
+                        {matieres.reduce((n, m) => n + nb(m, f.code), 0)} chapitres · {nbSujets(f.code)} sujets nationaux
+                      </span>
+                    </span>
+                    <Icon name="arrow-right" size={20} />
+                  </a>
+                ))}
+              </div>
+            )}
           </section>
 
           {/* Seuls les niveaux publiés : un onglet « Bientôt » est un marqueur de
              site en construction (voir BAC_NIVEAUX). */}
           {niveauxPublies.length > 1 && (
-            <div className="bac-year-tabs" role="tablist" aria-label="Année">
+            <nav className="bac-year-tabs" aria-label="Année">
               {niveauxPublies.map((n) => (
-                <a key={n.code} href={`/bac/${n.code}`} className={`bac-year-tab${n.code === niveau ? " active" : ""}`} role="tab" aria-selected={n.code === niveau}>
+                <a key={n.code} href={`/bac/${n.code}`} className={`bac-year-tab${n.code === niveau ? " active" : ""}`} aria-current={n.code === niveau ? "page" : undefined}>
                   {n.label}
                 </a>
               ))}
-            </div>
+            </nav>
           )}
 
-          {/* La 2ème Bac se divise en deux filières : on choisit d'abord la sienne. */}
-          {info.filieres.length > 1 && (
-            <section className="bac-group">
-              <h2 className="bac-section-title">Choisis ta filière</h2>
-              <div className="bac-mat-grid bac-fil-grid">
-                {info.filieres.map((f) => (
-                  <a key={f.code} className="bac-mat-card bac-fil-card" href={bacFiliereHref(niveau, f.code)}>
-                    <span className="bac-mat-body">
-                      <span className="bac-nat-fil">{f.court}</span>
-                      <span className="bac-mat-name">{f.label}</span>
-                      <span className="bac-mat-desc">{f.presentation}</span>
-                      <span className="bac-mat-meta">
-                        <span>
-                          {matieres.length} matières · {matieres.reduce((n, m) => n + nb(m, f.code), 0)} chapitres
-                        </span>
-                      </span>
-                    </span>
-                  </a>
+          {propres.length > 0 && (
+            <section className="b2-section">
+              <h2>Les matières qui changent avec la filière</h2>
+              <p className="b2-intro">Programme, barème et examen national différents en SE et en SGC.</p>
+              <div className="b2-grille b2-grille-3">
+                {propres.map((m) => (
+                  <MatiereCard key={m.slug} m={m} nb={nb} filieres={info.filieres} />
                 ))}
               </div>
             </section>
           )}
 
-          {BAC_GROUPES.map((g) => {
-            const list = matieres.filter((m) => m.groupe === g.code);
-            if (!list.length) return null;
-            return (
-              <section key={g.code} className="bac-group">
-                <h2 className="bac-section-title">{g.label}</h2>
-                <div className="bac-mat-grid">
-                  {list.map((m) => (
-                    <MatiereCard key={m.slug} m={m} nb={nb} />
-                  ))}
-                </div>
-              </section>
-            );
-          })}
+          <section className="b2-section">
+            <h2>{propres.length > 0 ? "Les matières communes" : "Les matières"}</h2>
+            {propres.length > 0 && <p className="b2-intro">Le même cours et les mêmes chapitres pour les deux filières.</p>}
+            <div className="b2-grille b2-grille-4">
+              {communes.map((m) => (
+                <MatiereCard key={m.slug} m={m} nb={nb} filieres={info.filieres} />
+              ))}
+            </div>
+          </section>
+
+          {examens.length > 0 && (
+            <section className="b2-section" id="examens">
+              <h2>Examens nationaux</h2>
+              <p className="b2-intro">
+                Les sujets de {Math.min(...examens.map((x) => x.de))} à {Math.max(...examens.map((x) => x.a))}, sessions normale
+                et de rattrapage, en PDF, avec leur corrigé quand il est disponible.
+              </p>
+              <ul className="b2-exam-liste">
+                {examens.map(({ m, series, de, a }) => (
+                  <li key={m.slug}>
+                    <a href={`${bacMatiereHref(m)}#examens`}>
+                      <PastilleMatiere m={m} size={20} />
+                      <span className="b2-exam-nom">
+                        <strong>{m.nom}</strong>
+                        <span>
+                          {de} à {a}
+                        </span>
+                      </span>
+                      <span className="b2-exam-nb">
+                        {series.map((serie) => (
+                          <span key={serie.filiere.code}>
+                            <span className={`b2-code b2-code-${serie.filiere.code}`}>{serie.filiere.court}</span> {serie.nb} sujets
+                          </span>
+                        ))}
+                      </span>
+                      <Icon name="chevron-right" size={18} />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           {contenuOuvert("tafem") && (
-            <a className="gen-promo" href="/tafem" style={{ marginTop: 28 }}>
+            <a className="gen-promo" href="/tafem">
               <span className="gen-promo-icon" aria-hidden="true">
                 <Icon name="trophy" size={24} />
               </span>
