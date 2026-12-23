@@ -26,10 +26,27 @@ const CONCOURS = {
   CPGE: { icone: "target", couleur: "gold" },
 };
 
+// Matières du 2ème Bac (lib/bacProgramme.js), par slug : même code de couleurs
+// que la Licence (économie bleu, compta vert d'eau, management orange…).
+const BAC = {
+  "economie-generale-statistiques": { icone: "trend", couleur: "sky" },
+  "economie-organisation-administrative-entreprises": { icone: "building", couleur: "orange" },
+  "comptabilite-mathematiques-financieres": { icone: "calculator", couleur: "teal" },
+  droit: { icone: "scale", couleur: "indigo" },
+  "informatique-de-gestion": { icone: "laptop", couleur: "gold" },
+  mathematiques: { icone: "ruler", couleur: "violet" },
+  anglais: { icone: "languages", couleur: "rose" },
+  philosophie: { icone: "bulb", couleur: "green" },
+};
+
 const DEFAUT = { icone: "book-open", couleur: "indigo" };
 
 export function coursCatStyle(code) {
   return COURS[code] || DEFAUT;
+}
+
+export function bacMatStyle(slug) {
+  return BAC[slug] || DEFAUT;
 }
 
 export function concoursCatStyle(code) {

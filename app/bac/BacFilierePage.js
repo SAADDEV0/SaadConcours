@@ -3,11 +3,13 @@ import ChromeInit from "../_shared/ChromeInit";
 import JsonLd from "../_shared/JsonLd";
 import { breadcrumbJsonLd, collectionJsonLd } from "../_shared/listingSchema";
 import { clampDescription } from "../_shared/seoText";
-import { BAC_GROUPES, bacNiveauInfo, bacMatieres, bacMatiereHref, bacChapitreHref, bacChapitresFiliere, bacFiliere, bacFiliereHref, bacTextDir } from "../../lib/bacProgramme";
+import { bacNiveauInfo, bacMatieres, bacMatiereHref, bacChapitresFiliere, bacFiliere, bacFiliereHref, bacTextDir } from "../../lib/bacProgramme";
 import { bacNationauxMatiere } from "../../lib/bacNationaux";
 import { getBacMatiereEffectif } from "../../lib/bacContenuEffectif";
 import { Icon } from "../_shared/icons";
 import { RetenirFiliere } from "./BacFiliereChoix";
+import { Bareme, Chiffres, Partie, PastilleMatiere, pluriel } from "./BacUi";
+import { bacMatStyle } from "../_shared/categoryStyle";
 
 // Page d'une filière du 2ème Bac (/bac/2bac/sciences-economiques et
 // /bac/2bac/sciences-gestion-comptable) : son programme, matière par matière,
@@ -15,8 +17,6 @@ import { RetenirFiliere } from "./BacFiliereChoix";
 // communs aux deux filières mènent à la même page de cours.
 
 const NIVEAU = "2bac";
-
-const points = (n) => `${String(n).replace(".", ",")} point${n >= 2 ? "s" : ""}`;
 
 function descriptionDe(f) {
   return clampDescription(
@@ -33,23 +33,6 @@ export function metadataFiliere(code) {
     description: descriptionDe(f),
     alternates: { canonical: bacFiliereHref(NIVEAU, code) },
   };
-}
-
-function LigneChapitre({ m, c, numero, redige, autre }) {
-  const corps = (
-    <>
-      <span className="bac-chap-num">{numero}</span>
-      <span className="bac-chap-title">{c.titre}</span>
-      {!c.filieres.includes(autre.code) && <span className="bac-badge">Propre à la filière</span>}
-    </>
-  );
-  return redige ? (
-    <a className="bac-chap-row" href={bacChapitreHref(m, c)}>
-      {corps}
-    </a>
-  ) : (
-    <div className="bac-chap-row">{corps}</div>
-  );
 }
 
 export default async function BacFilierePage({ code }) {
@@ -88,99 +71,100 @@ export default async function BacFilierePage({ code }) {
       <RetenirFiliere code={code} />
       <div dangerouslySetInnerHTML={{ __html: chromeHtml({ active: "bac" }) }} />
 
-      <div className="bac-space">
+      <div className="bac-space b2">
         <div className="bac-wrap">
-          <nav className="cd-breadcrumb">
+          <nav className="cd-breadcrumb" aria-label="Fil d'Ariane">
             <a href="/">Accueil</a> <span>/</span> <a href={`/bac/${NIVEAU}`}>Cours Bac · {niv.label}</a> <span>/</span> <span>{f.court}</span>
           </nav>
 
-          <div className="bac-mat-hero">
-            <div className="bac-mat-hero-body">
-              <div className="bac-eyebrow">
-                {niv.label} · Filière {f.court}
+          <section className="b2-hero">
+            <div className="b2-hero-texte">
+              <div className="b2-hero-titre">
+                <span className={`b2-filiere-code b2-filiere-code-${code}`} aria-hidden="true">
+                  {f.court}
+                </span>
+                <h1>2ème Bac {f.label}</h1>
               </div>
-              <h1>2ème Bac {f.label}</h1>
               <p>{f.presentation}</p>
-              <div className="bac-hero-stats">
-                <span className="bac-stat">
-                  <strong>{matieres.length}</strong> matières
-                </span>
-                <span className="bac-stat">
-                  <strong>{nbChapitres}</strong> chapitres rédigés
-                </span>
-                <span className="bac-stat">
-                  <strong>{nbSujets}</strong> sujets nationaux
-                </span>
-              </div>
             </div>
-          </div>
+            <div className="b2-panneau">
+              <nav className="b2-choix" aria-label="Filière">
+                {niv.filieres.map((x) => (
+                  <a key={x.code} href={bacFiliereHref(NIVEAU, x.code)} className={`b2-choix-btn${x.code === code ? " active" : ""}`} aria-current={x.code === code ? "page" : undefined}>
+                    <strong>{x.court}</strong>
+                    <span>{x.label}</span>
+                  </a>
+                ))}
+              </nav>
+              <Chiffres
+                items={[
+                  [matieres.length, "matières"],
+                  [nbChapitres, "chapitres"],
+                  [nbSujets, "sujets nationaux"],
+                ]}
+              />
+            </div>
+          </section>
 
-          <nav className="bac-year-tabs" aria-label="Filière">
-            {niv.filieres.map((x) => (
-              <a key={x.code} href={bacFiliereHref(NIVEAU, x.code)} className={`bac-year-tab${x.code === code ? " active" : ""}`} aria-current={x.code === code ? "page" : undefined}>
-                {x.label}
-              </a>
-            ))}
-          </nav>
-
-          <section className="bac-group">
-            <h2 className="bac-section-title">Les matières propres à la filière {f.court}</h2>
-            <p className="bac-nat-note">
+          <section className="b2-section">
+            <h2>Les matières propres à la filière {f.court}</h2>
+            <p className="b2-intro">
               Ces trois matières ont un programme et un examen national différents de ceux de la filière {autre.label}. Le
-              barème indiqué est celui du cadre de référence de l&apos;examen national, sur 20 ; la présentation de la copie
-              compte pour un demi-point.
+              barème est celui du cadre de référence de l&apos;examen national, sur 20.
             </p>
             {propres.map(({ m, contenu, sujets }) => (
-              <article key={m.slug} className="bac-fil-mat" id={m.slug}>
-                <div className="bac-fil-mat-head">
-                  <h3>
-                    <a href={bacMatiereHref(m)}>{m.nom}</a>
-                  </h3>
-                  <span className="bac-mat-meta">
+              <article key={m.slug} className={`b2-programme esp-c-${bacMatStyle(m.slug).couleur}`} id={m.slug}>
+                <header className="b2-programme-tete">
+                  <PastilleMatiere m={m} />
+                  <div>
+                    <h3>
+                      <a href={bacMatiereHref(m)}>{m.nom}</a>
+                    </h3>
                     <span>{bacChapitresFiliere(m, code).length} chapitres</span>
-                    <span className="bac-dot">·</span>
-                    <a href={`${bacMatiereHref(m)}#examens`}>{sujets} sujets nationaux {f.court}</a>
-                  </span>
-                </div>
-                {m.plans[code].map((p) => (
-                  <div key={p.numero} className="bac-unite">
-                    <div className="bac-unite-head">
-                      <span className="bac-unite-num">
-                        Partie {p.numero}
-                        {p.points && ` · ${points(p.points)}${p.avec ? ` (${p.avec})` : ""}`}
-                      </span>
-                      <h4>{p.titre}</h4>
-                    </div>
-                    <ol className="bac-chap-list">
-                      {p.chapitres.map((c) => (
-                        <li key={c.slug}>
-                          <LigneChapitre m={m} c={c} numero={c.numero} redige={Boolean(contenu[c.slug])} autre={autre} />
-                        </li>
-                      ))}
-                    </ol>
                   </div>
+                  {sujets > 0 && (
+                    <a className="b2-lien" href={`${bacMatiereHref(m)}#examens`}>
+                      <Icon name="file-pen" size={17} /> {sujets} sujets nationaux
+                    </a>
+                  )}
+                </header>
+                <Bareme parties={m.plans[code]} titre={`Barème du national ${f.court}, sur 20`} ancre={(p) => `#${m.slug}-${p.numero}`} />
+                {m.plans[code].map((p) => (
+                  <Partie
+                    key={p.numero}
+                    m={m}
+                    id={`${m.slug}-${p.numero}`}
+                    surtitre={`Partie ${p.numero}`}
+                    titre={p.titre}
+                    note={p.points}
+                    avec={p.avec}
+                    chapitres={p.chapitres}
+                    contenu={contenu}
+                    propre={(c) => !c.filieres.includes(autre.code) && `${f.court} seulement`}
+                    Titre="h4"
+                  />
                 ))}
               </article>
             ))}
           </section>
 
-          <section className="bac-group">
-            <h2 className="bac-section-title">Les matières communes aux deux filières</h2>
-            <div className="bac-mat-grid">
-              {communes.map(({ m, sujets }) => (
-                <a key={m.slug} className="bac-mat-card" href={bacMatiereHref(m)}>
-                  <span className="bac-mat-body">
-                    <span className="bac-mat-name" {...bacTextDir(m)}>
+          <section className="b2-section">
+            <h2>Les matières communes aux deux filières</h2>
+            <div className="b2-grille b2-grille-4">
+              {communes.map(({ m, contenu, sujets }) => (
+                <a key={m.slug} className="b2-mat" href={bacMatiereHref(m)}>
+                  <span className="b2-mat-tete">
+                    <PastilleMatiere m={m} />
+                    <span className="b2-mat-nom" {...bacTextDir(m)}>
                       {m.nom}
                     </span>
-                    <span className="bac-mat-desc" {...bacTextDir(m)}>
-                      {m.description}
-                    </span>
-                    <span className="bac-mat-meta">
-                      <span>{m.chapitres.length} chapitres</span>
-                      <span className="bac-dot">·</span>
-                      <span>{sujets > 0 ? `${sujets} sujets nationaux` : BAC_GROUPES.find((g) => g.code === m.groupe)?.label}</span>
-                    </span>
+                  </span>
+                  <span className="b2-mat-desc" {...bacTextDir(m)}>
+                    {m.description}
+                  </span>
+                  <span className="b2-mat-pied">
+                    {pluriel(m.chapitres.filter((c) => contenu[c.slug]).length, "chapitre")}
+                    {sujets > 0 && ` · ${sujets} sujets nationaux`}
                   </span>
                 </a>
               ))}

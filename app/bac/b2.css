@@ -1,0 +1,282 @@
+/* =====================================================================
+   Espace 2ème Bac (/bac/2bac…) — refonte 2026-12-23.
+
+   Chargée par app/bac/layout.js, donc sur ces pages seulement. Tout est
+   sous .b2 : bac.css et space.css servent à tout le site et ne changent pas.
+   Jetons de globals.css uniquement.
+
+   Couleurs : l'orange du Bac pour les actions ; la couleur de la matière
+   (--esp, app/_shared/categoryStyle.js) pour sa pastille, son barème et ses
+   numéros ; le rouge pour les corrigés seulement.
+   ===================================================================== */
+
+/* ---------- En-tête : le texte à gauche, le choix à droite ---------- */
+.b2-hero{
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(0,440px); gap:28px 44px; align-items:center;
+  padding:32px; margin-bottom:44px; border-radius:24px;
+  background:linear-gradient(115deg, var(--page-tint), var(--bg-card) 78%);
+  border:1px solid color-mix(in srgb, var(--accent-fill) 18%, transparent);
+}
+.b2-hero h1{font-size:clamp(1.75rem, 1.3rem + 1.7vw, 2.6rem); font-weight:700; line-height:1.1; letter-spacing:-.03em; margin:0;}
+.b2-hero-accueil h1{font-size:clamp(1.9rem, 1.3rem + 2.3vw, 3rem);}
+.b2-hero-texte > p{margin:14px 0 0; max-width:62ch; font-size:1.0625rem; line-height:1.6; color:var(--text-dim);}
+.b2-hero-texte .bac-hero-stats{margin:20px 0 0;}
+.b2 a.bac-stat{text-decoration:none;}
+.b2 a.bac-stat:hover{box-shadow:inset 0 0 0 1px var(--accent);}
+.b2-hero-titre{display:flex; align-items:center; gap:18px;}
+.b2-hero-titre > .ico-badge{width:60px; height:60px; border-radius:17px; background:var(--esp-fill); color:#fff;}
+
+.b2-panneau{padding:18px; border-radius:18px; background:var(--bg-card); border:1px solid var(--border);}
+
+/* Choix SE / SGC : deux moitiés égales. */
+.b2-choix{display:grid; grid-template-columns:1fr 1fr; gap:4px; padding:4px; border-radius:14px; background:color-mix(in srgb, var(--text) 7%, transparent);}
+.b2 .b2-choix-btn{
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1px; min-height:52px; padding:6px 4px;
+  border:none; border-radius:11px; background:transparent; color:var(--text-dim); font:inherit; line-height:1.25;
+  text-align:center; text-decoration:none; cursor:pointer; transition:background-color .15s ease, color .15s ease;
+}
+.b2-choix-btn strong{font-family:var(--font-head); font-size:1.05rem;}
+.b2-choix-btn span{font-size:.75rem;}
+.b2 .b2-choix-btn:hover{color:var(--text);}
+.b2 .b2-choix-btn.active{background:var(--accent-fill); color:#fff;}
+
+.b2-chiffres{list-style:none; display:flex; margin:0; padding:0;}
+.b2-chiffres li{flex:1; display:flex; flex-direction:column; align-items:center; gap:2px; padding:0 6px; text-align:center;}
+.b2-chiffres li + li{border-left:1px solid var(--border);}
+.b2-chiffres strong{font-family:var(--font-head); font-size:1.7rem; line-height:1.1; letter-spacing:-.02em; font-variant-numeric:tabular-nums;}
+.b2-chiffres span{font-size:.82rem; color:var(--text-dim);}
+.b2-choix + .b2-chiffres, .b2-choix ~ div > .b2-chiffres{margin-top:18px;}
+.b2-actions{display:flex; flex-direction:column; gap:8px; margin-top:18px;}
+.b2-actions .sp-btn{white-space:normal; line-height:1.3; text-align:center; padding-top:9px; padding-bottom:9px;}
+
+/* ---------- Filières : un code, une couleur ---------- */
+.b2-code{ flex-shrink:0;
+  display:inline-flex; align-items:center; justify-content:center; min-width:40px; padding:2px 8px; border-radius:7px;
+  font-size:.78rem; font-weight:700; line-height:1.5; white-space:nowrap;
+  background:color-mix(in srgb, var(--text) 8%, transparent); color:var(--text-dim);
+}
+.b2-code-se{background:var(--c-sky-tint); color:var(--c-sky);}
+.b2-code-sgc{background:var(--c-teal-tint); color:var(--c-teal);}
+
+.b2-filieres{display:flex; flex-direction:column; gap:10px;}
+.b2-filieres h2{margin:0 0 2px; font-size:1.125rem;}
+.b2 .b2-filiere{
+  --fil:var(--c-sky); --fil-fill:var(--c-sky-fill);
+  display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:16px; padding:16px;
+  border-radius:18px; background:var(--bg-card); border:1px solid var(--border); color:var(--text); text-decoration:none;
+  transition:border-color .15s ease, transform .15s ease;
+}
+.b2 .b2-filiere-sgc{--fil:var(--c-teal); --fil-fill:var(--c-teal-fill);}
+.b2 .b2-filiere:hover{border-color:var(--fil-fill); transform:translateY(-2px);}
+.b2-filiere > .ic-wrap{color:var(--fil);}
+.b2-filiere-code{
+  display:grid; place-items:center; flex-shrink:0; width:66px; height:66px; border-radius:17px;
+  background:var(--fil-fill, var(--c-sky-fill)); color:#fff; font-family:var(--font-head); font-size:1.35rem; font-weight:700; letter-spacing:-.02em;
+}
+.b2-filiere-code-sgc{background:var(--c-teal-fill);}
+.b2-filiere-corps{display:flex; flex-direction:column; gap:4px; min-width:0; font-size:.9rem; line-height:1.45; color:var(--text-dim);}
+.b2-filiere-corps strong{display:flex; flex-wrap:wrap; align-items:center; gap:4px 8px; font-family:var(--font-head); font-size:1.1rem; line-height:1.25; color:var(--text);}
+.b2-filiere-corps em{display:none; padding:2px 8px; border-radius:999px; background:var(--fil-fill); color:#fff; font-family:var(--font); font-size:.72rem; font-style:normal; font-weight:600; white-space:nowrap;}
+.b2[data-mienne="se"] .b2-filiere-se, .b2[data-mienne="sgc"] .b2-filiere-sgc{border-color:var(--fil-fill);}
+.b2[data-mienne="se"] .b2-filiere-se em, .b2[data-mienne="sgc"] .b2-filiere-sgc em{display:inline-block;}
+.b2-filiere-nb{font-size:.84rem; color:var(--text-faint);}
+
+/* ---------- Sections ---------- */
+.b2-section{margin-bottom:48px; scroll-margin-top:calc(var(--header-h) + 24px);}
+.b2-section > h2{margin:0 0 6px; font-size:1.5rem; font-weight:700; line-height:1.25;}
+.b2-intro{margin:0 0 18px; max-width:96ch; font-size:.95rem; color:var(--text-dim);}
+.b2 .b2-intro a{color:var(--accent); font-weight:600;}
+.b2-section > h2 + :not(p){margin-top:16px;}
+
+/* ---------- Cartes de matière ---------- */
+.b2-grille{display:grid; gap:14px;}
+.b2-grille-3{grid-template-columns:repeat(3, minmax(0,1fr));}
+.b2-grille-4{grid-template-columns:repeat(4, minmax(0,1fr));}
+.b2 .b2-mat{
+  display:flex; flex-direction:column; gap:12px; padding:20px; border-radius:18px;
+  background:var(--bg-card); border:1px solid var(--border); color:var(--text); text-decoration:none;
+  transition:border-color .15s ease, transform .15s ease, box-shadow .15s ease;
+}
+.b2 .b2-mat:hover{border-color:color-mix(in srgb, var(--accent-fill) 55%, var(--border)); transform:translateY(-2px); box-shadow:var(--shadow-md);}
+.b2-mat-tete{display:flex; align-items:center; gap:13px;}
+.b2-mat .ico-badge, .b2-programme-tete .ico-badge{width:46px; height:46px; border-radius:13px;}
+.b2-mat:hover .ico-badge{background:var(--esp-fill); color:#fff;}
+.b2-mat-nom{font-family:var(--font-head); font-size:1.1rem; font-weight:700; line-height:1.25; letter-spacing:-.015em; text-wrap:balance;}
+.b2-mat-desc{font-size:.9rem; line-height:1.5; color:var(--text-dim);}
+.b2-mat-pied{margin-top:auto; font-size:.86rem; font-weight:600; color:var(--text-dim);}
+.b2-mat-plans{display:flex; flex-direction:column; gap:12px; margin-top:auto; padding-top:14px; border-top:1px solid var(--border);}
+.b2-mat-plan{display:grid; grid-template-columns:46px minmax(0,1fr); gap:12px; align-items:start; font-size:.84rem; line-height:1.45;}
+.b2-mat-plan > span:last-child{display:flex; flex-direction:column; color:var(--text-dim);}
+.b2-mat-plan strong{font-size:.92rem; color:var(--text);}
+
+/* ---------- Examens nationaux : liste de l'accueil ---------- */
+.b2-exam-liste{list-style:none; margin:0; padding:0; border-radius:18px; overflow:hidden; background:var(--bg-card); border:1px solid var(--border);}
+.b2-exam-liste li + li{border-top:1px solid var(--border);}
+.b2-exam-liste a{display:grid; grid-template-columns:auto minmax(0,1fr) auto auto; align-items:center; gap:14px; min-height:66px; padding:10px 18px; text-decoration:none;}
+.b2-exam-liste a:hover{background:color-mix(in srgb, var(--accent-fill) 6%, transparent);}
+.b2-exam-liste .ico-badge{width:40px; height:40px; border-radius:12px;}
+.b2-exam-liste a > .ic-wrap{color:var(--text-faint);}
+.b2-exam-nom{display:flex; flex-direction:column; line-height:1.35;}
+.b2-exam-nom span{font-size:.84rem; color:var(--text-faint); font-variant-numeric:tabular-nums;}
+.b2-exam-nb{display:flex; flex-wrap:wrap; justify-content:flex-end; gap:6px 20px; font-size:.88rem; color:var(--text-dim); font-variant-numeric:tabular-nums;}
+.b2-exam-nb > span{white-space:nowrap;}
+.b2-exam-nb .b2-code{margin-right:4px;}
+
+/* ---------- Programme d'une matière : barème puis parties ---------- */
+.b2-programme{border-radius:20px; overflow:clip; background:var(--bg-card); border:1px solid var(--border); scroll-margin-top:calc(var(--header-h) + 24px);}
+.b2-programme + .b2-programme{margin-top:22px;}
+.b2-programme-tete{display:flex; align-items:center; gap:14px; padding:20px 24px 0;}
+.b2-programme-tete > div{flex:1; min-width:0; line-height:1.35;}
+.b2-programme-tete h3{margin:0; font-size:1.25rem; line-height:1.25;}
+.b2-programme-tete h3 a{text-decoration:none;}
+.b2-programme-tete h3 a:hover{color:var(--esp);}
+.b2-programme-tete div > span{font-size:.88rem; color:var(--text-dim);}
+.b2 .b2-lien{display:inline-flex; align-items:center; gap:7px; min-height:40px; padding:0 14px; border-radius:999px; background:color-mix(in srgb, var(--text) 7%, transparent); font-size:.88rem; font-weight:600; text-decoration:none; white-space:nowrap;}
+.b2 .b2-lien:hover{background:var(--esp-tint); color:var(--esp);}
+
+.b2-bareme{padding:20px 24px 22px;}
+.b2-bareme-titre{display:flex; flex-wrap:wrap; justify-content:space-between; gap:2px 20px; margin-bottom:10px; font-size:.88rem;}
+.b2-bareme-titre span{color:var(--text-dim);}
+.b2-bareme-barre{list-style:none; display:flex; gap:3px; margin:0; padding:0;}
+.b2-bareme-barre li{flex:1 1 0; min-width:0;}
+.b2 .b2-bareme-barre a{
+  display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:58px; padding:6px 2px; border-radius:6px;
+  background:var(--esp-tint); color:var(--esp); line-height:1.25; text-align:center; text-decoration:none; transition:box-shadow .15s ease;
+}
+.b2-bareme-barre li:first-child a{border-radius:14px 6px 6px 14px;}
+.b2-bareme-barre li:last-child a{border-radius:6px 14px 14px 6px;}
+.b2 .b2-bareme-barre a:hover{box-shadow:inset 0 0 0 2px var(--esp-fill);}
+.b2 .b2-bareme-barre a.max{background:var(--esp-fill); color:#fff;}
+.b2-bareme-pts{font-family:var(--font-head); font-size:1.2rem; font-weight:700; font-variant-numeric:tabular-nums;}
+.b2-bareme-nom{max-width:100%; font-size:.76rem; font-weight:500; white-space:nowrap;}
+
+.b2-partie{display:grid; grid-template-columns:270px minmax(0,1fr); gap:8px 28px; padding:20px 24px; scroll-margin-top:calc(var(--header-h) + 12px);}
+.b2-partie + .b2-partie, .b2-bareme + .b2-partie{border-top:1px solid var(--border);}
+.b2-partie:target{background:color-mix(in srgb, var(--esp-fill) 6%, transparent);}
+.b2-partie-tete{display:flex; flex-direction:column; align-items:flex-start; gap:3px; padding-top:9px;}
+.b2-partie-tete :is(h3,h4){margin:0; font-size:1.08rem; line-height:1.3;}
+.b2-partie-no{font-size:.82rem; font-weight:600; color:var(--esp);}
+.b2-partie-pts{margin-top:3px; font-size:.86rem; line-height:1.4; color:var(--text-dim);}
+.b2-partie-pts strong{color:var(--text);}
+.b2 .b2-chaps{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:2px 10px; align-content:start;}
+.b2 .b2-chaps li + li{border:none; box-shadow:none;}
+.b2 .b2-chaps .bac-chap-row{min-height:48px; padding:8px 10px; border-radius:12px;}
+.b2 .b2-chaps .bac-chap-row::after{display:none;}
+.b2 .b2-chaps a.bac-chap-row:hover{background:color-mix(in srgb, var(--esp-fill) 9%, transparent);}
+.b2 .b2-chaps .bac-chap-title{font-size:.95rem;}
+.b2 .bac-chap-num{width:28px; height:28px; border-radius:9px; background:var(--esp-tint, var(--accent-dim)); color:var(--esp, var(--accent));}
+.b2 .bac-chap-row:hover .bac-chap-num{background:var(--esp-fill); color:#fff;}
+.b2 .bac-chap-row.is-read .bac-chap-num{background:var(--green-dim); color:var(--green);}
+.b2-chaps .sp-read-mark{width:16px; height:16px; background:none; color:var(--green);}
+.b2-propre{display:block; font-size:.78rem; font-weight:500; color:var(--text-faint);}
+
+/* ---------- Examens nationaux d'une matière ---------- */
+.b2-serie{margin-bottom:22px;}
+.b2-serie > h3{display:flex; align-items:center; gap:10px; margin:0 0 12px; font-size:1.05rem;}
+.b2-sujets{list-style:none; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:10px; margin:0; padding:0;}
+.b2-sujets li{display:grid; grid-template-columns:64px minmax(0,1fr); gap:8px 14px; align-content:center; padding:14px 18px; border-radius:16px; background:var(--bg-card); border:1px solid var(--border);}
+.b2-annee{grid-row:1 / span 2; align-self:center; font-family:var(--font-head); font-size:1.3rem; letter-spacing:-.02em; font-variant-numeric:tabular-nums;}
+.b2-session{grid-column:2; display:flex; flex-wrap:wrap; align-items:center; gap:6px;}
+.b2-session-nom{width:86px; font-size:.86rem; color:var(--text-dim);}
+.b2 .b2-pdf{display:inline-flex; align-items:center; min-height:34px; padding:0 12px; border-radius:9px; background:color-mix(in srgb, var(--text) 8%, transparent); color:var(--text); font-size:.84rem; font-weight:600; text-decoration:none;}
+.b2 .b2-pdf:hover{background:var(--accent-fill); color:#fff;}
+.b2 .b2-pdf.corrige{background:var(--red-dim); color:var(--red);}
+.b2 .b2-pdf.corrige:hover{box-shadow:inset 0 0 0 1.5px var(--red);}
+.b2-absent{font-size:.84rem; color:var(--text-faint);}
+
+/* ---------- Page chapitre ---------- */
+.b2-chapitre .bac-mat-layout{grid-template-columns:290px minmax(0,1fr); gap:28px;}
+.b2-chapitre .bac-side-card{padding:14px 8px 8px 14px;}
+.b2-chapitre .bac-side-back{gap:10px; margin:0 6px 10px 0; padding:0 0 12px;}
+.b2-chapitre .bac-side-back .ico-badge .ic{color:inherit;}
+.b2-chapitre .b2-choix{margin:0 6px 10px 0;}
+.b2-chapitre .b2-choix-btn.b2-choix-btn{min-height:36px;}
+.b2-side-scroll{max-height:calc(100vh - 230px); overflow:auto; padding-right:6px; scrollbar-width:thin; scrollbar-color:var(--border-strong) transparent;}
+.b2-side-groupe + .b2-side-groupe{margin-top:12px;}
+.b2-side-titre{padding:4px 8px; font-size:.78rem; font-weight:600; line-height:1.35; color:var(--esp);}
+.b2-chapitre .bac-side-chaps{max-height:none; overflow:visible;}
+.b2-chapitre .bac-side-chaps a{border-radius:10px;}
+.b2-chapitre .bac-side-chaps a.active{background:var(--accent-dim); color:var(--accent-ink) !important; font-weight:600;}
+.b2-chapitre .bac-side-chaps a.active span{color:inherit;}
+/* Déjà lu : une coche discrète, pas une pastille qui mange la largeur. */
+.b2-chapitre .bac-side-chaps .sp-read-mark{width:14px; height:14px; background:none; color:var(--green);}
+
+.b2-chapitre .bac-chap-hero{background:linear-gradient(115deg, var(--page-tint), var(--bg-card) 78%); padding:24px 28px; margin-bottom:18px;}
+.b2-chap-infos{display:flex; flex-wrap:wrap; gap:6px; font-size:.86rem; color:var(--text-dim);}
+.b2-chap-infos > span{padding:3px 11px; border-radius:999px; background:color-mix(in srgb, var(--text) 7%, transparent);}
+.b2-chap-infos strong{color:var(--text);}
+
+.b2-chapitre .bac-tabs > .bac-tab-labels{border-radius:14px; padding:4px; background:var(--bg-inset);}
+.b2-chapitre .bac-tab-label{min-height:44px; border-radius:11px; font-size:.95rem;}
+.b2-chapitre .bac-tab-label .ic{display:block; color:inherit;}
+.b2-chapitre #tab-cours:checked ~ .bac-tab-labels .bac-tab-label-cours,
+.b2-chapitre #tab-exercices:checked ~ .bac-tab-labels .bac-tab-label-exercices,
+.b2-chapitre #tab-resume:checked ~ .bac-tab-labels .bac-tab-label-resume,
+.b2-chapitre #tab-qcm:checked ~ .bac-tab-labels .bac-tab-label-qcm{background:var(--accent-fill); color:#fff; box-shadow:none;}
+.b2-chapitre #tab-cours:checked ~ .bac-tab-labels .bac-tab-label-cours .ic,
+.b2-chapitre #tab-exercices:checked ~ .bac-tab-labels .bac-tab-label-exercices .ic,
+.b2-chapitre #tab-resume:checked ~ .bac-tab-labels .bac-tab-label-resume .ic,
+.b2-chapitre #tab-qcm:checked ~ .bac-tab-labels .bac-tab-label-qcm .ic{color:#fff;}
+
+.b2 .b2-vers-examens{display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:14px; margin-top:20px; padding:16px 18px; border-radius:18px; background:var(--accent-dim); color:var(--text); text-decoration:none;}
+.b2-vers-examens > .ic-wrap{color:var(--accent);}
+.b2-vers-examens > span:nth-child(2){display:flex; flex-direction:column; line-height:1.4;}
+.b2-vers-examens span span{font-size:.88rem; color:var(--text-dim);}
+.b2 .b2-vers-examens:hover strong{color:var(--accent);}
+
+@media (prefers-reduced-motion: reduce){
+  .b2 .b2-filiere:hover, .b2 .b2-mat:hover{transform:none;}
+}
+
+/* ---------- Écrans plus étroits ---------- */
+@media (max-width:1100px){
+  .b2-hero{grid-template-columns:minmax(0,1fr) minmax(0,360px); gap:24px; padding:26px;}
+  .b2-grille-3{grid-template-columns:minmax(0,1fr);}
+  .b2-grille-4{grid-template-columns:repeat(2, minmax(0,1fr));}
+  .b2-partie{grid-template-columns:210px minmax(0,1fr);}
+  .b2 .b2-chaps{grid-template-columns:minmax(0,1fr);}
+  .b2-sujets{grid-template-columns:repeat(2, minmax(0,1fr));}
+}
+@media (max-width:860px){
+  .b2-sujets{grid-template-columns:minmax(0,1fr);}
+  .b2-hero, .b2-chapitre .bac-mat-layout{grid-template-columns:minmax(0,1fr);}
+  .b2-partie{grid-template-columns:minmax(0,1fr); padding:16px;}
+  .b2-partie-tete{padding:0 0 4px 10px;}
+  .b2-actions{flex-direction:row; flex-wrap:wrap;}
+  .b2-actions .sp-btn{flex:1 1 230px;}
+  .b2-side-scroll{max-height:420px;}
+}
+@media (max-width:560px){
+  .b2-hero{padding:20px 16px 16px; margin-bottom:34px; border-radius:20px; gap:20px;}
+  .b2-hero-texte > p{font-size:.97rem; margin-top:10px;}
+  /* Accueil : le choix de la filière arrive dès le premier écran (les
+     chiffres sont déjà sur les deux cartes). */
+  .b2-hero-accueil h1{font-size:1.65rem;}
+  .b2-hero-accueil .bac-hero-stats, .b2-filiere > .ic-wrap{display:none;}
+  .b2-hero-titre{gap:13px;}
+  .b2-hero-titre > .ico-badge, .b2-hero-titre > .b2-filiere-code{width:50px; height:50px; border-radius:14px; font-size:1.1rem;}
+  .b2 .b2-filiere{padding:14px; gap:13px;}
+  .b2-filiere .b2-filiere-code{width:54px; height:54px; border-radius:15px; font-size:1.15rem;}
+  .b2-panneau{padding:14px;}
+  .b2-section{margin-bottom:38px;}
+  .b2-section > h2{font-size:1.3rem;}
+  .b2-grille-4{grid-template-columns:minmax(0,1fr); gap:10px;}
+  .b2 .b2-mat{padding:16px;}
+  .b2-exam-liste a{grid-template-columns:auto minmax(0,1fr) auto; gap:6px 12px; padding:12px 14px;}
+  .b2-exam-liste a > .ic-wrap{grid-column:3; grid-row:1;}
+  .b2-exam-nb{grid-column:2 / -1; grid-row:2; justify-content:flex-start;}
+  .b2-programme-tete{flex-wrap:wrap; padding:16px 16px 0;}
+  .b2-programme-tete .b2-lien{width:100%; justify-content:center;}
+  .b2-bareme{padding:16px;}
+  .b2 .b2-bareme-barre a{min-height:46px;}
+  .b2-bareme-pts{font-size:.92rem;}
+  /* Une case d'un point et demi fait 25 px : le numéro seul n'y tient pas. */
+  .b2-bareme-nom{display:none;}
+  .b2-sujets li{grid-template-columns:52px minmax(0,1fr); padding:12px 14px; gap:8px 10px;}
+  .b2-annee{font-size:1.1rem;}
+  .b2-session-nom{width:74px; font-size:.82rem;}
+  .b2 .b2-pdf{padding:0 10px;}
+  .b2-chapitre .bac-chap-hero{padding:18px 16px;}
+  .b2-chapitre .bac-tab-label.bac-tab-label{gap:5px; font-size:.82rem; min-height:44px; padding:6px 4px;}
+  .b2-chapitre .bac-tab-label .ic{width:15px; height:15px;}
+}

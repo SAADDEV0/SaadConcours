@@ -16,6 +16,10 @@ La 2ème Bac se divise en **Sciences Économiques** (SE) et **Sciences de Gestio
   son unité **et** au plan de sa filière ;
 - le choix SE / SGC de la page matière est fait en CSS (page statique, aucun appel Worker) ;
 - seuls les chapitres rédigés sont comptés, listés et indexés (règle 1.6).
+- **dessin (refonte du 2026-12-23)** : styles propres au Bac dans `app/bac/b2.css` (préfixe `b2-`, chargé sur `/bac/*`
+  seulement), morceaux communs dans `app/bac/BacUi.js` (barème sur 20, parties, chiffres). Ne pas modifier `bac.css` ni
+  `space.css` pour le Bac : ils servent à tout le site. Icône et couleur d'une matière : `BAC` dans
+  `app/_shared/categoryStyle.js`. Le barème et les compteurs viennent de `PLANS` et du contenu, rien n'est écrit à la main.
 
 **Sources du programme** : les *cadres de référence* de l'examen national (Centre national de l'évaluation et des examens,
 version 2014), un par matière et par filière. Ils donnent les parties, le barème et ce qui n'est **pas** évalué. Lire ensuite les

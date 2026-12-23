@@ -12,7 +12,10 @@ import BacChapitreClient from "../../../BacChapitreClient";
 import { BAC_MATIERES_PUBLIEES, bacNiveauInfo, findBacMatiere, findBacChapitre, bacMatiereHref, bacChapitreHref, bacChapitresFiliere, bacTextDir } from "../../../../../lib/bacProgramme";
 import { getBacChapitreEffectif, getBacMatiereEffectif } from "../../../../../lib/bacContenuEffectif";
 import { Icon } from "../../../../_shared/icons";
-import BacFiliereChoix from "../../../BacFiliereChoix";
+import BacFiliereChoix, { CentrerSommaire } from "../../../BacFiliereChoix";
+import { PastilleMatiere, points } from "../../../BacUi";
+import { bacMatStyle } from "../../../../_shared/categoryStyle";
+import { bacNationauxMatiere } from "../../../../../lib/bacNationaux";
 import ChaineWhatsapp from "../../../../_shared/ChaineWhatsapp";
 import Commentaires from "../../../../_shared/Commentaires";
 import AvisUtile from "../../../../_shared/AvisUtile";
@@ -93,7 +96,17 @@ export default async function BacChapitrePage(props) {
   const vues = (m.plans ? niv.filieres.filter((f) => c.filieres.includes(f.code)) : [null]).map((f) => {
     const liste = (f ? bacChapitresFiliere(m, f.code) : m.chapitres).filter((x) => matiereContenu[x.slug]);
     const i = liste.findIndex((x) => x.slug === c.slug);
-    return { f, classe: f ? `bac-fil-${f.code}` : "", liste, ici: liste[i], prev: liste[i - 1] || null, next: liste[i + 1] || null };
+    // Sommaire de gauche : les chapitres rangés par partie (plan de la filière)
+    // ou par unité.
+    const groupes = [];
+    for (const x of liste) {
+      const titre = x.partieTitre || x.unite;
+      if (groupes.at(-1)?.titre !== titre) groupes.push({ titre, chapitres: [] });
+      groupes.at(-1).chapitres.push(x);
+    }
+    const partie = f ? m.plans[f.code][liste[i].partie - 1] : null;
+    const sujets = bacNationauxMatiere(niveau, matiere).filter((e) => !f || e.filiere === f.code).length;
+    return { f, classe: f ? `bac-fil-${f.code}` : "", liste, groupes, partie, sujets, ici: liste[i], prev: liste[i - 1] || null, next: liste[i + 1] || null };
   });
   const propre = m.plans && vues.length === 1 ? vues[0].f : null;
   const onglets = ONGLETS.filter((o) => rempli(contenu[o.code]));
@@ -136,10 +149,11 @@ export default async function BacChapitrePage(props) {
           ]),
         ]}
       />
+      <CentrerSommaire />
       <BacChapitreClient editId={`${niveau}/${matiere}/${chapitre}`} />
       <div dangerouslySetInnerHTML={{ __html: chromeHtml({ active: "bac" }) }} />
 
-      <div className="bac-space" data-fil={vues[0].f?.code} suppressHydrationWarning>
+      <div className={`bac-space b2 b2-chapitre esp-c-${bacMatStyle(m.slug).couleur}`} data-fil={vues[0].f?.code} suppressHydrationWarning>
         <div className="bac-wrap">
           <nav className="cd-breadcrumb">
             <a href="/">Accueil</a> <span>/</span> <a href={`/bac/${niveau}`}>Cours Bac · {niv.label}</a> <span>/</span>{" "}
@@ -157,20 +171,27 @@ export default async function BacChapitrePage(props) {
             <aside className="bac-side">
               <div className="bac-side-card">
                 <a href={bacMatiereHref(m)} className="bac-side-back">
-                  <Icon e={m.icon} size={18} /> {m.court}
+                  <PastilleMatiere m={m} size={18} /> {m.court}
                 </a>
                 {vues.length > 1 && <BacFiliereChoix filieres={vues.map(({ f }) => ({ code: f.code, court: f.court, label: f.court }))} defaut={vues[0].f.code} />}
                 {vues.map((v) => (
-                  <ol key={v.classe} className={`bac-side-chaps ${v.classe}`} {...bacTextDir(m)}>
-                    {v.liste.map((x) => (
-                      <li key={x.slug}>
-                        <a href={bacChapitreHref(m, x)} className={x.slug === c.slug ? "active" : ""} aria-current={x.slug === c.slug ? "page" : undefined}>
-                          <span>{x.numero}</span>
-                          {x.titre}
-                        </a>
-                      </li>
+                  <div key={v.classe} className={`b2-side-scroll ${v.classe}`} {...bacTextDir(m)}>
+                    {v.groupes.map((g) => (
+                      <div key={g.titre} className="b2-side-groupe">
+                        <div className="b2-side-titre">{g.titre}</div>
+                        <ol className="bac-side-chaps">
+                          {g.chapitres.map((x) => (
+                            <li key={x.slug}>
+                              <a href={bacChapitreHref(m, x)} className={x.slug === c.slug ? "active" : ""} aria-current={x.slug === c.slug ? "page" : undefined}>
+                                <span>{x.numero}</span>
+                                {x.titre}
+                              </a>
+                            </li>
+                          ))}
+                        </ol>
+                      </div>
                     ))}
-                  </ol>
+                  </div>
                 ))}
               </div>
             </aside>
@@ -180,15 +201,22 @@ export default async function BacChapitrePage(props) {
                 {vues.map((v) => (
                   <div key={v.classe} className={`bac-eyebrow ${v.classe}`}>
                     {v.f
-                      ? `${v.f.court} · Partie ${v.ici.partie} · Chapitre ${v.ici.numero}`
-                      : `Chapitre ${c.numero} · Semestre ${c.semestre.slice(1)}${m.lang !== "ar" ? ` · Unité ${c.uniteNumero}` : ""}`}
+                      ? `${v.f.court} · Partie ${v.ici.partie} · Chapitre ${v.ici.numero} sur ${v.liste.length}`
+                      : `Semestre ${c.semestre.slice(1)}${m.lang !== "ar" ? ` · Unité ${c.uniteNumero}` : ""} · Chapitre ${c.numero} sur ${v.liste.length}`}
                   </div>
                 ))}
                 <h1 {...bacTextDir(m)}>{c.titre}</h1>
-                <div className="bac-chap-unite" {...bacTextDir(m)}>
-                  {c.unite}
-                  {m.plans && <span className="bac-badge bac-fil-badge">{propre ? `Filière ${propre.label} seulement` : "Commun SE et SGC"}</span>}
-                </div>
+                {vues.map((v) => (
+                  <div key={v.classe} className={`b2-chap-infos ${v.classe}`} {...bacTextDir(m)}>
+                    <span>{v.partie ? v.partie.titre : c.unite}</span>
+                    {v.partie?.points && (
+                      <span>
+                        <strong>{points(v.partie.points)}</strong> au national
+                      </span>
+                    )}
+                    {m.plans && <span>{propre ? `Filière ${propre.court} seulement` : "Commun SE et SGC"}</span>}
+                  </div>
+                ))}
                 <DateMaj date={maj} />
               </div>
 
@@ -199,7 +227,7 @@ export default async function BacChapitrePage(props) {
                 <div className="bac-tab-labels">
                   {onglets.map((o) => (
                     <label key={o.code} htmlFor={`tab-${o.code}`} className={`bac-tab-label bac-tab-label-${o.code}`}>
-                      <Icon e={o.icon} size={18} /> {o.label}
+                      <Icon e={o.icon} size={17} /> {o.label}
                     </label>
                   ))}
                 </div>
@@ -222,6 +250,22 @@ export default async function BacChapitrePage(props) {
               <FaqChapitre path={bacChapitreHref(m, c)} lang={m.lang === "ar" ? "ar" : "fr"} />
 
               <AvisUtile lang={m.lang === "ar" ? "ar" : "fr"} />
+
+              {vues.map(
+                (v) =>
+                  v.sujets > 0 && (
+                    <a key={v.classe} className={`b2-vers-examens ${v.classe}`} href={`${bacMatiereHref(m)}#examens`}>
+                      <Icon name="file-pen" size={20} />
+                      <span>
+                        <strong>S&apos;entraîner sur les sujets du national</strong>
+                        <span>
+                          {m.court} : {v.sujets} sujets en PDF{v.f && `, filière ${v.f.court}`}
+                        </span>
+                      </span>
+                      <Icon name="chevron-right" size={18} />
+                    </a>
+                  ),
+              )}
 
               {vues.map(({ classe, prev, next }) => (
                 <nav key={classe} className={`bac-pager ${classe}`}>
