@@ -326,7 +326,7 @@ utile | vaine | importante | intéressante
 Choisir l'expression à laquelle renvoie le pronom « en » dans la phrase suivante : « Tout problème complexe est vécu comme une énigme tant qu'on ne s'en est pas fait une représentation précise : il faut que l'élève y recherche des indices significatifs. »
 du problème | de l'énigme | des indices | de la représentation
 On remplace « en » : se faire une représentation précise du problème. L'énigme n'est qu'une comparaison, et les indices arrivent après. Même question qu'en 2018.
-@82 conjugaison D
+@82 expressions D
 Quelle est l'expression correcte ?
 Je vous serai gré de bien vouloir | Je vous serais gré de bien vouloir | Je vous saurai gré de bien vouloir | Je vous saurais gré de bien vouloir
 L'expression est « savoir gré », jamais « être gré » : A et B sont exclues. Dans une lettre, on demande poliment au conditionnel : « je vous saurais gré ». Question déjà posée en 2018.

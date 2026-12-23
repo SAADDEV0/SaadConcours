@@ -5,6 +5,7 @@ import ChromeInit from "../../../_shared/ChromeInit";
 import { breadcrumbJsonLd } from "../../../_shared/listingSchema";
 import JsonLd from "../../../_shared/JsonLd";
 import ChaineWhatsapp from "../../../_shared/ChaineWhatsapp";
+import Commentaires from "../../../_shared/Commentaires";
 import { Fragment } from "react";
 import { Icon } from "../../../_shared/icons";
 import { DUREES, EPREUVES, LETTRES } from "../../../../lib/tafem";
@@ -36,7 +37,7 @@ export async function generateMetadata(props) {
     title,
     description,
     alternates: { canonical: url },
-    openGraph: { title, description, url, images: ["/opengraph-image"] },
+    openGraph: { title, description, url },
     twitter: { card: "summary_large_image", title, description },
   };
 }
@@ -50,6 +51,7 @@ export default async function SujetTafemPage(props) {
   const [minLecture, minReponses] = duree.memo.split(" + ").map(Number);
   const reserves = questions.filter((q) => q.reserve).map((q) => q.n);
   const manquantes = manquantesDe(s.annee);
+  const manque = s.manque || "leur page est absente de toutes les copies du livret que nous avons trouvées";
   const lectures = lecturesDe(s.annee);
   const autres = SUJETS.filter((x) => x.annee !== s.annee);
 
@@ -91,17 +93,19 @@ export default async function SujetTafemPage(props) {
               {s.note && <p>{s.note}</p>}
               {manquantes.length > 0 && (
                 <p>
-                  Il manque les questions {manquantes[0]} à {manquantes[manquantes.length - 1]} : leur page est absente de toutes les
-                  copies du livret que nous avons trouvées.
+                  Il manque les questions {manquantes[0]} à {manquantes[manquantes.length - 1]} : {manque}.
                 </p>
               )}
+              <p>
+                Déjà répondu sur papier ? Va directement à la <a href="#grille">grille des réponses</a>, en bas de page.
+              </p>
               <div className="sp-hero-actions">
                 <BoutonPdf
                   annee={s.annee}
                   duree={duree.total}
                   note={
                     manquantes.length
-                      ? `Les questions ${manquantes[0]} à ${manquantes[manquantes.length - 1]} manquent : leur page est absente de toutes les copies du livret que nous avons trouvées.`
+                      ? `Les questions ${manquantes[0]} à ${manquantes[manquantes.length - 1]} manquent : ${manque}.`
                       : ""
                   }
                 />
@@ -114,42 +118,20 @@ export default async function SujetTafemPage(props) {
           </div>
 
           <main className="bac-main">
-            <section className="cd-card tf-prose">
-              <h2>Grille des réponses</h2>
-              {EPREUVES.map((e) => (
-                <div key={e.key} className="tf-grille-bloc">
-                  <h3>
-                    <a href={`#${e.slug}`}>{e.label}</a>
-                  </h3>
-                  <ol className="tf-grille">
-                    {questions
-                      .filter((q) => q.epreuve === e.key)
-                      .map((q) => (
-                        <li key={q.n}>
-                          <a href={`#q${q.n}`}>
-                            {q.n} <strong>{q.bonne === null ? "–" : LETTRES[q.bonne]}</strong>
-                            {q.reserve ? "*" : ""}
-                          </a>
-                        </li>
-                      ))}
-                  </ol>
-                </div>
-              ))}
-              {reserves.length > 0 && (
-                <p className="tf-note">
-                  * Questions {reserves.join(", ")} : l&apos;énoncé contient une imprécision, ou la réponse a changé depuis. Un tiret signale une question sans réponse sûre. Le détail
-                  est dans la correction.
-                </p>
-              )}
-            </section>
-
             {EPREUVES.map((e) => (
               <section key={e.key} id={e.slug} className="tf-type">
                 <div className="cd-card tf-prose">
                   <h2>
                     Épreuve {e.n} : {e.label}
                   </h2>
-                  {e.key === "memorisation" ? (
+                  {e.key === "memorisation" && !lectures.length ? (
+                    <p>
+                      Le jour du test : {minLecture} minutes de lecture, puis {minReponses} minutes pour répondre à {e.nb} questions. Les
+                      deux textes portaient sur {s.textes[0].sujet}, et sur {s.textes[1].sujet}. Nous n&apos;avons pas ces questions.
+                      Pour t&apos;exercer : <a href="/tafem/generateur#e=memorisation">un texte au hasard</a> ou{" "}
+                      <a href={`/tafem/${e.slug}`}>la méthode de cette épreuve</a>.
+                    </p>
+                  ) : e.key === "memorisation" ? (
                     <>
                       <p>
                         Le jour du test : {minLecture} minutes pour lire deux textes, puis {minReponses} minutes pour répondre à{" "}
@@ -212,6 +194,35 @@ export default async function SujetTafemPage(props) {
               </section>
             ))}
 
+            <section id="grille" className="cd-card tf-prose tf-type">
+              <h2>Grille des réponses</h2>
+              {EPREUVES.filter((e) => questions.some((q) => q.epreuve === e.key)).map((e) => (
+                <div key={e.key} className="tf-grille-bloc">
+                  <h3>
+                    <a href={`#${e.slug}`}>{e.label}</a>
+                  </h3>
+                  <ol className="tf-grille">
+                    {questions
+                      .filter((q) => q.epreuve === e.key)
+                      .map((q) => (
+                        <li key={q.n}>
+                          <a href={`#q${q.n}`}>
+                            {q.n} <strong>{q.bonne === null ? "–" : LETTRES[q.bonne]}</strong>
+                            {q.reserve ? "*" : ""}
+                          </a>
+                        </li>
+                      ))}
+                  </ol>
+                </div>
+              ))}
+              {reserves.length > 0 && (
+                <p className="tf-note">
+                  * Questions {reserves.join(", ")} : l&apos;énoncé contient une imprécision, ou la réponse a changé depuis. Un tiret signale une question sans réponse sûre. Le détail
+                  est dans la correction.
+                </p>
+              )}
+            </section>
+
             <section className="bac-semestre">
               <h2 className="bac-semestre-title">Autres sujets du TAFEM</h2>
               <div className="sp-mod-cards">
@@ -233,6 +244,7 @@ export default async function SujetTafemPage(props) {
             </section>
 
             <ChaineWhatsapp settings={settings} />
+            <Commentaires type="tafem" />
           </main>
         </div>
       </div>

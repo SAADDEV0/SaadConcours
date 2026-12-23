@@ -345,7 +345,7 @@
       "id": "2014-22",
       "n": 22,
       "epreuve": "problemes",
-      "type": "logique",
+      "type": "intervalles",
       "enonce": "Un tournoi de tennis à élimination directe est organisé entre n joueurs. Combien de parties faut-il jouer, finale comprise ?",
       "options": [
         "n²",
@@ -436,7 +436,7 @@
       "id": "2014-28",
       "n": 28,
       "epreuve": "problemes",
-      "type": "equations",
+      "type": "multiples",
       "enonce": "La somme de trois entiers naturels consécutifs m, n et p est égale à 72. Combien vaut m + p ?",
       "options": [
         "36",
@@ -616,7 +616,7 @@
       "id": "2014-40",
       "n": 40,
       "epreuve": "problemes",
-      "type": "intervalles",
+      "type": "equations",
       "enonce": "Un théâtre propose deux tarifs. Tarif A : 75 DH la place. Tarif B : 52,5 DH la place, avec une carte d'abonnement de 270 DH valable un an. À partir de combien de places a-t-on intérêt à s'abonner ?",
       "options": [
         "13",
@@ -708,7 +708,7 @@
       "id": "2014-46",
       "n": 46,
       "epreuve": "culture",
-      "type": "geographie",
+      "type": "economie",
       "enonce": "La première station solaire du programme Noor est construite à :",
       "options": [
         "Ouarzazate",
@@ -1113,7 +1113,7 @@
       "id": "2014-73",
       "n": 73,
       "epreuve": "francais",
-      "type": "orthographe",
+      "type": "nombres",
       "enonce": "Éliminez l'intrus :",
       "options": [
         "Chou",
@@ -1143,7 +1143,7 @@
       "id": "2014-75",
       "n": 75,
       "epreuve": "francais",
-      "type": "orthographe",
+      "type": "nombres",
       "enonce": "Lequel de ces mots fait son pluriel en « aux » ?",
       "options": [
         "Chacal",
@@ -1263,7 +1263,7 @@
       "id": "2014-83",
       "n": 83,
       "epreuve": "francais",
-      "type": "accords",
+      "type": "nombres",
       "enonce": "Quelle expression est correcte ?",
       "options": [
         "Des chaussures oranges",
@@ -1338,7 +1338,7 @@
       "id": "2014-88",
       "n": 88,
       "epreuve": "francais",
-      "type": "conjugaison",
+      "type": "expressions",
       "enonce": "Quelle phrase est correcte ?",
       "options": [
         "Je vous serais gré de me renvoyer ces bordereaux signés.",
@@ -1353,7 +1353,7 @@
       "id": "2014-89",
       "n": 89,
       "epreuve": "francais",
-      "type": "orthographe",
+      "type": "nombres",
       "enonce": "Quel est le pluriel de « savoir-faire » ?",
       "options": [
         "Savoirs-faires",
@@ -1428,7 +1428,7 @@
       "id": "2014-94",
       "n": 94,
       "epreuve": "francais",
-      "type": "orthographe",
+      "type": "nombres",
       "enonce": "Trouvez l'erreur :",
       "options": [
         "Une télévision",
@@ -1489,7 +1489,7 @@
       "id": "2014-98",
       "n": 98,
       "epreuve": "francais",
-      "type": "orthographe",
+      "type": "nombres",
       "enonce": "Lequel de ces mots est féminin ?",
       "options": [
         "Convention",

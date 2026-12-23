@@ -104,11 +104,11 @@ Combien de litres d'alcool dois-je ajouter à une solution de 100 litres qui con
 Une élection a opposé deux candidats, X et Y. 70 % des électeurs ont voté pour Y. Parmi les électeurs qui ont participé à cette élection, 60 % sont des hommes. Sachant que 35 % des électeurs femmes ont voté pour X, quel est le pourcentage d'électeurs hommes qui ont voté pour Y ?
 14 % | 16 % | 26 % | 44 %
 Sur 100 votants : 40 femmes, dont 14 pour X et 26 pour Y. Y a 70 voix, dont 70 − 26 = 44 d'hommes. Le pourcentage est donné sur l'ensemble des votants.
-@27 multiples C
+@27 equations C
 Imane a caché un nombre de trois chiffres. Au quinzième de ce nombre, on soustrait 46. À son douzième, on soustrait 55. À son dixième, on soustrait 65. En multipliant les trois résultats, on retrouve le nombre. Quel est-il ?
 690 | 720 | 780 | 840
 On teste les propositions. Avec 780 : 52 − 46 = 6, 65 − 55 = 10, 78 − 65 = 13, et 6 × 10 × 13 = 780. Avec 720, on trouve 2 × 5 × 7 = 70.
-@28 logique D
+@28 intervalles D
 Lors d'une réunion, les garçons se serrent la main et les filles s'embrassent. On a compté 18 salutations (poignées de main et embrassades). Les garçons et les filles se sont salués d'un simple bonjour. Il y avait deux fois plus de garçons que de filles. Combien de personnes participaient à la réunion ?
 4 | 5 | 6 | 9
 Entre n personnes, il y a n(n − 1) ÷ 2 salutations. Avec 6 garçons et 3 filles : 15 + 3 = 18. Il y avait donc 9 personnes.
@@ -277,7 +277,7 @@ Marcel Pagnol, en 1957. C'est le premier livre de ses souvenirs d'enfance, suivi
 Dans quelle ville se trouve la Bibliothèque nationale du Royaume du Maroc ?
 Casablanca | Fès | Marrakech | Rabat
 À Rabat, la capitale. Fès abrite la bibliothèque de la Qaraouiyine, l'une des plus anciennes du monde.
-@70 organisations C
+@70 actualite C
 À quelle date est célébrée la Journée mondiale de la liberté de la presse ?
 3 mars | 3 avril | 3 mai | 3 juin
 Le 3 mai, proclamée par l'ONU en 1993.

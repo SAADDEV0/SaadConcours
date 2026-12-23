@@ -419,7 +419,7 @@
       "id": "2012-27",
       "n": 27,
       "epreuve": "problemes",
-      "type": "multiples",
+      "type": "equations",
       "enonce": "Imane a caché un nombre de trois chiffres. Au quinzième de ce nombre, on soustrait 46. À son douzième, on soustrait 55. À son dixième, on soustrait 65. En multipliant les trois résultats, on retrouve le nombre. Quel est-il ?",
       "options": [
         "690",
@@ -434,7 +434,7 @@
       "id": "2012-28",
       "n": 28,
       "epreuve": "problemes",
-      "type": "logique",
+      "type": "intervalles",
       "enonce": "Lors d'une réunion, les garçons se serrent la main et les filles s'embrassent. On a compté 18 salutations (poignées de main et embrassades). Les garçons et les filles se sont salués d'un simple bonjour. Il y avait deux fois plus de garçons que de filles. Combien de personnes participaient à la réunion ?",
       "options": [
         "4",
@@ -1070,7 +1070,7 @@
       "id": "2012-70",
       "n": 70,
       "epreuve": "culture",
-      "type": "organisations",
+      "type": "actualite",
       "enonce": "À quelle date est célébrée la Journée mondiale de la liberté de la presse ?",
       "options": [
         "3 mars",

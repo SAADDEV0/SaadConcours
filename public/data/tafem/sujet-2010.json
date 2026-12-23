@@ -375,7 +375,7 @@
       "id": "2010-24",
       "n": 24,
       "epreuve": "problemes",
-      "type": "suites",
+      "type": "intervalles",
       "enonce": "Combien y a-t-il de nombres pairs entre 179 et 1 243 ?",
       "options": [
         "531",
@@ -1234,7 +1234,7 @@
       "id": "2010-81",
       "n": 81,
       "epreuve": "francais",
-      "type": "coherence",
+      "type": "conjugaison",
       "enonce": "Au style indirect, la phrase : Il m'a dit : « Je m'en vais », sera :",
       "options": [
         "Il m'a dit qu'il s'en irait",

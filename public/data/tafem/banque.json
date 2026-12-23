@@ -3,7 +3,7 @@
     {
       "id": "2007-21",
       "epreuve": "problemes",
-      "type": "ensembles",
+      "type": "intervalles",
       "enonce": "Fatima agence les nombres 1, 2, 3 et 4 de façon à former deux groupes de deux nombres dont la somme est 5. Elle trouve deux solutions : 1 + 4 et 2 + 3. Elle utilise maintenant les nombres de 1 à 12. Elle veut former des groupes de trois nombres dont la somme est 15. Elle ne doit pas placer deux nombres identiques dans le même groupe. Combien trouve-t-elle de solutions ?",
       "options": [
         "5",
@@ -14,7 +14,8 @@
       "bonne": 3,
       "explication": "On classe par le plus petit nombre. Avec 1 : 5 groupes (2-12, 3-11, 4-10, 5-9, 6-8). Avec 2 : 4 groupes. Avec 3 : 2 groupes (4-8, 5-7). Avec 4 : 1 groupe (5-6). Total : 12.",
       "annee": 2007,
-      "n": 21
+      "n": 21,
+      "groupe": 1
     },
     {
       "id": "2007-23",
@@ -67,7 +68,7 @@
     {
       "id": "2007-26",
       "epreuve": "problemes",
-      "type": "ensembles",
+      "type": "intervalles",
       "enonce": "Nadia et Jawad reçoivent leurs quatre enfants à l'occasion d'une fête. Deux des enfants sont accompagnés chacun d'un ami. Les deux autres sont accompagnés chacun de deux amis. Toutes les personnes présentes, sauf les parents, s'échangent une seule poignée de mains. Toutefois, aucune personne ne donne la main à son ou à ses amis. Combien de poignées de mains seront échangées ?",
       "options": [
         "29",
@@ -94,7 +95,8 @@
       "bonne": 2,
       "explication": "On teste les réponses. Pour 780 : 52 − 46 = 6 ; 65 − 55 = 10 ; 78 − 65 = 13. Et 6 × 10 × 13 = 780.",
       "annee": 2007,
-      "n": 27
+      "n": 27,
+      "groupe": 2
     },
     {
       "id": "2007-28",
@@ -147,7 +149,7 @@
     {
       "id": "2007-31",
       "epreuve": "problemes",
-      "type": "suites",
+      "type": "logique",
       "enonce": "Siham a écrit cinq mots en respectant une même disposition de certaines lettres : Brigade, Cigale, Brigand, Intrigant, Fatigant. Quel mot, parmi les quatre suivants, respecte la règle choisie ?",
       "options": [
         "Bocage",
@@ -158,7 +160,8 @@
       "bonne": 3,
       "explication": "Les cinq mots contiennent « iga » : brIGAde, cIGAle, fatIGAnt. ManIGAnce aussi. Dans « fringant », un n sépare le i du g.",
       "annee": 2007,
-      "n": 31
+      "n": 31,
+      "groupe": 3
     },
     {
       "id": "2007-32",
@@ -206,12 +209,13 @@
       "bonne": 2,
       "explication": "Les écarts augmentent de 1 : 3, 4, 5, 6, 7, 8, 9, puis 10 et 11. 47 + 10 = 57 et 57 + 11 = 68.",
       "annee": 2007,
-      "n": 34
+      "n": 34,
+      "groupe": 4
     },
     {
       "id": "2007-35",
       "epreuve": "problemes",
-      "type": "suites",
+      "type": "intervalles",
       "enonce": "Dans un livre de 357 pages, combien de chiffres a-t-on écrits pour numéroter toutes les pages ?",
       "options": [
         "357",
@@ -222,7 +226,8 @@
       "bonne": 2,
       "explication": "Pages 1 à 9 : 9 chiffres. Pages 10 à 99 : 180. Pages 100 à 357 : 258 × 3 = 774. Total : 963.",
       "annee": 2007,
-      "n": 35
+      "n": 35,
+      "groupe": 5
     },
     {
       "id": "2007-36",
@@ -254,7 +259,8 @@
       "bonne": 2,
       "explication": "Par minute : x + x/7 = 8x/7. En 180 minutes : 180 × 8x/7 = 1440x/7. La réponse B oublie de diviser x par 7.",
       "annee": 2007,
-      "n": 37
+      "n": 37,
+      "groupe": 6
     },
     {
       "id": "2007-38",
@@ -606,7 +612,8 @@
       "bonne": 0,
       "explication": "Le barrage Al Wahda, sur l'oued Ouergha, est le plus grand du pays par sa retenue. L'Oum Er-Rbia est un fleuve.",
       "annee": 2007,
-      "n": 66
+      "n": 66,
+      "groupe": 7
     },
     {
       "id": "2007-68",
@@ -1198,7 +1205,8 @@
       "bonne": 1,
       "explication": "On teste les réponses. Pour 780 : 52 − 46 = 6 ; 65 − 55 = 10 ; 78 − 65 = 13. Et 6 × 10 × 13 = 780.",
       "annee": 2008,
-      "n": 25
+      "n": 25,
+      "groupe": 2
     },
     {
       "id": "2008-26",
@@ -1374,7 +1382,8 @@
       "bonne": 1,
       "explication": "On multiplie ancienneté et enfants : 36, 18 et 6, total 60. Une part vaut 6 000 ÷ 60 = 100 DH. La plus faible : 6 × 100 = 600 DH.",
       "annee": 2008,
-      "n": 36
+      "n": 36,
+      "groupe": 8
     },
     {
       "id": "2008-37",
@@ -2211,7 +2220,7 @@
     {
       "id": "2009-25",
       "epreuve": "problemes",
-      "type": "suites",
+      "type": "intervalles",
       "enonce": "Dans un livre de 357 pages, combien de chiffres a-t-on écrits pour numéroter toutes les pages ?",
       "options": [
         "357",
@@ -2222,7 +2231,8 @@
       "bonne": 1,
       "explication": "Pages 1 à 9 : 9 chiffres. Pages 10 à 99 : 180. Pages 100 à 357 : 258 × 3 = 774. Total : 963.",
       "annee": 2009,
-      "n": 25
+      "n": 25,
+      "groupe": 5
     },
     {
       "id": "2009-26",
@@ -2307,7 +2317,7 @@
     {
       "id": "2009-31",
       "epreuve": "problemes",
-      "type": "partages",
+      "type": "intervalles",
       "enonce": "Un menuisier construit une échelle dont les montants latéraux mesurent 3 m de longueur. Les échelons extrêmes se trouvent à 13,5 cm des extrémités des montants. Le menuisier veut placer 15 échelons, quel sera l'écartement entre deux échelons consécutifs ?",
       "options": [
         "13,5 cm",
@@ -2318,7 +2328,8 @@
       "bonne": 2,
       "explication": "Longueur entre le premier et le dernier échelon : 300 − 27 = 273 cm. Avec 15 échelons, il y a 14 intervalles : 273 ÷ 14 = 19,5 cm.",
       "annee": 2009,
-      "n": 31
+      "n": 31,
+      "groupe": 9
     },
     {
       "id": "2009-32",
@@ -2686,7 +2697,8 @@
       "bonne": 2,
       "explication": "Le barrage Al Wahda, sur l'oued Ouergha, est aussi le plus grand du pays par sa retenue d'eau.",
       "annee": 2009,
-      "n": 61
+      "n": 61,
+      "groupe": 7
     },
     {
       "id": "2009-63",
@@ -2958,7 +2970,8 @@
       "bonne": 0,
       "explication": "Le COD « que », placé avant le verbe, reprend « les choses », féminin pluriel : dites.",
       "annee": 2009,
-      "n": 83
+      "n": 83,
+      "groupe": 10
     },
     {
       "id": "2009-84",
@@ -3235,7 +3248,7 @@
     {
       "id": "2010-24",
       "epreuve": "problemes",
-      "type": "suites",
+      "type": "intervalles",
       "enonce": "Combien y a-t-il de nombres pairs entre 179 et 1 243 ?",
       "options": [
         "531",
@@ -4083,7 +4096,7 @@
     {
       "id": "2010-81",
       "epreuve": "francais",
-      "type": "coherence",
+      "type": "conjugaison",
       "enonce": "Au style indirect, la phrase : Il m'a dit : « Je m'en vais », sera :",
       "options": [
         "Il m'a dit qu'il s'en irait",
@@ -4499,7 +4512,7 @@
     {
       "id": "2011-28",
       "epreuve": "problemes",
-      "type": "suites",
+      "type": "intervalles",
       "enonce": "Dans un livre de 357 pages, combien de chiffres a-t-on écrits pour numéroter toutes les pages ?",
       "options": [
         "357",
@@ -4510,7 +4523,8 @@
       "bonne": 2,
       "explication": "Pages 1 à 9 : 9 chiffres. Pages 10 à 99 : 90 × 2 = 180. Pages 100 à 357 : 258 × 3 = 774. Total : 9 + 180 + 774 = 963.",
       "annee": 2011,
-      "n": 28
+      "n": 28,
+      "groupe": 5
     },
     {
       "id": "2011-29",
@@ -4563,7 +4577,7 @@
     {
       "id": "2011-32",
       "epreuve": "problemes",
-      "type": "suites",
+      "type": "intervalles",
       "enonce": "Un problème d'imprimante a obligé Anass à numéroter à la main les pages d'un document. Il a écrit en tout 3 773 chiffres. Combien de pages ce document comporte-t-il ?",
       "options": [
         "1 112",
@@ -4611,7 +4625,7 @@
     {
       "id": "2011-35",
       "epreuve": "problemes",
-      "type": "partages",
+      "type": "pourcentages",
       "enonce": "À l'occasion d'une fête scolaire, on a enregistré 160 entrées à 8 DH, 240 à 6 DH et 180 à 5 DH. On a vendu 450 billets de tombola.\nLa recette est répartie ainsi : 40 % pour la caisse des clubs de l'école, 25 % pour l'association des anciens élèves, 15 % de taxes. Le reste pour l'école est de 1 534 DH.\nQuel est le prix d'un billet de tombola ?",
       "options": [
         "8 DH",
@@ -4638,7 +4652,8 @@
       "bonne": 2,
       "explication": "91 h et 200 h, soit 291 h. 8 730 ÷ 291 = 30 DH l'heure. Le premier reçoit 91 × 30 = 2 730 DH, le second 6 000 DH.",
       "annee": 2011,
-      "n": 36
+      "n": 36,
+      "groupe": 11
     },
     {
       "id": "2011-37",
@@ -4654,7 +4669,8 @@
       "bonne": 3,
       "explication": "Il reste 2/5 × 3/7 = 6/35 de la somme. Ce reste vaut 173 − 11 = 162 DH. La somme de départ est 162 × 35 ÷ 6 = 945 DH.",
       "annee": 2011,
-      "n": 37
+      "n": 37,
+      "groupe": 12
     },
     {
       "id": "2011-38",
@@ -5011,7 +5027,7 @@
     {
       "id": "2011-63",
       "epreuve": "culture",
-      "type": "organisations",
+      "type": "actualite",
       "enonce": "La journée mondiale de lutte contre le cancer est célébrée le :",
       "options": [
         "1er décembre",
@@ -5294,7 +5310,8 @@
       "bonne": 2,
       "explication": "Auxiliaire au conditionnel présent et participe passé : « aurions dit ». A et D sont au conditionnel présent, B au futur antérieur.",
       "annee": 2011,
-      "n": 81
+      "n": 81,
+      "groupe": 13
     },
     {
       "id": "2011-82",
@@ -5331,7 +5348,7 @@
     {
       "id": "2011-84",
       "epreuve": "francais",
-      "type": "accords",
+      "type": "nombres",
       "enonce": "Quel est le pluriel de « ayant droit » ?",
       "options": [
         "des ayant droit",
@@ -5347,7 +5364,7 @@
     {
       "id": "2011-85",
       "epreuve": "francais",
-      "type": "accords",
+      "type": "nombres",
       "enonce": "Quelle est l'orthographe correcte ?",
       "options": [
         "Il y a quelque cinq cents ans",
@@ -5379,7 +5396,7 @@
     {
       "id": "2011-87",
       "epreuve": "francais",
-      "type": "vocabulaire",
+      "type": "nombres",
       "enonce": "Tous ces noms s'écrivent toujours au pluriel sauf un, lequel ?",
       "options": [
         "annales",
@@ -5502,7 +5519,8 @@
       "bonne": 1,
       "explication": "Pour deux critères, on multiplie : 12 × 2 = 24 et 15 × 3 = 45, au total 69. 2898 ÷ 69 = 42, et 24 × 42 = 1008 DH. 1890 est la part du second.",
       "annee": 2012,
-      "n": 21
+      "n": 21,
+      "groupe": 14
     },
     {
       "id": "2012-22",
@@ -5518,7 +5536,8 @@
       "bonne": 3,
       "explication": "Les autres lots font 55 %, donc 922 500 DH représentent 45 %. 922 500 ÷ 0,45 = 2 050 000 DH.",
       "annee": 2012,
-      "n": 22
+      "n": 22,
+      "groupe": 15
     },
     {
       "id": "2012-23",
@@ -5550,7 +5569,8 @@
       "bonne": 2,
       "explication": "On passe par les sommes : 6 × 19 = 114 et 5 × 21 = 105. Le nombre éliminé est 114 − 105 = 9.",
       "annee": 2012,
-      "n": 24
+      "n": 24,
+      "groupe": 16
     },
     {
       "id": "2012-25",
@@ -5582,12 +5602,13 @@
       "bonne": 3,
       "explication": "Sur 100 votants : 40 femmes, dont 14 pour X et 26 pour Y. Y a 70 voix, dont 70 − 26 = 44 d'hommes. Le pourcentage est donné sur l'ensemble des votants.",
       "annee": 2012,
-      "n": 26
+      "n": 26,
+      "groupe": 17
     },
     {
       "id": "2012-27",
       "epreuve": "problemes",
-      "type": "multiples",
+      "type": "equations",
       "enonce": "Imane a caché un nombre de trois chiffres. Au quinzième de ce nombre, on soustrait 46. À son douzième, on soustrait 55. À son dixième, on soustrait 65. En multipliant les trois résultats, on retrouve le nombre. Quel est-il ?",
       "options": [
         "690",
@@ -5603,7 +5624,7 @@
     {
       "id": "2012-28",
       "epreuve": "problemes",
-      "type": "logique",
+      "type": "intervalles",
       "enonce": "Lors d'une réunion, les garçons se serrent la main et les filles s'embrassent. On a compté 18 salutations (poignées de main et embrassades). Les garçons et les filles se sont salués d'un simple bonjour. Il y avait deux fois plus de garçons que de filles. Combien de personnes participaient à la réunion ?",
       "options": [
         "4",
@@ -6179,7 +6200,7 @@
     {
       "id": "2012-70",
       "epreuve": "culture",
-      "type": "organisations",
+      "type": "actualite",
       "enonce": "À quelle date est célébrée la Journée mondiale de la liberté de la presse ?",
       "options": [
         "3 mars",
@@ -6494,7 +6515,8 @@
       "bonne": 2,
       "explication": "L'auxiliaire au conditionnel présent, « aurions », suivi du participe passé. « Tu auras dit » est un futur antérieur.",
       "annee": 2012,
-      "n": 89
+      "n": 89,
+      "groupe": 13
     },
     {
       "id": "2012-90",
@@ -6974,7 +6996,8 @@
       "bonne": 2,
       "explication": "On divise par 1,08 : 5353 ÷ 1,08 = 4956,5, soit 4 956. Enlever 8 % de 5353 donnerait 4 925, qui est le calcul à ne pas faire.",
       "annee": 2013,
-      "n": 40
+      "n": 40,
+      "groupe": 18
     },
     {
       "id": "2013-41",
@@ -7361,22 +7384,6 @@
       "n": 66
     },
     {
-      "id": "2013-67",
-      "epreuve": "culture",
-      "type": "organisations",
-      "enonce": "Cette année, l'OUA a fêté son :",
-      "options": [
-        "30e anniversaire",
-        "40e anniversaire",
-        "50e anniversaire",
-        "60e anniversaire"
-      ],
-      "bonne": 2,
-      "explication": "L'Organisation de l'unité africaine a été fondée en mai 1963 à Addis-Abeba : cinquante ans en 2013. Elle est devenue l'Union africaine en 2002.",
-      "annee": 2013,
-      "n": 67
-    },
-    {
       "id": "2013-68",
       "epreuve": "culture",
       "type": "sport",
@@ -7662,7 +7669,8 @@
       "bonne": 2,
       "explication": "« Tu courais » est à l'imparfait. Au conditionnel, « courir » prend deux r : tu courrais.",
       "annee": 2013,
-      "n": 85
+      "n": 85,
+      "groupe": 19
     },
     {
       "id": "2013-86",
@@ -7827,7 +7835,7 @@
     {
       "id": "2013-96",
       "epreuve": "francais",
-      "type": "vocabulaire",
+      "type": "nombres",
       "enonce": "Un seul de ces noms peut s'employer aussi au singulier.",
       "options": [
         "Archives",
@@ -7907,7 +7915,7 @@
     {
       "id": "2014-22",
       "epreuve": "problemes",
-      "type": "logique",
+      "type": "intervalles",
       "enonce": "Un tournoi de tennis à élimination directe est organisé entre n joueurs. Combien de parties faut-il jouer, finale comprise ?",
       "options": [
         "n²",
@@ -7987,7 +7995,7 @@
     {
       "id": "2014-28",
       "epreuve": "problemes",
-      "type": "equations",
+      "type": "multiples",
       "enonce": "La somme de trois entiers naturels consécutifs m, n et p est égale à 72. Combien vaut m + p ?",
       "options": [
         "36",
@@ -8179,7 +8187,7 @@
     {
       "id": "2014-40",
       "epreuve": "problemes",
-      "type": "intervalles",
+      "type": "equations",
       "enonce": "Un théâtre propose deux tarifs. Tarif A : 75 DH la place. Tarif B : 52,5 DH la place, avec une carte d'abonnement de 270 DH valable un an. À partir de combien de places a-t-on intérêt à s'abonner ?",
       "options": [
         "13",
@@ -8243,7 +8251,7 @@
     {
       "id": "2014-46",
       "epreuve": "culture",
-      "type": "geographie",
+      "type": "economie",
       "enonce": "La première station solaire du programme Noor est construite à :",
       "options": [
         "Ouarzazate",
@@ -8286,7 +8294,8 @@
       "bonne": 1,
       "explication": "Bamako. Tombouctou et Ségou sont aussi des villes du Mali, Conakry est la capitale de la Guinée.",
       "annee": 2014,
-      "n": 48
+      "n": 48,
+      "groupe": 20
     },
     {
       "id": "2014-49",
@@ -8675,7 +8684,7 @@
     {
       "id": "2014-73",
       "epreuve": "francais",
-      "type": "orthographe",
+      "type": "nombres",
       "enonce": "Éliminez l'intrus :",
       "options": [
         "Chou",
@@ -8707,7 +8716,7 @@
     {
       "id": "2014-75",
       "epreuve": "francais",
-      "type": "orthographe",
+      "type": "nombres",
       "enonce": "Lequel de ces mots fait son pluriel en « aux » ?",
       "options": [
         "Chacal",
@@ -8835,7 +8844,7 @@
     {
       "id": "2014-83",
       "epreuve": "francais",
-      "type": "accords",
+      "type": "nombres",
       "enonce": "Quelle expression est correcte ?",
       "options": [
         "Des chaussures oranges",
@@ -8915,7 +8924,7 @@
     {
       "id": "2014-88",
       "epreuve": "francais",
-      "type": "conjugaison",
+      "type": "expressions",
       "enonce": "Quelle phrase est correcte ?",
       "options": [
         "Je vous serais gré de me renvoyer ces bordereaux signés.",
@@ -8931,7 +8940,7 @@
     {
       "id": "2014-89",
       "epreuve": "francais",
-      "type": "orthographe",
+      "type": "nombres",
       "enonce": "Quel est le pluriel de « savoir-faire » ?",
       "options": [
         "Savoirs-faires",
@@ -9011,7 +9020,7 @@
     {
       "id": "2014-94",
       "epreuve": "francais",
-      "type": "orthographe",
+      "type": "nombres",
       "enonce": "Trouvez l'erreur :",
       "options": [
         "Une télévision",
@@ -9059,7 +9068,7 @@
     {
       "id": "2014-98",
       "epreuve": "francais",
-      "type": "orthographe",
+      "type": "nombres",
       "enonce": "Lequel de ces mots est féminin ?",
       "options": [
         "Convention",
@@ -9134,7 +9143,8 @@
       "bonne": 2,
       "explication": "On divise par 1,08 : 5 353 ÷ 1,08 ≈ 4 956,5. Retirer 8 % donnerait environ 4 925 : une hausse ne s'annule pas avec une baisse du même taux.",
       "annee": 2015,
-      "n": 22
+      "n": 22,
+      "groupe": 18
     },
     {
       "id": "2015-23",
@@ -9187,7 +9197,7 @@
     {
       "id": "2015-26",
       "epreuve": "problemes",
-      "type": "ensembles",
+      "type": "intervalles",
       "enonce": "Quel est le plus grand nombre de cubes de 1 cm d'arête que l'on peut faire rentrer dans un cube de 6 cm d'arête ?",
       "options": [
         "6",
@@ -9203,7 +9213,7 @@
     {
       "id": "2015-27",
       "epreuve": "problemes",
-      "type": "pourcentages",
+      "type": "partages",
       "enonce": "Un employé est rémunéré pour le quart de son travail au taux horaire plein, et pour le temps restant aux trois quarts du taux plein. Le taux horaire plein est de 66 DH. Quelle est sa rémunération pour 12 heures de travail ?",
       "options": [
         "580,5 DH",
@@ -9262,7 +9272,8 @@
       "bonne": 1,
       "explication": "Le contraire de « A et B » est « pas A ou pas B » : au moins un des deux problèmes est absent, sans savoir lequel. « Ni… ni » va trop loin.",
       "annee": 2015,
-      "n": 30
+      "n": 30,
+      "groupe": 21
     },
     {
       "id": "2015-31",
@@ -9283,7 +9294,7 @@
     {
       "id": "2015-32",
       "epreuve": "problemes",
-      "type": "multiples",
+      "type": "suites",
       "enonce": "332 ; 54 ; 92 ; 912 ; 36. Quel est l'intrus ?",
       "options": [
         "332",
@@ -9294,7 +9305,8 @@
       "bonne": 2,
       "explication": "Tous sont divisibles par 4, sauf 54. Il suffit de regarder les deux derniers chiffres : 32, 92, 12 et 36 sont des multiples de 4.",
       "annee": 2015,
-      "n": 32
+      "n": 32,
+      "groupe": 22
     },
     {
       "id": "2015-33",
@@ -9374,7 +9386,8 @@
       "bonne": 1,
       "explication": "Il a vendu 17 % du total, il reste 83 % : 17 430 ÷ 0,83 = 21 000 kg. La question est revenue en 2016.",
       "annee": 2015,
-      "n": 38
+      "n": 38,
+      "groupe": 23
     },
     {
       "id": "2015-39",
@@ -9662,7 +9675,8 @@
       "bonne": 3,
       "explication": "Le Pacifique, environ un tiers de la surface de la Terre. Viennent ensuite l'Atlantique et l'océan Indien.",
       "annee": 2015,
-      "n": 59
+      "n": 59,
+      "groupe": 24
     },
     {
       "id": "2015-60",
@@ -9806,7 +9820,8 @@
       "bonne": 3,
       "explication": "128 bits en IPv6, 32 bits en IPv4. Cette longueur a été choisie parce que les adresses IPv4 commençaient à manquer.",
       "annee": 2015,
-      "n": 70
+      "n": 70,
+      "groupe": 25
     },
     {
       "id": "2015-71",
@@ -9827,7 +9842,7 @@
     {
       "id": "2015-72",
       "epreuve": "francais",
-      "type": "accords",
+      "type": "nombres",
       "enonce": "Quel est le pluriel du mot rouge-gorge ?",
       "options": [
         "rouge-gorges",
@@ -9870,7 +9885,8 @@
       "bonne": 1,
       "explication": "« Cet » devant un nom masculin qui commence par une voyelle. « Deux cents » prend un s, car aucun nombre ne suit.",
       "annee": 2015,
-      "n": 74
+      "n": 74,
+      "groupe": 26
     },
     {
       "id": "2015-75",
@@ -9982,7 +9998,8 @@
       "bonne": 0,
       "explication": "« Un temps à ne pas mettre un chien dehors » : un très mauvais temps. On dit aussi « ne pas mettre le nez dehors », mais avec « le ».",
       "annee": 2015,
-      "n": 81
+      "n": 81,
+      "groupe": 27
     },
     {
       "id": "2015-82",
@@ -10014,7 +10031,8 @@
       "bonne": 2,
       "explication": "« T'entendre » impose le tutoiement ; l'impératif d'un verbe en -er n'a pas de s : parle. « Pour que » demande le subjonctif : que je puisse.",
       "annee": 2015,
-      "n": 83
+      "n": 83,
+      "groupe": 28
     },
     {
       "id": "2015-84",
@@ -10158,7 +10176,8 @@
       "bonne": 2,
       "explication": "Ânonner : lire ou réciter en hésitant. Grommeler, c'est se plaindre entre ses dents ; susurrer, parler doucement.",
       "annee": 2015,
-      "n": 93
+      "n": 93,
+      "groupe": 29
     },
     {
       "id": "2015-94",
@@ -10190,7 +10209,8 @@
       "bonne": 3,
       "explication": "Elles ont lavé quoi ? Les mains, placé après : « elles se sont lavé les mains ». Même règle pour « elle s'est construit une maison ».",
       "annee": 2015,
-      "n": 96
+      "n": 96,
+      "groupe": 30
     },
     {
       "id": "2015-98",
@@ -10238,7 +10258,8 @@
       "bonne": 1,
       "explication": "« Tu courais » est à l'imparfait. Au conditionnel, courir prend deux r : tu courrais. Même règle pour acquerriez.",
       "annee": 2015,
-      "n": 100
+      "n": 100,
+      "groupe": 19
     },
     {
       "id": "2016-21",
@@ -10302,7 +10323,8 @@
       "bonne": 0,
       "explication": "Les autres lots font 55 %, donc le terrassement et la maçonnerie 45 %. 922 500 ÷ 45 = 20 500 pour 1 %, soit 2 050 000 DH.",
       "annee": 2016,
-      "n": 24
+      "n": 24,
+      "groupe": 15
     },
     {
       "id": "2016-25",
@@ -10318,7 +10340,8 @@
       "bonne": 3,
       "explication": "Une heure compte 3 600 secondes : 3 600 ÷ 2,5 = 1 440. Pour diviser par 2,5, multiplier par 4 et diviser par 10.",
       "annee": 2016,
-      "n": 25
+      "n": 25,
+      "groupe": 31
     },
     {
       "id": "2016-26",
@@ -10334,7 +10357,8 @@
       "bonne": 2,
       "explication": "On passe par les sommes : 6 × 19 = 114 et 5 × 21 = 105. Le nombre éliminé est 114 − 105 = 9.",
       "annee": 2016,
-      "n": 26
+      "n": 26,
+      "groupe": 16
     },
     {
       "id": "2016-27",
@@ -10398,7 +10422,8 @@
       "bonne": 1,
       "explication": "Les deux ventes portent sur la production totale : 17 %, il reste 83 %. 17 430 ÷ 83 = 210, donc 21 000 kg. La question était déjà posée en 2015.",
       "annee": 2016,
-      "n": 30
+      "n": 30,
+      "groupe": 23
     },
     {
       "id": "2016-31",
@@ -10414,7 +10439,8 @@
       "bonne": 3,
       "explication": "4 360 − 400 = 3 960 m plantés, soit 264 intervalles et 265 arbres par côté. Il y a deux côtés : 530. Les pièges : oublier le + 1, oublier le deuxième côté.",
       "annee": 2016,
-      "n": 31
+      "n": 31,
+      "groupe": 32
     },
     {
       "id": "2016-32",
@@ -10494,7 +10520,8 @@
       "bonne": 0,
       "explication": "Au moins une langue : 26 + 15 − 8 = 33. Aucune : 38 − 33 = 5. On retire les 8 une fois, car ils sont comptés dans les deux groupes.",
       "annee": 2016,
-      "n": 36
+      "n": 36,
+      "groupe": 33
     },
     {
       "id": "2016-37",
@@ -10542,12 +10569,13 @@
       "bonne": 2,
       "explication": "Sur 100 électeurs : 40 femmes, dont 14 pour X et 26 pour Y. Y a 70 voix, donc 70 − 26 = 44 viennent des hommes. C'est 44 % de tous les électeurs ; rapporté aux seuls hommes, ce serait 73 %, absent des réponses.",
       "annee": 2016,
-      "n": 39
+      "n": 39,
+      "groupe": 17
     },
     {
       "id": "2016-40",
       "epreuve": "problemes",
-      "type": "ensembles",
+      "type": "intervalles",
       "enonce": "Les cinq membres de votre nouveau service se rencontrent pour la première fois et se saluent deux à deux par une poignée de main. Combien de poignées de main seront ainsi échangées pour que chacun ait salué tous les autres ?",
       "options": [
         "10",
@@ -10627,7 +10655,7 @@
     {
       "id": "2016-45",
       "epreuve": "culture",
-      "type": "organisations",
+      "type": "actualite",
       "enonce": "La journée mondiale de l'environnement est célébrée le :",
       "options": [
         "20 mars",
@@ -10926,7 +10954,8 @@
       "bonne": 3,
       "explication": "Le Vatican (0,44 km²), puis Monaco (environ 2 km²). La question est revenue en 2017.",
       "annee": 2016,
-      "n": 67
+      "n": 67,
+      "groupe": 34
     },
     {
       "id": "2016-68",
@@ -10974,7 +11003,8 @@
       "bonne": 1,
       "explication": "Les Almoravides, vers 1070. Les Almohades y ont construit la Koutoubia, les Saadiens leurs tombeaux ; les Idrissides ont fondé Fès.",
       "annee": 2016,
-      "n": 70
+      "n": 70,
+      "groupe": 35
     },
     {
       "id": "2016-71",
@@ -11107,7 +11137,7 @@
     {
       "id": "2016-79",
       "epreuve": "francais",
-      "type": "accords",
+      "type": "nombres",
       "enonce": "Il faudrait que l'on expose tes :",
       "options": [
         "chefs-d'œuvres",
@@ -11267,7 +11297,7 @@
     {
       "id": "2016-90",
       "epreuve": "francais",
-      "type": "accords",
+      "type": "nombres",
       "enonce": "Un seul des noms suivants est féminin. Lequel ?",
       "options": [
         "épiderme",
@@ -11315,7 +11345,7 @@
     {
       "id": "2016-93",
       "epreuve": "francais",
-      "type": "accords",
+      "type": "nombres",
       "enonce": "Quel mot ne s'accorde jamais au pluriel ?",
       "options": [
         "Nez",
@@ -11454,7 +11484,8 @@
       "bonne": 2,
       "explication": "3,6p = 4,2(p − 15), donc 0,6p = 63 et p = 105 DH. Vérification : 3,6 × 105 = 378 et 4,2 × 90 = 378.",
       "annee": 2017,
-      "n": 21
+      "n": 21,
+      "groupe": 36
     },
     {
       "id": "2017-22",
@@ -11518,7 +11549,8 @@
       "bonne": 2,
       "explication": "On range par plus petit nombre. Avec 1 : 2-12, 3-11, 4-10, 5-9, 6-8 (5). Avec 2 : 3-10, 4-9, 5-8, 6-7 (4). Avec 3 : 4-8, 5-7 (2). Avec 4 : 5-6 (1). Total : 12.",
       "annee": 2017,
-      "n": 25
+      "n": 25,
+      "groupe": 1
     },
     {
       "id": "2017-26",
@@ -11534,7 +11566,8 @@
       "bonne": 2,
       "explication": "On teste les réponses. 690 n'est pas divisible par 12. Pour 780 : 52 − 46 = 6, 65 − 55 = 10, 78 − 65 = 13, et 6 × 10 × 13 = 780.",
       "annee": 2017,
-      "n": 26
+      "n": 26,
+      "groupe": 2
     },
     {
       "id": "2017-27",
@@ -11566,7 +11599,8 @@
       "bonne": 0,
       "explication": "Partage proportionnel à deux critères : on multiplie. A : 12 × 2 = 24 ; B : 15 × 3 = 45 ; total 69. 2 898 ÷ 69 = 42, donc A reçoit 24 × 42 = 1 008 DH.",
       "annee": 2017,
-      "n": 28
+      "n": 28,
+      "groupe": 14
     },
     {
       "id": "2017-29",
@@ -11710,7 +11744,8 @@
       "bonne": 2,
       "explication": "Les écarts augmentent de 1 : +3, +4, +5, +6, +7, +8, +9. Les suivants sont +10 et +11 : 57 puis 68. La même suite est revenue en 2021.",
       "annee": 2017,
-      "n": 37
+      "n": 37,
+      "groupe": 4
     },
     {
       "id": "2017-38",
@@ -11726,7 +11761,8 @@
       "bonne": 2,
       "explication": "Pages 1 à 9 : 9 chiffres. Pages 10 à 99 : 90 × 2 = 180. Pages 100 à 357 : 258 × 3 = 774. Total : 963.",
       "annee": 2017,
-      "n": 38
+      "n": 38,
+      "groupe": 5
     },
     {
       "id": "2017-39",
@@ -11806,7 +11842,8 @@
       "bonne": 1,
       "explication": "12 régions depuis 2015. Il y en avait 16 auparavant, d'où la proposition D. La question est revenue en 2024.",
       "annee": 2017,
-      "n": 44
+      "n": 44,
+      "groupe": 37
     },
     {
       "id": "2017-46",
@@ -11966,7 +12003,8 @@
       "bonne": 1,
       "explication": "Le Vatican, 0,44 km². Macao et Saint-Martin ne sont pas des États indépendants.",
       "annee": 2017,
-      "n": 56
+      "n": 56,
+      "groupe": 34
     },
     {
       "id": "2017-57",
@@ -12094,7 +12132,8 @@
       "bonne": 2,
       "explication": "Michael Phelps, nageur américain : 23 médailles d'or. La question est revenue à l'identique en 2024.",
       "annee": 2017,
-      "n": 66
+      "n": 66,
+      "groupe": 38
     },
     {
       "id": "2017-68",
@@ -12222,7 +12261,8 @@
       "bonne": 3,
       "explication": "La phrase est au passif. À l'actif : « leur motivation anime les jeunes candidats ». Ce qui devient sujet est le complément d'agent. La question est revenue en 2023.",
       "annee": 2017,
-      "n": 75
+      "n": 75,
+      "groupe": 39
     },
     {
       "id": "2017-76",
@@ -12611,7 +12651,7 @@
     {
       "id": "2018-21",
       "epreuve": "problemes",
-      "type": "vitesse",
+      "type": "multiples",
       "enonce": "Ahmed et Karim participent à une course de motos qui consiste à parcourir plusieurs fois le même circuit. Ahmed parcourt le circuit en 25 min, alors que Karim ne le parcourt qu'en 30 min. En supposant que les 2 conducteurs partent au même instant, au bout de combien de temps Ahmed rattrapera-t-il Karim ?",
       "options": [
         "118 min",
@@ -12894,7 +12934,8 @@
       "bonne": 2,
       "explication": "Longueur utile : 300 − 2 × 13,5 = 273 cm. 15 échelons font 14 intervalles : 273 ÷ 14 = 19,5 cm. Le livret répète deux fois la proposition 13,5 cm.",
       "annee": 2018,
-      "n": 39
+      "n": 39,
+      "groupe": 9
     },
     {
       "id": "2018-40",
@@ -12910,7 +12951,8 @@
       "bonne": 1,
       "explication": "Les deux taux portent sur la production totale : il reste 83 %. 17 430 ÷ 0,83 = 21 000 kg.",
       "annee": 2018,
-      "n": 40
+      "n": 40,
+      "groupe": 23
     },
     {
       "id": "2018-41",
@@ -13007,22 +13049,6 @@
       "explication": "Inaugurée à Casablanca le 30 août 1993.",
       "annee": 2018,
       "n": 47
-    },
-    {
-      "id": "2018-48",
-      "epreuve": "culture",
-      "type": "sport",
-      "enonce": "Le Maroc a présenté sa candidature pour l'organisation de la Coupe du monde :",
-      "options": [
-        "2 fois",
-        "3 fois",
-        "4 fois",
-        "5 fois"
-      ],
-      "bonne": 3,
-      "explication": "En 2018, cinq candidatures : 1994, 1998, 2006, 2010 et 2026. La sixième a été la bonne : 2030, avec l'Espagne et le Portugal.",
-      "annee": 2018,
-      "n": 48
     },
     {
       "id": "2018-49",
@@ -13166,7 +13192,8 @@
       "bonne": 3,
       "explication": "IPv4 : 32 bits. IPv6 : 128 bits.",
       "annee": 2018,
-      "n": 57
+      "n": 57,
+      "groupe": 25
     },
     {
       "id": "2018-58",
@@ -13183,22 +13210,6 @@
       "explication": "MASEN pilote les projets solaires et éoliens, dont le complexe Noor à Ouarzazate.",
       "annee": 2018,
       "n": 58
-    },
-    {
-      "id": "2018-59",
-      "epreuve": "culture",
-      "type": "organisations",
-      "enonce": "Quelle est la nationalité de l'actuel SG des Nations Unies :",
-      "options": [
-        "Coréenne",
-        "Mexicaine",
-        "Portugaise",
-        "Suisse"
-      ],
-      "bonne": 2,
-      "explication": "António Guterres, portugais, secrétaire général depuis janvier 2017, après le Coréen Ban Ki-moon.",
-      "annee": 2018,
-      "n": 59
     },
     {
       "id": "2018-62",
@@ -13326,7 +13337,8 @@
       "bonne": 0,
       "explication": "Le Vatican (0,44 km²), devant Monaco (environ 2 km²).",
       "annee": 2018,
-      "n": 70
+      "n": 70,
+      "groupe": 34
     },
     {
       "id": "2018-71",
@@ -13358,7 +13370,8 @@
       "bonne": 2,
       "explication": "L'effarement est une stupeur mêlée d'inquiétude : « étonnement » est le terme le plus proche.",
       "annee": 2018,
-      "n": 72
+      "n": 72,
+      "groupe": 40
     },
     {
       "id": "2018-73",
@@ -13374,7 +13387,8 @@
       "bonne": 3,
       "explication": "Le COD « les mains » est placé après : il faut « elles se sont lavé les mains ». Dans « les pièces que j'ai vu jouer », les pièces ne jouent pas, elles sont jouées : pas d'accord.",
       "annee": 2018,
-      "n": 73
+      "n": 73,
+      "groupe": 30
     },
     {
       "id": "2018-74",
@@ -13443,7 +13457,7 @@
     {
       "id": "2018-78",
       "epreuve": "francais",
-      "type": "conjugaison",
+      "type": "accords",
       "enonce": "Au cours de cette audience, vous et moi … intérêt à répondre honnêtement aux questions du juge.",
       "options": [
         "avais",
@@ -13454,7 +13468,8 @@
       "bonne": 1,
       "explication": "Vous et moi = nous : la première personne l'emporte. Nous avons.",
       "annee": 2018,
-      "n": 78
+      "n": 78,
+      "groupe": 41
     },
     {
       "id": "2018-79",
@@ -13470,7 +13485,8 @@
       "bonne": 2,
       "explication": "Action en cours à l'imparfait, événement soudain au passé simple. « Répartir » (distribuer) se conjugue comme « finir ».",
       "annee": 2018,
-      "n": 79
+      "n": 79,
+      "groupe": 42
     },
     {
       "id": "2018-80",
@@ -13486,7 +13502,8 @@
       "bonne": 2,
       "explication": "« Différencier » : distinguer ; « différentier » est un terme de mathématiques. On parle de la voix active, comme la voix qui parle.",
       "annee": 2018,
-      "n": 80
+      "n": 80,
+      "groupe": 43
     },
     {
       "id": "2018-81",
@@ -13502,7 +13519,8 @@
       "bonne": 1,
       "explication": "« Arbre » est masculin et commence par une voyelle : cet. « Cent » multiplié et suivi d'un nom prend un s : deux cents ans.",
       "annee": 2018,
-      "n": 81
+      "n": 81,
+      "groupe": 26
     },
     {
       "id": "2018-82",
@@ -13518,7 +13536,8 @@
       "bonne": 2,
       "explication": "« T'entendre » : on tutoie, et l'impératif des verbes en -er n'a pas de s : parle. « Pour que » demande le subjonctif : je puisse.",
       "annee": 2018,
-      "n": 82
+      "n": 82,
+      "groupe": 28
     },
     {
       "id": "2018-83",
@@ -13614,7 +13633,8 @@
       "bonne": 0,
       "explication": "On se fait une représentation précise du problème. Pour vérifier, on remplace « en » par chaque proposition.",
       "annee": 2018,
-      "n": 88
+      "n": 88,
+      "groupe": 44
     },
     {
       "id": "2018-89",
@@ -13662,7 +13682,8 @@
       "bonne": 3,
       "explication": "« Savoir gré », jamais « être gré ». La formule de politesse se met au conditionnel : je vous saurais gré.",
       "annee": 2018,
-      "n": 91
+      "n": 91,
+      "groupe": 45
     },
     {
       "id": "2018-92",
@@ -13758,7 +13779,8 @@
       "bonne": 3,
       "explication": "Futur simple, puis futur antérieur pour l'action achevée avant. La même question est revenue en 2023.",
       "annee": 2018,
-      "n": 99
+      "n": 99,
+      "groupe": 46
     },
     {
       "id": "2018-100",
@@ -13822,7 +13844,8 @@
       "bonne": 2,
       "explication": "3,6 p = 4,2 (p − 15), donc 0,6 p = 63 et p = 105 DH. Vérification : 3,6 × 105 = 378 et 4,2 × 90 = 378.",
       "annee": 2019,
-      "n": 23
+      "n": 23,
+      "groupe": 36
     },
     {
       "id": "2019-24",
@@ -13838,7 +13861,8 @@
       "bonne": 2,
       "explication": "Heures : 7 × 13 = 91 et 10 × 20 = 200, soit 291 heures. Salaire horaire : 8 730 ÷ 291 = 30 DH. Le premier reçoit 2 730 DH, le second 6 000 DH.",
       "annee": 2019,
-      "n": 24
+      "n": 24,
+      "groupe": 11
     },
     {
       "id": "2019-25",
@@ -13854,7 +13878,8 @@
       "bonne": 0,
       "explication": "Il reste 2 × 86,50 − 11 = 162 DH. Après les deux magasins, il reste 2/5 × 3/7 = 6/35 de la somme. Donc 162 ÷ 6 × 35 = 945 DH. Piège : les 4/7 portent sur le reste, pas sur le total.",
       "annee": 2019,
-      "n": 25
+      "n": 25,
+      "groupe": 12
     },
     {
       "id": "2019-26",
@@ -13870,7 +13895,8 @@
       "bonne": 2,
       "explication": "M2 remplit x/7 bouteille par minute. Ensemble : x + x/7 = (8/7)x par minute, pendant 180 minutes : 8 × 180 ÷ 7 = (1440/7)x. La première proposition oublie les 180 minutes ; la deuxième écrit 1/7 au lieu de x/7.",
       "annee": 2019,
-      "n": 26
+      "n": 26,
+      "groupe": 6
     },
     {
       "id": "2019-27",
@@ -13886,7 +13912,8 @@
       "bonne": 3,
       "explication": "Longueur plantée : 4 360 − 2 × 200 = 3 960 m, soit 3 960 ÷ 15 = 264 intervalles. Il y a un arbre de plus que d'intervalles : 265 par côté, et 530 pour les deux côtés de la route.",
       "annee": 2019,
-      "n": 27
+      "n": 27,
+      "groupe": 32
     },
     {
       "id": "2019-28",
@@ -13902,7 +13929,8 @@
       "bonne": 3,
       "explication": "Les cinq mots contiennent la suite de lettres « iga » : brIGAde, cIGAle, brIGAnd, intrIGAnt, fatIGAnt. Seul « manIGAnce » la contient aussi. « Fringant » a un n entre le i et le g.",
       "annee": 2019,
-      "n": 28
+      "n": 28,
+      "groupe": 3
     },
     {
       "id": "2019-29",
@@ -13934,7 +13962,8 @@
       "bonne": 1,
       "explication": "Une heure compte 3 600 secondes : 3 600 ÷ 2,5 = 1 440. La proposition 9 000 multiplie au lieu de diviser.",
       "annee": 2019,
-      "n": 30
+      "n": 30,
+      "groupe": 31
     },
     {
       "id": "2019-35",
@@ -13950,7 +13979,8 @@
       "bonne": 0,
       "explication": "Au moins une langue : 26 + 15 − 8 = 33. Aucune : 38 − 33 = 5. Le nombre 7 correspond à ceux qui n'apprennent que l'allemand. La question revient en 2021 avec d'autres nombres.",
       "annee": 2019,
-      "n": 35
+      "n": 35,
+      "groupe": 33
     },
     {
       "id": "2019-36",
@@ -13998,7 +14028,8 @@
       "bonne": 2,
       "explication": "Écarts : +3, +4, +5, +6, +7, +8, +9, puis +10 et +11. Donc 57 et 68. La même suite est revenue en 2021.",
       "annee": 2019,
-      "n": 38
+      "n": 38,
+      "groupe": 4
     },
     {
       "id": "2019-39",
@@ -14030,7 +14061,8 @@
       "bonne": 3,
       "explication": "On range par plus petit nombre. Avec 1 : (2 ; 12), (3 ; 11), (4 ; 10), (5 ; 9), (6 ; 8), soit 5. Avec 2 : (3 ; 10), (4 ; 9), (5 ; 8), (6 ; 7), soit 4. Avec 3 : (4 ; 8), (5 ; 7), soit 2. Avec 4 : (5 ; 6), soit 1. Total : 12.",
       "annee": 2019,
-      "n": 40
+      "n": 40,
+      "groupe": 1
     },
     {
       "id": "2019-41",
@@ -14430,7 +14462,8 @@
       "bonne": 3,
       "explication": "Le COD « les mains » est placé après le verbe : « elles se sont lavé les mains ». Même règle pour « elle s'est construit une maison », correct. Même question qu'en 2018.",
       "annee": 2019,
-      "n": 71
+      "n": 71,
+      "groupe": 30
     },
     {
       "id": "2019-72",
@@ -14446,7 +14479,8 @@
       "bonne": 2,
       "explication": "« Ânonner » : lire ou réciter en butant sur les mots. Grommeler, c'est se plaindre entre ses dents ; marmonner, parler de façon confuse ; susurrer, parler tout bas.",
       "annee": 2019,
-      "n": 72
+      "n": 72,
+      "groupe": 29
     },
     {
       "id": "2019-73",
@@ -14526,7 +14560,8 @@
       "bonne": 0,
       "explication": "On dit au revoir à quelqu'un : « nous » est COI, donc pas d'accord. « Dis » n'est pas un participe passé.",
       "annee": 2019,
-      "n": 77
+      "n": 77,
+      "groupe": 47
     },
     {
       "id": "2019-78",
@@ -14638,7 +14673,8 @@
       "bonne": 1,
       "explication": "« Révolu » : passé, achevé. L'idée de fin manque dans « a évolué » et « a changé ». La phrase est revenue mot pour mot en 2021.",
       "annee": 2019,
-      "n": 84
+      "n": 84,
+      "groupe": 48
     },
     {
       "id": "2019-85",
@@ -14766,7 +14802,8 @@
       "bonne": 2,
       "explication": "Téléphoner à, parler à : « se » est COI dans les deux cas, donc aucun accord. La question est revenue en 2023.",
       "annee": 2019,
-      "n": 92
+      "n": 92,
+      "groupe": 49
     },
     {
       "id": "2019-94",
@@ -14894,7 +14931,8 @@
       "bonne": 0,
       "explication": "Proportionnel aux deux critères : on les multiplie. 12 × 3 = 36, 9 × 2 = 18, 3 × 2 = 6, soit 60 parts. Une part vaut 6 000 ÷ 60 = 100 DH, et la plus petite est 6 × 100 = 600 DH. La somme 1 800 DH correspond au deuxième employé.",
       "annee": 2021,
-      "n": 21
+      "n": 21,
+      "groupe": 8
     },
     {
       "id": "2021-22",
@@ -14910,7 +14948,8 @@
       "bonne": 2,
       "explication": "Les écarts augmentent de 1 : +3, +4, +5, +6, +7, +8, +9. On continue avec +10 et +11 : 47 + 10 = 57, puis 57 + 11 = 68. Même question qu'en 2019.",
       "annee": 2021,
-      "n": 22
+      "n": 22,
+      "groupe": 4
     },
     {
       "id": "2021-23",
@@ -15246,7 +15285,8 @@
       "bonne": 0,
       "explication": "Le chimiste suédois Alfred Nobel fait breveter la dynamite en 1867. Sa fortune finance les prix qui portent son nom. Le téléphone est associé à Bell, la machine à vapeur à Watt.",
       "annee": 2021,
-      "n": 45
+      "n": 45,
+      "groupe": 50
     },
     {
       "id": "2021-46",
@@ -15278,7 +15318,8 @@
       "bonne": 0,
       "explication": "Bamako est la capitale du Mali. Tombouctou est aussi au Mali, mais n'est pas la capitale. Lagos est au Nigeria et Nairobi est la capitale du Kenya.",
       "annee": 2021,
-      "n": 47
+      "n": 47,
+      "groupe": 20
     },
     {
       "id": "2021-49",
@@ -15534,7 +15575,8 @@
       "bonne": 0,
       "explication": "Le Drâa mesure environ 1 100 km, mais son cours inférieur est presque toujours à sec. L'Oum Errabiâ, plus régulier, fait un peu plus de 550 km.",
       "annee": 2021,
-      "n": 67
+      "n": 67,
+      "groupe": 51
     },
     {
       "id": "2021-68",
@@ -15582,7 +15624,8 @@
       "bonne": 2,
       "explication": "Être effaré, c'est être stupéfait et inquiet : « étonnement » est le plus proche. Le contexte pousse vers « tristesse » ou « colère », c'est le piège. Question déjà posée en 2018.",
       "annee": 2021,
-      "n": 71
+      "n": 71,
+      "groupe": 40
     },
     {
       "id": "2021-72",
@@ -15598,7 +15641,8 @@
       "bonne": 1,
       "explication": "« Révolu » : achevé, passé pour de bon. « Est revenu » dit le contraire, et « a évolué » ne fait que ressembler au mot. Même question qu'en 2019.",
       "annee": 2021,
-      "n": 72
+      "n": 72,
+      "groupe": 48
     },
     {
       "id": "2021-73",
@@ -15646,7 +15690,8 @@
       "bonne": 2,
       "explication": "L'action en cours est à l'imparfait (« répartissait »), l'événement soudain qui l'interrompt au passé simple (« entendit »).",
       "annee": 2021,
-      "n": 75
+      "n": 75,
+      "groupe": 42
     },
     {
       "id": "2021-76",
@@ -15662,7 +15707,8 @@
       "bonne": 1,
       "explication": "« Vous et moi » équivaut à « nous » : dès que la 1re personne est dans le sujet, le verbe se met à la 1re personne du pluriel.",
       "annee": 2021,
-      "n": 76
+      "n": 76,
+      "groupe": 41
     },
     {
       "id": "2021-77",
@@ -15678,7 +15724,8 @@
       "bonne": 2,
       "explication": "« Différencier » : distinguer ; « différentier » est un terme de mathématiques. On parle de la voix active et de la voix passive ; une voie est un chemin.",
       "annee": 2021,
-      "n": 77
+      "n": 77,
+      "groupe": 43
     },
     {
       "id": "2021-78",
@@ -15694,7 +15741,8 @@
       "bonne": 1,
       "explication": "« Arbre » est masculin et commence par une voyelle : « cet ». « Cent » est multiplié par deux et rien ne le suit dans le nombre : « deux cents ans ».",
       "annee": 2021,
-      "n": 78
+      "n": 78,
+      "groupe": 26
     },
     {
       "id": "2021-79",
@@ -15742,12 +15790,13 @@
       "bonne": 0,
       "explication": "On remplace « en » : se faire une représentation précise du problème. L'énigme n'est qu'une comparaison, et les indices arrivent après. Même question qu'en 2018.",
       "annee": 2021,
-      "n": 81
+      "n": 81,
+      "groupe": 44
     },
     {
       "id": "2021-82",
       "epreuve": "francais",
-      "type": "conjugaison",
+      "type": "expressions",
       "enonce": "Quelle est l'expression correcte ?",
       "options": [
         "Je vous serai gré de bien vouloir",
@@ -15758,7 +15807,8 @@
       "bonne": 3,
       "explication": "L'expression est « savoir gré », jamais « être gré » : A et B sont exclues. Dans une lettre, on demande poliment au conditionnel : « je vous saurais gré ». Question déjà posée en 2018.",
       "annee": 2021,
-      "n": 82
+      "n": 82,
+      "groupe": 45
     },
     {
       "id": "2021-83",
@@ -15774,7 +15824,8 @@
       "bonne": 3,
       "explication": "Deux actions à venir : la décision sera prise d'abord, donc futur antérieur (« aurai pris »), puis l'annonce au futur simple (« préviendrai »). La question est aussi tombée en 2018 et en 2023.",
       "annee": 2021,
-      "n": 83
+      "n": 83,
+      "groupe": 46
     },
     {
       "id": "2021-84",
@@ -16222,7 +16273,8 @@
       "bonne": 1,
       "explication": "Au moins un sport : 14 + 12 − 8 = 18. Aucun : 28 − 18 = 10.",
       "annee": 2022,
-      "n": 31
+      "n": 31,
+      "groupe": 52
     },
     {
       "id": "2022-33",
@@ -18030,7 +18082,8 @@
       "bonne": 3,
       "explication": "La phrase est au passif. À l'actif : « leur motivation anime les candidats ». Le groupe introduit par « par » fait l'action : complément d'agent.",
       "annee": 2023,
-      "n": 76
+      "n": 76,
+      "groupe": 39
     },
     {
       "id": "2023-77",
@@ -18078,7 +18131,8 @@
       "bonne": 0,
       "explication": "Verbe pronominal : on cherche le COD. Je me suis dit quoi ? « que », mis pour « les choses », placé avant : accord au féminin pluriel.",
       "annee": 2023,
-      "n": 79
+      "n": 79,
+      "groupe": 10
     },
     {
       "id": "2023-80",
@@ -18302,7 +18356,8 @@
       "bonne": 0,
       "explication": "L'expression figée est « un temps à ne pas mettre un chien dehors » : un très mauvais temps.",
       "annee": 2023,
-      "n": 94
+      "n": 94,
+      "groupe": 27
     },
     {
       "id": "2023-95",
@@ -18334,7 +18389,8 @@
       "bonne": 3,
       "explication": "Futur simple pour l'action principale, futur antérieur pour celle qui sera terminée avant. Question déjà posée en 2018.",
       "annee": 2023,
-      "n": 96
+      "n": 96,
+      "groupe": 46
     },
     {
       "id": "2023-97",
@@ -18382,7 +18438,8 @@
       "bonne": 2,
       "explication": "On téléphone à quelqu'un, on parle à quelqu'un : « se » est COI, il n'y a pas de COD, donc aucun accord.",
       "annee": 2023,
-      "n": 100
+      "n": 100,
+      "groupe": 49
     },
     {
       "id": "2024-21",
@@ -18603,10 +18660,11 @@
         "92",
         "332"
       ],
-      "bonne": 2,
+      "bonne": 1,
       "explication": "On multiplie les chiffres de chaque nombre : 3 × 3 × 2 = 18, 5 × 4 = 20, 9 × 2 = 18, 9 × 1 × 2 = 18, 3 × 6 = 18. Seul 54 ne donne pas 18.",
       "annee": 2024,
-      "n": 34
+      "n": 34,
+      "groupe": 22
     },
     {
       "id": "2024-36",
@@ -18638,7 +18696,8 @@
       "bonne": 1,
       "explication": "La négation de « A et B » est « non A ou non B » : au moins un des deux problèmes est absent. La réponse A nie les deux, ce qui en dit trop.",
       "annee": 2024,
-      "n": 37
+      "n": 37,
+      "groupe": 21
     },
     {
       "id": "2024-38",
@@ -18782,7 +18841,8 @@
       "bonne": 2,
       "explication": "Le nageur américain Michael Phelps a gagné 28 médailles, dont 23 d'or. Carl Lewis en a 9 d'or, Usain Bolt 8.",
       "annee": 2024,
-      "n": 48
+      "n": 48,
+      "groupe": 38
     },
     {
       "id": "2024-49",
@@ -18798,7 +18858,8 @@
       "bonne": 1,
       "explication": "Le Vatican : 0,44 km². Monaco vient ensuite, avec environ 2 km².",
       "annee": 2024,
-      "n": 49
+      "n": 49,
+      "groupe": 34
     },
     {
       "id": "2024-50",
@@ -18846,7 +18907,8 @@
       "bonne": 3,
       "explication": "Le Pacifique couvre environ un tiers de la surface de la Terre. Viennent ensuite l'Atlantique, puis l'océan Indien.",
       "annee": 2024,
-      "n": 52
+      "n": 52,
+      "groupe": 24
     },
     {
       "id": "2024-53",
@@ -18899,7 +18961,7 @@
     {
       "id": "2024-56",
       "epreuve": "culture",
-      "type": "actualite",
+      "type": "organisations",
       "enonce": "Où a eu lieu le premier sommet de la Terre en 1992 ?",
       "options": [
         "Londres",
@@ -18942,7 +19004,8 @@
       "bonne": 1,
       "explication": "Le chimiste suédois Alfred Nobel fait breveter la dynamite en 1867. Sa fortune finance les prix Nobel.",
       "annee": 2024,
-      "n": 58
+      "n": 58,
+      "groupe": 50
     },
     {
       "id": "2024-59",
@@ -19022,7 +19085,8 @@
       "bonne": 2,
       "explication": "12 régions depuis le découpage de 2015, contre 16 auparavant.",
       "annee": 2024,
-      "n": 63
+      "n": 63,
+      "groupe": 37
     },
     {
       "id": "2024-64",
@@ -19614,6 +19678,1163 @@
       "bonne": 1,
       "explication": "On peut dire « parce que le trafic est trop dense » : c'est la cause. La conséquence est le départ reporté.",
       "annee": 2024,
+      "n": 100
+    },
+    {
+      "id": "2025-23",
+      "epreuve": "problemes",
+      "type": "suffisance",
+      "enonce": "Aïcha a acheté vingt kilos de pommes et douze kilos de cerises. Combien a-t-elle payé ?\n(1) Trois kilos de pommes et un kilo de cerises coûtent 150 dirhams.\n(2) Un kilo de cerises coûte trois fois plus qu'un kilo de pommes.",
+      "options": [
+        "Si l'information (1) permet à elle seule de répondre à la question et si l'information (2) à elle seule ne permet pas de répondre à la question.",
+        "Si l'information (2) permet à elle seule de répondre à la question et si l'information (1) à elle seule ne permet pas de répondre à la question.",
+        "Si les deux informations (1) et (2) ensemble permettent de répondre à la question et aucune séparément ne le peut.",
+        "Si chaque information permet séparément de répondre à la question."
+      ],
+      "bonne": 2,
+      "explication": "Il y a deux prix inconnus, il faut donc deux relations. Avec les deux : 3p + c = 150 et c = 3p, donc 6p = 150, p = 25 DH et c = 75 DH. Total : 20 × 25 + 12 × 75 = 1 400 DH. Une seule relation laisse une infinité de prix possibles.",
+      "annee": 2025,
+      "n": 23
+    },
+    {
+      "id": "2025-24",
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "Trouver la valeur manquante. Dans chaque grille, un nombre est au centre et quatre nombres sont aux coins.\nGrille 1 : en haut 4 et 5, au centre 7, en bas 3 et 1.\nGrille 2 : en haut 7 et 3, au centre 3, en bas 3 et 6.\nGrille 3 : en haut 5 et 4, au centre ?, en bas 5 et 5.",
+      "options": [
+        "1",
+        "3",
+        "5",
+        "7"
+      ],
+      "bonne": 2,
+      "explication": "Produit de la colonne de gauche moins produit de la colonne de droite. Grille 1 : 4 × 3 − 5 × 1 = 7. Grille 2 : 7 × 3 − 3 × 6 = 3. Grille 3 : 5 × 5 − 4 × 5 = 5.",
+      "annee": 2025,
+      "n": 24
+    },
+    {
+      "id": "2025-25",
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "10 + 1 → 11 ; 11 + 2 → 24 ; 12 + 3 → 39 ; 14 + 4 → ?\nD'après la logique ci-dessus, trouver la valeur manquante.",
+      "options": [
+        "50",
+        "55",
+        "60",
+        "65"
+      ],
+      "bonne": 2,
+      "explication": "On multiplie les deux nombres, puis on ajoute le second : 10 × 1 + 1 = 11, 11 × 2 + 2 = 24, 12 × 3 + 3 = 39. Donc 14 × 4 + 4 = 60. Le piège est de continuer avec 13 : la liste passe de 12 à 14.",
+      "annee": 2025,
+      "n": 25
+    },
+    {
+      "id": "2025-26",
+      "epreuve": "problemes",
+      "type": "suites",
+      "enonce": "41 → 53 ; 52 → 73 ; 63 → 93 ; 71 → ?\nD'après la logique ci-dessus, trouver la valeur manquante.",
+      "options": [
+        "66",
+        "76",
+        "86",
+        "96"
+      ],
+      "bonne": 2,
+      "explication": "Le premier chiffre du résultat est la somme des deux chiffres, le second est leur différence. 41 : 4 + 1 = 5 et 4 − 1 = 3, soit 53. 52 : 7 et 3. 63 : 9 et 3. Pour 71 : 7 + 1 = 8 et 7 − 1 = 6, soit 86.",
+      "annee": 2025,
+      "n": 26
+    },
+    {
+      "id": "2025-27",
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Soit a + b = 4√(ab) avec b > 0.\nTrouver une valeur de a/b.",
+      "options": [
+        "4 − 7√3",
+        "4 + 7√3",
+        "7 + 4√3",
+        "7 + 7√3"
+      ],
+      "bonne": 2,
+      "explication": "On divise par b et on pose x = √(a/b) : x² + 1 = 4x, donc x = 2 + √3 ou x = 2 − √3. Alors a/b = x² = 4 + 3 + 4√3 = 7 + 4√3, ou 7 − 4√3. Seule la première valeur est proposée.",
+      "annee": 2025,
+      "n": 27
+    },
+    {
+      "id": "2025-28",
+      "epreuve": "problemes",
+      "type": "suffisance",
+      "enonce": "Dans une famille composée de quatre membres (incluant les parents), la moyenne d'âge est de 35 ans. L'aîné est-il majeur (+ 18 ans) ?\n(1) Le plus jeune des enfants a 16 ans.\n(2) L'âge moyen des parents est de 51 ans.",
+      "options": [
+        "Si l'information (1) permet à elle seule de répondre à la question et si l'information (2) à elle seule ne permet pas de répondre à la question.",
+        "Si l'information (2) permet à elle seule de répondre à la question et si l'information (1) à elle seule ne permet pas de répondre à la question.",
+        "Si les deux informations (1) et (2) ensemble permettent de répondre à la question et aucune séparément ne le peut.",
+        "Si chaque information permet séparément de répondre à la question."
+      ],
+      "bonne": 1,
+      "explication": "La somme des quatre âges est 4 × 35 = 140. Avec (2), les parents font 102 ans, donc les deux enfants 38 ans : l'aîné a au moins 19 ans, il est majeur. Avec (1) seule, l'âge des parents reste inconnu : l'aîné peut avoir 17 ans comme 25.",
+      "annee": 2025,
+      "n": 28
+    },
+    {
+      "id": "2025-29",
+      "epreuve": "problemes",
+      "type": "moyennes",
+      "enonce": "Dans une classe, on compte deux fois plus de garçons que de filles. Sachant que la moyenne des filles est de quinze, et que la moyenne de la classe est de onze, quelle est la moyenne des garçons ?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "bonne": 3,
+      "explication": "Pour une fille, il y a deux garçons : (15 + 2g) ÷ 3 = 11, donc 2g = 33 − 15 = 18 et g = 9. Le piège est de faire la moyenne simple de 15 et g, qui donnerait 7.",
+      "annee": 2025,
+      "n": 29
+    },
+    {
+      "id": "2025-31",
+      "epreuve": "problemes",
+      "type": "ensembles",
+      "enonce": "14 élèves d'une classe jouent au tennis, 12 au volley et 8 pratiquent les 2 sports. Sachant qu'il y a 28 élèves dans la classe, quel est le nombre d'élèves ne pratiquant aucun des 2 sports ?",
+      "options": [
+        "6",
+        "10",
+        "12",
+        "18"
+      ],
+      "bonne": 1,
+      "explication": "Au moins un sport : 14 + 12 − 8 = 18 élèves. Aucun : 28 − 18 = 10. Répondre 18 donne ceux qui en pratiquent au moins un.",
+      "annee": 2025,
+      "n": 31,
+      "groupe": 52
+    },
+    {
+      "id": "2025-32",
+      "epreuve": "problemes",
+      "type": "vitesse",
+      "enonce": "Un bus parcourt un trajet de 48 km et effectue 42 arrêts de 1 minute chacun (on ne compte pas celui du départ). Le bus met 10 minutes pour effectuer 4 km sans s'arrêter. Combien de temps va-t-il mettre pour parcourir son trajet ?",
+      "options": [
+        "2 h 41 min",
+        "2 h 42 min",
+        "3 h 12 min",
+        "3 h 14 min"
+      ],
+      "bonne": 1,
+      "explication": "Route : 48 ÷ 4 = 12 fois 10 minutes, soit 120 minutes. Arrêts : 42 minutes, le départ n'est déjà pas compté. Total : 162 minutes, soit 2 h 42 min.",
+      "annee": 2025,
+      "n": 32
+    },
+    {
+      "id": "2025-33",
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Un article est soldé à −20 %, et durant la dernière démarque, le gérant décide de faire une réduction des prix en caisse de 10 % sur le prix final de l'article. Le prix de l'article est donc réduit de :",
+      "options": [
+        "8 %",
+        "10 %",
+        "20 %",
+        "28 %"
+      ],
+      "bonne": 3,
+      "explication": "On multiplie les coefficients : 0,80 × 0,90 = 0,72. Il reste 72 % du prix, la réduction totale est de 28 %. On n'additionne pas 20 % et 10 % : la seconde remise porte sur un prix déjà baissé.",
+      "annee": 2025,
+      "n": 33
+    },
+    {
+      "id": "2025-34",
+      "epreuve": "problemes",
+      "type": "equations",
+      "enonce": "Six kilogrammes de confiture sont répartis dans 14 pots. Certains pots contiennent 500 g de confiture, d'autres en contiennent 375 g. Quel est le nombre de pots de chaque sorte ?",
+      "options": [
+        "(5 ; 9)",
+        "(6 ; 8)",
+        "(4 ; 10)",
+        "(11 ; 3)"
+      ],
+      "bonne": 1,
+      "explication": "Si les 14 pots faisaient 375 g, on aurait 5 250 g. Il manque 750 g, et chaque grand pot en ajoute 125 : 750 ÷ 125 = 6 pots de 500 g, donc 8 de 375 g. Contrôle : 3 000 + 3 000 = 6 000 g.",
+      "annee": 2025,
+      "n": 34
+    },
+    {
+      "id": "2025-35",
+      "epreuve": "problemes",
+      "type": "ensembles",
+      "enonce": "Sachant que parmi les 1 235 élèves d'un lycée répartis en classe de tronc commun, première année du Bac et deuxième année du Bac, 462 sont en tronc commun, 703 sont des garçons, 162 filles sont en deuxième année du Bac, 106 filles sont en première année du Bac, combien y a-t-il de garçons en tronc commun ?",
+      "options": [
+        "90",
+        "194",
+        "198",
+        "241"
+      ],
+      "bonne": 2,
+      "explication": "Filles du lycée : 1 235 − 703 = 532. Filles en tronc commun : 532 − 162 − 106 = 264. Garçons en tronc commun : 462 − 264 = 198.",
+      "annee": 2025,
+      "n": 35
+    },
+    {
+      "id": "2025-36",
+      "epreuve": "problemes",
+      "type": "partages",
+      "enonce": "Une citerne contient assez de fioul pour chauffer les douze chambres d'un hôtel pendant deux semaines. Ces chambres sont toutes similaires mais un tiers d'entre elles sont inoccupées. En coupant le chauffage des chambres inoccupées et sans recharger la citerne, combien de jours supplémentaires les chambres occupées pourront-elles être chauffées ?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "bonne": 0,
+      "explication": "La citerne vaut 12 × 14 = 168 jours de chauffage d'une chambre. Il reste 8 chambres : 168 ÷ 8 = 21 jours, soit 21 − 14 = 7 jours de plus. La question porte sur les jours supplémentaires, pas sur le total.",
+      "annee": 2025,
+      "n": 36
+    },
+    {
+      "id": "2025-38",
+      "epreuve": "problemes",
+      "type": "pourcentages",
+      "enonce": "Un employeur paie une fois et demie le tarif horaire pour chaque heure supplémentaire travaillée en plus des 8 heures de travail journalier. Si un employé travaille 10 heures, de quel pourcentage son salaire normal de 8 heures est-il augmenté ?",
+      "options": [
+        "22,5 %",
+        "27,5 %",
+        "37,5 %",
+        "50 %"
+      ],
+      "bonne": 2,
+      "explication": "Deux heures supplémentaires payées 1,5 fois valent 3 heures normales. 3 ÷ 8 = 37,5 %. La réponse 50 % est la majoration d'une heure, pas celle du salaire.",
+      "annee": 2025,
+      "n": 38
+    },
+    {
+      "id": "2025-39",
+      "epreuve": "problemes",
+      "type": "suffisance",
+      "enonce": "Omar a quatre fois l'âge de son fils Mohamed. Quel est l'âge de Omar ?\n(1) Dans neuf ans, l'âge de Omar vaudra les cinq demis de l'âge de son fils.\n(2) La somme de leurs âges fait quarante-cinq.",
+      "options": [
+        "Si l'information (1) permet à elle seule de répondre à la question et si l'information (2) à elle seule ne permet pas de répondre à la question.",
+        "Si l'information (2) permet à elle seule de répondre à la question et si l'information (1) à elle seule ne permet pas de répondre à la question.",
+        "Si les deux informations (1) et (2) ensemble permettent de répondre à la question et aucune séparément ne le peut.",
+        "Si chaque information permet séparément de répondre à la question."
+      ],
+      "bonne": 3,
+      "explication": "L'énoncé donne déjà une relation, il en faut une seule de plus. (1) : 4m + 9 = 2,5(m + 9), donc 1,5m = 13,5 et m = 9. (2) : 5m = 45, donc m = 9. Chacune donne Omar 36 ans.",
+      "annee": 2025,
+      "n": 39
+    },
+    {
+      "id": "2025-40",
+      "epreuve": "problemes",
+      "type": "intervalles",
+      "enonce": "Un carré est divisé en 4 petits carrés égaux. Deux de ces carrés sont peints en noir. Combien y a-t-il de façons distinctes de peindre exactement deux carrés sur quatre ?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "bonne": 3,
+      "explication": "On compte les paires de cases : la première avec les 3 autres, la deuxième avec 2, la troisième avec 1, soit 3 + 2 + 1 = 6. Autre calcul : 4 × 3 ÷ 2 = 6, car l'ordre ne compte pas.",
+      "annee": 2025,
+      "n": 40
+    },
+    {
+      "id": "2025-41",
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Dans quel pays se déroulera la prochaine Coupe du monde U-17 de la FIFA ?",
+      "options": [
+        "Allemagne",
+        "Argentine",
+        "Brésil",
+        "Qatar"
+      ],
+      "bonne": 3,
+      "explication": "Le Qatar accueille la Coupe du monde U-17 chaque année de 2025 à 2029. La première de ces éditions, à 48 équipes, a eu lieu en novembre 2025, après ce test.",
+      "annee": 2025,
+      "n": 41
+    },
+    {
+      "id": "2025-42",
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Quel président a lancé le plan Marshall ?",
+      "options": [
+        "Eisenhower",
+        "Roosevelt",
+        "Truman",
+        "Wilson"
+      ],
+      "bonne": 2,
+      "explication": "Harry Truman, président des États-Unis de 1945 à 1953. Le plan d'aide à l'Europe, annoncé en juin 1947, porte le nom de son secrétaire d'État, George Marshall. Roosevelt est mort en avril 1945.",
+      "annee": 2025,
+      "n": 42
+    },
+    {
+      "id": "2025-43",
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "Bank Al-Maghrib est chargée de :",
+      "options": [
+        "Collecter les impôts",
+        "Financer les projets d'infrastructure",
+        "Gérer la dette publique",
+        "Imprimer la monnaie"
+      ],
+      "bonne": 3,
+      "explication": "La banque centrale a le monopole de l'émission des billets et des pièces. Les impôts relèvent de la Direction générale des impôts, la dette publique du ministère des Finances.",
+      "annee": 2025,
+      "n": 43
+    },
+    {
+      "id": "2025-44",
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Qui a joué le rôle de Harry Potter ?",
+      "options": [
+        "Daniel Radcliffe",
+        "Elijah Wood",
+        "Rupert Grint",
+        "Tom Holland"
+      ],
+      "bonne": 0,
+      "explication": "Daniel Radcliffe, dans les huit films sortis de 2001 à 2011. Rupert Grint y joue Ron Weasley, Elijah Wood est Frodon dans Le Seigneur des anneaux, Tom Holland est Spider-Man.",
+      "annee": 2025,
+      "n": 44
+    },
+    {
+      "id": "2025-45",
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Au Maroc, qui préside le Conseil des ministres ?",
+      "options": [
+        "Le président de la Chambre des conseillers",
+        "Le chef du gouvernement",
+        "Le président de la Chambre des représentants",
+        "SM le Roi"
+      ],
+      "bonne": 3,
+      "explication": "Article 48 de la Constitution de 2011 : le Roi préside le Conseil des ministres. Le chef du gouvernement préside le Conseil de gouvernement, et peut présider le Conseil des ministres seulement par délégation, sur un ordre du jour déterminé.",
+      "annee": 2025,
+      "n": 45
+    },
+    {
+      "id": "2025-46",
+      "epreuve": "culture",
+      "type": "organisations",
+      "enonce": "Le retrait du Royaume-Uni de l'Union européenne est souvent désigné sous le nom de :",
+      "options": [
+        "Brexit",
+        "British exit",
+        "British out",
+        "Br-out"
+      ],
+      "bonne": 0,
+      "explication": "« Brexit » réunit « British » et « exit ». Le vote a eu lieu en juin 2016 et la sortie le 31 janvier 2020.",
+      "annee": 2025,
+      "n": 46
+    },
+    {
+      "id": "2025-48",
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quelle est la capitale de la Suisse ?",
+      "options": [
+        "Berne",
+        "Genève",
+        "Lausanne",
+        "Zurich"
+      ],
+      "bonne": 0,
+      "explication": "Berne est la ville où siègent le gouvernement et le Parlement. Zurich est la plus peuplée, Genève accueille des organisations internationales, Lausanne le Comité international olympique.",
+      "annee": 2025,
+      "n": 48
+    },
+    {
+      "id": "2025-49",
+      "epreuve": "culture",
+      "type": "institutions",
+      "enonce": "Au Maroc, le Conseil économique, social et environnemental est un organisme :",
+      "options": [
+        "Consultatif",
+        "Exécutif",
+        "Judiciaire",
+        "Législatif"
+      ],
+      "bonne": 0,
+      "explication": "Il donne des avis au gouvernement et aux deux chambres du Parlement (articles 151 à 153 de la Constitution). Il ne vote pas les lois et ne juge pas.",
+      "annee": 2025,
+      "n": 49
+    },
+    {
+      "id": "2025-50",
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Quel acteur marocain a interprété le rôle de Hdidane ?",
+      "options": [
+        "Aziz Dadas",
+        "Kamal Kadimi",
+        "Rachid El Ouali",
+        "Rafik Boubker"
+      ],
+      "bonne": 1,
+      "explication": "Kamal Kadimi joue Hdidane, le paysan rusé des contes populaires, dans la série télévisée « Hdidane ». Les trois autres sont aussi des acteurs marocains connus.",
+      "annee": 2025,
+      "n": 50
+    },
+    {
+      "id": "2025-51",
+      "epreuve": "culture",
+      "type": "economie",
+      "enonce": "En 2024, quel est le secteur d'activité qui a participé le plus dans le PIB du Maroc ?",
+      "options": [
+        "L'agriculture",
+        "Les services",
+        "Le tourisme",
+        "L'industrie"
+      ],
+      "bonne": 1,
+      "explication": "Le secteur tertiaire fait plus de la moitié du PIB marocain. Le tourisme n'en est qu'une partie, l'industrie et l'agriculture viennent derrière.",
+      "annee": 2025,
+      "n": 51
+    },
+    {
+      "id": "2025-52",
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Qu'est-ce que l'open source ?",
+      "options": [
+        "Du code informatique librement accessible et modifiable",
+        "Une méthode d'analyse du big data",
+        "Une méthode d'intrusion dans les systèmes informatiques via une backdoor",
+        "La même chose que les freeware"
+      ],
+      "bonne": 0,
+      "explication": "Le code source est ouvert : chacun peut le lire, le modifier et le redistribuer selon sa licence. Un freeware est gratuit, mais son code reste en général fermé.",
+      "annee": 2025,
+      "n": 52
+    },
+    {
+      "id": "2025-53",
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Le Maroc a remporté la CAN Futsal féminin 2025 contre :",
+      "options": [
+        "L'Angola",
+        "Le Cameroun",
+        "La Namibie",
+        "La Tanzanie"
+      ],
+      "bonne": 3,
+      "explication": "Le Maroc a battu la Tanzanie 3-2, le 30 avril 2025 à Rabat, dans la première édition du tournoi. L'Angola avait été éliminé par le Maroc en demi-finale.",
+      "annee": 2025,
+      "n": 53
+    },
+    {
+      "id": "2025-54",
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Le palais El Badii date de la dynastie :",
+      "options": [
+        "Alaouite",
+        "Almoravide",
+        "Idrisside",
+        "Saadienne"
+      ],
+      "bonne": 3,
+      "explication": "Le sultan saadien Ahmed al-Mansour l'a fait construire à Marrakech après la bataille des Trois Rois, en 1578. Moulay Ismaïl, alaouite, l'a ensuite dépouillé pour bâtir Meknès.",
+      "annee": 2025,
+      "n": 54
+    },
+    {
+      "id": "2025-55",
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "En juin 2025, quel pays a approuvé le plan d'autonomie du Maroc pour son Sahara ?",
+      "options": [
+        "Allemagne",
+        "Chine",
+        "France",
+        "Royaume-Uni"
+      ],
+      "bonne": 3,
+      "explication": "Le Royaume-Uni l'a annoncé à Rabat le 1er juin 2025. La France l'avait fait en juillet 2024 : la date est donc l'indice à lire.",
+      "annee": 2025,
+      "n": 55
+    },
+    {
+      "id": "2025-56",
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Quel langage est principalement utilisé pour créer des pages web ?",
+      "options": [
+        "HTML",
+        "Java",
+        "Python",
+        "SQL"
+      ],
+      "bonne": 0,
+      "explication": "HTML décrit la structure d'une page web. SQL interroge des bases de données ; Java et Python servent à écrire des programmes.",
+      "annee": 2025,
+      "n": 56
+    },
+    {
+      "id": "2025-57",
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "En athlétisme, qui détient le record mondial du 100 mètres homme ?",
+      "options": [
+        "Carl Lewis",
+        "Noah Lyles",
+        "Tyson Gay",
+        "Usain Bolt"
+      ],
+      "bonne": 3,
+      "explication": "Usain Bolt, 9 s 58, à Berlin en août 2009. Noah Lyles est le champion olympique de Paris 2024, sans le record.",
+      "annee": 2025,
+      "n": 57
+    },
+    {
+      "id": "2025-58",
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quel pays a le plus grand nombre de frontières terrestres au monde ?",
+      "options": [
+        "Allemagne",
+        "Brésil",
+        "Chine",
+        "Nigéria"
+      ],
+      "bonne": 2,
+      "explication": "La Chine touche 14 pays, autant que la Russie, qui n'est pas proposée. Le Brésil en touche 10 avec la Guyane française, l'Allemagne 9, le Nigéria 4.",
+      "annee": 2025,
+      "n": 58
+    },
+    {
+      "id": "2025-59",
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Qui est l'actuel haut-commissaire au Plan au Maroc ?",
+      "options": [
+        "Ahmed Lahlimi Alami",
+        "Chakib Benmoussa",
+        "Mohamed Benchaâboun",
+        "Moulay Hafid Elalamy"
+      ],
+      "bonne": 1,
+      "explication": "Chakib Benmoussa, nommé en octobre 2024 et toujours en poste en décembre 2026. Il a remplacé Ahmed Lahlimi Alami, qui occupait cette fonction depuis 2003.",
+      "annee": 2025,
+      "n": 59
+    },
+    {
+      "id": "2025-60",
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Alexander Fleming a découvert :",
+      "options": [
+        "La pénicilline",
+        "Le vaccin contre la rage",
+        "L'héparine",
+        "L'insuline"
+      ],
+      "bonne": 0,
+      "explication": "Fleming découvre la pénicilline en 1928, à Londres. Le vaccin contre la rage est de Pasteur (1885), l'insuline de Banting et Best (1921).",
+      "annee": 2025,
+      "n": 60
+    },
+    {
+      "id": "2025-61",
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Dans quelle spécialité Soufiane El Bakkali a été consacré deux fois champion du monde et deux fois champion olympique ?",
+      "options": [
+        "3 000 mètres",
+        "3 000 mètres steeple",
+        "5 000 mètres",
+        "Le mile"
+      ],
+      "bonne": 1,
+      "explication": "Le 3 000 mètres steeple : titres olympiques à Tokyo (2021) et à Paris (2024), titres mondiaux en 2022 et en 2023. Le steeple a des haies et une rivière, c'est ce qui le distingue du 3 000 mètres plat.",
+      "annee": 2025,
+      "n": 61
+    },
+    {
+      "id": "2025-62",
+      "epreuve": "culture",
+      "type": "geographie",
+      "enonce": "Quel est le pays le plus peuplé du monde ?",
+      "options": [
+        "Chine",
+        "États-Unis",
+        "Inde",
+        "Russie"
+      ],
+      "bonne": 2,
+      "explication": "L'Inde a dépassé la Chine en 2023, selon l'ONU. Un livret plus ancien donnerait la Chine : la date de la question compte.",
+      "annee": 2025,
+      "n": 62,
+      "groupe": 53
+    },
+    {
+      "id": "2025-63",
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Quelle dynastie a succédé aux Mérinides ?",
+      "options": [
+        "Alaouite",
+        "Almohade",
+        "Saadienne",
+        "Wattasside"
+      ],
+      "bonne": 3,
+      "explication": "Les Wattassides gouvernent de 1472 environ à 1554, avant les Saadiens. L'ordre à retenir : Idrissides, Almoravides, Almohades, Mérinides, Wattassides, Saadiens, Alaouites.",
+      "annee": 2025,
+      "n": 63
+    },
+    {
+      "id": "2025-64",
+      "epreuve": "culture",
+      "type": "actualite",
+      "enonce": "Dans quelle ville le GITEX Africa 2025 a eu lieu ?",
+      "options": [
+        "Casablanca",
+        "Marrakech",
+        "Rabat",
+        "Tanger"
+      ],
+      "bonne": 1,
+      "explication": "Ce salon du numérique se tient à Marrakech depuis sa première édition, en 2023. Celle de 2025 a eu lieu en avril.",
+      "annee": 2025,
+      "n": 64
+    },
+    {
+      "id": "2025-65",
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Qui a écrit Les Misérables ?",
+      "options": [
+        "Émile Zola",
+        "Gustave Flaubert",
+        "Honoré de Balzac",
+        "Victor Hugo"
+      ],
+      "bonne": 3,
+      "explication": "Victor Hugo, en 1862. Zola a écrit Germinal, Flaubert Madame Bovary, Balzac Le Père Goriot.",
+      "annee": 2025,
+      "n": 65
+    },
+    {
+      "id": "2025-66",
+      "epreuve": "culture",
+      "type": "sciences",
+      "enonce": "Quelle est la planète la plus proche du Soleil ?",
+      "options": [
+        "Mars",
+        "Mercure",
+        "Terre",
+        "Vénus"
+      ],
+      "bonne": 1,
+      "explication": "L'ordre à partir du Soleil est Mercure, Vénus, Terre, Mars. Vénus est la plus chaude, mais pas la plus proche.",
+      "annee": 2025,
+      "n": 66
+    },
+    {
+      "id": "2025-67",
+      "epreuve": "culture",
+      "type": "arts",
+      "enonce": "Le cinéma est inventé par :",
+      "options": [
+        "Charlie Chaplin",
+        "Georges Méliès",
+        "Les frères Lumière",
+        "Thomas Edison"
+      ],
+      "bonne": 2,
+      "explication": "Les frères Lumière brevètent le Cinématographe en 1895 et font la première projection publique payante à Paris, le 28 décembre 1895. Méliès a inventé ensuite les premiers trucages.",
+      "annee": 2025,
+      "n": 67
+    },
+    {
+      "id": "2025-69",
+      "epreuve": "culture",
+      "type": "histoire",
+      "enonce": "Quelle dynastie a construit la ville impériale de Meknès ?",
+      "options": [
+        "Alaouite",
+        "Almoravide",
+        "Idrisside",
+        "Saadienne"
+      ],
+      "bonne": 0,
+      "explication": "Le sultan alaouite Moulay Ismaïl en fait sa capitale en 1672 et y construit remparts, portes et palais. Les Almoravides avaient fondé la première ville fortifiée au XIe siècle, mais pas la ville impériale.",
+      "annee": 2025,
+      "n": 69
+    },
+    {
+      "id": "2025-70",
+      "epreuve": "culture",
+      "type": "sport",
+      "enonce": "Face à qui Carlos Alcaraz a disputé la finale de Roland-Garros 2025 ?",
+      "options": [
+        "Alexander Zverev",
+        "Daniil Medvedev",
+        "Jannik Sinner",
+        "Novak Djokovic"
+      ],
+      "bonne": 2,
+      "explication": "Alcaraz a battu Jannik Sinner en cinq sets, le 8 juin 2025. Alexander Zverev était son adversaire en finale de l'édition 2024.",
+      "annee": 2025,
+      "n": 70
+    },
+    {
+      "id": "2025-72",
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Si j'avais bien étudié, … mon examen.",
+      "options": [
+        "je réussirai",
+        "je réussirais",
+        "j'aurais réussi",
+        "je serais réussi"
+      ],
+      "bonne": 2,
+      "explication": "« Si » + plus-que-parfait appelle le conditionnel passé : j'aurais réussi. Le conditionnel présent suit un imparfait (si j'étudiais, je réussirais). « Réussir » se conjugue avec « avoir », ce qui écarte la dernière forme.",
+      "annee": 2025,
+      "n": 72
+    },
+    {
+      "id": "2025-73",
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Quelle phrase contient un participe passé mal accordé ?",
+      "options": [
+        "Combien avez-vous rencontré de personnes ?",
+        "Elle s'est construit une maison.",
+        "Elles se sont lavées les mains.",
+        "Les pièces que j'ai vu jouer."
+      ],
+      "bonne": 2,
+      "explication": "On écrit « Elles se sont lavé les mains » : le complément direct, « les mains », est après le verbe. « Vu » reste invariable, car les pièces ne jouent pas, elles sont jouées.",
+      "annee": 2025,
+      "n": 73,
+      "groupe": 30
+    },
+    {
+      "id": "2025-74",
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Quelle forme est correcte ?",
+      "options": [
+        "Nous nous sommes dis au revoir.",
+        "Nous nous sommes dit au revoir.",
+        "Nous nous sommes dites au revoir.",
+        "Nous nous sommes dits au revoir."
+      ],
+      "bonne": 1,
+      "explication": "On dit au revoir « à » quelqu'un : « nous » est complément indirect, le participe ne s'accorde pas. « Dis » n'est jamais un participe passé.",
+      "annee": 2025,
+      "n": 74,
+      "groupe": 47
+    },
+    {
+      "id": "2025-75",
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Quelle est la phrase incorrecte ?",
+      "options": [
+        "Elle s'est évanouie dans la foule.",
+        "Elle s'est souvenu de lui.",
+        "Ils se sont écrit.",
+        "Ils se sont lavé les mains."
+      ],
+      "bonne": 1,
+      "explication": "« Se souvenir » n'existe qu'à la forme pronominale : le participe s'accorde avec le sujet, « Elle s'est souvenue de lui ». On écrit « à » quelqu'un, donc « ils se sont écrit » est juste.",
+      "annee": 2025,
+      "n": 75
+    },
+    {
+      "id": "2025-76",
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Quelle est la faute dans cette phrase ? « Les lettres qu'il a écrites sont très touchantes. »",
+      "options": [
+        "Il n'y a pas de faute.",
+        "« Les lettres » est mal accordé.",
+        "« qu'il a écrites » est incorrecte.",
+        "« très touchantes » est incorrecte."
+      ],
+      "bonne": 0,
+      "explication": "Le complément direct « que » remplace « les lettres », féminin pluriel, et il est avant l'auxiliaire « avoir » : « écrites » est bien accordé, comme « touchantes ». La question tend un piège : il n'y a rien à corriger.",
+      "annee": 2025,
+      "n": 76
+    },
+    {
+      "id": "2025-77",
+      "epreuve": "francais",
+      "type": "conjugaison",
+      "enonce": "Quelle phrase est correcte ?",
+      "options": [
+        "Il faut que tu fais ton travail.",
+        "Il faut que tu faisais ton travail.",
+        "Il faut que tu fasses ton travail.",
+        "Il faut que tu feras ton travail."
+      ],
+      "bonne": 2,
+      "explication": "« Il faut que » est toujours suivi du subjonctif : que tu fasses. Les trois autres formes sont à l'indicatif.",
+      "annee": 2025,
+      "n": 77
+    },
+    {
+      "id": "2025-78",
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Laquelle de ces phrases est correcte ?",
+      "options": [
+        "Elle s'est permise à entrer.",
+        "Elle s'est permis d'entrer.",
+        "Elle s'est permise d'entrer.",
+        "Elle s'est permit d'entrer."
+      ],
+      "bonne": 1,
+      "explication": "On permet quelque chose « à » quelqu'un : « s' » est complément indirect, donc pas d'accord. Le participe passé finit par un s, « permis » ; « permit » est le passé simple.",
+      "annee": 2025,
+      "n": 78
+    },
+    {
+      "id": "2025-79",
+      "epreuve": "francais",
+      "type": "accords",
+      "enonce": "Quelle phrase contient une faute d'accord du participe passé ?",
+      "options": [
+        "Les chansons qu'ils ont chanté étaient entraînantes.",
+        "Les documents qu'elle a envoyés sont dans ce dossier.",
+        "Les lettres qu'il a écrites sont très touchantes.",
+        "Les questions que j'ai posées étaient pertinentes."
+      ],
+      "bonne": 0,
+      "explication": "Il faut « les chansons qu'ils ont chantées » : le complément direct est placé avant « avoir ». Les trois autres phrases suivent cette règle.",
+      "annee": 2025,
+      "n": 79
+    },
+    {
+      "id": "2025-80",
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "L'étudiant … je t'ai parlé est admis à l'école polytechnique.",
+      "options": [
+        "que",
+        "qui",
+        "dont",
+        "à qui"
+      ],
+      "bonne": 2,
+      "explication": "On parle « de » quelqu'un : le pronom relatif qui remplace « de + nom » est « dont ». « À qui » irait avec « parler à ».",
+      "annee": 2025,
+      "n": 80
+    },
+    {
+      "id": "2025-81",
+      "epreuve": "francais",
+      "type": "nombres",
+      "enonce": "Quel est le pluriel du mot « chef-d'œuvre » ?",
+      "options": [
+        "des chefs-d'ouvrages",
+        "des chefs-d'œuvre",
+        "des chef-d'œuvres",
+        "des chefs-d'œuvres"
+      ],
+      "bonne": 1,
+      "explication": "Seul le premier nom prend la marque : plusieurs chefs, d'œuvre. C'est la règle des noms composés avec une préposition, comme « des arcs-en-ciel ».",
+      "annee": 2025,
+      "n": 81
+    },
+    {
+      "id": "2025-82",
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Compléter la phrase suivante : « avoir de la … en Dieu »",
+      "options": [
+        "foi",
+        "foie",
+        "fois",
+        "foix"
+      ],
+      "bonne": 0,
+      "explication": "La foi est la croyance, sans e final. Le foie est l'organe, « fois » se rapporte au nombre (deux fois), Foix est une ville française.",
+      "annee": 2025,
+      "n": 82
+    },
+    {
+      "id": "2025-83",
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "« Ceux qui avaient osé défier l'autorité du chef, craignant un châtiment exemplaire, cherchèrent à se disculper. » Le groupe « craignant un châtiment exemplaire » est :",
+      "options": [
+        "Complément circonstanciel de but",
+        "Complément circonstanciel de cause",
+        "Complément circonstanciel de conséquence",
+        "Complément circonstanciel de manière"
+      ],
+      "bonne": 1,
+      "explication": "Pourquoi cherchent-ils à se disculper ? Parce qu'ils craignent un châtiment : le participe présent exprime la cause.",
+      "annee": 2025,
+      "n": 83
+    },
+    {
+      "id": "2025-85",
+      "epreuve": "francais",
+      "type": "syntaxe",
+      "enonce": "Quelle est la bonne construction ?",
+      "options": [
+        "Pallier à un problème.",
+        "Pallier au problème.",
+        "Pallier de problème.",
+        "Pallier le problème."
+      ],
+      "bonne": 3,
+      "explication": "« Pallier » est transitif direct : on pallie un problème, sans préposition. « Pallier à » est une faute courante, due à « remédier à ».",
+      "annee": 2025,
+      "n": 85
+    },
+    {
+      "id": "2025-86",
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Le mot « instar », dans « à l'instar de », signifie :",
+      "options": [
+        "au-delà de",
+        "comme",
+        "en opposition à",
+        "malgré"
+      ],
+      "bonne": 1,
+      "explication": "« À l'instar de » veut dire à la manière de, à l'exemple de. Ce n'est donc pas une opposition.",
+      "annee": 2025,
+      "n": 86
+    },
+    {
+      "id": "2025-87",
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Lequel de ces mots n'appartient pas au même champ lexical que les autres ?",
+      "options": [
+        "Croissance",
+        "Facture",
+        "Inflation",
+        "Toupie"
+      ],
+      "bonne": 3,
+      "explication": "Croissance, facture et inflation sont des mots de l'économie. La toupie est un jouet.",
+      "annee": 2025,
+      "n": 87
+    },
+    {
+      "id": "2025-88",
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel est le mot qui ne fait pas partie du champ lexical de la politique ?",
+      "options": [
+        "Député",
+        "Fournisseur",
+        "Ministre",
+        "Sénat"
+      ],
+      "bonne": 1,
+      "explication": "Le fournisseur appartient au vocabulaire du commerce. Les trois autres désignent des fonctions ou une institution de l'État.",
+      "annee": 2025,
+      "n": 88
+    },
+    {
+      "id": "2025-89",
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Dans « Il s'est ravisé », le mot « ravisé » signifie :",
+      "options": [
+        "changé d'avis",
+        "confirmé",
+        "couru",
+        "rié"
+      ],
+      "bonne": 0,
+      "explication": "« Se raviser », c'est revenir sur sa décision : on reconnaît « avis » dans le mot. C'est le contraire de confirmer.",
+      "annee": 2025,
+      "n": 89
+    },
+    {
+      "id": "2025-90",
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Éloquent signifie :",
+      "options": [
+        "Confus",
+        "Exagéré",
+        "Expressif et convaincant",
+        "Malhabile"
+      ],
+      "bonne": 2,
+      "explication": "Une personne éloquente parle bien et persuade. Le nom est « éloquence » ; à ne pas confondre avec « élocution », la façon de prononcer.",
+      "annee": 2025,
+      "n": 90
+    },
+    {
+      "id": "2025-91",
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Le mot « fastidieux » signifie :",
+      "options": [
+        "amusant",
+        "dangereux",
+        "ennuyeux",
+        "stimulant"
+      ],
+      "bonne": 2,
+      "explication": "Un travail fastidieux lasse parce qu'il est long et monotone. Le mot n'a pas de lien avec le faste, qui est le luxe.",
+      "annee": 2025,
+      "n": 91
+    },
+    {
+      "id": "2025-92",
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "« Avoir voix au chapitre » signifie :",
+      "options": [
+        "Avoir une opinion influente.",
+        "Écrire un texte.",
+        "Lire à voix haute.",
+        "Se taire lors d'un débat."
+      ],
+      "bonne": 0,
+      "explication": "C'est avoir le droit de donner son avis et d'être écouté. Le chapitre était l'assemblée des religieux d'un couvent, où seuls certains votaient.",
+      "annee": 2025,
+      "n": 92
+    },
+    {
+      "id": "2025-93",
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "« Les employés ont accueilli la nouvelle avec effarement. » « Effarement » signifie :",
+      "options": [
+        "colère",
+        "doute",
+        "étonnement",
+        "tristesse"
+      ],
+      "bonne": 2,
+      "explication": "L'effarement est une grande surprise, mêlée de peur ou de trouble. La tristesse irait avec « accablement ».",
+      "annee": 2025,
+      "n": 93,
+      "groupe": 40
+    },
+    {
+      "id": "2025-94",
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "« Mettre la charrue avant les bœufs » signifie :",
+      "options": [
+        "être têtu",
+        "respecter les priorités",
+        "se tromper lourdement",
+        "vouloir aller trop vite"
+      ],
+      "bonne": 3,
+      "explication": "C'est commencer par la fin, faire les choses dans le mauvais ordre, souvent par précipitation. « Respecter les priorités » dit donc le contraire.",
+      "annee": 2025,
+      "n": 94
+    },
+    {
+      "id": "2025-95",
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Quel mot est un antonyme du mot « prospérité » ?",
+      "options": [
+        "Croissance",
+        "Déclin",
+        "Expansion",
+        "Réussite"
+      ],
+      "bonne": 1,
+      "explication": "La prospérité est un état de richesse et de progrès : son contraire est le déclin. Les trois autres mots vont dans le même sens qu'elle.",
+      "annee": 2025,
+      "n": 95
+    },
+    {
+      "id": "2025-96",
+      "epreuve": "francais",
+      "type": "expressions",
+      "enonce": "Quelle expression est équivalente à « jeter l'éponge » ?",
+      "options": [
+        "Abandonner",
+        "Lancer une serviette",
+        "Se fâcher",
+        "Se retrousser les manches"
+      ],
+      "bonne": 0,
+      "explication": "L'image vient de la boxe : l'entraîneur jette l'éponge sur le ring pour arrêter le combat. « Se retrousser les manches », c'est au contraire se mettre au travail.",
+      "annee": 2025,
+      "n": 96
+    },
+    {
+      "id": "2025-97",
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Compléter la phrase suivante : Il a été accusé à tort, mais il a fini par être …",
+      "options": [
+        "acquitté",
+        "arrêté",
+        "enfermé",
+        "jugé"
+      ],
+      "bonne": 0,
+      "explication": "« À tort » puis « mais » annoncent une issue favorable : il est reconnu innocent, donc acquitté. « Jugé » ne dit pas le résultat du procès.",
+      "annee": 2025,
+      "n": 97
+    },
+    {
+      "id": "2025-98",
+      "epreuve": "francais",
+      "type": "vocabulaire",
+      "enonce": "Dans quelle phrase le mot « faible » a une connotation positive ?",
+      "options": [
+        "Elle a une faible préférence pour ce projet.",
+        "Il a un faible pour les animaux abandonnés.",
+        "Il a une faible constitution physique.",
+        "Il est faible devant la tentation."
+      ],
+      "bonne": 1,
+      "explication": "« Avoir un faible pour », c'est aimer particulièrement : le mot est ici un nom. Dans les autres phrases, l'adjectif marque un manque de force.",
+      "annee": 2025,
+      "n": 98
+    },
+    {
+      "id": "2025-99",
+      "epreuve": "francais",
+      "type": "homophones",
+      "enonce": "Dans quelle phrase le mot « fonds » est utilisé correctement ?",
+      "options": [
+        "Ce fonds est très profond.",
+        "Elle a nagé au fonds de la mer.",
+        "Il a fait un don à un fonds de solidarité.",
+        "Le fonds de la pièce est en bois."
+      ],
+      "bonne": 2,
+      "explication": "Avec un s, le « fonds » est un capital ou un organisme qui gère de l'argent. La partie la plus basse ou la plus éloignée s'écrit « fond ».",
+      "annee": 2025,
+      "n": 99
+    },
+    {
+      "id": "2025-100",
+      "epreuve": "francais",
+      "type": "nombres",
+      "enonce": "Identifier l'erreur :",
+      "options": [
+        "deux-mille-six-cent-trente-cinq",
+        "quatre-milles",
+        "quatre-vingt-douze",
+        "mille-trois-cent-un"
+      ],
+      "bonne": 1,
+      "explication": "« Mille » est toujours invariable : quatre-mille. Les traits d'union partout suivent les rectifications de 1990, et « cent » perd son s devant un autre nombre.",
+      "annee": 2025,
       "n": 100
     },
     {
@@ -21154,7 +22375,8 @@
         "Les Almohades"
       ],
       "bonne": 2,
-      "explication": "Les Almoravides fondent Marrakech au XIe siècle."
+      "explication": "Les Almoravides fondent Marrakech au XIe siècle.",
+      "groupe": 35
     },
     {
       "id": "c12",
@@ -21672,7 +22894,8 @@
         "Le Drâa"
       ],
       "bonne": 3,
-      "explication": "Le Drâa dépasse 1 000 km, mais il est à sec sur une grande partie. Le Sebou a le plus fort débit."
+      "explication": "Le Drâa dépasse 1 000 km, mais il est à sec sur une grande partie. Le Sebou a le plus fort débit.",
+      "groupe": 51
     },
     {
       "id": "c49",
@@ -22195,7 +23418,7 @@
     {
       "id": "c86",
       "epreuve": "culture",
-      "type": "actualite",
+      "type": "geographie",
       "enonce": "Quel pays est devenu le plus peuplé du monde en 2023 ?",
       "options": [
         "L'Indonésie",
@@ -22204,7 +23427,8 @@
         "Les États-Unis"
       ],
       "bonne": 2,
-      "explication": "D'après les Nations unies, l'Inde a dépassé la Chine en 2023."
+      "explication": "D'après les Nations unies, l'Inde a dépassé la Chine en 2023.",
+      "groupe": 53
     },
     {
       "id": "c87",

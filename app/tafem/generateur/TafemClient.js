@@ -6,7 +6,7 @@ import { Icon } from "../../_shared/icons";
 import { EPREUVES, LETTRES, epreuveParCle, lienMethode, reponseDe, typeParCle, typesDe } from "../../../lib/tafem";
 import { pdfTafem } from "../pdfTafem";
 import { avecFenetrePdf } from "../../_shared/pdfPrepa";
-import { ORIGINES, construireTest, depuisHash, minutesPour, noter, versHash } from "../../../lib/tafemTirage";
+import { ORIGINES, construireTest, depuisHash, maximum, minutesPour, noter, versHash } from "../../../lib/tafemTirage";
 
 // Générateur de tests TAFEM (voir page.js). Trois phases : les réglages, le test
 // (une étape à la fois, sans retour), puis la correction. Un test en cours est
@@ -110,11 +110,12 @@ function CarteQuestion({ q, n, reponse, corrige, choisir }) {
   );
 }
 
-export default function TafemClient({ comptes, annees, manquantes = {} }) {
-  // Questions absentes du livret retrouvé : « , sauf 31 à 34 ».
-  const sauf = (annee) => {
+export default function TafemClient({ stock, annees, manquantes = {} }) {
+  // Questions du livret retrouvé : « 1 à 100 », « 1 à 100, sauf 31 à 34 », « 21 à 100 ».
+  const plage = (annee) => {
     const m = manquantes[annee] || [];
-    return m.length ? `, sauf ${m[0]} à ${m[m.length - 1]}` : "";
+    const fin = m[m.length - 1];
+    return !m.length ? "1 à 100" : m[0] === 1 ? `${fin + 1} à 100` : fin === 100 ? `1 à ${m[0] - 1}` : `1 à 100, sauf ${m[0]} à ${fin}`;
   };
   const [reg, setReg] = useState(DEFAUT);
   const [test, setTest] = useState(null); // { etapes, reglages, revision }
@@ -257,6 +258,7 @@ export default function TafemClient({ comptes, annees, manquantes = {} }) {
 
   const refaireErreurs = () => {
     const rates = questions.filter((q) => q.bonne !== null && reponses[q.id] !== q.bonne);
+    if (!rates.length) return;
     // Une question de mémorisation ne se refait pas sans son texte : on le relit d'abord.
     const relire = textesLus.length > 0 && rates.some((q) => q.epreuve === "memorisation");
     const etapes = [...(relire ? [{ epreuve: "memorisation", lecture: textesLus, minutes: 0 }] : []), { epreuve: rates[0].epreuve, questions: rates, minutes: 0 }];
@@ -318,17 +320,21 @@ export default function TafemClient({ comptes, annees, manquantes = {} }) {
       : test.reglages.mode === "complet"
         ? "Test complet"
         : test.reglages.mode === "sujet"
-          ? `Sujet ${test.reglages.annee}, questions 1 à 100${sauf(test.reglages.annee)}`
+          ? `Sujet ${test.reglages.annee}, questions ${plage(test.reglages.annee)}`
           : epreuveParCle(test.reglages.epreuve).label;
 
   const memo = reg.mode === "epreuve" && reg.epreuve === "memorisation";
   const types = reg.mode === "epreuve" && !memo ? typesDe(reg.epreuve) : [];
   const basculerType = (k) => setReg((r) => ({ ...r, types: r.types.includes(k) ? r.types.filter((x) => x !== k) : [...r.types, k] }));
+  // Questions différentes disponibles avec ces réglages : le test ne peut pas en avoir plus.
+  const dispo = reg.mode === "epreuve" && !memo ? maximum(reg, stock) : Infinity;
+  const nombre = Math.min(reg.nombre, dispo);
   const restant = fin ? fin - maintenant : 0;
-  // Numéro de la première question de l'étape : la numérotation suit le livret.
+  // Un vrai sujet garde les numéros du livret, même quand des questions manquent.
+  const vraiSujet = test?.reglages.mode === "sujet" && !test.revision;
   const debut = test ? test.etapes.slice(0, etape).reduce((n, e) => n + (e.questions?.length || 0), 0) : 0;
   const nbFaits = (courante?.questions || []).filter((q) => reponses[q.id] !== undefined).length;
-  const faibles = score ? Object.entries(score.parType).map(([k, s]) => ({ k, ...s, taux: s.justes / s.total })).sort((a, b) => a.taux - b.taux) : [];
+  const faibles = score ? Object.entries(score.parType).filter(([, s]) => s.total > 0).map(([k, s]) => ({ k, ...s, taux: s.justes / s.total })).sort((a, b) => a.taux - b.taux) : [];
 
   return (
     <>
@@ -382,7 +388,7 @@ export default function TafemClient({ comptes, annees, manquantes = {} }) {
                   <Icon name="file-pen" size={18} />
                 </span>
                 <strong>Un vrai sujet</strong>
-                <span>Les 100 questions{reg.mode === "sujet" ? sauf(reg.annee || annees[0]) : ""}</span>
+                <span>Questions {reg.mode === "sujet" ? plage(reg.annee || annees[0]) : "dans l'ordre du livret"}</span>
               </button>
             </div>
           </fieldset>
@@ -396,7 +402,7 @@ export default function TafemClient({ comptes, annees, manquantes = {} }) {
                   return (
                     <button key={t.key} type="button" className={`tf-chip${on ? " on" : ""}`} aria-pressed={on} onClick={() => basculerType(t.key)}>
                       {t.label}
-                      {comptes[t.key] ? <span>{comptes[t.key]}</span> : null}
+                      {stock[t.key]?.[reg.origine] ? <span>{stock[t.key][reg.origine]}</span> : null}
                     </button>
                   );
                 })}
@@ -466,10 +472,17 @@ export default function TafemClient({ comptes, annees, manquantes = {} }) {
               <span className="gen-label">Chrono</span>
               <select value={reg.chrono ? "1" : "0"} onChange={(e) => maj({ chrono: e.target.value === "1" })}>
                 <option value="0">Sans chrono</option>
-                <option value="1">{reg.mode === "epreuve" ? `Temps limité (${memo ? (reg.nombre >= 20 ? "14 + 14" : "7 + 7") : minutesPour(reg.epreuve, reg.nombre)} min)` : "Durées du concours"}</option>
+                <option value="1">{reg.mode === "epreuve" ? `Temps limité (${memo ? (reg.nombre >= 20 ? "14 + 14" : "7 + 7") : minutesPour(reg.epreuve, nombre)} min)` : "Durées du concours"}</option>
               </select>
             </label>
           </div>
+
+          {nombre < reg.nombre && (
+            <p className="tf-note" role="status">
+              Avec ces réglages, il y a {nombre} questions différentes : le test en aura {nombre}. Pour en avoir plus, ajoute un type
+              {reg.origine === "tout" ? "" : " ou choisis « Toutes les questions »"}.
+            </p>
+          )}
 
           <button type="submit" className="sp-btn primary gen-go" disabled={chargement}>
             <Icon name="dice" size={18} />
@@ -536,7 +549,7 @@ export default function TafemClient({ comptes, annees, manquantes = {} }) {
                 {signe(score.points)} / {score.max}
               </strong>
               <span>
-                {score.justes} juste{score.justes > 1 ? "s" : ""}, {score.fausses} fausse{score.fausses > 1 ? "s" : ""}, {score.vides} sans réponse.
+                {score.justes} juste{score.justes > 1 ? "s" : ""}, {score.fausses} fausse{score.fausses > 1 ? "s" : ""}, {score.vides} sans réponse{score.neutres > 0 ? `, ${score.neutres} neutralisée${score.neutres > 1 ? "s" : ""} (pas de réponse sûre, hors du total)` : ""}.
                 {score.fausses > 0 && ` Les erreurs ont coûté ${score.fausses} point${score.fausses > 1 ? "s" : ""}.`}
               </span>
               {Object.keys(score.parEpreuve).length > 1 && (
@@ -596,7 +609,7 @@ export default function TafemClient({ comptes, annees, manquantes = {} }) {
             ))}
 
           {(fini ? questions : courante.questions || []).map((q, i) => (
-            <CarteQuestion key={q.id} q={q} n={(fini ? 0 : debut) + i + 1} reponse={reponses[q.id]} corrige={fini || (immediat && reponses[q.id] !== undefined)} choisir={choisir} />
+            <CarteQuestion key={q.id} q={q} n={vraiSujet ? q.n : (fini ? 0 : debut) + i + 1} reponse={reponses[q.id]} corrige={fini || (immediat && reponses[q.id] !== undefined)} choisir={choisir} />
           ))}
 
           {!fini && (

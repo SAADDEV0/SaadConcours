@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 
 // Questions et commentaires en bas des chapitres (cours, droit, bac, prépa),
-// des sujets de concours, des articles, des cahiers et des QCM.
+// des sujets de concours, des articles, des cahiers, des QCM et du TAFEM.
 //
 // La page reste statique : ce bloc n'appelle /api/comments (Worker + D1)
 // que lorsque le lecteur approche du bas de la page, une seule fois. Les
@@ -20,6 +20,7 @@ const INVITES = {
   chapitre: "Une question sur ce chapitre, un passage pas clair, une erreur repérée ? Écris-la ici.",
   concours: "Une question sur ce sujet, une autre méthode de correction, une info sur ce concours ? Écris-la ici.",
   article: "Une question ou une expérience à partager sur ce sujet ? Écris-la ici.",
+  tafem: "Une question sur le TAFEM, une réponse à discuter, une autre méthode ? Écris-la ici.",
   cahier: "Une question sur ce cahier (contenu, niveau, livraison) ? Écris-la ici.",
   qcm: "Une question sur une réponse de ce QCM ? Écris-la ici.",
 };

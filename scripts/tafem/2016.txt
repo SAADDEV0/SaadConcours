@@ -156,7 +156,7 @@ Une heure et demie, c'est 90 minutes. Il n'y a pas de différence : convertir av
 Une élection a opposé deux candidats : X et Y. 70 % des électeurs ont voté pour Y. Parmi les électeurs qui ont participé à cette élection, 60 % sont des hommes. Sachant que 35 % des électeurs femmes ont voté pour X, quel est le pourcentage d'électeurs hommes qui ont voté pour Y ?
 28 % | 36 % | 44 % | 52 %
 Sur 100 électeurs : 40 femmes, dont 14 pour X et 26 pour Y. Y a 70 voix, donc 70 − 26 = 44 viennent des hommes. C'est 44 % de tous les électeurs ; rapporté aux seuls hommes, ce serait 73 %, absent des réponses.
-@40 ensembles A
+@40 intervalles A
 Les cinq membres de votre nouveau service se rencontrent pour la première fois et se saluent deux à deux par une poignée de main. Combien de poignées de main seront ainsi échangées pour que chacun ait salué tous les autres ?
 10 | 15 | 20 | 25
 Chacun serre 4 mains : 5 × 4 = 20, mais chaque poignée est comptée deux fois. 20 ÷ 2 = 10.
@@ -177,7 +177,7 @@ Le 14 août (1979). Le 21 août est la fête de la Jeunesse, le 6 novembre la Ma
 Quelle ville du Maroc a abrité le 32e Championnat d'Afrique des clubs vainqueurs de coupe de handball ?
 Agadir | Laâyoune | Marrakech | Tanger
 Laâyoune, en mai 2016. Le club égyptien du Zamalek a gagné la finale contre l'Espérance de Tunis.
-@45 organisations D
+@45 actualite D
 La journée mondiale de l'environnement est célébrée le :
 20 mars | 22 avril | 25 mai | 5 juin
 Le 5 juin, date d'ouverture de la conférence de Stockholm de 1972. Le 22 avril est le Jour de la Terre.
@@ -213,7 +213,7 @@ Kalâat M'Gouna, dans la province de Tinghir, au mois de mai. Taliouine est conn
 La 43e édition du Trophée Hassan II de golf s'est déroulée à :
 Agadir | Marrakech | Rabat | Settat
 À Rabat, au Royal Golf Dar Es Salam, en 2016. Les éditions précédentes avaient eu lieu à Agadir, d'où la proposition A.
-@54 institutions A!
+@54 actualite A!
 Les prochaines élections législatives au Maroc auront lieu le :
 7 octobre 2016 | 9 octobre 2016 | 11 octobre 2016 | 13 octobre 2016
 Le vendredi 7 octobre 2016 : la question a été posée trois mois avant. Des législatives ont eu lieu depuis, notamment le 8 septembre 2021.
@@ -314,7 +314,7 @@ L'antonyme est le contraire : laideur. Séduction et charme ont un sens voisin d
 Quel est le bon accord du participe passé du verbe acheter dans la phrase suivante : « Nous nous étions … des skis pour la saison des sports d'hiver. »
 achetée | achetées | achetés | acheté
 Nous avions acheté quoi ? Des skis, placé après : pas d'accord. « Nous » veut dire « à nous ».
-@79 accords B
+@79 nombres B
 Il faudrait que l'on expose tes :
 chefs-d'œuvres | chefs-d'œuvre | chef-d'œuvre | chef-d'œuvres
 Des chefs-d'œuvre : le premier nom prend le s, « œuvre » reste au singulier, car c'est un complément.
@@ -358,7 +358,7 @@ On écrit interjeter, avec un seul t, comme jeter : « interjeter appel ».
 Quel est le synonyme d'incommensurable ?
 Incomplet | Innombrable | Incommode | Inconciliable
 Incommensurable : trop grand pour être mesuré. « Innombrable », trop nombreux pour être compté, est la proposition la plus proche.
-@90 accords C
+@90 nombres C
 Un seul des noms suivants est féminin. Lequel ?
 épiderme | épilogue | éphéméride | épisode
 Une éphéméride : un calendrier dont on détache une feuille par jour. On dit un épiderme, un épilogue, un épisode.
@@ -370,7 +370,7 @@ soigné | soigner | soignés | soignées
 Quelle est la conjugaison du verbe pouvoir à la première personne du pluriel du conditionnel présent ?
 Nous pourrions | Nous puissions | Nous pourrons | Nous pouvions
 Radical du futur (pourr-) et terminaison de l'imparfait (-ions). « Puissions » est un subjonctif, « pouvions » un imparfait.
-@93 accords A
+@93 nombres A
 Quel mot ne s'accorde jamais au pluriel ?
 Nez | Bleu | Lundi | Ami
 Un nom qui finit par s, x ou z ne change pas : un nez, des nez. On écrit des lundis, des bleus, des amis.

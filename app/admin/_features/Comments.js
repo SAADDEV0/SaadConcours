@@ -36,6 +36,7 @@ const SECTIONS = {
   droit: "Cours Droit",
   bac: "Bac",
   prepa: "Prépa",
+  tafem: "TAFEM",
   concours: "Concours",
   blog: "Blog",
   boutique: "Boutique",

@@ -329,7 +329,7 @@
       "id": "2007-21",
       "n": 21,
       "epreuve": "problemes",
-      "type": "ensembles",
+      "type": "intervalles",
       "enonce": "Fatima agence les nombres 1, 2, 3 et 4 de façon à former deux groupes de deux nombres dont la somme est 5. Elle trouve deux solutions : 1 + 4 et 2 + 3. Elle utilise maintenant les nombres de 1 à 12. Elle veut former des groupes de trois nombres dont la somme est 15. Elle ne doit pas placer deux nombres identiques dans le même groupe. Combien trouve-t-elle de solutions ?",
       "options": [
         "5",
@@ -405,7 +405,7 @@
       "id": "2007-26",
       "n": 26,
       "epreuve": "problemes",
-      "type": "ensembles",
+      "type": "intervalles",
       "enonce": "Nadia et Jawad reçoivent leurs quatre enfants à l'occasion d'une fête. Deux des enfants sont accompagnés chacun d'un ami. Les deux autres sont accompagnés chacun de deux amis. Toutes les personnes présentes, sauf les parents, s'échangent une seule poignée de mains. Toutefois, aucune personne ne donne la main à son ou à ses amis. Combien de poignées de mains seront échangées ?",
       "options": [
         "29",
@@ -480,7 +480,7 @@
       "id": "2007-31",
       "n": 31,
       "epreuve": "problemes",
-      "type": "suites",
+      "type": "logique",
       "enonce": "Siham a écrit cinq mots en respectant une même disposition de certaines lettres : Brigade, Cigale, Brigand, Intrigant, Fatigant. Quel mot, parmi les quatre suivants, respecte la règle choisie ?",
       "options": [
         "Bocage",
@@ -540,7 +540,7 @@
       "id": "2007-35",
       "n": 35,
       "epreuve": "problemes",
-      "type": "suites",
+      "type": "intervalles",
       "enonce": "Dans un livre de 357 pages, combien de chiffres a-t-on écrits pour numéroter toutes les pages ?",
       "options": [
         "357",

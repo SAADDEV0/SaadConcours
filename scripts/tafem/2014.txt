@@ -84,7 +84,7 @@ La superficie des bassins sédimentaires au Maroc est de :
 Quelle est la somme des cent premiers nombres entiers : 1 + 2 + 3 + … + 99 + 100 ?
 4950 | 5000 | 9900 | 9950
 La somme vaut 100 × 101 ÷ 2 = 5050, et 5050 n'est pas proposé. La réponse 4950 est la somme de 0 à 99, soit 99 × 100 ÷ 2 : c'est sans doute celle qu'attendait le jury, mais elle ne correspond pas à la somme écrite.
-@22 logique C
+@22 intervalles C
 Un tournoi de tennis à élimination directe est organisé entre n joueurs. Combien de parties faut-il jouer, finale comprise ?
 n² | 2n | n − 1 | 2n − 1
 Chaque partie élimine un joueur. Pour garder un seul vainqueur, il faut éliminer n − 1 joueurs, donc jouer n − 1 parties. Vérification : 4 joueurs, 2 demi-finales et 1 finale, soit 3.
@@ -108,7 +108,7 @@ Vous aviez 40 ÷ 4 = 10 ans quand j'avais votre âge x. L'écart d'âge ne chang
 Deux motards font une course sur un circuit. Anass fait un tour en 25 minutes, Mohammed en 30 minutes. Ils partent ensemble. Au bout de combien de temps Anass rattrape-t-il Mohammed ?
 100 mn | 120 mn | 150 mn | 180 mn
 Anass doit avoir un tour d'avance. Le plus petit multiple commun de 25 et 30 est 150 : Anass a fait 6 tours et Mohammed 5.
-@28 equations D
+@28 multiples D
 La somme de trois entiers naturels consécutifs m, n et p est égale à 72. Combien vaut m + p ?
 36 | 38 | 46 | 48
 Le nombre du milieu est 72 ÷ 3 = 24, donc les trois nombres sont 23, 24 et 25. m + p = 48, le double du nombre du milieu.
@@ -156,7 +156,7 @@ Le tiers de 252 est 84, le quart de 84 est 21, la moitié de 21 est 21/2.
 Un conseil municipal compte 37 membres. Il y a 21 hommes de plus que de femmes. Combien y a-t-il de femmes ?
 5 | 6 | 7 | 8
 37 − 21 = 16, partagé en deux : 8 femmes et 29 hommes. Vérification : 29 − 8 = 21.
-@40 intervalles A
+@40 equations A
 Un théâtre propose deux tarifs. Tarif A : 75 DH la place. Tarif B : 52,5 DH la place, avec une carte d'abonnement de 270 DH valable un an. À partir de combien de places a-t-on intérêt à s'abonner ?
 13 | 15 | 19 | 20
 L'abonné gagne 22,5 DH par place. 270 ÷ 22,5 = 12 : à 12 places les deux tarifs sont égaux, l'abonnement devient intéressant à la 13e.
@@ -181,7 +181,7 @@ Le jour du test, c'était le Maroc. En novembre 2014, la compétition lui a ét�
 En quelle année est décédé Nelson Mandela ?
 2011 | 2012 | 2013 | 2014
 Il est mort le 5 décembre 2013, à 95 ans. Il avait été président de l'Afrique du Sud de 1994 à 1999.
-@46 geographie A
+@46 economie A
 La première station solaire du programme Noor est construite à :
 Ouarzazate | Boujdour | Tarfaya | Laâyoune
 Noor I a été construite près de Ouarzazate et mise en service en 2016. Tarfaya est connue pour son parc éolien.
@@ -290,7 +290,7 @@ Avec avoir, le participe s'accorde avec le complément d'objet direct placé ava
 Une nécropole est :
 un cimetière | un sanctuaire | une stèle | un temple
 « Nécro » veut dire mort et « polis » cité : une cité des morts, donc un grand cimetière antique.
-@73 orthographe D
+@73 nombres D
 Éliminez l'intrus :
 Chou | Caillou | Pou | Écrou
 Chou, caillou et pou prennent un x au pluriel, comme bijou, genou, hibou et joujou. Écrou prend un s : des écrous.
@@ -298,7 +298,7 @@ Chou, caillou et pou prennent un x au pluriel, comme bijou, genou, hibou et jouj
 Le verbe « résoudre », à la 3e personne du singulier du passé composé, donne :
 Il a résout | Il a résolu | Il a résoud | Il a résolut
 Le participe passé est « résolu ». « Il résolut », avec un t, est le passé simple.
-@75 orthographe B
+@75 nombres B
 Lequel de ces mots fait son pluriel en « aux » ?
 Chacal | Journal | Festival | Bal
 Un journal, des journaux. Chacal, festival et bal font partie des exceptions qui prennent un s, comme carnaval et récital.
@@ -330,7 +330,7 @@ Une donation est un don, fait devant notaire quand il s'agit de droit. Une conce
 « … exemplaires de ce livre ont été vendus. » Quelle écriture est correcte ?
 Cinq million cinq cent milles | Un million huit-cents mille | Six millions deux cent cinquante mille | Neuf cent deux milles
 « Million » est un nom et prend un s. « Mille » est invariable. « Cent » reste au singulier quand un autre nombre le suit.
-@83 accords C
+@83 nombres C
 Quelle expression est correcte ?
 Des chaussures oranges | Des yeux marrons | Des vestes bleu clair | Des gants rose
 Une couleur composée de deux mots est invariable : bleu clair. Orange et marron, tirés de noms de fruits, ne varient pas non plus. « Rose » s'accorde : des gants roses.
@@ -350,11 +350,11 @@ Treizes – attendus – dînés | Treizes – attendu – dîné | Treize – a
 Quel mot n'est pas synonyme des trois autres ?
 Division | Graduation | Échelle | Ratio
 Division, graduation et échelle désignent les repères d'un instrument de mesure. Un ratio est un rapport entre deux grandeurs. La question est revenue en 2015.
-@88 conjugaison B
+@88 expressions B
 Quelle phrase est correcte ?
 Je vous serais gré de me renvoyer ces bordereaux signés. | Je vous saurais gré de me renvoyer ces bordereaux signés. | Je vous saurais gré de me renvoyé ces bordereaux signés. | Je vous saurai gré de me renvoyer ces bordereaux signés.
 L'expression est « savoir gré », pas « être gré ». La formule de politesse se met au conditionnel : « je vous saurais gré de » suivi de l'infinitif.
-@89 orthographe C
+@89 nombres C
 Quel est le pluriel de « savoir-faire » ?
 Savoirs-faires | Savoir-faires | Savoir-faire | Savoirs-faire
 Le mot est formé de deux verbes à l'infinitif : il est invariable, comme « savoir-vivre ».
@@ -374,7 +374,7 @@ Deux c, puis « ueil » : le u suit le c pour garder le son « k », comme dans 
 Dans quelle phrase le participe passé est-il mal accordé ?
 Ismaïl lui a vendu du pain. | Ce sont les fruits que lui a donné Adam. | Ayoub nous a regardés depuis sa fenêtre. | Brahim nous a parlé depuis sa fenêtre.
 Il faut « donnés » : « que » reprend « les fruits » et précède le verbe. Le sujet, Adam, est placé après, et c'est ce qui trompe.
-@94 orthographe D
+@94 nombres D
 Trouvez l'erreur :
 Une télévision | Une espèce | Une bouteille | Une entracte
 « Entracte » est masculin : un entracte. « Espèce » est toujours féminin, même dans « une espèce de camion ».
@@ -390,7 +390,7 @@ Le jury attendait « une bande de malfaiteurs traînait ». L'usage admet pourta
 Dans quelle phrase le mot « fond » est-il mal orthographié ?
 Sa valise a été fouillée de fond en comble. | L'argent était prêté à fond perdu. | Il a étudié la gestion à fond. | Cette musique fait un très bon fond sonore.
 On écrit « à fonds perdu », car il s'agit d'argent : un fonds, avec un s même au singulier. « Fond » sans s est la partie la plus basse ou l'arrière-plan.
-@98 orthographe A
+@98 nombres A
 Lequel de ces mots est féminin ?
 Convention | Contrat | Accord | Acte
 Une convention. Presque tous les noms en -tion sont féminins, sauf bastion.

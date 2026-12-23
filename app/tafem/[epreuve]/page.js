@@ -5,6 +5,7 @@ import ChromeInit from "../../_shared/ChromeInit";
 import { breadcrumbJsonLd } from "../../_shared/listingSchema";
 import JsonLd from "../../_shared/JsonLd";
 import ChaineWhatsapp from "../../_shared/ChaineWhatsapp";
+import Commentaires from "../../_shared/Commentaires";
 import { Icon } from "../../_shared/icons";
 import { EPREUVES, epreuveParSlug, typesDe } from "../../../lib/tafem";
 import { SUJETS, frequences, lireSujet, lireTextes, nbQuestionsReelles } from "../../../lib/tafemDonnees";
@@ -84,7 +85,7 @@ export async function generateMetadata(props) {
     title,
     description,
     alternates: { canonical: url },
-    openGraph: { title, description, url, images: ["/opengraph-image"] },
+    openGraph: { title, description, url },
     twitter: { card: "summary_large_image", title, description },
   };
 }
@@ -255,6 +256,7 @@ export default async function EpreuvePage(props) {
             </section>
 
             <ChaineWhatsapp settings={settings} />
+            <Commentaires type="tafem" />
           </main>
         </div>
       </div>

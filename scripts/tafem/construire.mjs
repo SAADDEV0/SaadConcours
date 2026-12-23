@@ -8,8 +8,11 @@
 //   <A> | <B> | <C> | <D>
 //   <explication>
 // « %manquantes 31 32 » en tête d'un sujet : questions absentes de toutes les copies
-// connues du livret. Jamais inventées, la page du sujet le dit.
+// connues du livret (2025 : toute la mémorisation). Jamais inventées, la page du sujet le dit.
 // Sections « =memorisation », « =problemes », « =culture », « =francais ».
+// Deux contrôles de fond arrêtent la fabrication : une explication qui désigne une autre
+// proposition que la lettre, et la même question rangée sous deux types selon l'année.
+// `--groupes` : liste les questions tombées plusieurs fois.
 // Inédites (inedites.txt, textes.txt) : la bonne réponse est écrite en premier,
 // les propositions sont mélangées ici, toujours de la même façon pour un même id.
 import fs from "node:fs";
@@ -71,6 +74,50 @@ function lireQuestions(lignes, { epreuve, id, inedit, ou }) {
   return out;
 }
 
+// Contrôles de fond, sur les vrais sujets. ─────────────────────────────────────────────
+// 1. L'explication ne doit pas désigner une autre proposition que la lettre choisie.
+//    Cas réel (2024, question 34) : « Seul 54 ne donne pas 18 » avec la lettre de 92.
+const plat = (s) => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/(?<=\d)[\s\u00a0\u202f](?=\d{3}\b)/g, "").replace(/[^a-z0-9,]+/g, " ").trim();
+const DESIGNE = [
+  /\bseule?s? (?:la proposition |le mot |le nombre |la forme )?(.+?) (?:ne |n |est|sont|a |convient|donne|reste|respecte|s )/,
+  /\b(?:la (?:bonne )?reponse|le resultat|l intrus) est (?:donc )?(?:la |le |l )?(.+?)(?: car| parce|$)/,
+];
+function contredite(q) {
+  if (q.bonne === null) return null;
+  const options = q.options.map(plat);
+  for (const phrase of q.explication.split(/(?<=[.!?:;])\s/).map(plat))
+    for (const r of DESIGNE) {
+      const cite = phrase.match(r)?.[1];
+      if (!cite) continue;
+      const i = options.indexOf(cite);
+      if (i >= 0 && i !== q.bonne && options[i] !== options[q.bonne]) return q.options[i];
+      if (/^[a-d]$/.test(cite) && "abcd".indexOf(cite) !== q.bonne) return cite.toUpperCase();
+    }
+  return null;
+}
+// 2. La même question tombe plusieurs années : même type partout, et un numéro de `groupe`
+//    commun, pour que le générateur n'en tire qu'une par test.
+const jetons = (s) => new Set(plat(s).split(" ").filter((w) => w.length > 2 || /\d/.test(w)));
+const proches = (a, b) => {
+  let c = 0;
+  for (const w of a) if (b.has(w)) c++;
+  return c / (a.size + b.size - c || 1);
+};
+const valeur = (q) => plat(q.options[q.bonne]).replace(/\b(dirhams?|dh|le|la|les|l|un|une|des)\b/g, "").replace(/\s+/g, " ").trim();
+function memeQuestion(a, b) {
+  if (a.epreuve !== b.epreuve || valeur(a.q) !== valeur(b.q)) return false;
+  return proches(a.tout, b.tout) >= 0.7 || (a.enonce.size >= 4 && proches(a.enonce, b.enonce) >= 0.7);
+}
+function grouper(questions) {
+  const l = questions.map((q) => ({ q, epreuve: q.epreuve, enonce: jetons(q.enonce), tout: jetons(`${q.enonce} ${q.options.join(" ")}`) }));
+  const chef = l.map((_, i) => i);
+  const racine = (i) => (chef[i] === i ? i : (chef[i] = racine(chef[i])));
+  for (let i = 0; i < l.length; i++) for (let j = i + 1; j < l.length; j++) if (memeQuestion(l[i], l[j])) chef[racine(j)] = racine(i);
+  const groupes = {};
+  l.forEach((x, i) => (groupes[racine(i)] ||= []).push(x.q));
+  return Object.values(groupes).filter((g) => g.length > 1);
+}
+
 const lire = (f) => fs.readFileSync(path.join(ICI, f), "utf8").replace(/\r/g, "").split("\n");
 const ecrire = (f, data) => fs.writeFileSync(path.join(SORTIE, f), JSON.stringify(data, null, 2) + "\n");
 fs.mkdirSync(SORTIE, { recursive: true });
@@ -104,7 +151,8 @@ for (const f of fs.readdirSync(ICI).filter((x) => /^\d{4}\.txt$/.test(x)).sort()
   const bornes = { memorisation: [1, 20], problemes: [21, 40], culture: [41, 70], francais: [71, 100] };
   for (const q of questions) if (q.n < bornes[q.epreuve][0] || q.n > bornes[q.epreuve][1]) erreurs.push(`${f} @${q.n}: mauvaise épreuve ${q.epreuve}`);
   const lus = lectures[annee] || [];
-  if (lus.filter(Boolean).length !== 2) erreurs.push(`lectures.txt : deux textes attendus pour ${annee}`);
+  const memo = questions.some((q) => q.epreuve === "memorisation");
+  if (memo && lus.filter(Boolean).length !== 2) erreurs.push(`lectures.txt : deux textes attendus pour ${annee}`);
   // Chaque nombre d'une bonne réponse doit se retrouver dans le texte à lire.
   for (const q of questions.filter((x) => x.epreuve === "memorisation" && x.bonne !== null && !CALCULEES.includes(x.id))) {
     const t = lus[q.n <= 10 ? 0 : 1];
@@ -143,6 +191,16 @@ for (const annee of Object.keys(lectures).sort().reverse())
 // Banque du générateur : tout sauf la mémorisation des vrais sujets (elle reste avec son
 // texte, dans textes.json) et les questions avec réserve (énoncé fautif ou réponse périmée).
 const banque = [...reelles.filter((q) => q.epreuve !== "memorisation" && !q.reserve), ...inedites].map(({ n, ...q }) => (q.annee ? { ...q, n } : q));
+for (const q of [...reelles, ...inedites, ...textes.flatMap((t) => t.questions)]) {
+  const autre = contredite(q);
+  if (autre) erreurs.push(`${q.id}: l'explication désigne « ${autre} », la réponse donnée est « ${q.options[q.bonne]} »`);
+}
+const groupes = grouper(banque);
+groupes.forEach((g, i) => {
+  const types = new Set(g.map((q) => q.type));
+  if (types.size > 1) erreurs.push(`même question, types différents : ${g.map((q) => `${q.id} ${q.type}`).join(", ")}`);
+  for (const q of g) q.groupe = i + 1;
+});
 const ids = [...banque, ...textes.flatMap((t) => t.questions)].map((q) => q.id);
 if (new Set(ids).size !== ids.length) erreurs.push("identifiants en double");
 if (erreurs.length) {
@@ -154,4 +212,6 @@ ecrire("textes.json", { textes });
 
 const compte = (liste, cle) => liste.reduce((o, q) => ((o[q[cle]] = (o[q[cle]] || 0) + 1), o), {});
 for (const e of EPREUVES) console.log(e.key.padEnd(13), "réelles", JSON.stringify(compte(reelles.filter((q) => q.epreuve === e.key), "type")), "| inédites", JSON.stringify(compte([...inedites, ...textes.flatMap((t) => t.questions)].filter((q) => q.epreuve === e.key && !q.annee), "type")));
+console.log("questions tombées plusieurs fois :", groupes.length, "groupes,", groupes.reduce((n, g) => n + g.length, 0), "questions");
+if (process.argv.includes("--groupes")) for (const g of groupes) console.log(g.map((q) => q.id).join(" = "), "|", g[0].enonce.replace(/\n/g, " ").slice(0, 90), "→", g[0].options[g[0].bonne]);
 console.log("textes", textes.map((t) => `${t.id}:${t.mots}`).join(" "), "| réponses inédites", JSON.stringify(compte([...inedites, ...textes.flatMap((t) => t.questions)].filter((q) => !q.annee), "bonne")));

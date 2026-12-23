@@ -329,7 +329,7 @@
       "id": "2018-21",
       "n": 21,
       "epreuve": "problemes",
-      "type": "vitesse",
+      "type": "multiples",
       "enonce": "Ahmed et Karim participent à une course de motos qui consiste à parcourir plusieurs fois le même circuit. Ahmed parcourt le circuit en 25 min, alors que Karim ne le parcourt qu'en 30 min. En supposant que les 2 conducteurs partent au même instant, au bout de combien de temps Ahmed rattrapera-t-il Karim ?",
       "options": [
         "118 min",
@@ -745,7 +745,8 @@
         "5 fois"
       ],
       "bonne": 3,
-      "explication": "En 2018, cinq candidatures : 1994, 1998, 2006, 2010 et 2026. La sixième a été la bonne : 2030, avec l'Espagne et le Portugal."
+      "explication": "En 2018, cinq candidatures : 1994, 1998, 2006, 2010 et 2026. La sixième a été la bonne : 2030, avec l'Espagne et le Portugal.",
+      "reserve": true
     },
     {
       "id": "2018-49",
@@ -910,7 +911,8 @@
         "Suisse"
       ],
       "bonne": 2,
-      "explication": "António Guterres, portugais, secrétaire général depuis janvier 2017, après le Coréen Ban Ki-moon."
+      "explication": "En 2018, António Guterres, portugais, secrétaire général depuis janvier 2017, après le Coréen Ban Ki-moon. Son second mandat prend fin le 31 décembre 2026.",
+      "reserve": true
     },
     {
       "id": "2018-60",
@@ -938,10 +940,10 @@
         "Aérophobie",
         "Apiphobie",
         "Aérodromophobie",
-        "Acrophobie [proposition coupée sur le livret, rétablie]"
+        "Acrophobie"
       ],
       "bonne": 3,
-      "explication": "« Acro- » : élevé, comme dans « acropole ». L'apiphobie est la peur des abeilles, l'aérodromophobie la peur de voyager en avion.",
+      "explication": "« Acro- » : élevé, comme dans « acropole ». L'apiphobie est la peur des abeilles, l'aérodromophobie la peur de voyager en avion. La proposition D est coupée sur le livret : nous l'avons rétablie.",
       "reserve": true
     },
     {
@@ -1189,7 +1191,7 @@
       "id": "2018-78",
       "n": 78,
       "epreuve": "francais",
-      "type": "conjugaison",
+      "type": "accords",
       "enonce": "Au cours de cette audience, vous et moi … intérêt à répondre honnêtement aux questions du juge.",
       "options": [
         "avais",
