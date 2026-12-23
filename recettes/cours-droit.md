@@ -449,6 +449,12 @@ présenté comme règle marocaine.
   1974, les lois 53-95, 41-90 et 80-03 et les règles de procédure de la 42-10 : ne plus les citer comme droit en vigueur. DOC
   art. 106 : 5 ans / 20 ans (texte arabe officiel ; le fichier français de `docs/_textes` porte une ancienne version).
   **Piège QCM** : les réponses des anciens cours sont presque toutes en 2ᵉ position → les répartir par permutation des choix.
+- **القانون الدولي العام S3 refait** (2026-12-23, « refais le cours القانون الدولي العام si non encore refaits et fais cahier de
+  preparation ») : `droit-international-public-ar-s3`, 7 → 9 chapitres, 54 exercices, 108 QCM. Plan bâti sur les supports trouvés en
+  ligne (FSJES Aïn Chock, FSJES Tanger) et la maquette de la FSJES Mohammedia ; aucun sujet d'examen marocain en ligne. Articles relus
+  sur les textes officiels, gardés dans `docs/_textes/` : `vienne-1969.txt`, `vienne-1961.txt`, `vienne-1978.txt`,
+  `charte-onu-ar.txt`, `statut-cij-ar.txt`, `montego-bay-ar.txt`, `resp-etat-2001.txt` ; Maroc : Constitution (art. 55 et 92),
+  lois 37-17 et 38-17 (BO 6870). Les reprendre pour le cours français et le droit international privé.
 - **Textes abrogés corrigés dans 30 cours** (2026-12-22, corrections ponctuelles, titres et adresses inchangés) : loi 58-25 à la
   place du CPC de 1974, des lois 53-95, 41-90, 80-03 et de la procédure de la 42-10 ; loi 36-21 à la place de la 37-99. Attention,
   changer le numéro ne suffit pas, **des règles ont changé** : tribunal de commerce au-delà de **80 000 DH** (art. 35, avant 20 000) ;
