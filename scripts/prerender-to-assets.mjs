@@ -149,6 +149,7 @@ const sharp = await import("sharp").then((m) => m.default, () => null);
 if (!sharp) console.warn("  ⚠ sharp introuvable : images de partage publiées sans compression");
 const skippedRevalidate = [];
 const missing = [];
+const introuvables = [];
 
 for (const [route, meta] of routes) {
   if (NEVER_STATIC.some((re) => re.test(route))) {
@@ -218,6 +219,16 @@ for (const [route, meta] of routes) {
     continue;
   }
 
+  // Section cachée (cours de Master avant leur lancement) : la page appelle notFound() au build.
+  // Copiée ici, elle répondrait 200 avec une page vide ; laissée au Worker, elle répond 404.
+  if (route !== "/_not-found") {
+    const { status } = JSON.parse(await readFile(src.replace(/\.html$/, ".meta"), "utf8").catch(() => "{}"));
+    if (status === 404) {
+      introuvables.push(route);
+      continue;
+    }
+  }
+
   const dest = join(ASSETS_DIR, rel);
   await mkdir(dirname(dest), { recursive: true });
   const html = await readFile(src, "utf8");
@@ -269,6 +280,9 @@ if (skippedRevalidate.length) {
   console.log(`  ${skippedRevalidate.length} laissées au Worker (revalidate défini) :`);
   for (const r of skippedRevalidate.slice(0, 10)) console.log(`      ${r}`);
 }
+if (introuvables.length) {
+  console.log(`  ${introuvables.length} page(s) de section cachée non publiées (404) : ${introuvables.slice(0, 10).join(", ")}`);
+}
 if (missing.length) {
   console.log(`  ${missing.length} routes du manifeste sans .html (normal : images, webmanifest)`);
 }
@@ -317,7 +331,7 @@ console.log(`  sitemap.xml publié en asset statique (${nbUrls} URL)`);
 //   liste), corriges/<id>.md (corrigés hors concours.json), settings.json
 //   (repli des PDF et du pied de page), cours/droit/blog.json.
 const DATA_DIR = join(ASSETS_DIR, "data");
-const { QCM_LANCE } = await import("../lib/contenusPublies.mjs");
+const { QCM_LANCE, MASTER_LANCE } = await import("../lib/contenusPublies.mjs");
 const { publicAd } = await import("../app/_shared/partnerAds.js");
 
 // Même règle que isConcoursPublic (lib/store.js), sans le registre des espaces.
@@ -346,9 +360,12 @@ await writeFile(settingsPath, JSON.stringify(settings));
 await rm(join(DATA_DIR, "extraits"), { recursive: true, force: true });
 await rm(join(DATA_DIR, "news.json"), { force: true });
 if (!QCM_LANCE) await rm(join(DATA_DIR, "quiz.json"), { force: true });
+// Cours de Master pas encore lancés : leur Markdown ne sort pas non plus.
+if (!MASTER_LANCE) await rm(join(DATA_DIR, "master.json"), { force: true });
 
 console.log(
   `  data/ : ${publics.length}/${tousConcours.length} sujets publiés sans « source », ` +
     `${corrigesRetires} corrigés hors site retirés, extraits/ et news.json retirés` +
-    (QCM_LANCE ? "" : ", quiz.json retiré (section QCM cachée)"),
+    (QCM_LANCE ? "" : ", quiz.json retiré (section QCM cachée)") +
+    (MASTER_LANCE ? "" : ", master.json retiré (cours de Master pas lancés)"),
 );

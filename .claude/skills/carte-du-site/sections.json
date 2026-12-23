@@ -335,6 +335,48 @@
       ]
     },
     {
+      "id": "cours-master",
+      "name": "Cours de Master",
+      "espace": "master",
+      "role": "Master courses (one per subject, shared by several masters), starting where the Licence course stops. Built hidden: nothing public until MASTER_LANCE is true.",
+      "routes": [
+        "/master",
+        "/master/**"
+      ],
+      "data": [
+        "public/data/master.json"
+      ],
+      "files": [
+        "app/master/**",
+        "lib/master.js",
+        "lib/masterContenu/**"
+      ],
+      "admin": [],
+      "api": [],
+      "recipes": [
+        "K7"
+      ],
+      "backlog": "cours master left.md",
+      "links": [
+        {
+          "to": "cours-fsjes",
+          "why": "same chapter splitter (lib/fsjesChapitres.js); each Master course links back to its Licence prerequisites"
+        },
+        {
+          "to": "concours",
+          "why": "shares the Master space menu (lib/espaces.js); /concours stays the hub"
+        },
+        {
+          "to": "commentaires",
+          "why": "comments allowed under /master/cours pages (PATH_RE in lib/comments.js)"
+        }
+      ],
+      "rules": [
+        "Hidden until MASTER_LANCE = true in lib/contenusPublies.mjs; `next dev` shows it.",
+        "A Master course never repeats its Licence neighbour (< 10 % shared passages): it links to it."
+      ]
+    },
+    {
       "id": "evaluation",
       "name": "QCM / Évaluations (hidden)",
       "espace": "licence",

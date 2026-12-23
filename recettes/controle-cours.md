@@ -1,9 +1,9 @@
 <!-- Partie de la banque de prompts. Sommaire et règles communes (§1) : ../BANQUE_PROMPTS.md (à lire d'abord). -->
-> Contrôle d'un cours avant publication (§1.9) — à lire pour toute recette de cours : K1, K2, K3, K5, B1, C13.
+> Contrôle d'un cours avant publication (§1.9) — à lire pour toute recette de cours : K1, K2, K3, K5, K7, B1, C13.
 > Sommaire, règles communes (§1) et publication (P1) : [`BANQUE_PROMPTS.md`](../BANQUE_PROMPTS.md).
 
 ### 1.9 Contrôle d'un cours avant publication : SEO + système marocain (2026-12-06)
-**Obligatoire** pour toute recette qui ajoute ou modifie un cours (K1, K2, K3, K5, B1, cours de
+**Obligatoire** pour toute recette qui ajoute ou modifie un cours (K1, K2, K3, K5, K7, B1, cours de
 prépa de C13). Trois temps : **0) avant d'écrire**, puis a) et b) avant le commit.
 
 **0) Avant d'écrire la première ligne (règle de Saad, 2026-12-07)** — le compte rendu le reprend :
@@ -57,7 +57,7 @@ prépa de C13). Trois temps : **0) avant d'écrire**, puis a) et b) avant le com
 
 **a) Le script** (serveur local lancé : `npm run dev`, ou `--base http://localhost:<port>`) :
 ```
-node scripts/controle-cours.mjs <id du module>            # cours.json, droit.json, prepa.json
+node scripts/controle-cours.mjs <id du module>            # cours.json, droit.json, prepa.json, master.json
 node scripts/controle-cours.mjs /bac/2bac/<matière>       # Bac : chemin de la matière
 ```
 Il lit les **pages rendues** (module + tous ses chapitres, compléments `lib/*Contenu` compris) :

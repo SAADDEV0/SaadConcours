@@ -68,7 +68,7 @@ function coverContent(cours, rtl, chapters) {
   }
   return {
     rtl,
-    chip: ["Cours", sem && `Licence ${sem}`, coursCategoryLabel(cours.category)].filter(Boolean).join(" · "),
+    chip: ["Cours", cours.niveau || (sem && `Licence ${sem}`), coursCategoryLabel(cours.category)].filter(Boolean).join(" · "),
     title: cours.module || cours.title,
     subtitle: cours.description,
     meta: [
@@ -690,7 +690,7 @@ export async function buildCoursPdf(cours, brandingOverride) {
   if (cahier) {
     drawCahierToc(doc, branding, tocArea, tocEntries, rtl ? "الفهرس" : "Sommaire");
     const sem = cours.semestre || "";
-    const crumb = rtl ? (sem ? `الأسدس ${sem.replace(/\D/g, "")}` : "درس") : sem ? `Licence ${sem}` : "Cours";
+    const crumb = rtl ? (sem ? `الأسدس ${sem.replace(/\D/g, "")}` : "درس") : cours.niveau ? `Cours de ${cours.niveau}` : sem ? `Licence ${sem}` : "Cours";
     addCahierFurniture(doc, branding, { crumb, title: cours.module || cours.title, rtl });
   } else {
     addPageFurniture(doc, branding, { title: cours.title || cours.module });

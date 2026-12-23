@@ -64,6 +64,7 @@ export const PARTNER_SECTIONS = [
   { key: "concours-cnaem", label: "Concours CNAEM (prépa ECT / ECS)" },
   { key: "cours", label: "Cours Licence FSJES" },
   { key: "droit", label: "Cours de Droit" },
+  { key: "master-cours", label: "Cours de Master" },
   { key: "bac", label: "Cours Bac" },
   { key: "tafem", label: "TAFEM (post-bac) : guide et méthodes" },
   { key: "tafem-sujets", label: "TAFEM : sujets corrigés" },

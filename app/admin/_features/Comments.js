@@ -17,8 +17,8 @@ import { dateTimeFr, matchQuery, num, plural } from "../_lib/format";
 // affichée en texte dans la page statique (app/_shared/FaqChapitre.js).
 
 const FAQ_PATH = "data/faq.json";
-// Les pages qui affichent la FAQ : les chapitres (Licence, Droit, Bac, Prépa).
-const FAQ_PAGE_RE = /^\/(?:(?:cours|droit)\/[^/]+\/[^/]+|(?:bac|prepa)\/[^/]+\/[^/]+\/[^/]+)$/;
+// Les pages qui affichent la FAQ : les chapitres (Licence, Droit, Bac, Prépa, Master).
+const FAQ_PAGE_RE = /^\/(?:(?:cours|droit)\/[^/]+\/[^/]+|(?:bac|prepa)\/[^/]+\/[^/]+\/[^/]+|master\/cours\/[^/]+\/[^/]+)$/;
 // Formules de politesse retirées de la réponse proposée pour la FAQ
 // (« Merci… », « شكرًا… », « بالتوفيق… », « Bon courage… » sur leur ligne).
 const POLITESSE_RE = /^(?:merci|شكر|بالتوفيق|bon courage|bonne révision)[^\n]*$/gimu;
@@ -36,6 +36,7 @@ const SECTIONS = {
   droit: "Cours Droit",
   bac: "Bac",
   prepa: "Prépa",
+  master: "Cours Master",
   tafem: "TAFEM",
   concours: "Concours",
   blog: "Blog",

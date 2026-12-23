@@ -16,6 +16,7 @@ redemander ce qui est déjà défini ici.** Ne pose une question que si la recet
 > | [`recettes/concours-speciaux.md`](recettes/concours-speciaux.md) | C9 licence d'excellence, C11 master droit, C13 CNAEM (+ lire concours.md) |
 > | [`recettes/cours-fsjes.md`](recettes/cours-fsjes.md) | K1-K4, schéma `cours.json`, norme « cours détaillé » |
 > | [`recettes/cours-droit.md`](recettes/cours-droit.md) | K5 cours de droit FR / arabe |
+> | [`recettes/cours-master.md`](recettes/cours-master.md) | K7 cours de Master (section cachée jusqu'au lancement) |
 > | [`recettes/faq-chapitres.md`](recettes/faq-chapitres.md) | K6 « Questions fréquentes » sous les chapitres |
 > | [`recettes/controle-cours.md`](recettes/controle-cours.md) | §1.9 contrôle d'un cours (avec toute recette de cours) |
 > | [`recettes/bac.md`](recettes/bac.md) | B1, B2 |
@@ -52,6 +53,7 @@ redemander ce qui est déjà défini ici.** Ne pose une question que si la recet
 | `modifie / réécris le cours X` · `supprime le cours X` | [K3](recettes/cours-fsjes.md#k3--modifier-ou-supprimer-un-cours) |
 | `ajoute la FAQ du chapitre X` · `FAQ des 10 chapitres les plus visités` · `mets ce commentaire dans la FAQ` | [K6](recettes/faq-chapitres.md#k6--faq-dun-chapitre-ajoute-la-faq-du-chapitre-x--faq-des-10-chapitres-les-plus-visités--mets-ce-commentaire-dans-la-faq) |
 | `ajoute le cours de droit <module>` · `ajoute les cours du tronc commun droit` · `ajoute les cours S2 de droit` | [K5](recettes/cours-droit.md#k5--cours-de-droit-fsjes) |
+| `ajoute le cours de master <module>` · `continue les cours de master` (pioche dans `cours master left.md`) | [K7](recettes/cours-master.md#k7--cours-de-master--ajoute-le-cours-de-master-x---continue-les-cours-de-master-) |
 | `rédige les chapitres Bac de <matière> <niveau>` | [B1](recettes/bac.md#b1--rédiger-des-chapitres-bac) |
 | `ajoute les nationaux (bac)` · `ajoute les nationaux 2026` | [B2](recettes/bac.md#b2--examens-nationaux-2ème-bac) |
 | `ajoute une évaluation <module>` · `ajoute un QCM de 100 questions en X` | [E1](recettes/evaluations.md#e1--ajouter-une-évaluation-qcm) |
@@ -98,6 +100,7 @@ Un nombre dans la commande (« 10 concours », « 3 articles ») = quantité à 
 | Concours | `public/data/concours.json` + miroirs `public/data/extraits/<id>.md`, `public/data/corriges/<id>.md` + scans `public/images/<Ville>/<id>/` | `lib/taxonomy.js` |
 | Cours de Droit (S1 → S6, FR/AR) | `public/data/droit.json` + compléments `lib/droitContenu/<id>.js` (déclarés dans `lib/droitContenu/index.js`) | `lib/droitTaxonomy.js`, découpage : `lib/droit.js` (même convention que FSJES) |
 | Cours Licence FSJES | `public/data/cours.json` + compléments `lib/fsjesContenu/<module>.js` (déclarés dans `lib/fsjesContenu/index.js`) | `lib/coursTaxonomy.js`, découpage : `lib/fsjesChapitres.js` |
+| Cours de Master (cachés tant que `MASTER_LANCE = false`) | `public/data/master.json` + compléments `lib/masterContenu/<id>.js` (déclarés dans `lib/masterContenu/index.js`) | `lib/master.js`, découpage : `lib/fsjesChapitres.js` |
 | Cours Bac | `lib/bacContenu/<niveau>/<fichier>.js` (déclarés dans `lib/bacContenu/index.js`) ; surcharges admin dans `public/data/bac.json` | `lib/bacProgramme.js` |
 | Examens nationaux Bac | `lib/bacNationaux.json` (catalogue) + PDF `public/bac/nationaux/<se|sgc|commun>/<matière>/<année>-<session>-<sujet|corrige>.pdf` | `lib/bacNationaux.js` |
 | Évaluations (QCM) | `public/data/quiz.json` | — |
@@ -157,7 +160,7 @@ Un nombre dans la commande (« 10 concours », « 3 articles ») = quantité à 
 
 ### 1.5 Fin de recette (toujours)
 1. Contrôles de la recette + `npm run lint` si du code JS a été touché.
-   **Recette qui ajoute ou modifie un cours** (K1, K2, K3, K5, B1, ou `cours.json` / `droit.json` /
+   **Recette qui ajoute ou modifie un cours** (K1, K2, K3, K5, K7, B1, ou `cours.json` / `droit.json` / `master.json` /
    `lib/*Contenu/` touchés) : `npm run dates:contenu` (~2 min, rejoue l'historique Git), puis ajouter
    `lib/datesContenu.json` aux chemins du commit. C'est le `lastmod` du sitemap des chapitres
    (`lib/datesContenu.js`) : un chapitre modifié sans ce passage perd sa date jusqu'au suivant.
@@ -298,7 +301,7 @@ Le site a été refusé par AdSense pour « low value content ». Les causes, co
 
 ### 1.9 Contrôle d'un cours avant publication : SEO + système marocain (2026-12-06)
 Déplacé dans [`recettes/controle-cours.md`](recettes/controle-cours.md#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06) :
-à lire pour toute recette qui ajoute ou modifie un cours (K1, K2, K3, K5, B1, C13). Script : `node scripts/controle-cours.mjs <id>`.
+à lire pour toute recette qui ajoute ou modifie un cours (K1, K2, K3, K5, K7, B1, C13). Script : `node scripts/controle-cours.mjs <id>`.
 
 ---
 ## P. PUBLICATION

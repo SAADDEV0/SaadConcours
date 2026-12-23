@@ -1,9 +1,10 @@
 import { evalCompteLibelle } from "../_shared/evalCard";
-import { getPublicConcours, getAllCours, getAllDroit, getAllPrepa, getPublicQuiz, getAllBlog } from "@/lib/store";
+import { getPublicConcours, getAllCours, getAllDroit, getAllPrepa, getAllMaster, getPublicQuiz, getAllBlog } from "@/lib/store";
 import { chromeHtml, footerHtml } from "../_shared/chrome";
 import { isCnaem, isLicenceExcellence, isMasterDroit, optionCnaem } from "@/lib/concoursNiveaux";
 import { droitModule, droitModuleHref, droitChapitreHref, droitOuvert, droitRenvois, isDroitPublie } from "../../lib/droit";
 import { droitRangLabelFr } from "../../lib/droitTaxonomy";
+import { masterChapitreHref, masterCoursHref, masterCoursModule, masterCoursVisibles, masterPublic } from "../../lib/master";
 import { isPrepaPublie, prepaChapitreHref, prepaModule, prepaModuleHref, prepaOption, prepaOptionOuverte } from "../../lib/prepa";
 import { contenuOuvert } from "../../lib/espaces";
 import { categoryLabel } from "../../lib/blogTaxonomy";
@@ -43,11 +44,12 @@ function entree(k, t, s, u, x = "") {
 }
 
 export default async function RecherchePage() {
-  const [concours, cours, droit, prepa, quiz, blog] = await Promise.all([
+  const [concours, cours, droit, prepa, master, quiz, blog] = await Promise.all([
     getPublicConcours().catch(() => []),
     getAllCours().catch(() => []),
     droitOuvert() ? getAllDroit().catch(() => []) : [],
     getAllPrepa().catch(() => []),
+    getAllMaster().catch(() => []),
     getPublicQuiz().catch(() => []),
     getAllBlog().catch(() => []),
   ]);
@@ -87,6 +89,12 @@ export default async function RecherchePage() {
     for (const ch of chapitres) {
       index.push(entree("chapitre", ch.titre, `${c.module} · Prépa ${o.court} · Chapitre ${ch.numero}`, prepaChapitreHref(c, ch)));
     }
+  }
+  // Cours de Master : aucun avant le lancement (MASTER_LANCE).
+  for (const c of masterCoursVisibles(master)) {
+    const { chapitres } = masterCoursModule(c);
+    index.push(entree("cours", c.module, ["Cours de Master", masterPublic(c), `${chapitres.length} chapitres`].join(" · "), masterCoursHref(c), `${c.description} master pfe memoire`));
+    for (const ch of chapitres) index.push(entree("chapitre", ch.titre, `${c.module} · Master · Chapitre ${ch.numero}`, masterChapitreHref(c, ch)));
   }
   // Module de Droit commun avec la Licence : une entrée qui mène au cours FSJES.
   // Une matière couverte par deux cours FSJES : une entrée par partie.

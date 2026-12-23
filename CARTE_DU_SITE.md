@@ -1,35 +1,36 @@
 # Carte du site — SaadConcours
 
-> Generated 2026-12-22 by `.claude/skills/carte-du-site/scan.mjs` — **do not edit by hand**.
+> Generated 2026-12-23 by `.claude/skills/carte-du-site/scan.mjs` — **do not edit by hand**.
 > To change the map: edit `.claude/skills/carte-du-site/sections.json`, then run the scan (skill `carte-du-site`).
 > Visual version: `CARTE_DU_SITE.html`. Recipes: `BANQUE_PROMPTS.md` (sommaire) + `recettes/*.md`.
 
-**20 sections · 43 public page routes · 28 admin screens · 43 API routes · drift: 0**
+**21 sections · 48 public page routes · 28 admin screens · 43 API routes · drift: 0**
 
 ## 1. Sections at a glance
 
 | Section | Space | Public routes | Data (entries) | Admin | Recipes | Last change |
 |---|---|---|---|---|---|---|
-| **[Concours (sujets réels)](#concours)** | master | /concours, /concours/[id] +6 | 481 | /admin/concours | C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C13 | 2026-12-22 |
-| **[Cours Licence FSJES (économie-gestion)](#cours-fsjes)** | licence | /cours, /cours/[id] +2 | 74 | /admin/cours | K1 K2 K3 | 2026-12-21 |
-| **[Cours de Droit (FR / AR)](#droit)** | licence | /droit, /droit/[id] +2 | 75 | /admin/droit | K5 | 2026-12-21 |
-| **[Bac Éco & Gestion](#bac)** | bac | /bac, /bac/[niveau] +2 | — | /admin/bac | B1 B2 | 2026-12-21 |
-| **[Post-bac · TAFEM](#tafem)** | postbac | /tafem, /tafem/[epreuve] +2 | — | — | X2 | > 30 d |
-| **[Prépa ECT / ECS + CNAEM](#prepa)** | prepa | /prepa/[option], /prepa/[option]/[id] +2 | 6 | — | C13 | 2026-12-22 |
+| **[Concours (sujets réels)](#concours)** | master | /concours, /concours/[id] +6 | 481 | /admin/concours | C1 C2 C3 C4 C5 C6 C7 C8 C9 C10 C11 C13 | 2026-12-23 |
+| **[Cours Licence FSJES (économie-gestion)](#cours-fsjes)** | licence | /cours, /cours/[id] +2 | 75 | /admin/cours | K1 K2 K3 | 2026-12-22 |
+| **[Cours de Droit (FR / AR)](#droit)** | licence | /droit, /droit/[id] +2 | 75 | /admin/droit | K5 | 2026-12-22 |
+| **[Bac Éco & Gestion](#bac)** | bac | /bac, /bac/[niveau] +4 | — | /admin/bac | B1 B2 | 2026-12-23 |
+| **[Post-bac · TAFEM](#tafem)** | postbac | /tafem, /tafem/[epreuve] +2 | — | — | X2 | 2026-12-23 |
+| **[Prépa ECT / ECS + CNAEM](#prepa)** | prepa | /prepa/[option], /prepa/[option]/[id] +2 | 7 | — | C13 | 2026-12-22 |
+| **[Cours de Master](#cours-master)** | master | /master/cours, /master/cours/[id] +1 | 1 | — | K7 | > 30 d |
 | **[QCM / Évaluations (hidden)](#evaluation)** | licence | /evaluation, /evaluation/[id] | 6 | /admin/evaluations | E1 E2 E3 | 2026-12-12 |
-| **[Blog (guides)](#blog)** | master | /blog, /blog/[id] | 48 | /admin/blog | A1 A2 A3 | 2026-12-21 |
-| **[Boutique (cahiers PDF via WhatsApp)](#boutique)** | licence | /boutique, /boutique/[id] | 43 | /admin/boutique | V1 V2 V3 V4 A3 | 2026-12-22 |
+| **[Blog (guides)](#blog)** | master | /blog, /blog/[id] | 48 | /admin/blog | A1 A2 A3 | 2026-12-23 |
+| **[Boutique (cahiers PDF via WhatsApp)](#boutique)** | licence | /boutique, /boutique/[id] | 46 | /admin/boutique | V1 V2 V3 V4 A3 | 2026-12-22 |
 | **[Plan comptable marocain](#plan-comptable)** | outil | /plan-comptable, /plan-comptable/[classe] | — | — | X5 | 2026-12-12 |
 | **[News / concours ouverts (off the public site)](#news)** | aucun | — | 120 | /admin/annonces | N1 | > 30 d |
-| **[Navigation, design & home](#navigation)** | tous | /, /a-propos +5 | — | — | X1 | 2026-12-21 |
-| **[Monétisation (AdSense/Ezoic, partners, WhatsApp)](#monetisation)** | tous | — | — | /admin/monetisation | X3 X4 | 2026-12-19 |
+| **[Navigation, design & home](#navigation)** | tous | /, /a-propos +5 | — | — | X1 | 2026-12-23 |
+| **[Monétisation (AdSense/Ezoic, partners, WhatsApp)](#monetisation)** | tous | — | — | /admin/monetisation | X3 X4 | 2026-12-23 |
 | **[Stats, subscribers & KV (D1)](#stats)** | admin | — | — | /admin/abonnes | — | 2026-12-21 |
-| **[Commentaires & FAQ (questions des élèves)](#commentaires)** | tous | — | 51 | /admin/commentaires | K6 | 2026-12-21 |
+| **[Commentaires & FAQ (questions des élèves)](#commentaires)** | tous | — | 51 | /admin/commentaires | K6 | 2026-12-23 |
 | **[Console /admin](#admin)** | admin | — | — | /admin | — | 2026-12-19 |
 | **[Réseaux sociaux (robot + carrousels)](#social)** | externe | — | — | /admin/social | R1 | 2026-11-25 |
-| **[PDF des pages (studio PDF)](#pdf)** | tous | — | — | /admin/pdf | — | 2026-12-21 |
-| **[Build, déploiement & SEO](#infra)** | tous | — | — | — | P1 M1 M2 S1 | 2026-12-22 |
-| **[Pilotage (docs, recipes, backlogs)](#pilotage)** | externe | — | — | — | — | 2026-12-22 |
+| **[PDF des pages (studio PDF)](#pdf)** | tous | — | — | /admin/pdf | — | 2026-12-22 |
+| **[Build, déploiement & SEO](#infra)** | tous | — | — | — | P1 M1 M2 S1 | 2026-12-23 |
+| **[Pilotage (docs, recipes, backlogs)](#pilotage)** | externe | — | — | — | — | 2026-12-23 |
 
 ## 2. How sections interact
 
@@ -56,7 +57,8 @@ Declared links (why) come from `sections.json`; code links are counted imports b
   - → Bac Éco & Gestion _(code only, 2 imports)_
   - → Commentaires & FAQ (questions des élèves) _(code only, 2 imports)_
   - → Prépa ECT / ECS + CNAEM _(code only, 3 imports)_
-  - uses the shared shell: Navigation, design & home (39), Monétisation (AdSense/Ezoic, partners, WhatsApp) (6)
+  - → Cours de Master _(code only, 1 import)_
+  - uses the shared shell: Navigation, design & home (40), Monétisation (AdSense/Ezoic, partners, WhatsApp) (6)
 - **Cours de Droit (FR / AR)**
   - → **Cours Licence FSJES (économie-gestion)**: renvoi entries point to an existing FSJES course
   - → **Concours (sujets réels)**: Master droit subjects (niveau master_droit) live in concours.json
@@ -64,26 +66,38 @@ Declared links (why) come from `sections.json`; code links are counted imports b
   - → **Cours Licence FSJES (économie-gestion)**: /droit/examen-blanc reuses the Licence exam generator (app/cours/examen-blanc/ExamenClient.js, espace 'droit') on public/data/banque-droit built by scripts/banque-licence.mjs
   - → Bac Éco & Gestion _(code only, 2 imports)_
   - → Commentaires & FAQ (questions des élèves) _(code only, 2 imports)_
+  - → Build, déploiement & SEO _(code only, 1 import)_
   - → PDF des pages (studio PDF) _(code only, 1 import)_
-  - uses the shared shell: Monétisation (AdSense/Ezoic, partners, WhatsApp) (6), Navigation, design & home (29)
+  - uses the shared shell: Monétisation (AdSense/Ezoic, partners, WhatsApp) (6), Navigation, design & home (30)
 - **Bac Éco & Gestion**
   - → **Plan comptable marocain**: accounting chapters link to the chart of accounts
   - → Stats, subscribers & KV (D1) _(code only, 2 imports)_
   - → QCM / Évaluations (hidden) _(code only, 1 import)_
   - → Commentaires & FAQ (questions des élèves) _(code only, 2 imports)_
-  - uses the shared shell: Navigation, design & home (27), Monétisation (AdSense/Ezoic, partners, WhatsApp) (4)
+  - → Build, déploiement & SEO _(code only, 1 import)_
+  - uses the shared shell: Navigation, design & home (41), Monétisation (AdSense/Ezoic, partners, WhatsApp) (4)
 - **Post-bac · TAFEM**
   - → **Concours (sujets réels)**: the generator reuses the gen-* styles and the PDF builder (app/_shared/concoursPdf.js)
   - → **Prépa ECT / ECS + CNAEM**: the guide links CPGE students to the CNAEM papers
   - → **Bac Éco & Gestion**: the 2nd-year Bac page links to /tafem
-  - → PDF des pages (studio PDF) _(code only, 1 import)_
-  - uses the shared shell: Monétisation (AdSense/Ezoic, partners, WhatsApp) (6), Navigation, design & home (20)
+  - → **Console /admin**: readers' comments under every /tafem page (app/_shared/Commentaires.js, lib/comments.js) are moderated in /admin/commentaires
+  - → PDF des pages (studio PDF) _(code only, 3 imports)_
+  - → Commentaires & FAQ (questions des élèves) _(code only, 4 imports)_
+  - uses the shared shell: Navigation, design & home (28), Monétisation (AdSense/Ezoic, partners, WhatsApp) (6)
 - **Prépa ECT / ECS + CNAEM**
   - → **Concours (sujets réels)**: CNAEM subjects are concours entries (niveau 'cnaem'), listed at /concours/cnaem
   - → **Cours Licence FSJES (économie-gestion)**: /prepa/<option>/examen-blanc reuses the Licence exam generator (ExamenClient.js, espace 'prepa-<option>') on public/data/banque-prepa-<option> built by scripts/banque-licence.mjs
   - → Bac Éco & Gestion _(code only, 2 imports)_
   - → Commentaires & FAQ (questions des élèves) _(code only, 2 imports)_
-  - uses the shared shell: Monétisation (AdSense/Ezoic, partners, WhatsApp) (8), Navigation, design & home (29)
+  - → Build, déploiement & SEO _(code only, 1 import)_
+  - uses the shared shell: Monétisation (AdSense/Ezoic, partners, WhatsApp) (8), Navigation, design & home (31)
+- **Cours de Master**
+  - → **Cours Licence FSJES (économie-gestion)**: same chapter splitter (lib/fsjesChapitres.js); each Master course links back to its Licence prerequisites
+  - → **Concours (sujets réels)**: shares the Master space menu (lib/espaces.js); /concours stays the hub
+  - → **Commentaires & FAQ (questions des élèves)**: comments allowed under /master/cours pages (PATH_RE in lib/comments.js)
+  - → Bac Éco & Gestion _(code only, 2 imports)_
+  - → Build, déploiement & SEO _(code only, 1 import)_
+  - uses the shared shell: Monétisation (AdSense/Ezoic, partners, WhatsApp) (8), Navigation, design & home (28)
 - **QCM / Évaluations (hidden)**
   - → Concours (sujets réels) _(code only, 3 imports)_
   - → PDF des pages (studio PDF) _(code only, 6 imports)_
@@ -119,10 +133,11 @@ Declared links (why) come from `sections.json`; code links are counted imports b
   - → Cours Licence FSJES (économie-gestion) _(code only, 8 imports)_
   - → Cours de Droit (FR / AR) _(code only, 8 imports)_
   - → Blog (guides) _(code only, 5 imports)_
-  - → Bac Éco & Gestion _(code only, 3 imports)_
+  - → Bac Éco & Gestion _(code only, 4 imports)_
   - → Post-bac · TAFEM _(code only, 4 imports)_
   - → Plan comptable marocain _(code only, 2 imports)_
   - → Prépa ECT / ECS + CNAEM _(code only, 2 imports)_
+  - → Cours de Master _(code only, 1 import)_
   - uses the shared shell: Monétisation (AdSense/Ezoic, partners, WhatsApp) (18)
 - **Monétisation (AdSense/Ezoic, partners, WhatsApp)**
   - → **Stats, subscribers & KV (D1)**: banner views/clicks counted in D1
@@ -176,6 +191,7 @@ Declared links (why) come from `sections.json`; code links are counted imports b
   - → Blog (guides) _(code only, 3 imports)_
   - → Boutique (cahiers PDF via WhatsApp) _(code only, 2 imports)_
   - → Bac Éco & Gestion _(code only, 7 imports)_
+  - → Cours de Master _(code only, 3 imports)_
   - → Post-bac · TAFEM _(code only, 2 imports)_
   - → Plan comptable marocain _(code only, 2 imports)_
   - uses the shared shell: Navigation, design & home (5), Monétisation (AdSense/Ezoic, partners, WhatsApp) (1)
@@ -201,11 +217,11 @@ Declared links (why) come from `sections.json`; code links are counted imports b
 | ↳ niveau licence_excellence | 20 |
 | ↳ niveau master | 336 |
 | ↳ niveau master_droit | 86 |
-| Cours FSJES disponibles | 74 |
+| Cours FSJES disponibles | 75 |
 | Cours Droit disponibles | 75 |
-| Cahiers en boutique (visibles) | 43 |
+| Cahiers en boutique (visibles) | 46 |
 | Articles de blog | 48 |
-| Fichiers lib/bacContenu | 16 |
+| Fichiers lib/bacContenu | 23 |
 
 ## 5. Sections in detail
 
@@ -222,10 +238,10 @@ Real entrance-exam subjects (Master, Licence d'excellence, Master droit, CNAEM) 
 - **Recipes**: C1 Ajouter N concours depuis internet · C2 Ajouter un concours fourni (photo, PDF, lien) · C3 Rédiger ou refaire un corrigé · C4 Corriger un énoncé / un extrait · C5 Modifier un concours · C6 Supprimer un concours · C7 Concours blanc · C8 Nettoyer / normaliser la base concours · C9 Concours de licence d'excellence · C10 Mise en forme des QCM (options en cases) · C11 Concours de Master en droit · C13 Sujets du CNAEM (classes prépa ECT / ECS)
 - **What you type**: `ajoute 10 concours` · `ajoute 5 concours Marrakech` · `ajoute des concours MRH 2024` · `concours left.md` · `cherche d'autres concours` · `ajoute ce concours`
 - **Backlog**: `concours left.md`
-- **Used by**: Blog (guides) (1), Boutique (cahiers PDF via WhatsApp) (2), PDF des pages (studio PDF) (1), QCM / Évaluations (hidden) (3), Navigation, design & home (9), Console /admin (9), Cours Licence FSJES (économie-gestion) (5), Cours de Droit (FR / AR) (3), Prépa ECT / ECS + CNAEM (4), Build, déploiement & SEO (5), Stats, subscribers & KV (D1) (1), Post-bac · TAFEM (2)
+- **Used by**: Blog (guides) (1), Boutique (cahiers PDF via WhatsApp) (2), PDF des pages (studio PDF) (1), QCM / Évaluations (hidden) (3), Navigation, design & home (9), Console /admin (9), Cours Licence FSJES (économie-gestion) (5), Cours de Droit (FR / AR) (3), Prépa ECT / ECS + CNAEM (4), Build, déploiement & SEO (5), Post-bac · TAFEM (2), Stats, subscribers & KV (D1) (1)
 - ⚠️ Never mention AI on public pages; corrections are 'proposé par SaadConcours'.
 - ⚠️ statut 'brouillon' = invisible everywhere (getPublicConcours).
-- **Last 30 days**: 58 commit(s), last 2026-12-22 — b9bd27e Prépa ECT : cours « Gestion et Management » (11 chapitres)
+- **Last 30 days**: 62 commit(s), last 2026-12-23 — 5926da8 Concours de droit et blog : note sur la loi 58-25, réponses 2026 corrigées
 
 ### Cours Licence FSJES (économie-gestion)
 <a id="cours-fsjes"></a>
@@ -235,16 +251,16 @@ Licence courses S1→S6 by module and chapter, with exercises and corrections.
 - **Public pages**: `/cours` `/cours/[id]` `/cours/[id]/[chapitre]` `/cours/examen-blanc`
 - **Admin**: `/admin/cours` `/admin/cours/editer`
 - **API**: `/api/cours` `/api/cours/[id]`
-- **Data**: `public/data/cours.json` (74)
-- **Code** (92 files): `app/_shared/CahierCours.js`, `app/_shared/LicenceSwitch.js`, `app/cours/CoursExplorer.js`, `app/cours/[id]/CoursDetailClient.js`, `app/cours/[id]/opengraph-image.js`, `app/cours/examen-blanc/ExamenClient.js`, `app/cours/layout.js`, `lib/coursTaxonomy.js`, `lib/fsjesChapitres.js`, `lib/fsjesContenu/achatsint.js`, `lib/fsjesContenu/algebre.js`, `lib/fsjesContenu/analysedonnees.js` +74
+- **Data**: `public/data/cours.json` (75)
+- **Code** (93 files): `app/_shared/CahierCours.js`, `app/_shared/LicenceSwitch.js`, `app/cours/CoursExplorer.js`, `app/cours/[id]/CoursDetailClient.js`, `app/cours/[id]/opengraph-image.js`, `app/cours/examen-blanc/ExamenClient.js`, `app/cours/layout.js`, `lib/coursTaxonomy.js`, `lib/fsjesChapitres.js`, `lib/fsjesContenu/achatsint.js`, `lib/fsjesContenu/algebre.js`, `lib/fsjesContenu/analysedonnees.js` +75
 - **Recipes**: K1 Ajouter un cours (Licence FSJES) · K2 Compléter un cours par chapitres · K3 Modifier ou supprimer un cours
 - **What you type**: `ajoute le cours <module>` · `ajoute les cours du S3` · `complète le cours X par chapitres` · `ajoute QCM / résumés au cours X` · `modifie / réécris le cours X` · `supprime le cours X`
 - **Backlog**: `courses titles left.md`
-- **Used by**: PDF des pages (studio PDF) (1), Navigation, design & home (8), Console /admin (3), Boutique (cahiers PDF via WhatsApp) (4), Concours (sujets réels) (1), Cours de Droit (FR / AR) (9), Prépa ECT / ECS + CNAEM (4), Build, déploiement & SEO (6), Stats, subscribers & KV (D1) (2)
+- **Used by**: PDF des pages (studio PDF) (1), Navigation, design & home (8), Console /admin (3), Boutique (cahiers PDF via WhatsApp) (4), Concours (sujets réels) (1), Cours de Droit (FR / AR) (9), Prépa ECT / ECS + CNAEM (4), Build, déploiement & SEO (6), Stats, subscribers & KV (D1) (2), Cours de Master (3)
 - ⚠️ Markdown convention '# CHAPITRE n — …' is mandatory: lib/fsjesChapitres.js splits on it.
 - ⚠️ ECT/ECS prépa courses are never mixed in here.
 - ⚠️ Every new or edited course (K1, K2, K3, K5, B1, prépa) passes scripts/controle-cours.mjs (SEO + Moroccan system) and the §1.9 checklist before commit.
-- **Last 30 days**: 51 commit(s), last 2026-12-21 — e3bfb33 Cours : Introduction aux Sciences Économiques (S1), cours refait
+- **Last 30 days**: 53 commit(s), last 2026-12-22 — 4ff35f1 Cours de droit : textes abrogés remplacés (lois 58-25 et 36-21), 30 cours
 
 ### Cours de Droit (FR / AR)
 <a id="droit"></a>
@@ -260,23 +276,23 @@ Law Licence courses S1→S6, common core then specialisations, in French and Ara
 - **Backlog**: `courses titles left.md`
 - **Used by**: Cours Licence FSJES (économie-gestion) (5), Navigation, design & home (8), Console /admin (2), Boutique (cahiers PDF via WhatsApp) (3), Build, déploiement & SEO (4), Stats, subscribers & KV (D1) (2), Concours (sujets réels) (1)
 - ⚠️ Launch flag DROIT_LANCE in lib/contenusPublies.mjs.
-- **Last 30 days**: 31 commit(s), last 2026-12-21 — 2f5865f Cours : Successions et droits patrimoniaux (S6, Droit privé)
+- **Last 30 days**: 34 commit(s), last 2026-12-22 — 4ff35f1 Cours de droit : textes abrogés remplacés (lois 58-25 et 36-21), 30 cours
 
 ### Bac Éco & Gestion
 <a id="bac"></a>
 
 2ème Bac SEG courses by subject and chapter + national exams (PDF).
 
-- **Public pages**: `/bac` `/bac/[niveau]` `/bac/[niveau]/[matiere]` `/bac/[niveau]/[matiere]/[chapitre]`
+- **Public pages**: `/bac` `/bac/[niveau]` `/bac/[niveau]/[matiere]` `/bac/[niveau]/[matiere]/[chapitre]` `/bac/[niveau]/sciences-economiques` `/bac/[niveau]/sciences-gestion-comptable`
 - **Admin**: `/admin/bac` `/admin/bac/editer`
 - **API**: `/api/admin/bac-content` `/api/admin/bac-stats`
 - **Data**: `lib/bacNationaux.json`, `public/data/bac.json` (0) · 569 assets (images, mirrors…)
-- **Code** (32 files): `app/_shared/bacSeo.js`, `app/bac/BacChapitreClient.js`, `app/bac/BacQcm.js`, `app/bac/bac.css`, `app/bac/layout.js`, `lib/bacContenu/2bac/anglais.js`, `lib/bacContenu/2bac/compta-1.js`, `lib/bacContenu/2bac/compta-2.js`, `lib/bacContenu/2bac/compta-3.js`, `lib/bacContenu/2bac/droit-1.js`, `lib/bacContenu/2bac/droit-2.js`, `lib/bacContenu/2bac/egs-1.js` +14
+- **Code** (45 files): `app/_shared/bacSeo.js`, `app/bac/BacChapitreClient.js`, `app/bac/BacFiliereChoix.js`, `app/bac/BacFilierePage.js`, `app/bac/BacQcm.js`, `app/bac/BacUi.js`, `app/bac/b2.css`, `app/bac/bac.css`, `app/bac/layout.js`, `lib/bacContenu/2bac/anglais.js`, `lib/bacContenu/2bac/compta-1.js`, `lib/bacContenu/2bac/compta-2.js` +25
 - **Recipes**: B1 Rédiger des chapitres Bac · B2 Examens nationaux 2ème Bac
 - **What you type**: `rédige les chapitres Bac de <matière> <niveau>` · `ajoute les nationaux (bac)` · `ajoute les nationaux 2026`
-- **Used by**: Navigation, design & home (3), Console /admin (2), Cours Licence FSJES (économie-gestion) (2), Cours de Droit (FR / AR) (2), Plan comptable marocain (1), Prépa ECT / ECS + CNAEM (2), Build, déploiement & SEO (7)
+- **Used by**: Navigation, design & home (4), Console /admin (2), Cours Licence FSJES (économie-gestion) (2), Cours de Droit (FR / AR) (2), Plan comptable marocain (1), Prépa ECT / ECS + CNAEM (2), Build, déploiement & SEO (7), Cours de Master (2)
 - ⚠️ Course text lives in lib/bacContenu/*.js; public/data/bac.json only holds admin overrides.
-- **Last 30 days**: 3 commit(s), last 2026-12-21 — e0d85fb FAQ des chapitres : « Questions fréquentes » + 10 chapitres les plus visités
+- **Last 30 days**: 10 commit(s), last 2026-12-23 — 8c660e6 2ème Bac : nouveau design (choix SE / SGC, barème sur 20, examens par année)
 
 ### Post-bac · TAFEM
 <a id="tafem"></a>
@@ -284,13 +300,14 @@ Law Licence courses S1→S6, common core then specialisations, in French and Ara
 TAFEM (ENCG entrance test): guide, one method sheet per question type, real papers with every answer explained, and a test generator.
 
 - **Public pages**: `/tafem` `/tafem/[epreuve]` `/tafem/generateur` `/tafem/sujets/[annee]`
-- **Code** (14 files): `app/tafem/Calculateurs.js`, `app/tafem/Question.js`, `app/tafem/generateur/TafemClient.js`, `app/tafem/layout.js`, `lib/tafem.js`, `lib/tafemDonnees.js`, `lib/tafemProblemes.js`, `lib/tafemTirage.js`, `scripts/tafem/construire.mjs`, `scripts/tafem/tester.mjs`
+- **Code** (20 files): `app/tafem/BoutonPdf.js`, `app/tafem/Calculateurs.js`, `app/tafem/Question.js`, `app/tafem/[epreuve]/opengraph-image.js`, `app/tafem/generateur/TafemClient.js`, `app/tafem/generateur/opengraph-image.js`, `app/tafem/layout.js`, `app/tafem/opengraph-image.js`, `app/tafem/pdfTafem.js`, `app/tafem/sujets/[annee]/opengraph-image.js`, `lib/tafem.js`, `lib/tafemDonnees.js` +4
 - **Recipes**: X2 TAFEM (concours d'accès aux ENCG) — `/tafem`
 - **What you type**: `ajoute le sujet TAFEM <année>` · `ajoute des questions TAFEM`
 - **Used by**: Navigation, design & home (4), Build, déploiement & SEO (2)
 - ⚠️ JSON in public/data/tafem is generated: edit scripts/tafem/*.txt, then run construire.mjs and tester.mjs.
 - ⚠️ The competition only: no ENCG courses.
 - ⚠️ Press articles of the memory test are never reproduced.
+- **Last 30 days**: 10 commit(s), last 2026-12-23 — 45a14bc TAFEM : sujet 2025, réponse 2024 Q34 corrigée, générateur et score réparés
 
 ### Prépa ECT / ECS + CNAEM
 <a id="prepa"></a>
@@ -298,13 +315,28 @@ TAFEM (ENCG entrance test): guide, one method sheet per question type, real pape
 Classes prépa: ECT and ECS courses (kept separate) and real CNAEM subjects.
 
 - **Public pages**: `/prepa/[option]` `/prepa/[option]/[id]` `/prepa/[option]/[id]/[chapitre]` `/prepa/[option]/examen-blanc`
-- **Data**: `public/data/prepa.json` (6) · 26 assets (images, mirrors…)
-- **Code** (14 files): `app/prepa/[option]/[id]/opengraph-image.js`, `app/prepa/layout.js`, `lib/prepa.js`, `lib/prepaContenu/algebre-ecs.js`, `lib/prepaContenu/algebre-ect.js`, `lib/prepaContenu/analyse-ect.js`, `lib/prepaContenu/gestion-ect.js`, `lib/prepaContenu/index.js`, `lib/prepaContenu/informatique-gestion-ect.js`, `lib/prepaContenu/probabilites-ect.js`
+- **Data**: `public/data/prepa.json` (7) · 26 assets (images, mirrors…)
+- **Code** (15 files): `app/prepa/[option]/[id]/opengraph-image.js`, `app/prepa/layout.js`, `lib/prepa.js`, `lib/prepaContenu/algebre-ecs.js`, `lib/prepaContenu/algebre-ect.js`, `lib/prepaContenu/analyse-ect.js`, `lib/prepaContenu/economie-ect.js`, `lib/prepaContenu/gestion-ect.js`, `lib/prepaContenu/index.js`, `lib/prepaContenu/informatique-gestion-ect.js`, `lib/prepaContenu/probabilites-ect.js`
 - **Recipes**: C13 Sujets du CNAEM (classes prépa ECT / ECS)
 - **What you type**: `ajoute 10 sujets CNAEM` · `ajoute les sujets ECT` · `ajoute le CNAEM ECS 2019` · `continue la prépa`
 - **Used by**: Concours (sujets réels) (3), Navigation, design & home (2), Build, déploiement & SEO (4), Cours Licence FSJES (économie-gestion) (3)
 - ⚠️ ECT and ECS courses never mixed with each other or with FSJES.
-- **Last 30 days**: 9 commit(s), last 2026-12-22 — b9bd27e Prépa ECT : cours « Gestion et Management » (11 chapitres)
+- **Last 30 days**: 12 commit(s), last 2026-12-22 — b4ee605 SEO/GEO : dates des chapitres, H1 des concours, langue arabe, sujets CNAEM liés
+
+### Cours de Master
+<a id="cours-master"></a>
+
+Master courses (one per subject, shared by several masters), starting where the Licence course stops. Built hidden: nothing public until MASTER_LANCE is true.
+
+- **Public pages**: `/master/cours` `/master/cours/[id]` `/master/cours/[id]/[chapitre]`
+- **Data**: `public/data/master.json` (1)
+- **Code** (7 files): `app/master/cours/[id]/opengraph-image.js`, `lib/master.js`, `lib/masterContenu/index.js`, `lib/masterContenu/methodologie-recherche-pfe.js`
+- **Recipes**: K7 Cours de Master (« ajoute le cours de master X » · « continue les cours de master »)
+- **What you type**: `ajoute le cours de master <module>` · `continue les cours de master` · `cours master left.md`
+- **Backlog**: `cours master left.md`
+- **Used by**: Navigation, design & home (1), Build, déploiement & SEO (3), Cours Licence FSJES (économie-gestion) (1)
+- ⚠️ Hidden until MASTER_LANCE = true in lib/contenusPublies.mjs; `next dev` shows it.
+- ⚠️ A Master course never repeats its Licence neighbour (< 10 % shared passages): it links to it.
 
 ### QCM / Évaluations (hidden)
 <a id="evaluation"></a>
@@ -336,7 +368,7 @@ Method and orientation articles; also the landing articles for cahiers (A3).
 - **What you type**: `ajoute un article sur …` · `ajoute 3 articles blog` · `mets à jour l'article X` · `supprime l'article X` · `fais le même cahier PDF pour <master> <fac>` · `cahier de préparation + article`
 - **Used by**: Navigation, design & home (5), Console /admin (2), Concours (sujets réels) (1), Build, déploiement & SEO (3)
 - ⚠️ Near-duplicates are de-indexed (lib/blogDuplicates.js).
-- **Last 30 days**: 19 commit(s), last 2026-12-21 — cd22fc8 Cours : Analyse appliquée des données en finance et assurance (S6)
+- **Last 30 days**: 22 commit(s), last 2026-12-23 — 3725e64 Blog : accès au master mis à jour (arrêté 1891-25, sélection sur dossier)
 
 ### Boutique (cahiers PDF via WhatsApp)
 <a id="boutique"></a>
@@ -345,14 +377,14 @@ Shop window for paid preparation cahiers. Order on WhatsApp; the PDF is sent by 
 
 - **Public pages**: `/boutique` `/boutique/[id]`
 - **Admin**: `/admin/boutique` `/admin/boutique/editer`
-- **Data**: `lib/boutiqueApercus.json`, `public/data/boutique.json` (43) · 644 assets (images, mirrors…)
+- **Data**: `lib/boutiqueApercus.json`, `public/data/boutique.json` (46) · 679 assets (images, mirrors…)
 - **Code** (26 files): `app/_shared/boutiqueCard.js`, `app/boutique/BoutiqueExplorer.js`, `app/boutique/[id]/ProduitClient.js`, `lib/boutique.js`, `lib/boutiqueApercus.json`, `scripts/apercu-cahiers.py`, `scripts/cahier-pdf/aif-ain-chock/build.mjs`, `scripts/cahier-pdf/aif-ain-chock/fiches.mjs`, `scripts/cahier-pdf/aif-ain-chock/print.mjs`, `scripts/cahier-pdf/aif-ain-chock/qcm.mjs`, `scripts/cahier-pdf/aif-ain-chock/snap.mjs`, `scripts/cahier-pdf/aif-ain-chock/style.css` +12
 - **Recipes**: V1 Boutique : cahiers commandés sur WhatsApp · V2 Cahier payant en PDF · V3 Posters d’un cahier · V4 Cahier de préparation à un concours de Master (« cahier Master CCA », « fais le même pour le Master X ») · A3 Cahier de préparation PDF + article (« fais le même cahier pour <master> <fac> »)
 - **What you type**: `ajoute un cahier à la boutique` · `mets en promo le cahier X` · `retire le cahier X` · `fais un cahier de préparation de <module>` · `cahier à vendre` · `exemplaire au nom de X`
 - **Outside the repo**: Desktop\EnvoiPDF (Apps Script + PWA + APK) sends PDFs · Drive saadconcours.space@gmail.com = only PDF storage (tools/cahier-drive.js) · docs/cahier-*/ = cahier sources (not in git)
 - **Used by**: Cours Licence FSJES (économie-gestion) (9), Monétisation (AdSense/Ezoic, partners, WhatsApp) (1), Navigation, design & home (2), PDF des pages (studio PDF) (1), Console /admin (3), Concours (sujets réels) (4), Cours de Droit (FR / AR) (4), Build, déploiement & SEO (2)
 - ⚠️ Cahier update = notes-maj.js entry + cahier-drive.js + preview + APK rebuild.
-- **Last 30 days**: 25 commit(s), last 2026-12-22 — ee31c52 Boutique : cahier Économie d'Entreprise (S1), 2e édition
+- **Last 30 days**: 27 commit(s), last 2026-12-22 — d8db406 Boutique : cahier Méthodologie de Travail Universitaire (S1), 78 pages
 
 ### Plan comptable marocain
 <a id="plan-comptable"></a>
@@ -364,7 +396,7 @@ Reference tool: classes, rubriques, postes and accounts of the Moroccan chart of
 - **Recipes**: X5 Plan comptable marocain (`/plan-comptable`)
 - **What you type**: `ajoute le compte X au plan comptable` · `explique le compte X` · `corrige l'intitulé du compte X`
 - **Used by**: Navigation, design & home (2), Build, déploiement & SEO (2)
-- **Last 30 days**: 3 commit(s), last 2026-12-12 — 2a946af AdSense : retire les pages faibles (plan comptable, concours incomplets, corrigés hésitants)
+- **Last 30 days**: 2 commit(s), last 2026-12-12 — 2a946af AdSense : retire les pages faibles (plan comptable, concours incomplets, corrigés hésitants)
 
 ### News / concours ouverts (off the public site)
 <a id="news"></a>
@@ -387,12 +419,12 @@ The shell every page uses: spaces registry, header/menu/footer, home page, searc
 
 - **Public pages**: `/` `/a-propos` `/confidentialite` `/contact` `/faq` `/mentions-legales` `/recherche`
 - **API**: `/api/settings`
-- **Code** (42 files): `app/HomeClient.js`, `app/_shared/AvisUtile.js`, `app/_shared/BrandLogo.js`, `app/_shared/ChromeInit.js`, `app/_shared/CommunauteCta.js`, `app/_shared/DuaToast.js`, `app/_shared/EmailGateModal.js`, `app/_shared/JsonLd.js`, `app/_shared/MathScripts.js`, `app/_shared/ThemeToggle.js`, `app/_shared/appIcon.js`, `app/_shared/categoryStyle.js` +22
+- **Code** (43 files): `app/HomeClient.js`, `app/_shared/AvisUtile.js`, `app/_shared/BrandLogo.js`, `app/_shared/ChromeInit.js`, `app/_shared/CommunauteCta.js`, `app/_shared/DateMaj.js`, `app/_shared/DuaToast.js`, `app/_shared/EmailGateModal.js`, `app/_shared/JsonLd.js`, `app/_shared/MathScripts.js`, `app/_shared/ThemeToggle.js`, `app/_shared/appIcon.js` +23
 - **Recipes**: X1 Ajouter une section (un espace)
 - **What you type**: `ajoute une section <public>`
-- **Used by**: Cours Licence FSJES (économie-gestion) (39), Concours (sujets réels) (70), Commentaires & FAQ (questions des élèves) (2), Bac Éco & Gestion (27), Blog (guides) (18), Boutique (cahiers PDF via WhatsApp) (15), PDF des pages (studio PDF) (7), QCM / Évaluations (hidden) (20), Stats, subscribers & KV (D1) (4), Console /admin (9), News / concours ouverts (off the public site) (2), Cours de Droit (FR / AR) (29), Plan comptable marocain (11), Prépa ECT / ECS + CNAEM (29), Build, déploiement & SEO (5), Réseaux sociaux (robot + carrousels) (1), Post-bac · TAFEM (20)
+- **Used by**: Cours Licence FSJES (économie-gestion) (40), Concours (sujets réels) (70), Commentaires & FAQ (questions des élèves) (2), Bac Éco & Gestion (41), Blog (guides) (18), Boutique (cahiers PDF via WhatsApp) (15), PDF des pages (studio PDF) (7), QCM / Évaluations (hidden) (20), Stats, subscribers & KV (D1) (4), Console /admin (9), News / concours ouverts (off the public site) (2), Cours de Droit (FR / AR) (30), Plan comptable marocain (11), Prépa ECT / ECS + CNAEM (31), Build, déploiement & SEO (5), Post-bac · TAFEM (28), Réseaux sociaux (robot + carrousels) (1), Cours de Master (28)
 - ⚠️ Add a section = one entry in lib/espaces.js (recipe X1). No 'bientôt' tabs (AdSense).
-- **Last 30 days**: 30 commit(s), last 2026-12-21 — 4088d07 Prépa ECT / ECS : 2 cours, 6 sujets CNAEM ECS, cours ECT complétés
+- **Last 30 days**: 39 commit(s), last 2026-12-23 — 8c660e6 2ème Bac : nouveau design (choix SE / SGC, barème sur 20, examens par année)
 
 ### Monétisation (AdSense/Ezoic, partners, WhatsApp)
 <a id="monetisation"></a>
@@ -405,10 +437,10 @@ Ad slots (one network at a time: adsProvider = adsense | ezoic | none), direct-s
 - **Code** (9 files): `app/_shared/AdSlot.js`, `app/_shared/ChaineWhatsapp.js`, `app/_shared/EzoicPrivacy.js`, `app/_shared/EzoicSlot.js`, `app/_shared/WebVitals.js`, `app/_shared/adPlacements.js`, `app/_shared/boutonFlottant.js`, `app/_shared/partnerAds.js`
 - **Recipes**: X3 Emplacements publicitaires (AdSense / Ezoic) · X4 Chaîne WhatsApp sur le site
 - **What you type**: `ajoute un emplacement de pub` · `déplace la pub de X` · `mets la chaîne WhatsApp sur X` · `change le lien de la chaîne`
-- **Used by**: Navigation, design & home (18), PDF des pages (studio PDF) (1), Console /admin (6), Bac Éco & Gestion (4), Blog (guides) (3), Boutique (cahiers PDF via WhatsApp) (4), Concours (sujets réels) (14), Cours Licence FSJES (économie-gestion) (6), Cours de Droit (FR / AR) (6), QCM / Évaluations (hidden) (2), Prépa ECT / ECS + CNAEM (8), Build, déploiement & SEO (1), Post-bac · TAFEM (6)
+- **Used by**: Navigation, design & home (18), PDF des pages (studio PDF) (1), Console /admin (6), Bac Éco & Gestion (4), Blog (guides) (3), Boutique (cahiers PDF via WhatsApp) (4), Concours (sujets réels) (14), Cours Licence FSJES (économie-gestion) (6), Cours de Droit (FR / AR) (6), QCM / Évaluations (hidden) (2), Prépa ECT / ECS + CNAEM (8), Post-bac · TAFEM (6), Build, déploiement & SEO (1), Cours de Master (8)
 - ⚠️ AdSense 'low value content' guard: scripts/audit-contenu.mjs (§1.6).
 - ⚠️ Ad network plan + stop-loss + speed baseline: PLAN_EZOIC.md. WebVitals.js sends real-user LCP/INP/CLS to GA4: check it before and after any ad change.
-- **Last 30 days**: 4 commit(s), last 2026-12-19 — 3c352a8 Monétisation : Ezoic en pilote (maths, compta générale 1) + mesure Web Vitals
+- **Last 30 days**: 5 commit(s), last 2026-12-23 — d0e503f Monétisation : retour à AdSense, pilote Ezoic arrêté (site refusé)
 
 ### Stats, subscribers & KV (D1)
 <a id="stats"></a>
@@ -420,7 +452,7 @@ Visitor tracking batched to /api/track/batch → D1 database 'saad-concours-kv' 
 - **Code** (25 files): `.github/workflows/kv-migrate.yml`, `app/_shared/topPdf.js`, `lib/analytics.js`, `lib/auditLog.js`, `lib/kvBridge.js`, `lib/kvD1.js`, `lib/redis.js`, `lib/subscribers.js`, `lib/trash.js`, `scripts/copy-kv.mjs`, `scripts/kv-to-d1.mjs`, `scripts/kvAuth.mjs`
 - **Used by**: Navigation, design & home (2), Bac Éco & Gestion (2), Commentaires & FAQ (questions des élèves) (4), Build, déploiement & SEO (1), Console /admin (7), News / concours ouverts (off the public site) (5), Blog (guides) (2), Concours (sujets réels) (2), Cours Licence FSJES (économie-gestion) (2), QCM / Évaluations (hidden) (2), Monétisation (AdSense/Ezoic, partners, WhatsApp) (1), PDF des pages (studio PDF) (1), Réseaux sociaux (robot + carrousels) (3)
 - ⚠️ Only /api/track/batch is called by visitors. D1 free plan: 100k rows written/day.
-- **Last 30 days**: 11 commit(s), last 2026-12-21 — e0d85fb FAQ des chapitres : « Questions fréquentes » + 10 chapitres les plus visités
+- **Last 30 days**: 10 commit(s), last 2026-12-21 — e0d85fb FAQ des chapitres : « Questions fréquentes » + 10 chapitres les plus visités
 
 ### Commentaires & FAQ (questions des élèves)
 <a id="commentaires"></a>
@@ -433,11 +465,11 @@ Questions/comments block under every chapter (cours, droit, bac, prépa), concou
 - **Code** (6 files): `app/_shared/Commentaires.js`, `app/_shared/FaqChapitre.js`, `app/admin/_features/Comments.js`, `lib/comments.js`
 - **Recipes**: K6 FAQ d'un chapitre (`ajoute la FAQ du chapitre X` · `FAQ des 10 chapitres les plus visités` · `mets ce commentaire dans la FAQ`)
 - **What you type**: `ajoute la FAQ du chapitre X` · `FAQ des 10 chapitres les plus visités` · `mets ce commentaire dans la FAQ`
-- **Used by**: Console /admin (1), Bac Éco & Gestion (2), Blog (guides) (1), Boutique (cahiers PDF via WhatsApp) (1), Concours (sujets réels) (1), Cours Licence FSJES (économie-gestion) (2), Cours de Droit (FR / AR) (2), QCM / Évaluations (hidden) (1), Prépa ECT / ECS + CNAEM (2)
+- **Used by**: Console /admin (1), Bac Éco & Gestion (2), Blog (guides) (1), Boutique (cahiers PDF via WhatsApp) (1), Concours (sujets réels) (1), Cours Licence FSJES (économie-gestion) (2), Cours de Droit (FR / AR) (2), QCM / Évaluations (hidden) (1), Prépa ECT / ECS + CNAEM (2), Post-bac · TAFEM (4), Cours de Master (2)
 - ⚠️ Anti-spam (lib/comments.js header): bot filter, honeypot, signed form token (>= 4 s), 3/10 min + 10/day per IP, no links / phone numbers, duplicate check, pending queue capped at 300, moderation before publication.
 - ⚠️ New page type with comments: add <Commentaires /> AND extend PATH_RE in lib/comments.js.
 - ⚠️ FAQ entries are keyed by the chapter's path: when a chapter title (slug) changes, move its faq.json entries (recipe K6).
-- **Last 30 days**: 2 commit(s), last 2026-12-21 — e0d85fb FAQ des chapitres : « Questions fréquentes » + 10 chapitres les plus visités
+- **Last 30 days**: 4 commit(s), last 2026-12-23 — 45a14bc TAFEM : sujet 2025, réponse 2024 Q34 corrigée, générateur et score réparés
 
 ### Console /admin
 <a id="admin"></a>
@@ -449,7 +481,7 @@ Password-protected console. The browser edits JSON from GitHub's CDN and /api/ad
 - **Code** (94 files): `app/admin/(panel)/layout.js`, `app/admin/_features/Activity.js`, `app/admin/_features/Bac.js`, `app/admin/_features/BoutiquePage.js`, `app/admin/_features/ConcoursPage.js`, `app/admin/_features/ContentEditor.js`, `app/admin/_features/ContentList.js`, `app/admin/_features/Coverage.js`, `app/admin/_features/Dashboard.js`, `app/admin/_features/Import.js`, `app/admin/_features/Monetisation.js`, `app/admin/_features/PdfStudio.js` +48
 - **Used by**: Commentaires & FAQ (questions des élèves) (7), Stats, subscribers & KV (D1) (2), Build, déploiement & SEO (3), Réseaux sociaux (robot + carrousels) (3)
 - ⚠️ Admin pages are prerendered client shells; never read cookies()/headers() server-side.
-- **Last 30 days**: 12 commit(s), last 2026-12-19 — 3c352a8 Monétisation : Ezoic en pilote (maths, compta générale 1) + mesure Web Vitals
+- **Last 30 days**: 11 commit(s), last 2026-12-19 — 3c352a8 Monétisation : Ezoic en pilote (maths, compta générale 1) + mesure Web Vitals
 
 ### Réseaux sociaux (robot + carrousels)
 <a id="social"></a>
@@ -474,9 +506,9 @@ Client-side PDF export of courses, subjects and QCMs, 'Cahier' design, Quran ver
 - **Admin**: `/admin/pdf`
 - **API**: `/api/track/pdf-download`
 - **Code** (13 files): `app/_shared/concoursPdf.js`, `app/_shared/coursPdf.js`, `app/_shared/pdfArabic.js`, `app/_shared/pdfCover.js`, `app/_shared/pdfDesign.js`, `app/_shared/pdfMath.js`, `app/_shared/pdfPrepa.js`, `app/_shared/pdfScripts.js`, `app/_shared/pdfTemplates.js`, `app/_shared/pdfTheme.js`, `app/_shared/pdfVerse.js`, `app/_shared/quranVerses.js`
-- **Used by**: QCM / Évaluations (hidden) (6), Console /admin (9), Concours (sujets réels) (6), Cours Licence FSJES (économie-gestion) (4), Cours de Droit (FR / AR) (1), Post-bac · TAFEM (1)
+- **Used by**: QCM / Évaluations (hidden) (6), Console /admin (9), Concours (sujets réels) (6), Cours Licence FSJES (économie-gestion) (4), Cours de Droit (FR / AR) (1), Post-bac · TAFEM (3)
 - ⚠️ jsPDF cannot draw Arabic: Arabic is rendered as images (pdfArabic.js, pdfVerse.js).
-- **Last 30 days**: 8 commit(s), last 2026-12-21 — 6aa8178 PDF : fenêtre « Ton PDF se prépare… » avec cahier ou examen blanc
+- **Last 30 days**: 9 commit(s), last 2026-12-22 — 428a4a6 TAFEM : fenêtre « Ton PDF se prépare… » au téléchargement
 
 ### Build, déploiement & SEO
 <a id="infra"></a>
@@ -488,9 +520,10 @@ next build → prerender-to-assets (pages served as static assets, never via the
 - **Code** (21 files): `.github/workflows/ci.yml`, `.github/workflows/deploy-cloudflare.yml`, `app/sitemap.js`, `eslint.config.mjs`, `jsconfig.json`, `lib/datesContenu.js`, `lib/datesContenu.json`, `next.config.mjs`, `open-next.config.ts`, `package.json`, `scripts/audit-contenu.mjs`, `scripts/build-app-data.mjs` +8
 - **Recipes**: P1 Vérifier, committer, publier · M1 État des lieux du contenu · M2 Audit GEO (moteurs de réponse IA) · S1 Suppression générique
 - **What you type**: `vérifie` · `publie` · `push` · `déploie` · `état des lieux` · `audit du contenu`
+- **Used by**: Navigation, design & home (2), Bac Éco & Gestion (1), Cours Licence FSJES (économie-gestion) (1), Cours de Droit (FR / AR) (1), Prépa ECT / ECS + CNAEM (1), Cours de Master (1)
 - ⚠️ A public page must never invoke the Worker (Error 1102): no cookies()/headers()/dynamic.
 - ⚠️ Push on main = production deploy.
-- **Last 30 days**: 76 commit(s), last 2026-12-22 — b9bd27e Prépa ECT : cours « Gestion et Management » (11 chapitres)
+- **Last 30 days**: 89 commit(s), last 2026-12-23 — 45a14bc TAFEM : sujet 2025, réponse 2024 Q34 corrigée, générateur et score réparés
 
 ### Pilotage (docs, recipes, backlogs)
 <a id="pilotage"></a>
@@ -498,7 +531,7 @@ next build → prerender-to-assets (pages served as static assets, never via the
 How the project is run: BANQUE_PROMPTS.md (commands → recipes, split into recettes/*.md), README (architecture rules), backlogs, strategy, and this map. Not deployed.
 
 - ⚠️ Content requests go through BANQUE_PROMPTS.md first, then only the recettes/ file of that recipe (CLAUDE.md).
-- **Last 30 days**: 96 commit(s), last 2026-12-22 — b9bd27e Prépa ECT : cours « Gestion et Management » (11 chapitres)
+- **Last 30 days**: 117 commit(s), last 2026-12-23 — 8c660e6 2ème Bac : nouveau design (choix SE / SGC, barème sur 20, examens par année)
 
 ## 6. Drift (code the map does not cover yet)
 

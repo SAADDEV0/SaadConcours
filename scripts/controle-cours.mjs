@@ -3,7 +3,7 @@
 //
 //   node scripts/controle-cours.mjs <id | /chemin> [<id | /chemin> …] [--base http://localhost:3000] [--souple]
 //
-//   <id>      id d'un module de public/data/cours.json, droit.json ou prepa.json
+//   <id>      id d'un module de public/data/cours.json, droit.json, prepa.json ou master.json
 //   /chemin   page d'un module, ex. /bac/2bac/comptabilite-mathematiques-financieres
 //   --souple  minimums de richesse (§1.9 0) en ⚠️ au lieu de ❌ : retouche ponctuelle
 //             d'un ancien cours, à justifier dans le compte rendu
@@ -35,7 +35,7 @@ if (!cibles.length) {
 }
 const ANNEE = new Date().getFullYear();
 const lire = (f) => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, f), "utf8")); } catch { return []; } };
-const DONNEES = { cours: lire("public/data/cours.json"), droit: lire("public/data/droit.json"), prepa: lire("public/data/prepa.json") };
+const DONNEES = { cours: lire("public/data/cours.json"), droit: lire("public/data/droit.json"), prepa: lire("public/data/prepa.json"), master: lire("public/data/master.json") };
 const texteFichier = (f) => { try { return fs.readFileSync(path.join(ROOT, f), "utf8"); } catch { return ""; } };
 
 // ------------------------------------------------------------ système marocain
@@ -154,6 +154,8 @@ function resoudre(cible) {
   const p = DONNEES.prepa.find((e) => e.id === cible);
   // L'URL d'un cours de prépa prend l'id sans le suffixe d'option (« micro-ect » → /prepa/ect/micro).
   if (p) return { id: cible, chemin: `/prepa/${p.option}/${cible.replace(new RegExp(`-${p.option}$`), "")}`, espace: "prepa", matiere: p.category || sansAccents(p.module), entree: p };
+  const ma = DONNEES.master.find((e) => e.id === cible);
+  if (ma) return { id: cible, chemin: `/master/cours/${cible}`, espace: "master", matiere: ma.category || "", entree: ma };
   return null;
 }
 
@@ -165,7 +167,7 @@ async function controler(cible) {
   const ko = (m) => { erreurs++; L.push(`  ❌ ${m}`); };
   const aw = (m) => { alertes++; L.push(`  ⚠️ ${m}`); };
   const info = (m) => L.push(`  ℹ️ ${m}`);
-  if (!R) { console.log(`\n# ${cible}\n  ❌ introuvable dans cours.json, droit.json et prepa.json (donner l'id exact ou le chemin /…)`); return 1; }
+  if (!R) { console.log(`\n# ${cible}\n  ❌ introuvable dans cours.json, droit.json, prepa.json et master.json (donner l'id exact ou le chemin /…)`); return 1; }
 
   const mod = await charger(R.chemin);
   if (mod.status === 0) { console.log(`\n# ${cible}\n  ❌ serveur injoignable sur ${BASE} (${mod.erreur}). Lancer « npm run dev » ou passer --base.`); return 1; }
@@ -192,7 +194,7 @@ async function controler(cible) {
       else if (p.title.length < 25) aw(`${nom} : titre très court (${p.title.length}) « ${p.title} »`);
       (titres.get(p.title) || titres.set(p.title, []).get(p.title)).push(nom);
     }
-    if (p.module && p.title && R.espace !== "bac" && !/\bS\d\b|FSJES|ECT|ECS|القانون|السداسي/i.test(p.title)) aw(`module : le titre ne dit ni le semestre ni « FSJES » (les mots que tapent les étudiants, §1.7) → SEO_MODULE`);
+    if (p.module && p.title && R.espace !== "bac" && !/\bS\d\b|FSJES|ECT|ECS|Master|القانون|السداسي/i.test(p.title)) aw(`module : le titre ne dit ni le semestre ni « FSJES » (les mots que tapent les étudiants, §1.7) → SEO_MODULE`);
     if (!p.description) ko(`${nom} : pas de meta description`);
     else {
       if (p.description.length > 160) aw(`${nom} : description de ${p.description.length} caractères (> 155)`);

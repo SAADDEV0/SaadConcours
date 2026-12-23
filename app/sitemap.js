@@ -1,4 +1,4 @@
-import { getPublicConcours, getAllCours, getAllDroit, getAllPrepa, getPublicQuiz, getAllBlog, getAllBoutique } from "@/lib/store";
+import { getPublicConcours, getAllCours, getAllDroit, getAllPrepa, getAllMaster, getPublicQuiz, getAllBlog, getAllBoutique } from "@/lib/store";
 import { isProduitVisible } from "@/lib/boutique";
 import { findDuplicateBlogIds } from "@/lib/blogDuplicates";
 import { BAC_NIVEAUX, bacMatieres, bacMatiereHref, bacChapitreHref, bacFiliereHref } from "@/lib/bacProgramme";
@@ -8,6 +8,7 @@ import { isCnaem, isLicenceExcellence, isMaster, isMasterDroit } from "@/lib/con
 import { contenuOuvert } from "@/lib/espaces";
 import { droitModule, droitModuleHref, droitChapitreHref, droitOuvert, droitRenvois, isDroitPublie } from "@/lib/droit";
 import { PREPA_OPTIONS, prepaModule, prepaModuleHref, prepaChapitreHref, prepaOptionHref, prepaOptionOuverte, isPrepaPublie } from "@/lib/prepa";
+import { MASTER_COURS_HREF, masterCoursModule, masterCoursHref, masterChapitreHref, masterCoursVisibles } from "@/lib/master";
 import { masterHref, masterHubs, villeHref, villeHubs } from "@/lib/concoursHubs";
 import { dateContenu, plusRecente, valeurChapitre, valeurModule, valeurBac, valeurPcgeHub, valeurPcgeClasse } from "@/lib/datesContenu";
 import DATES_CONTENU from "@/lib/datesContenu.json";
@@ -48,11 +49,12 @@ export default async function sitemap() {
   // Fetched up front because the listing routes below now carry a real
   // lastModified derived from the freshest item they actually list — same
   // rule as the per-item entries: only emit a date when it's true.
-  const [concours, cours, droit, prepa, quiz, blog, boutique] = await Promise.all([
+  const [concours, cours, droit, prepa, master, quiz, blog, boutique] = await Promise.all([
     getPublicConcours().catch(() => []),
     getAllCours().catch(() => []),
     getAllDroit().catch(() => []),
     getAllPrepa().catch(() => []),
+    getAllMaster().catch(() => []),
     getPublicQuiz().catch(() => []),
     getAllBlog().catch(() => []),
     getAllBoutique().catch(() => []),
@@ -162,6 +164,13 @@ export default async function sitemap() {
     ...prepaPublies.flatMap((c) => moduleRoutes(c, prepaModule(c), prepaModuleHref(c), prepaChapitreHref)),
   ];
 
+  // Cours de Master (lib/master.js) : rien avant le lancement (MASTER_LANCE).
+  const masterPublies = masterCoursVisibles(master);
+  const masterRoutes = [
+    ...(masterPublies.length ? [{ url: `${SITE_URL}${MASTER_COURS_HREF}`, changeFrequency: "weekly", priority: 0.7 }] : []),
+    ...masterPublies.flatMap((c) => moduleRoutes(c, masterCoursModule(c), masterCoursHref(c), masterChapitreHref)),
+  ];
+
   // TAFEM (/tafem) : datées par les sujets (lib/tafemDonnees.js, date_ajout / date_maj).
   const tafemRoutes = [];
   if (contenuOuvert("tafem")) {
@@ -227,13 +236,14 @@ export default async function sitemap() {
   const datesListes = {
     [`${SITE_URL}/cours`]: dateDe(coursRoutes),
     [`${SITE_URL}/droit`]: dateDe(droitRoutes),
+    [`${SITE_URL}${MASTER_COURS_HREF}`]: dateDe(masterRoutes),
   };
   for (const o of PREPA_OPTIONS) datesListes[`${SITE_URL}${prepaOptionHref(o.code)}`] = dateDe(prepaRoutes.filter((r) => r.url.startsWith(`${SITE_URL}${prepaOptionHref(o.code)}/`)));
   for (const n of BAC_NIVEAUX) datesListes[`${SITE_URL}/bac/${n.code}`] = dateDe(bacRoutes.filter((r) => r.url.startsWith(`${SITE_URL}/bac/${n.code}/`)));
   for (const n of BAC_NIVEAUX) for (const f of n.filieres.filter((x) => x.slug)) datesListes[`${SITE_URL}${bacFiliereHref(n.code, f.code)}`] = datesListes[`${SITE_URL}/bac/${n.code}`];
-  for (const r of [...staticRoutes, ...prepaRoutes, ...bacRoutes]) {
+  for (const r of [...staticRoutes, ...prepaRoutes, ...masterRoutes, ...bacRoutes]) {
     if (!r.lastModified && datesListes[r.url]) r.lastModified = datesListes[r.url];
   }
 
-  return [...staticRoutes, ...concoursRoutes, ...coursRoutes, ...droitRoutes, ...prepaRoutes, ...tafemRoutes, ...quizRoutes, ...blogRoutes, ...boutiqueRoutes, ...bacRoutes];
+  return [...staticRoutes, ...concoursRoutes, ...coursRoutes, ...droitRoutes, ...prepaRoutes, ...masterRoutes, ...tafemRoutes, ...quizRoutes, ...blogRoutes, ...boutiqueRoutes, ...bacRoutes];
 }
