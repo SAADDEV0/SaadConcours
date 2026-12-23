@@ -265,7 +265,7 @@ Régime d'assistance, et non d'assurance, car les bénéficiaires ne cotisaient 
 Ahmed Tayeb El Alej, décédé en 2012, est :
 une icône de l'histoire du théâtre et de la chanson marocaine | un artiste peintre | un homme politique | un célèbre homme d'affaires
 Dramaturge et parolier né à Fès, il a écrit des pièces et de nombreuses chansons marocaines.
-@67 organisations C
+@67 organisations C!
 Cette année, l'OUA a fêté son :
 30e anniversaire | 40e anniversaire | 50e anniversaire | 60e anniversaire
 L'Organisation de l'unité africaine a été fondée en mai 1963 à Addis-Abeba : cinquante ans en 2013. Elle est devenue l'Union africaine en 2002.
@@ -382,7 +382,7 @@ Dans « et même avares », « même » veut dire « aussi » : c'est un adverbe
 Une seule de ces phrases est correcte, laquelle ?
 Il est bel et bien coupable. | C'est un beau éventail. | Est-il bel ou laid ? | Quel bel hérisson !
 « Bel et bien » est une locution figée. On écrit « un bel éventail » devant une voyelle, mais « beau hérisson », car le h est aspiré, et « beau ou laid ».
-@96 vocabulaire C
+@96 nombres C
 Un seul de ces noms peut s'employer aussi au singulier.
 Archives | Dépens | Ciseaux | Pourparlers
 Un ciseau est un outil de sculpteur ou de menuisier, des ciseaux servent à couper du papier. Les trois autres s'emploient au pluriel dans l'usage soigné.

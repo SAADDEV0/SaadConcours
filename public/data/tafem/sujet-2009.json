@@ -389,7 +389,7 @@
       "id": "2009-25",
       "n": 25,
       "epreuve": "problemes",
-      "type": "suites",
+      "type": "intervalles",
       "enonce": "Dans un livre de 357 pages, combien de chiffres a-t-on écrits pour numéroter toutes les pages ?",
       "options": [
         "357",
@@ -479,7 +479,7 @@
       "id": "2009-31",
       "n": 31,
       "epreuve": "problemes",
-      "type": "partages",
+      "type": "intervalles",
       "enonce": "Un menuisier construit une échelle dont les montants latéraux mesurent 3 m de longueur. Les échelons extrêmes se trouvent à 13,5 cm des extrémités des montants. Le menuisier veut placer 15 échelons, quel sera l'écartement entre deux échelons consécutifs ?",
       "options": [
         "13,5 cm",

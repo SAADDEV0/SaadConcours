@@ -7,8 +7,8 @@ recette X2 (`recettes/site.md`). Les sections 6 et 7 gardent le plan d'origine ;
 
 | Fait | Reste à faire |
 |---|---|
-| `/tafem`, `/tafem/<épreuve>` (4), `/tafem/sujets/<année>` : 17 sujets, 2007 à 2019, 2021 à 2024 ; `/tafem/generateur` | Sujets 2020, 2025 et 2026 (livrets introuvables) ; questions 31 à 34 de 2019 et 94 à 100 de 2011 |
-| 1 689 questions réelles expliquées, 209 inédites, 6 textes de mémorisation inventés et 34 textes à lire pour les vrais sujets, 34 modèles de problèmes | Plus d'inédites sur les types courts : problèmes, institutions, expressions |
+| `/tafem`, `/tafem/<épreuve>` (4), `/tafem/sujets/<année>` : 18 sujets, 2007 à 2019, 2021 à 2025 ; `/tafem/generateur` ; commentaires et image de partage sur chaque page | Sujet 2026 (introuvable) ; mémorisation de 2025 (questions 1 à 20) ; questions 31 à 34 de 2019 et 94 à 100 de 2011 |
+| 1 769 questions réelles expliquées, 209 inédites, 6 textes de mémorisation inventés et 34 textes à lire pour 17 vrais sujets, 34 modèles de problèmes | Plus d'inédites sur les types courts : problèmes, institutions, expressions |
 | Calculateurs de score et de présélection | Points de la section 8, cahier TAFEM, vidéos, calendrier 2027 |
 
 Écarts avec le plan : pas de niveau `post_bac` ni de drapeau `TAFEM_LANCE` (la section s'ouvre quand
@@ -173,7 +173,11 @@ aux abonnés, livret en main.
 
 **2024 retrouvé (2026-12-22)** : [concoursmedecine.ma](https://concoursmedecine.ma/concours-encg-tafem-2024-2025/tafem-encg-resolution-de-problemes/epreuve), 14 pages, 100 questions, livret **ressaisi** et non scanné. Durées identiques aux instructions officielles 2024 ; textes : Le Figaro du 28 mai 2024 et L'Opinion du 1er juin 2024 (article retrouvé). Leur 2023 correspond à notre livret sur les questions 21 à 39. Questions 35 et 40 douteuses : à comparer au PDF de [prepaenpoche](https://prepaenpoche.com/concoursencg/), réservé aux inscrits. Ne pas copier leurs corrigés.
 
-**Introuvables : 2020, 2025, 2026.** À demander aux abonnés (chaîne WhatsApp, Instagram). Le premier site qui
+**2025 retrouvé en partie (2026-12-23)** : questions 21 à 100 dans un [post Instagram public](https://www.instagram.com/p/DZXzeJrDR_d/) (texte ressaisi, quelques fautes de saisie), recoupées avec l'[aperçu gratuit de PrepMyTAFEM](https://prepmytafem.ma/annales/2025), qui réserve le livret complet à ses abonnés payants. Les deux versions diffèrent aux questions 22, 68, 71, 84 (réserve ou neutralisation). Corrigés rédigés par nous.
+
+**2020 n'existe pas** : concours supprimé à cause du Covid, admission sur les notes du Bac ([Le360, 10 mai 2020](https://fr.le360.ma/societe/covid-19-encg-ensaconcours-supprimes-et-admission-sur-dossier-pour-quatre-grandes-ecoles-214996)).
+
+**Introuvables : 2026 et la mémorisation de 2025.** À demander aux abonnés (chaîne WhatsApp, Instagram). Le premier site qui
 publie 2024 à 2026 avec corrigé prend un avantage net.
 
 ### Culture générale et textes d'entraînement

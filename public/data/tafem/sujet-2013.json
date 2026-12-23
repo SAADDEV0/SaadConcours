@@ -1030,7 +1030,8 @@
         "60e anniversaire"
       ],
       "bonne": 2,
-      "explication": "L'Organisation de l'unité africaine a été fondée en mai 1963 à Addis-Abeba : cinquante ans en 2013. Elle est devenue l'Union africaine en 2002."
+      "explication": "L'Organisation de l'unité africaine a été fondée en mai 1963 à Addis-Abeba : cinquante ans en 2013. Elle est devenue l'Union africaine en 2002.",
+      "reserve": true
     },
     {
       "id": "2013-68",
@@ -1456,7 +1457,7 @@
       "id": "2013-96",
       "n": 96,
       "epreuve": "francais",
-      "type": "vocabulaire",
+      "type": "nombres",
       "enonce": "Un seul de ces noms peut s'employer aussi au singulier.",
       "options": [
         "Archives",

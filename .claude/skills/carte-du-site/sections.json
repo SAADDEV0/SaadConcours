@@ -285,6 +285,10 @@
         {
           "to": "bac",
           "why": "the 2nd-year Bac page links to /tafem"
+        },
+        {
+          "to": "admin",
+          "why": "readers' comments under every /tafem page (app/_shared/Commentaires.js, lib/comments.js) are moderated in /admin/commentaires"
         }
       ],
       "rules": [

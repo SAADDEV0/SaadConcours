@@ -58,16 +58,23 @@ Plan, sources et niveaux de preuve : `PLAN_TAFEM.md`. L'espace Taalim reste supp
 - `scripts/tafem/<année>.txt` : un vrai sujet (100 questions) ; `inedites.txt` : questions inédites ;
   `textes.txt` : textes de mémorisation inventés, 10 questions chacun ; `lectures.txt` : les **deux textes à lire de
   chaque vrai sujet**, rédigés par nous. **On n'édite jamais les JSON.**
-- `node scripts/tafem/construire.mjs` → `public/data/tafem/*.json` ; il refuse une question mal formée.
+- `node scripts/tafem/construire.mjs` → `public/data/tafem/*.json` ; il refuse une question mal formée. Depuis le
+  2026-12-23 il arrête aussi la fabrication si une explication **désigne une autre proposition** que la lettre
+  (« Seul 54… » avec la lettre de 92), ou si la **même question est rangée sous deux types** selon l'année.
+  `--groupes` liste les questions tombées plusieurs fois ; leur numéro `groupe` empêche le générateur d'en mettre
+  deux dans un même test. Ces contrôles ne remplacent pas le calcul refait à la main.
 - `lib/tafemProblemes.js` : problèmes à nombres variables ; `lib/tafemTirage.js` : tirage, barème, lien `#…`.
 - `node scripts/tafem/tester.mjs` : recalcule chaque modèle par une autre voie, 1 500 tirages. **Obligatoire** après
-  toute modification des deux fichiers ci-dessus ou de la banque.
+  toute modification des deux fichiers ci-dessus ou de la banque. Il vérifie aussi que « tout juste » donne le maximum
+  affiché (une question neutralisée sort du total) et que le nombre de questions annoncé est bien celui du test.
 - Pages : `app/tafem/` (guide, `[epreuve]`, `sujets/[annee]`, `generateur`). PDF d'un sujet ou d'un test :
   `app/tafem/pdfTafem.js`, bouton `BoutonPdf.js` (fabriqué dans le navigateur, rien à déposer), sous la fenêtre commune « Ton PDF se prépare… » (`app/_shared/pdfPrepa.js`).
 
 **« ajoute le sujet TAFEM <année> »**
-1. Trouver le livret (17 sujets sont déjà en ligne ; il manque 2020, 2025 et 2026), le lire page par
-   page. Un scan flou se zoome ; un mot illisible n'est jamais deviné.
+1. Trouver le livret (18 sujets, 2007 à 2025 ; il manque 2026 et la mémorisation de 2025 ; **2020 n'existe pas**, le
+   test a été supprimé à cause du Covid), le lire page par page. Un scan flou se zoome ; un mot illisible n'est jamais
+   deviné. Version ressaisie : la recouper avec une seconde, mettre `!` ou `?` là où elles diffèrent, et le dire dans
+   `note`. Une copie payante ne se contourne pas.
 2. Écrire `scripts/tafem/<année>.txt` au format décrit en tête de `construire.mjs` : `@n type lettre`, énoncé,
    quatre propositions, une explication qui **justifie** la réponse et écarte le piège. Refaire chaque calcul.
 3. `!` après la lettre si l'énoncé est fautif ou la réponse périmée : l'explication le dit en une phrase et donne la
@@ -83,6 +90,10 @@ Plan, sources et niveaux de preuve : `PLAN_TAFEM.md`. L'espace Taalim reste supp
    Restent à la main : `public/llms.txt` et le tableau d'état de `PLAN_TAFEM.md`.
 6. **Page absente du livret** (2019, questions 31 à 34 ; 2011, questions 94 à 100) : on n'invente pas et on ne reprend pas un énoncé sans origine
    sûre. Première ligne du fichier : `%manquantes 31 32 33 34` ; la page du sujet et le générateur le disent tout seuls.
+   Épreuve entière absente (mémorisation de 2025) : même ligne, pas de texte dans `lectures.txt`, et un champ `manque`
+   dans `SUJETS` pour dire pourquoi.
+7. Contenu corrigé après coup : mettre `date_maj` dans `SUJETS`. La grille des réponses reste **après** les questions.
+   Chaque page a son image de partage (`opengraph-image.js`) et ses commentaires (adresses dans `lib/comments.js`).
 
 **« ajoute des questions TAFEM »** : `inedites.txt` (bonne réponse **en premier**, le script mélange), faits stables,
 jamais une question d'un cahier payant. Vérifier qu'aucune autre proposition n'est défendable.

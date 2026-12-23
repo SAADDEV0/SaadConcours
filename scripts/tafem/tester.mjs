@@ -3,7 +3,7 @@
 //   node scripts/tafem/tester.mjs
 import fs from "node:fs";
 import { MODELES, genererProbleme, nb } from "../../lib/tafemProblemes.js";
-import { construireTest, noter, versHash, depuisHash } from "../../lib/tafemTirage.js";
+import { compterStock, construireTest, maximum, noter, versHash, depuisHash } from "../../lib/tafemTirage.js";
 import { typesDe, EPREUVES, DUREES } from "../../lib/tafem.js";
 
 const D = new URL("../../public/data/tafem/", import.meta.url);
@@ -70,11 +70,18 @@ for (const m of MODELES) {
 
 const { questions: banque } = lire("banque.json");
 const { textes } = lire("textes.json");
+// La même question tombée deux années ne doit pas revenir dans un même test.
+const sansReprise = (qs) => {
+  const g = qs.map((q) => q.groupe).filter(Boolean);
+  return new Set(g).size === g.length;
+};
+const stock = compterStock(banque);
 for (let g = 1; g <= 300; g++) {
   const t = construireTest({ mode: "complet", graine: g }, { banque, textes });
   const qs = t.flatMap((e) => e.questions || []);
   verifier(qs.length === 100, `test complet : ${qs.length} questions`);
   verifier(new Set(qs.map((q) => q.id)).size === 100, `test complet ${g} : doublon`);
+  verifier(sansReprise(qs), `test complet ${g} : la même question deux fois`);
   verifier(JSON.stringify(t) === JSON.stringify(construireTest({ mode: "complet", graine: g }, { banque, textes })), "tirage non reproductible");
   verifier(noter(qs, Object.fromEntries(qs.map((q) => [q.id, q.bonne]))).points === 300, "score parfait ≠ 300");
 }
@@ -83,6 +90,12 @@ for (const e of EPREUVES.slice(1)) for (const ty of [null, ...typesDe(e.key).map
   const q = construireTest({ mode: "epreuve", epreuve: e.key, types: ty ? [ty] : [], nombre: 40, origine, graine: 5 }, { banque, textes })[0].questions;
   verifier(q.length > 0 && (!ty || q.every((x) => x.type === ty)), `${e.key} ${ty} ${origine} : ${q.length}`);
   verifier(new Set(q.map((x) => x.id)).size === q.length, `${e.key} ${ty} doublon`);
+  const attendu = Math.min(40, maximum({ epreuve: e.key, types: ty ? [ty] : [], origine }, stock));
+  for (let g = 1; g <= 25; g++) {
+    const l = construireTest({ mode: "epreuve", epreuve: e.key, types: ty ? [ty] : [], nombre: 40, origine, graine: g }, { banque, textes })[0].questions;
+    verifier(sansReprise(l), `${e.key} ${ty} ${origine} : la même question deux fois`);
+    verifier(l.length === attendu, `${e.key} ${ty} ${origine} : ${l.length} questions, ${attendu} annoncées`);
+  }
   if (q.length < 10) mini.push(`${ty}/${origine}:${q.length}`);
 }
 for (const origine of ["tout", "reel", "inedit"]) for (const nombre of [10, 20]) for (let g = 1; g <= 50; g++) {
@@ -93,10 +106,14 @@ for (const origine of ["tout", "reel", "inedit"]) for (const nombre of [10, 20])
 for (const f of fs.readdirSync(D).filter((x) => /^sujet-\d{4}\.json$/.test(x))) {
   const sujet = lire(f);
   const s = construireTest({ mode: "sujet", annee: sujet.annee, graine: 1 }, { sujet });
-  verifier(s[0].lecture?.length === 2 && s[0].lecture.every((t) => t.paragraphes.length >= 4), `textes ${sujet.annee}`);
+  const memo = sujet.questions.some((q) => q.epreuve === "memorisation");
+  verifier(memo ? s[0].lecture?.length === 2 && s[0].lecture.every((t) => t.paragraphes.length >= 4) : s.length === 3 && s.every((e) => e.questions.length), `textes ${sujet.annee}`);
   verifier(s.flatMap((e) => e.questions || []).length === 100 - (sujet.manquantes?.length || 0), `sujet ${sujet.annee}`);
+  // Tout juste = le maximum affiché, même avec des questions neutralisées.
+  const parfait = noter(sujet.questions, Object.fromEntries(sujet.questions.map((q) => [q.id, q.bonne ?? 0])));
+  verifier(parfait.points === parfait.max && parfait.justes === parfait.total, `maximum ${sujet.annee} : ${parfait.points} / ${parfait.max}`);
   const d = DUREES.find((x) => x.annee === sujet.annee);
-  verifier(d && `${s[0].minutes} + ${s[1].minutes}` === d.memo && s.slice(2).every((e) => e.minutes === d[e.epreuve]), `durées ${sujet.annee}`);
+  verifier(d && (!memo || `${s[0].minutes} + ${s[1].minutes}` === d.memo) && s.slice(memo ? 2 : 0).every((e) => e.minutes === d[e.epreuve]), `durées ${sujet.annee}`);
 }
 const reg = { mode: "epreuve", epreuve: "francais", types: ["accords", "syntaxe"], nombre: 30, origine: "reel", chrono: false, graine: 99 };
 verifier(JSON.stringify(depuisHash(versHash(reg))) === JSON.stringify(reg), `lien : ${versHash(reg)}`);

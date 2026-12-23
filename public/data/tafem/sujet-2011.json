@@ -443,7 +443,7 @@
       "id": "2011-28",
       "n": 28,
       "epreuve": "problemes",
-      "type": "suites",
+      "type": "intervalles",
       "enonce": "Dans un livre de 357 pages, combien de chiffres a-t-on écrits pour numéroter toutes les pages ?",
       "options": [
         "357",
@@ -503,7 +503,7 @@
       "id": "2011-32",
       "n": 32,
       "epreuve": "problemes",
-      "type": "suites",
+      "type": "intervalles",
       "enonce": "Un problème d'imprimante a obligé Anass à numéroter à la main les pages d'un document. Il a écrit en tout 3 773 chiffres. Combien de pages ce document comporte-t-il ?",
       "options": [
         "1 112",
@@ -548,7 +548,7 @@
       "id": "2011-35",
       "n": 35,
       "epreuve": "problemes",
-      "type": "partages",
+      "type": "pourcentages",
       "enonce": "À l'occasion d'une fête scolaire, on a enregistré 160 entrées à 8 DH, 240 à 6 DH et 180 à 5 DH. On a vendu 450 billets de tombola.\nLa recette est répartie ainsi : 40 % pour la caisse des clubs de l'école, 25 % pour l'association des anciens élèves, 15 % de taxes. Le reste pour l'école est de 1 534 DH.\nQuel est le prix d'un billet de tombola ?",
       "options": [
         "8 DH",
@@ -971,7 +971,7 @@
       "id": "2011-63",
       "n": 63,
       "epreuve": "culture",
-      "type": "organisations",
+      "type": "actualite",
       "enonce": "La journée mondiale de lutte contre le cancer est célébrée le :",
       "options": [
         "1er décembre",
@@ -1287,7 +1287,7 @@
       "id": "2011-84",
       "n": 84,
       "epreuve": "francais",
-      "type": "accords",
+      "type": "nombres",
       "enonce": "Quel est le pluriel de « ayant droit » ?",
       "options": [
         "des ayant droit",
@@ -1302,7 +1302,7 @@
       "id": "2011-85",
       "n": 85,
       "epreuve": "francais",
-      "type": "accords",
+      "type": "nombres",
       "enonce": "Quelle est l'orthographe correcte ?",
       "options": [
         "Il y a quelque cinq cents ans",
@@ -1332,7 +1332,7 @@
       "id": "2011-87",
       "n": 87,
       "epreuve": "francais",
-      "type": "vocabulaire",
+      "type": "nombres",
       "enonce": "Tous ces noms s'écrivent toujours au pluriel sauf un, lequel ?",
       "options": [
         "annales",

@@ -100,11 +100,11 @@ On avance depuis 1 725 : × 1,2 = 2 070, × 1,2 = 2 484. Deux ans séparent les 
 Quelle fraction faut-il ajouter au numérateur et au dénominateur de 2/7 pour obtenir le double de 2/7 ?
 1/4 | 10/3 | 14/3 | 13/7
 (2 + x) / (7 + x) = 4/7. Produit en croix : 14 + 7x = 28 + 4x, donc 3x = 14 et x = 14/3.
-@26 ensembles D
+@26 intervalles D
 Quel est le plus grand nombre de cubes de 1 cm d'arête que l'on peut faire rentrer dans un cube de 6 cm d'arête ?
 6 | 36 | 112 | 216
 6 × 6 × 6 = 216. La réponse 36 ne compte qu'une seule couche.
-@27 pourcentages C
+@27 partages C
 Un employé est rémunéré pour le quart de son travail au taux horaire plein, et pour le temps restant aux trois quarts du taux plein. Le taux horaire plein est de 66 DH. Quelle est sa rémunération pour 12 heures de travail ?
 580,5 DH | 620,5 DH | 643,5 DH | 710,5 DH
 3 heures à 66 DH font 198 DH. 9 heures à 49,50 DH font 445,50 DH. Total : 643,50 DH.
@@ -124,7 +124,7 @@ Le contraire de « A et B » est « pas A ou pas B » : au moins un des deux pro
 Interrogé sur les causes d'une intoxication alimentaire, un biologiste tient devant vous un raisonnement confus, dont les étapes semblent en fait présentées dans le désordre : // a) Mais il n'y a aucune autre denrée avec laquelle celle-ci aurait pu entrer en contact. // b) Donc la denrée contenait déjà des germes. // c) Soit cette denrée contenait déjà des germes, soit elle a été contaminée par une bactérie externe. // d) Et tous les contenants dans lesquels elle a transité étaient stériles. // e) Or, elle n'a pu être contaminée de l'extérieur que par un contact avec une autre denrée infectée ou avec un contenant non stérile. // Dans quel ordre faut-il placer ces énoncés pour reconstituer le raisonnement ?
 a-d-e-b-c | a-e-c-d-b | c-a-e-d-b | c-e-a-d-b
 On commence par l'alternative (c) et on finit par « donc » (b). Le « or » (e) annonce deux causes possibles, éliminées ensuite par a puis d : c-e-a-d-b.
-@32 multiples C
+@32 suites C
 332 ; 54 ; 92 ; 912 ; 36. Quel est l'intrus ?
 332 | 92 | 54 | 36
 Tous sont divisibles par 4, sauf 54. Il suffit de regarder les deux derniers chiffres : 32, 92, 12 et 36 sont des multiples de 4.
@@ -286,7 +286,7 @@ Une adresse IP version 6 est une série de :
 Lequel de ces mots n'est pas synonyme des trois autres ?
 Division | Graduation | Échelle | Ratio
 Division, graduation et échelle désignent les repères d'un instrument de mesure. Un ratio est un rapport entre deux nombres.
-@72 accords B
+@72 nombres B
 Quel est le pluriel du mot rouge-gorge ?
 rouge-gorges | rouges-gorges | rouge-gorge | rouges-gorge
 Adjectif et nom prennent tous les deux la marque du pluriel : des rouges-gorges, comme des coffres-forts.

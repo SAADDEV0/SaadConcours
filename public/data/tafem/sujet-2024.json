@@ -532,7 +532,7 @@
         "92",
         "332"
       ],
-      "bonne": 2,
+      "bonne": 1,
       "explication": "On multiplie les chiffres de chaque nombre : 3 × 3 × 2 = 18, 5 × 4 = 20, 9 × 2 = 18, 9 × 1 × 2 = 18, 3 × 6 = 18. Seul 54 ne donne pas 18."
     },
     {
@@ -615,7 +615,7 @@
       "id": "2024-40",
       "n": 40,
       "epreuve": "problemes",
-      "type": "ensembles",
+      "type": "pourcentages",
       "enonce": "Dans une entreprise 25 % des employés sont des femmes et 35 % des employés sont des cadres. On sait que 20 % des cadres sont des femmes.\nQuel est le pourcentage d'hommes parmi les employés non cadres ?",
       "options": [
         "39,5 %",
@@ -857,7 +857,7 @@
       "id": "2024-56",
       "n": 56,
       "epreuve": "culture",
-      "type": "actualite",
+      "type": "organisations",
       "enonce": "Où a eu lieu le premier sommet de la Terre en 1992 ?",
       "options": [
         "Londres",

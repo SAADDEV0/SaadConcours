@@ -80,7 +80,7 @@ Le pourcentage des personnes sans qualification qui ignorent la réforme sur la 
 36 %. | 63 %. | 78 %. | 87 %.
 78 % sans qualification, 36 % chez les universitaires. Les pièges 87 et 63 inversent les chiffres.
 =problemes
-@21 vitesse D
+@21 multiples D
 Ahmed et Karim participent à une course de motos qui consiste à parcourir plusieurs fois le même circuit. Ahmed parcourt le circuit en 25 min, alors que Karim ne le parcourt qu'en 30 min. En supposant que les 2 conducteurs partent au même instant, au bout de combien de temps Ahmed rattrapera-t-il Karim ?
 118 min | 123 min | 130 min | 150 min
 Ahmed rattrape Karim quand il a un tour d'avance. PPCM de 25 et 30 = 150 min : 6 tours contre 5.
@@ -189,7 +189,7 @@ Réplique de Hamlet, tragédie de Shakespeare.
 En quelle année, fut inaugurée la Grande mosquée Hassan II ?
 1983 | 1989 | 1993 | 1998
 Inaugurée à Casablanca le 30 août 1993.
-@48 sport D
+@48 sport D!
 Le Maroc a présenté sa candidature pour l'organisation de la Coupe du monde :
 2 fois | 3 fois | 4 fois | 5 fois
 En 2018, cinq candidatures : 1994, 1998, 2006, 2010 et 2026. La sixième a été la bonne : 2030, avec l'Espagne et le Portugal.
@@ -233,18 +233,18 @@ IPv4 : 32 bits. IPv6 : 128 bits.
 MASEN est une agence marocaine opérant dans le secteur :
 des énergies renouvelables | de l'industrie aéronautique | de l'industrie automobile | agro-alimentaire
 MASEN pilote les projets solaires et éoliens, dont le complexe Noor à Ouarzazate.
-@59 organisations C
+@59 organisations C!
 Quelle est la nationalité de l'actuel SG des Nations Unies :
 Coréenne | Mexicaine | Portugaise | Suisse
-António Guterres, portugais, secrétaire général depuis janvier 2017, après le Coréen Ban Ki-moon.
+En 2018, António Guterres, portugais, secrétaire général depuis janvier 2017, après le Coréen Ban Ki-moon. Son second mandat prend fin le 31 décembre 2026.
 @60 sport C!
 En 2017, qui a été élu meilleur sportif au Maroc ?
 Issam Erraki | Mehdi Benatia | Mohamed Rabii | Tarik Sektioui
 Le boxeur Mohamed Rabii, médaillé de bronze à Rio, est désigné meilleur sportif aux Mars d'Or remis en mars 2017. La question ne dit pas de quel prix il s'agit : plusieurs récompenses existent chaque année.
 @61 sciences D!
 La peur des hauteurs et des lieux élevés s'appelle :
-Aérophobie | Apiphobie | Aérodromophobie | Acrophobie [proposition coupée sur le livret, rétablie]
-« Acro- » : élevé, comme dans « acropole ». L'apiphobie est la peur des abeilles, l'aérodromophobie la peur de voyager en avion.
+Aérophobie | Apiphobie | Aérodromophobie | Acrophobie
+« Acro- » : élevé, comme dans « acropole ». L'apiphobie est la peur des abeilles, l'aérodromophobie la peur de voyager en avion. La proposition D est coupée sur le livret : nous l'avons rétablie.
 @62 sciences D
 Quel est le plus petit élément de la matière connu à l'heure actuelle ?
 L'atome | L'électron | Le neutron | Le quark
@@ -310,7 +310,7 @@ On attache de l'importance à quelque chose : « à » + lesquelles = auxquelles
 Cet homme … les habits sont déchirés mendie au coin de la rue.
 que | dont | auquel | à qui
 Les habits de cet homme : « dont » remplace un complément du nom introduit par « de ».
-@78 conjugaison B
+@78 accords B
 Au cours de cette audience, vous et moi … intérêt à répondre honnêtement aux questions du juge.
 avais | avons | ai | ont
 Vous et moi = nous : la première personne l'emporte. Nous avons.

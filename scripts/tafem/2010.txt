@@ -92,7 +92,7 @@ Il reste 23 % après la sécurité sociale. La mutuelle paie 23 % de ce reste, d
 Si X est le produit des 15 premiers entiers naturels (1, 2, 3, 4, …, 15), alors X ne pourra pas être multiple de :
 84 | 72 | 65 | 57
 57 = 3 × 19. Le nombre premier 19 est plus grand que 15, il n'apparaît dans aucun facteur. 84 = 7 × 12, 72 = 8 × 9 et 65 = 5 × 13 conviennent.
-@24 suites B
+@24 intervalles B
 Combien y a-t-il de nombres pairs entre 179 et 1 243 ?
 531 | 532 | 533 | 534
 Ils vont de 180 à 1 242. On en compte (1 242 − 180) ÷ 2 + 1 = 531 + 1 = 532. Le piège est d'oublier le + 1.
@@ -322,7 +322,7 @@ La bonne écriture est « trente-quatre francs », et elle n'est pas proposée. 
 La décision que prononce une cour d'assises quand elle reconnaît qu'un accusé est innocent est :
 délivrance | acquittement | jugement | acquisition
 L'acquittement. « Jugement » est trop général : il peut aussi condamner.
-@81 coherence C
+@81 conjugaison C
 Au style indirect, la phrase : Il m'a dit : « Je m'en vais », sera :
 Il m'a dit qu'il s'en irait | Il m'a dit qu'il s'en ira | Il m'a dit qu'il s'en allait | Il m'a dit qu'il s'en va
 Après un verbe au passé, le présent des paroles devient imparfait : « je m'en vais » devient « il s'en allait ».

@@ -614,7 +614,7 @@
       "id": "2016-40",
       "n": 40,
       "epreuve": "problemes",
-      "type": "ensembles",
+      "type": "intervalles",
       "enonce": "Les cinq membres de votre nouveau service se rencontrent pour la première fois et se saluent deux à deux par une poignée de main. Combien de poignées de main seront ainsi échangées pour que chacun ait salué tous les autres ?",
       "options": [
         "10",
@@ -689,7 +689,7 @@
       "id": "2016-45",
       "n": 45,
       "epreuve": "culture",
-      "type": "organisations",
+      "type": "actualite",
       "enonce": "La journée mondiale de l'environnement est célébrée le :",
       "options": [
         "20 mars",
@@ -825,7 +825,7 @@
       "id": "2016-54",
       "n": 54,
       "epreuve": "culture",
-      "type": "institutions",
+      "type": "actualite",
       "enonce": "Les prochaines élections législatives au Maroc auront lieu le :",
       "options": [
         "7 octobre 2016",
@@ -1203,7 +1203,7 @@
       "id": "2016-79",
       "n": 79,
       "epreuve": "francais",
-      "type": "accords",
+      "type": "nombres",
       "enonce": "Il faudrait que l'on expose tes :",
       "options": [
         "chefs-d'œuvres",
@@ -1369,7 +1369,7 @@
       "id": "2016-90",
       "n": 90,
       "epreuve": "francais",
-      "type": "accords",
+      "type": "nombres",
       "enonce": "Un seul des noms suivants est féminin. Lequel ?",
       "options": [
         "épiderme",
@@ -1414,7 +1414,7 @@
       "id": "2016-93",
       "n": 93,
       "epreuve": "francais",
-      "type": "accords",
+      "type": "nombres",
       "enonce": "Quel mot ne s'accorde jamais au pluriel ?",
       "options": [
         "Nez",

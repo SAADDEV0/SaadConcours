@@ -4,6 +4,7 @@ import ChromeInit from "../_shared/ChromeInit";
 import { breadcrumbJsonLd, collectionJsonLd } from "../_shared/listingSchema";
 import JsonLd from "../_shared/JsonLd";
 import ChaineWhatsapp from "../_shared/ChaineWhatsapp";
+import Commentaires from "../_shared/Commentaires";
 import { Icon } from "../_shared/icons";
 import { DUREES, EPREUVES, TYPES, typesDe } from "../../lib/tafem";
 import { SUJETS, frequences, lireSujet, nbQuestionsReelles } from "../../lib/tafemDonnees";
@@ -22,7 +23,7 @@ export const metadata = {
   title: { absolute: TITRE },
   description: DESCRIPTION,
   alternates: { canonical: PATH },
-  openGraph: { title: TITRE, description: DESCRIPTION, url: PATH, images: ["/opengraph-image"] },
+  openGraph: { title: TITRE, description: DESCRIPTION, url: PATH },
   twitter: { card: "summary_large_image", title: TITRE, description: DESCRIPTION },
 };
 
@@ -193,7 +194,11 @@ export default async function TafemPage() {
               </div>
               <p>
                 Les durées changent d&apos;une session à l&apos;autre : celles qui comptent sont écrites sur le livret du jour. Le
-                générateur utilise celles de 2024, les plus serrées pour la lecture des textes.
+                générateur utilise celles de 2024, sauf pour refaire un vrai sujet : il reprend alors les durées de sa session.
+              </p>
+              <p>
+                Il n&apos;y a pas de sujet 2020 : à cause du Covid, le ministère a supprimé le test cette année-là et l&apos;admission
+                s&apos;est faite sur les notes du Bac.
               </p>
             </section>
 
@@ -308,6 +313,7 @@ export default async function TafemPage() {
             </section>
 
             <ChaineWhatsapp settings={settings} />
+            <Commentaires type="tafem" />
           </main>
         </div>
       </div>

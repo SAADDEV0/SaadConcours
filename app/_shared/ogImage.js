@@ -26,6 +26,7 @@ const KINDS = {
   qcm: { label: "QCM corrigé", color: "#f9a8d4" },
   blog: { label: "Article", color: "#7dd3fc" },
   droit: { label: "Cours de droit", color: "#d8b4fe" },
+  tafem: { label: "TAFEM", color: "#fdba74" },
 };
 
 // Fond : les logos des universités d'origine des sujets, en filigrane blanc,

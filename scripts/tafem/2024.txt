@@ -132,7 +132,7 @@ Deux opérations séparées : 55 − 45 = 10, puis 70 − 60 = 10. Bénéfice : 
 Complétez la série : Un (2) Huit (4) Douze (5) Six (3) Neuf (?)
 3 | 4 | 6 | 8
 Le nombre entre parenthèses est le nombre de lettres du mot : un (2), huit (4), douze (5), six (3), neuf (4). Quand le calcul ne donne rien, on compte les lettres.
-@34 suites C
+@34 suites B
 Quel est l'intrus ? 332 – 54 – 92 – 912 – 36
 36 | 54 | 92 | 332
 On multiplie les chiffres de chaque nombre : 3 × 3 × 2 = 18, 5 × 4 = 20, 9 × 2 = 18, 9 × 1 × 2 = 18, 3 × 6 = 18. Seul 54 ne donne pas 18.
@@ -156,7 +156,7 @@ On remonte depuis la fin : avant chaque magasin, elle avait (reste + 100) × 2. 
 Mohamed se lève de très bonne heure tous les matins. Il possède des chaussettes blanches, des noires et des bleues ; seulement comme il n'est pas très organisé, il les range en vrac dans un tiroir sans les mettre par paires. // Or ce matin, il n'y a plus de lumière dans la maison et Mohamed ne parvient pas à distinguer les couleurs. Quel nombre minimum de chaussettes lui faut-il sortir pour être sûr qu'il en a bien deux de la même couleur ?
 2 | 3 | 4 | 6
 On imagine le pire cas : les trois premières chaussettes sont de trois couleurs différentes. La quatrième a forcément une couleur déjà sortie. Règle : nombre de couleurs + 1.
-@40 ensembles D!
+@40 pourcentages D!
 Dans une entreprise 25 % des employés sont des femmes et 35 % des employés sont des cadres. On sait que 20 % des cadres sont des femmes. // Quel est le pourcentage d'hommes parmi les employés non cadres ?
 39,5 % | 47 % | 52 % | 72,5 %
 Sur 100 employés : 35 cadres, dont 7 femmes et 28 hommes. Il y a 75 hommes, donc 47 non cadres, sur 65 non cadres en tout. 47 ÷ 65 = 72,3 %, et non 72,5 % : l'arrondi du sujet est inexact. Le piège est de répondre 47 %, qui est la part dans toute l'entreprise.
@@ -221,7 +221,7 @@ Abd Er-rahman Ier, fondateur de l'émirat omeyyade de Cordoue, lance la construc
 Quel est, dans le corps humain, l'os le plus long ?
 Le radius | L'humérus | Le fémur | Le cubitus
 Le fémur, l'os de la cuisse. Les trois autres sont des os du bras et de l'avant-bras.
-@56 actualite B
+@56 organisations B
 Où a eu lieu le premier sommet de la Terre en 1992 ?
 Londres | Rio de Janeiro | Buenos Aires | Sao Paulo
 Rio de Janeiro, au Brésil, en juin 1992. La convention de l'ONU sur le climat y a été ouverte à la signature : les COP en découlent.

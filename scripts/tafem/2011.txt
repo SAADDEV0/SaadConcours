@@ -109,7 +109,7 @@ Avec x la part d'un ouvrier : 2x + 3 × 2x + (3x − 8) = 3 440, donc 11x = 3 44
 Si on groupe les salariés d'une entreprise par 18, par 20 ou par 24, il en reste toujours 9. Le nombre de salariés, compris entre 500 et 1 000, est égal à :
 900 | 889 | 789 | 729
 Le nombre moins 9 est un multiple commun de 18, 20 et 24. Leur PPCM est 360. Entre 500 et 1 000, seul 720 convient, et 720 + 9 = 729.
-@28 suites C
+@28 intervalles C
 Dans un livre de 357 pages, combien de chiffres a-t-on écrits pour numéroter toutes les pages ?
 357 | 958 | 963 | 1 263
 Pages 1 à 9 : 9 chiffres. Pages 10 à 99 : 90 × 2 = 180. Pages 100 à 357 : 258 × 3 = 774. Total : 9 + 180 + 774 = 963.
@@ -125,7 +125,7 @@ Brahim passe le concours de l'ENCG. Il a obtenu une moyenne de 8,5 sur 20 aux 4 
 Un homme est surpris par une panne d'électricité au moment où il va chercher des chaussettes dans un tiroir. Il ne dispose d'aucun moyen d'éclairage, mais il sait que ce tiroir renferme dix chaussettes noires et dix chaussettes bleues. Combien doit-il en prendre pour être sûr d'en avoir deux de la même couleur ?
 3 | 5 | 7 | 9
 Dans le pire cas, les deux premières sont de couleurs différentes. La troisième est forcément de la même couleur que l'une des deux.
-@32 suites C
+@32 intervalles C
 Un problème d'imprimante a obligé Anass à numéroter à la main les pages d'un document. Il a écrit en tout 3 773 chiffres. Combien de pages ce document comporte-t-il ?
 1 112 | 1 178 | 1 220 | 1 227
 Les pages 1 à 999 demandent 9 + 180 + 2 700 = 2 889 chiffres. Il en reste 884, soit 884 ÷ 4 = 221 pages à quatre chiffres. Total : 999 + 221 = 1 220.
@@ -137,7 +137,7 @@ c est premier et plus grand que 3, donc impair. Pair + impair + impair donne un 
 Dans une petite ville, la poste assurait la distribution du courrier pour 6 000 familles en 2005, à raison de 400 familles pour un facteur. En 2010, le nombre de facteurs a baissé de 20 % et le nombre de familles a augmenté de 30 % par rapport à 2005. Quel est le pourcentage d'augmentation du nombre de clients par facteur entre 2005 et 2010 ?
 37,50 % | 42,50 % | 50,00 % | 62,50 %
 Le rapport est multiplié par 1,30 ÷ 0,80 = 1,625, soit + 62,5 %. Les nombres 6 000 et 400 ne servent pas.
-@35 partages B
+@35 pourcentages B
 À l'occasion d'une fête scolaire, on a enregistré 160 entrées à 8 DH, 240 à 6 DH et 180 à 5 DH. On a vendu 450 billets de tombola. // La recette est répartie ainsi : 40 % pour la caisse des clubs de l'école, 25 % pour l'association des anciens élèves, 15 % de taxes. Le reste pour l'école est de 1 534 DH. // Quel est le prix d'un billet de tombola ?
 8 DH | 9 DH | 10 DH | 11 DH
 Le reste est 20 % de la recette, donc la recette vaut 1 534 × 5 = 7 670 DH. Les entrées rapportent 1 280 + 1 440 + 900 = 3 620 DH. La tombola : 4 050 ÷ 450 = 9 DH.
@@ -250,7 +250,7 @@ L'Afrique, avec 54 États membres de l'ONU. L'Asie est le continent le plus gran
 En quelle année le Maroc a-t-il présenté le texte intégral du projet d'autonomie du Sahara marocain à l'ONU ?
 2006 | 2007 | 2008 | 2009
 Le 11 avril 2007, l'Initiative marocaine pour la négociation d'un statut d'autonomie est remise au secrétaire général de l'ONU.
-@63 organisations B
+@63 actualite B
 La journée mondiale de lutte contre le cancer est célébrée le :
 1er décembre | 4 février | 8 mars | 22 avril
 Le 4 février. Le 1er décembre est la journée contre le sida, le 8 mars celle des femmes, le 22 avril celle de la Terre.
@@ -335,11 +335,11 @@ Verbe pronominal « se coucher » au passé composé : il s'est couché. On vér
 Une critique fondée sur la raillerie et l'ironie est :
 une satire | une satyre | une sattire | une sattyre
 « Satire », avec un i et un seul t. Un « satyre », avec un y, est un personnage de la mythologie grecque.
-@84 accords B
+@84 nombres B
 Quel est le pluriel de « ayant droit » ?
 des ayant droit | des ayants droit | des ayants droits | des ayant droits
 « Ayant » prend un s, « droit » reste invariable : des ayants droit, des personnes qui ont droit à quelque chose.
-@85 accords A
+@85 nombres A
 Quelle est l'orthographe correcte ?
 Il y a quelque cinq cents ans | Il y a quelques cinq cent ans | Il y a quelque cinq cent ans | Il y a quelques cinq cents ans
 « Quelque » devant un nombre signifie « environ » : il est invariable. « Cent » multiplié et non suivi d'un autre nombre prend un s : cinq cents.
@@ -347,7 +347,7 @@ Il y a quelque cinq cents ans | Il y a quelques cinq cent ans | Il y a quelque c
 Les mots « chêne » et « chaîne » sont :
 des homophones | des synonymes | des pseudonymes | des homographes
 Même prononciation, sens et orthographe différents : homophones. Des homographes s'écrivent de la même façon.
-@87 vocabulaire D
+@87 nombres D
 Tous ces noms s'écrivent toujours au pluriel sauf un, lequel ?
 annales | archives | armoiries | arpèges
 On dit « un arpège », en musique. Annales, archives et armoiries s'emploient au pluriel.

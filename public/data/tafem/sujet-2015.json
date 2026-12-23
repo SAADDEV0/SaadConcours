@@ -405,7 +405,7 @@
       "id": "2015-26",
       "n": 26,
       "epreuve": "problemes",
-      "type": "ensembles",
+      "type": "intervalles",
       "enonce": "Quel est le plus grand nombre de cubes de 1 cm d'arête que l'on peut faire rentrer dans un cube de 6 cm d'arête ?",
       "options": [
         "6",
@@ -420,7 +420,7 @@
       "id": "2015-27",
       "n": 27,
       "epreuve": "problemes",
-      "type": "pourcentages",
+      "type": "partages",
       "enonce": "Un employé est rémunéré pour le quart de son travail au taux horaire plein, et pour le temps restant aux trois quarts du taux plein. Le taux horaire plein est de 66 DH. Quelle est sa rémunération pour 12 heures de travail ?",
       "options": [
         "580,5 DH",
@@ -495,7 +495,7 @@
       "id": "2015-32",
       "n": 32,
       "epreuve": "problemes",
-      "type": "multiples",
+      "type": "suites",
       "enonce": "332 ; 54 ; 92 ; 912 ; 36. Quel est l'intrus ?",
       "options": [
         "332",
@@ -1101,7 +1101,7 @@
       "id": "2015-72",
       "n": 72,
       "epreuve": "francais",
-      "type": "accords",
+      "type": "nombres",
       "enonce": "Quel est le pluriel du mot rouge-gorge ?",
       "options": [
         "rouge-gorges",

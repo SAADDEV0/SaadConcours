@@ -31,7 +31,7 @@ export async function pdfTafem({ etapes, entete, revision = false, numero = (q, 
       corrige.push(`**Question ${n}. ${reponseDe(q)}** ${q.explication} *Méthode : ${typeParCle[q.type].reflexe}*`, "");
     }
   }
-  // Les polices du PDF n'ont ni l'espace fine insécable ni le signe « parallèle ».
-  const net = (l) => l.join("\n").replace(/\u202f/g, "\u00a0").replace(/∥/g, "//");
+  // Les polices du PDF n'ont ni l'espace fine insécable, ni le signe « parallèle », ni la racine.
+  const net = (l) => l.join("\n").replace(/\u202f/g, "\u00a0").replace(/∥/g, "//").replace(/(\d)√/g, "$1 × √").replace(/√(?:\(([^)]*)\)|(\d+))/g, (_, a, b) => `racine(${a || b})`);
   return buildConcoursPdf({ id: "", enonce_md: net(enonce), corrige_md: net(corrige), entete }, undefined, { compress: true });
 }

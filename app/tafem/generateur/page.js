@@ -2,8 +2,10 @@ import { chromeHtml, footerHtml } from "../../_shared/chrome";
 import ChromeInit from "../../_shared/ChromeInit";
 import { breadcrumbJsonLd } from "../../_shared/listingSchema";
 import JsonLd from "../../_shared/JsonLd";
+import Commentaires from "../../_shared/Commentaires";
 import { EPREUVES, typesDe } from "../../../lib/tafem";
 import { MODELES } from "../../../lib/tafemProblemes";
+import { compterStock } from "../../../lib/tafemTirage";
 import { SUJETS, lireBanque, lireTextes, manquantesDe } from "../../../lib/tafemDonnees";
 import TafemClient from "./TafemClient";
 
@@ -20,17 +22,16 @@ export const metadata = {
   title: TITRE,
   description: DESCRIPTION,
   alternates: { canonical: PATH },
-  openGraph: { title: TITRE, description: DESCRIPTION, url: PATH, images: ["/opengraph-image"] },
+  openGraph: { title: TITRE, description: DESCRIPTION, url: PATH },
   twitter: { card: "summary_large_image", title: TITRE, description: DESCRIPTION },
 };
 
 export default function GenerateurTafemPage() {
   const banque = lireBanque();
   const textes = lireTextes();
-  // Nombre de questions en réserve par type (hors problèmes à nombres variables).
-  const comptes = {};
-  for (const q of [...banque, ...textes.flatMap((t) => t.questions)]) comptes[q.type] = (comptes[q.type] || 0) + 1;
-  const total = Object.values(comptes).reduce((a, b) => a + b, 0);
+  // Questions différentes en réserve par type (hors problèmes à nombres variables).
+  const stock = compterStock([...banque, ...textes.flatMap((t) => t.questions)]);
+  const total = Object.values(stock).reduce((n, s) => n + s.tout, 0);
 
   return (
     <>
@@ -52,7 +53,7 @@ export default function GenerateurTafemPage() {
             </p>
             <div className="bac-hero-stats">
               <span className="bac-stat">
-                <strong>{total}</strong> questions
+                <strong>{total}</strong> questions différentes
               </span>
               <span className="bac-stat">
                 <strong>{MODELES.length}</strong> modèles de problèmes à nombres variables
@@ -63,7 +64,7 @@ export default function GenerateurTafemPage() {
             </div>
           </section>
 
-          <TafemClient comptes={comptes} annees={SUJETS.map((s) => s.annee)} manquantes={Object.fromEntries(SUJETS.map((s) => [s.annee, manquantesDe(s.annee)]))} />
+          <TafemClient stock={stock} annees={SUJETS.map((s) => s.annee)} manquantes={Object.fromEntries(SUJETS.map((s) => [s.annee, manquantesDe(s.annee)]))} />
 
           <section className="cd-card tf-prose">
             <h2>Comment s&apos;en servir</h2>
@@ -97,6 +98,8 @@ export default function GenerateurTafemPage() {
               ))}
             </ul>
           </section>
+
+          <Commentaires type="tafem" />
         </div>
       </div>
 
