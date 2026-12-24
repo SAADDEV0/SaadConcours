@@ -673,6 +673,8 @@
         "app/_shared/AdSlot.js",
         "app/_shared/partnerAds.js",
         "app/_shared/ChaineWhatsapp.js",
+        "app/_shared/VideoAnnonce.js",
+        "lib/videoAnnonce.js",
         "app/_shared/boutonFlottant.js",
         "app/_shared/WebVitals.js",
         "app/_shared/EzoicSlot.js",
@@ -688,7 +690,8 @@
       ],
       "recipes": [
         "X3",
-        "X4"
+        "X4",
+        "X6"
       ],
       "links": [
         {

@@ -8,6 +8,7 @@ import "./_shared/space.css";
 import Script from "next/script";
 import { Inter, Inter_Tight, Literata } from "next/font/google";
 import DuaToast from "./_shared/DuaToast";
+import VideoAnnonce from "./_shared/VideoAnnonce";
 import WebVitals from "./_shared/WebVitals";
 import { fabHtml } from "./_shared/boutonFlottant";
 import { getSettings } from "@/lib/store";
@@ -287,6 +288,7 @@ export default async function RootLayout({ children }) {
           <div className="fab-slot" dangerouslySetInnerHTML={{ __html: boutonFlottant }} />
         )}
         <DuaToast />
+        <VideoAnnonce />
         {gaEnabled && <WebVitals />}
         {/* <EmailGateModal /> (app/_shared/EmailGateModal.js) retirée le
            2026-09-24 pour la demande AdSense : une modale qui recouvre la

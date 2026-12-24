@@ -38,7 +38,7 @@ export default async function ConfidentialitePage() {
         <a href="/">Accueil</a> <span>/</span> <span>Confidentialité</span>
       </nav>
       <h1 style={{ fontSize: "1.5rem" }}>Confidentialité</h1>
-      <p style={{ ...P, fontSize: ".85rem" }}>Dernière mise à jour : 23 décembre 2026</p>
+      <p style={{ ...P, fontSize: ".85rem" }}>Dernière mise à jour : 24 décembre 2026</p>
       <p style={P}>
         SaadConcours est un site indépendant, sans compte utilisateur, édité par Saad (voir les{" "}
         <a href="/mentions-legales">mentions légales</a>), responsable des données décrites ici. Voici, précisément, ce
@@ -142,6 +142,17 @@ export default async function ConfidentialitePage() {
         et éviter de compter deux fois la même visite. Le seul cookie déposé par le site lui-même est celui de
         session de l&apos;administrateur, sur l&apos;espace <code>/admin</code> — il n&apos;existe pas pour un
         visiteur normal.
+      </p>
+
+      <h2 style={H2}>Vidéos YouTube</h2>
+      <p style={P}>
+        Le site peut annoncer une vidéo de la chaîne YouTube SaadConcours. Rien n&apos;est chargé depuis YouTube tant
+        que tu ne lances pas la vidéo. Quand tu la lances, le lecteur de YouTube (Google) s&apos;ouvre en mode de
+        confidentialité avancée et traite tes données de connexion selon les{" "}
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+          règles de confidentialité de Google
+        </a>
+        . Ton navigateur retient seulement que tu as déjà vu ou fermé l&apos;annonce.
       </p>
 
       <h2 style={H2}>Hébergement et mesure technique</h2>

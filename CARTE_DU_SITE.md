@@ -1,6 +1,6 @@
 # Carte du site — SaadConcours
 
-> Generated 2026-12-23 by `.claude/skills/carte-du-site/scan.mjs` — **do not edit by hand**.
+> Generated 2026-12-24 by `.claude/skills/carte-du-site/scan.mjs` — **do not edit by hand**.
 > To change the map: edit `.claude/skills/carte-du-site/sections.json`, then run the scan (skill `carte-du-site`).
 > Visual version: `CARTE_DU_SITE.html`. Recipes: `BANQUE_PROMPTS.md` (sommaire) + `recettes/*.md`.
 
@@ -23,10 +23,10 @@
 | **[Plan comptable marocain](#plan-comptable)** | outil | /plan-comptable, /plan-comptable/[classe] | — | — | X5 | 2026-12-12 |
 | **[News / concours ouverts (off the public site)](#news)** | aucun | — | 120 | /admin/annonces | N1 | > 30 d |
 | **[Navigation, design & home](#navigation)** | tous | /, /a-propos +5 | — | — | X1 | 2026-12-23 |
-| **[Monétisation (AdSense/Ezoic, partners, WhatsApp)](#monetisation)** | tous | — | — | /admin/monetisation | X3 X4 | 2026-12-23 |
-| **[Stats, subscribers & KV (D1)](#stats)** | admin | — | — | /admin/abonnes | — | 2026-12-21 |
+| **[Monétisation (AdSense/Ezoic, partners, WhatsApp)](#monetisation)** | tous | — | — | /admin/monetisation | X3 X4 X6 | 2026-12-23 |
+| **[Stats, subscribers & KV (D1)](#stats)** | admin | — | — | /admin/abonnes | — | 2026-12-23 |
 | **[Commentaires & FAQ (questions des élèves)](#commentaires)** | tous | — | 51 | /admin/commentaires | K6 | 2026-12-23 |
-| **[Console /admin](#admin)** | admin | — | — | /admin | — | 2026-12-19 |
+| **[Console /admin](#admin)** | admin | — | — | /admin | — | 2026-12-23 |
 | **[Réseaux sociaux (robot + carrousels)](#social)** | externe | — | — | /admin/social | R1 | 2026-11-25 |
 | **[PDF des pages (studio PDF)](#pdf)** | tous | — | — | /admin/pdf | — | 2026-12-23 |
 | **[Build, déploiement & SEO](#infra)** | tous | — | — | — | P1 M1 M2 S1 | 2026-12-23 |
@@ -139,7 +139,7 @@ Declared links (why) come from `sections.json`; code links are counted imports b
   - → Plan comptable marocain _(code only, 2 imports)_
   - → Prépa ECT / ECS + CNAEM _(code only, 2 imports)_
   - → Cours de Master _(code only, 1 import)_
-  - uses the shared shell: Monétisation (AdSense/Ezoic, partners, WhatsApp) (18)
+  - uses the shared shell: Monétisation (AdSense/Ezoic, partners, WhatsApp) (19)
 - **Monétisation (AdSense/Ezoic, partners, WhatsApp)**
   - → **Stats, subscribers & KV (D1)**: banner views/clicks counted in D1
   - → **Boutique (cahiers PDF via WhatsApp)**: WhatsApp button is the order channel
@@ -235,7 +235,7 @@ Real entrance-exam subjects (Master, Licence d'excellence, Master droit, CNAEM) 
 - **Public pages**: `/concours` `/concours/[id]` `/concours/cnaem` `/concours/droit` `/concours/generateur` `/concours/licence-excellence` `/concours/master/[slug]` `/concours/ville/[ville]`
 - **Admin**: `/admin/concours` `/admin/concours/couverture` `/admin/concours/editer` `/admin/concours/import`
 - **API**: `/api/concours` `/api/concours/[id]` `/api/concours/[id]/corrige`
-- **Data**: `public/data/concours.json` (481) · 2005 assets (images, mirrors…)
+- **Data**: `public/data/concours.json` (481) · 2006 assets (images, mirrors…)
 - **Code** (41 files): `app/_shared/BandeUniversites.js`, `app/_shared/ConcoursLies.js`, `app/_shared/concoursCard.js`, `app/_shared/concoursFormat.js`, `app/_shared/concoursSeo.js`, `app/_shared/genCommun.js`, `app/concours/ConcoursExplorer.js`, `app/concours/ConcoursListing.js`, `app/concours/[id]/ConcoursDetailClient.js`, `app/concours/[id]/opengraph-image.js`, `app/concours/_hub/HubNav.js`, `app/concours/_hub/hub.js` +18
 - **Recipes**: C1 Ajouter N concours depuis internet · C2 Ajouter un concours fourni (photo, PDF, lien) · C3 Rédiger ou refaire un corrigé · C4 Corriger un énoncé / un extrait · C5 Modifier un concours · C6 Supprimer un concours · C7 Concours blanc · C8 Nettoyer / normaliser la base concours · C9 Concours de licence d'excellence · C10 Mise en forme des QCM (options en cases) · C11 Concours de Master en droit · C13 Sujets du CNAEM (classes prépa ECT / ECS)
 - **What you type**: `ajoute 10 concours` · `ajoute 5 concours Marrakech` · `ajoute des concours MRH 2024` · `concours left.md` · `cherche d'autres concours` · `ajoute ce concours`
@@ -427,7 +427,7 @@ The shell every page uses: spaces registry, header/menu/footer, home page, searc
 - **What you type**: `ajoute une section <public>`
 - **Used by**: Cours Licence FSJES (économie-gestion) (40), Concours (sujets réels) (70), Commentaires & FAQ (questions des élèves) (2), Bac Éco & Gestion (41), Blog (guides) (18), Boutique (cahiers PDF via WhatsApp) (15), PDF des pages (studio PDF) (7), QCM / Évaluations (hidden) (20), Stats, subscribers & KV (D1) (4), Console /admin (9), News / concours ouverts (off the public site) (2), Cours de Droit (FR / AR) (30), Cours de Master (28), Plan comptable marocain (11), Prépa ECT / ECS + CNAEM (31), Build, déploiement & SEO (5), Post-bac · TAFEM (29), Réseaux sociaux (robot + carrousels) (1)
 - ⚠️ Add a section = one entry in lib/espaces.js (recipe X1). No 'bientôt' tabs (AdSense).
-- **Last 30 days**: 41 commit(s), last 2026-12-23 — 3d1521f TAFEM : les 4 épreuves bien séparées (sujets et générateur)
+- **Last 30 days**: 42 commit(s), last 2026-12-23 — 752b153 Avis 👎 : pop-up « Pourquoi ? » avec Passer, détail écrit à valider dans les commentaires
 
 ### Monétisation (AdSense/Ezoic, partners, WhatsApp)
 <a id="monetisation"></a>
@@ -437,10 +437,10 @@ Ad slots (one network at a time: adsProvider = adsense | ezoic | none), direct-s
 - **Admin**: `/admin/monetisation` `/admin/reglages`
 - **API**: `/api/track/ad`
 - **Data**: `public/data/settings.json` (102) · 18 assets (images, mirrors…)
-- **Code** (9 files): `app/_shared/AdSlot.js`, `app/_shared/ChaineWhatsapp.js`, `app/_shared/EzoicPrivacy.js`, `app/_shared/EzoicSlot.js`, `app/_shared/WebVitals.js`, `app/_shared/adPlacements.js`, `app/_shared/boutonFlottant.js`, `app/_shared/partnerAds.js`
-- **Recipes**: X3 Emplacements publicitaires (AdSense / Ezoic) · X4 Chaîne WhatsApp sur le site
-- **What you type**: `ajoute un emplacement de pub` · `déplace la pub de X` · `mets la chaîne WhatsApp sur X` · `change le lien de la chaîne`
-- **Used by**: Navigation, design & home (18), PDF des pages (studio PDF) (1), Console /admin (6), Bac Éco & Gestion (4), Blog (guides) (3), Boutique (cahiers PDF via WhatsApp) (4), Concours (sujets réels) (14), Cours Licence FSJES (économie-gestion) (6), Cours de Droit (FR / AR) (6), QCM / Évaluations (hidden) (2), Cours de Master (8), Prépa ECT / ECS + CNAEM (8), Post-bac · TAFEM (6), Build, déploiement & SEO (1)
+- **Code** (11 files): `app/_shared/AdSlot.js`, `app/_shared/ChaineWhatsapp.js`, `app/_shared/EzoicPrivacy.js`, `app/_shared/EzoicSlot.js`, `app/_shared/WebVitals.js`, `app/_shared/adPlacements.js`, `app/_shared/boutonFlottant.js`, `app/_shared/partnerAds.js`, `app/_shared/VideoAnnonce.js`, `lib/videoAnnonce.js`
+- **Recipes**: X3 Emplacements publicitaires (AdSense / Ezoic) · X4 Chaîne WhatsApp sur le site · X6 Annonce d'une vidéo YouTube sur tout le site
+- **What you type**: `ajoute un emplacement de pub` · `déplace la pub de X` · `mets la chaîne WhatsApp sur X` · `change le lien de la chaîne` · `annonce la vidéo YouTube <lien>` · `change la vidéo annoncée`
+- **Used by**: Navigation, design & home (19), PDF des pages (studio PDF) (1), Console /admin (6), Bac Éco & Gestion (4), Blog (guides) (3), Boutique (cahiers PDF via WhatsApp) (4), Concours (sujets réels) (14), Cours Licence FSJES (économie-gestion) (6), Cours de Droit (FR / AR) (6), QCM / Évaluations (hidden) (2), Cours de Master (8), Prépa ECT / ECS + CNAEM (8), Post-bac · TAFEM (6), Build, déploiement & SEO (1)
 - ⚠️ AdSense 'low value content' guard: scripts/audit-contenu.mjs (§1.6).
 - ⚠️ Ad network plan + stop-loss + speed baseline: PLAN_EZOIC.md. WebVitals.js sends real-user LCP/INP/CLS to GA4: check it before and after any ad change.
 - **Last 30 days**: 6 commit(s), last 2026-12-23 — 2e9771d Cours de Master : section cachée et cours pilote « Méthodologie de la recherche et PFE »
@@ -455,7 +455,7 @@ Visitor tracking batched to /api/track/batch → D1 database 'saad-concours-kv' 
 - **Code** (25 files): `.github/workflows/kv-migrate.yml`, `app/_shared/topPdf.js`, `lib/analytics.js`, `lib/auditLog.js`, `lib/kvBridge.js`, `lib/kvD1.js`, `lib/redis.js`, `lib/subscribers.js`, `lib/trash.js`, `scripts/copy-kv.mjs`, `scripts/kv-to-d1.mjs`, `scripts/kvAuth.mjs`
 - **Used by**: Navigation, design & home (2), Bac Éco & Gestion (2), Commentaires & FAQ (questions des élèves) (4), Build, déploiement & SEO (1), Console /admin (7), News / concours ouverts (off the public site) (5), Blog (guides) (2), Concours (sujets réels) (2), Cours Licence FSJES (économie-gestion) (2), QCM / Évaluations (hidden) (2), Monétisation (AdSense/Ezoic, partners, WhatsApp) (1), PDF des pages (studio PDF) (1), Réseaux sociaux (robot + carrousels) (3)
 - ⚠️ Only /api/track/batch is called by visitors. D1 free plan: 100k rows written/day.
-- **Last 30 days**: 10 commit(s), last 2026-12-21 — e0d85fb FAQ des chapitres : « Questions fréquentes » + 10 chapitres les plus visités
+- **Last 30 days**: 11 commit(s), last 2026-12-23 — 752b153 Avis 👎 : pop-up « Pourquoi ? » avec Passer, détail écrit à valider dans les commentaires
 
 ### Commentaires & FAQ (questions des élèves)
 <a id="commentaires"></a>
@@ -465,7 +465,7 @@ Questions/comments block under every chapter (cours, droit, bac, prépa), concou
 - **Admin**: `/admin/commentaires`
 - **API**: `/api/admin/comments` `/api/comments`
 - **Data**: `public/data/faq.json` (51)
-- **Code** (7 files): `app/_shared/Commentaires.js`, `app/_shared/FaqChapitre.js`, `app/admin/_features/Comments.js`, `lib/comments.js`, `lib/avisRaisons.js`
+- **Code** (7 files): `app/_shared/Commentaires.js`, `app/_shared/FaqChapitre.js`, `app/admin/_features/Comments.js`, `lib/avisRaisons.js`, `lib/comments.js`
 - **Recipes**: K6 FAQ d'un chapitre (`ajoute la FAQ du chapitre X` · `FAQ des 10 chapitres les plus visités` · `mets ce commentaire dans la FAQ`)
 - **What you type**: `ajoute la FAQ du chapitre X` · `FAQ des 10 chapitres les plus visités` · `mets ce commentaire dans la FAQ`
 - **Used by**: Navigation, design & home (2), Console /admin (2), Bac Éco & Gestion (2), Blog (guides) (1), Boutique (cahiers PDF via WhatsApp) (1), Concours (sujets réels) (1), Cours Licence FSJES (économie-gestion) (2), Cours de Droit (FR / AR) (2), QCM / Évaluations (hidden) (1), Cours de Master (2), Prépa ECT / ECS + CNAEM (2), Post-bac · TAFEM (4), Stats, subscribers & KV (D1) (1)
@@ -473,7 +473,7 @@ Questions/comments block under every chapter (cours, droit, bac, prépa), concou
 - ⚠️ Detail written in the "Pourquoi ?" pop-up after a 👎 (AvisUtile.js, reasons in lib/avisRaisons.js) is a comment by "Un élève": pending until approved in /admin/commentaires; the reason alone is only a counter (Statistiques › Avis).
 - ⚠️ New page type with comments: add <Commentaires /> AND extend PATH_RE in lib/comments.js.
 - ⚠️ FAQ entries are keyed by the chapter's path: when a chapter title (slug) changes, move its faq.json entries (recipe K6).
-- **Last 30 days**: 5 commit(s), last 2026-12-23 — 2e9771d Cours de Master : section cachée et cours pilote « Méthodologie de la recherche et PFE »
+- **Last 30 days**: 6 commit(s), last 2026-12-23 — 752b153 Avis 👎 : pop-up « Pourquoi ? » avec Passer, détail écrit à valider dans les commentaires
 
 ### Console /admin
 <a id="admin"></a>
@@ -485,7 +485,7 @@ Password-protected console. The browser edits JSON from GitHub's CDN and /api/ad
 - **Code** (94 files): `app/admin/(panel)/layout.js`, `app/admin/_features/Activity.js`, `app/admin/_features/Bac.js`, `app/admin/_features/BoutiquePage.js`, `app/admin/_features/ConcoursPage.js`, `app/admin/_features/ContentEditor.js`, `app/admin/_features/ContentList.js`, `app/admin/_features/Coverage.js`, `app/admin/_features/Dashboard.js`, `app/admin/_features/Import.js`, `app/admin/_features/Monetisation.js`, `app/admin/_features/PdfStudio.js` +48
 - **Used by**: Commentaires & FAQ (questions des élèves) (7), Stats, subscribers & KV (D1) (2), Build, déploiement & SEO (3), Réseaux sociaux (robot + carrousels) (3)
 - ⚠️ Admin pages are prerendered client shells; never read cookies()/headers() server-side.
-- **Last 30 days**: 11 commit(s), last 2026-12-19 — 3c352a8 Monétisation : Ezoic en pilote (maths, compta générale 1) + mesure Web Vitals
+- **Last 30 days**: 12 commit(s), last 2026-12-23 — 752b153 Avis 👎 : pop-up « Pourquoi ? » avec Passer, détail écrit à valider dans les commentaires
 
 ### Réseaux sociaux (robot + carrousels)
 <a id="social"></a>
@@ -535,7 +535,7 @@ next build → prerender-to-assets (pages served as static assets, never via the
 How the project is run: BANQUE_PROMPTS.md (commands → recipes, split into recettes/*.md), README (architecture rules), backlogs, strategy, and this map. Not deployed.
 
 - ⚠️ Content requests go through BANQUE_PROMPTS.md first, then only the recettes/ file of that recipe (CLAUDE.md).
-- **Last 30 days**: 123 commit(s), last 2026-12-23 — 3c47ef7 Corrections d'affichage : gras et tableau cassés, formules Excel, llms.txt et README à jour
+- **Last 30 days**: 124 commit(s), last 2026-12-23 — 752b153 Avis 👎 : pop-up « Pourquoi ? » avec Passer, détail écrit à valider dans les commentaires
 
 ## 6. Drift (code the map does not cover yet)
 

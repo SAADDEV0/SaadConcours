@@ -165,6 +165,19 @@ par numéro (`#c6111`). La recherche du site (`app/recherche/page.js`, famille �
   aux cours de comptabilité (`COURS_LIES`), elles ne les réécrivent pas.
 - Fin : `npm run check`, puis P1.
 
+### X6 — Annonce d'une vidéo YouTube sur tout le site
+Demande de Saad (2026-12-24) : la dernière vidéo de la chaîne `youtube.com/@saadconcours`, annoncée en bas à gauche
+de toutes les pages publiques (`app/_shared/VideoAnnonce.js`, styles `.vid-*` à la fin de `app/globals.css`). Exception
+voulue à la règle X4 (pas de carte flottante) : ne pas en ajouter une deuxième.
+- **Annoncer une autre vidéo** : dans `lib/videoAnnonce.js`, changer `id`, `titre`, `accroche`, `duree`, `image`, et
+  poser la miniature 560×315 en WebP dans `public/images/youtube/<id>.webp`. L'annonce réapparaît alors même chez ceux
+  qui avaient fermé la précédente. `actif: false` la retire partout.
+- **Comportement** : grande carte sur l'accueil et la première page de la visite, vignette ailleurs et dès qu'on
+  descend ; sur téléphone elle s'efface pendant la lecture. Fermée ou regardée = plus affichée pour cette vidéo.
+- Rien n'est chargé depuis YouTube avant le clic (lecteur `youtube-nocookie.com`) : la page `/confidentialite` le dit,
+  garder les deux d'accord.
+- Fin : `npm run check`, puis P1.
+
 ## M. MAINTENANCE
 
 ### M1 — État des lieux du contenu

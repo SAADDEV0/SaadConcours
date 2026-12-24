@@ -74,6 +74,7 @@ redemander ce qui est déjà défini ici.** Ne pose une question que si la recet
 | `ajoute le sujet TAFEM <année>` · `ajoute des questions TAFEM` | [X2](recettes/site.md#x2--tafem-concours-daccès-aux-encg--tafem) |
 | `ajoute un emplacement de pub` · `déplace la pub de X` | [X3](recettes/site.md#x3--emplacements-publicitaires-adsense) |
 | `ajoute le compte X au plan comptable` · `explique le compte X` · `corrige l'intitulé du compte X` | [X5](recettes/site.md#x5--plan-comptable-marocain-plan-comptable) |
+| `annonce la vidéo YouTube <lien>` · `change la vidéo annoncée` · `retire l'annonce vidéo` | [X6](recettes/site.md#x6--annonce-dune-vidéo-youtube-sur-tout-le-site) |
 | `mets la chaîne WhatsApp sur X` · `change le lien de la chaîne` | [X4](recettes/site.md#x4--chaîne-whatsapp-sur-le-site) |
 | `état des lieux` · `audit du contenu` · `qu'est-ce qui manque ?` | [M1](recettes/site.md#m1--état-des-lieux-du-contenu) |
 | `check GEO` · `audit GEO` · `visibilité IA` | [M2](recettes/site.md#m2--audit-geo-moteurs-de-réponse-ia) |
