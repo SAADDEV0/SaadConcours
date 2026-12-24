@@ -31,7 +31,7 @@
 //   ce Worker, qui garde le nom « saad-concours » : rien à reconfigurer.
 
 import { NextRequest, NextResponse } from "next/server";
-import { needsAuth, authorize, loginUrl } from "../lib/adminAuth";
+import { needsAuth, authorize, loginUrl, canonicalPath, pathSegments } from "../lib/adminAuth";
 import { routes } from "./.generated/api-routes.js";
 
 const METHODS = ["GET", "HEAD", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"];
@@ -53,13 +53,7 @@ function populateProcessEnv(env) {
 }
 
 function matchRoute(pathname) {
-  const parts = pathname.split("/").filter(Boolean).map((s) => {
-    try {
-      return decodeURIComponent(s);
-    } catch {
-      return s;
-    }
-  });
+  const parts = pathSegments(pathname);
   for (const route of routes) {
     const params = {};
     let ok = true;
@@ -194,7 +188,9 @@ const worker = {
   async fetch(request, env) {
     populateProcessEnv(env);
     const url = new URL(request.url);
-    const { pathname } = url;
+    // Adresse nettoyée : « /%61pi/… » ou « //api/… » restent ici, derrière le
+    // contrôle de connexion, au lieu de partir vers le Worker Next.js.
+    const pathname = canonicalPath(url.pathname);
 
     const isApi = pathname === "/api" || pathname.startsWith("/api/");
     const isAdmin = pathname === "/admin" || pathname.startsWith("/admin/") || pathname.startsWith("/admin.");
