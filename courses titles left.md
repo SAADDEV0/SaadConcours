@@ -2,18 +2,19 @@
 
 Source : maquette Licence de la FSJES Mohammedia — https://fsjesm.ma/12367-2/
 (15 filières, S1 → S6). Comparaison faite le 2026-11-25 avec `public/data/cours.json` et `public/data/droit.json`.
-Mise à jour le 2026-12-21.
+Mise à jour le 2026-12-24.
 
 Non comptés : modules transversaux (Français, Anglais, Langues étrangères, MTU, Compétences numériques et IA,
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-21) : 19 en Économie-Gestion, 21 en Droit français, 39 en Droit arabe, soit 79 cases non cochées, dont 25 ↔ (≈ 54 vrais cours à écrire).**
+**Reste (2026-12-24) : 18 en Économie-Gestion, 21 en Droit français, 39 en Droit arabe, soit 78 cases non cochées, dont 25 ↔ (≈ 53 vrais cours à écrire).**
 
 ---
 
 ## ✅ Déjà ajoutés depuis la comparaison
 
+- [x] Technologies algorithmiques et logistiques (S6, Commerce international et logistique → filière EIL) — `techalgo_cours`, rédigé le 2026-12-24
 - [x] Introduction au commerce électronique (S5, Commerce et marketing) — `ecommerce_cours`, publié le 2026-11-25
 - [x] Étude de marché (S5, Commerce et marketing) — `etudemarche_cours`, publié le 2026-11-25
 - [x] CRM — Gestion de la relation client (S5, Commerce et marketing) — `crm_cours`, publié le 2026-11-25
@@ -67,7 +68,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [ ] Fondamentaux de la logistique (S5) ↔ `logistiqueint_cours`, `rologistique_cours` : écarté le 2026-11-29
 - [ ] Cadre juridique du commerce international (S5) ↔ Incoterms et crédit documentaire déjà dans `logistiqueint_cours` : écarté le 2026-11-29
 - [ ] Paiements internationaux et gestion des risques (S5) ↔ `logistiqueint_cours` (ch. 6), change dans `tresorerie_cours` : écarté le 2026-11-29
-- [ ] Technologies algorithmiques et logistiques (S6)
+- [x] Technologies algorithmiques et logistiques (S6) — `techalgo_cours` (filière EIL)
 
 ### Économétrie
 - [ ] Tests d'hypothèses (S5) ↔ `echantillonnage_cours` (ch. 6) : écarté le 2026-11-29
