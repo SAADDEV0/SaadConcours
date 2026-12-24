@@ -455,6 +455,13 @@ présenté comme règle marocaine.
   sur les textes officiels, gardés dans `docs/_textes/` : `vienne-1969.txt`, `vienne-1961.txt`, `vienne-1978.txt`,
   `charte-onu-ar.txt`, `statut-cij-ar.txt`, `montego-bay-ar.txt`, `resp-etat-2001.txt` ; Maroc : Constitution (art. 55 et 92),
   lois 37-17 et 38-17 (BO 6870). Les reprendre pour le cours français et le droit international privé.
+- **النشاط الإداري S3 et المالية العامة S3 refaits** (2026-12-24, « refais 2 cours non encore refaits avec leur cahier ») :
+  `action-administrative-ar-s3` et `finances-publiques-ar-s3`, toujours 7 chapitres (adresses gardées), sections ajoutées, 42 exercices et
+  91 QCM chacun. Textes relus : loi organique 130-13 (`docs/_textes/lof-130-13.txt`), décret royal 330-66, loi 62-99, décret 2-22-431,
+  loi organique 113-14, loi 58-25. **À mettre à jour chaque année** dans المالية العامة : barème de l'IR (celui de 2027), taux de l'IS,
+  montants de la loi de finances (2026 : n° 50-25 ; 2027 : n° 60-26). **Erreurs fréquentes des polycopiés** : **5** catégories de comptes
+  spéciaux du Trésor, pas 6 (art. 27) ; pas de virement entre chapitres (art. 45) ; la réquisition du comptable n'est refusée que dans
+  **3** cas (décret royal 330-66, fasl 93) ; bons de commande jusqu'à **500 000 DH** TTC par an.
 - **Textes abrogés corrigés dans 30 cours** (2026-12-22, corrections ponctuelles, titres et adresses inchangés) : loi 58-25 à la
   place du CPC de 1974, des lois 53-95, 41-90, 80-03 et de la procédure de la 42-10 ; loi 36-21 à la place de la 37-99. Attention,
   changer le numéro ne suffit pas, **des règles ont changé** : tribunal de commerce au-delà de **80 000 DH** (art. 35, avant 20 000) ;
