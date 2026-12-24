@@ -8,12 +8,14 @@ Non comptés : modules transversaux (Français, Anglais, Langues étrangères, M
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-24) : 17 en Économie-Gestion (toutes ↔), 20 en Droit français, 38 en Droit arabe, soit 75 cases non cochées, dont 25 ↔ (≈ 50 vrais cours à écrire).**
+**Reste (2026-12-24) : 17 en Économie-Gestion (toutes ↔), 19 en Droit français, 37 en Droit arabe, soit 73 cases non cochées, dont 25 ↔ (≈ 48 vrais cours à écrire).**
 
 ---
 
 ## ✅ Déjà ajoutés depuis la comparaison
 
+- [x] Procédure pénale (S6, Droit privé — Métiers du droit et de la justice) — `procedure-penale-s6`, rédigé le 2026-12-24
+- [x] المسطرة الجنائية (S6, القانون الخاص — المهن القانونية والقضائية) — `procedure-penale-ar-s6`, rédigé le 2026-12-24 (équivalent arabe de `procedure-penale-s6`)
 - [x] Technologies algorithmiques et logistiques (S6, Commerce international et logistique → filière EIL) — `techalgo_cours`, rédigé le 2026-12-24
 - [x] Introduction au commerce électronique (S5, Commerce et marketing) — `ecommerce_cours`, publié le 2026-11-25
 - [x] Management du commerce électronique (S6, Commerce et marketing) — `mgtecommerce_cours`, rédigé le 2026-12-24
@@ -139,7 +141,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] Droit international privé — `droit-international-prive-s5` (S5), rédigé le 2026-12-04
 - [ ] Droits réels ↔ droits réels principaux et accessoires déjà dans `droit-foncier-s4` (ch. 4-7) : renvoi possible
 - [ ] Droit de la preuve et authentification
-- [ ] Procédure pénale
+- [x] Procédure pénale — `procedure-penale-s6` (S6), rédigé le 2026-12-24 sur la loi 22-01 modifiée par la loi 03-23
 - [x] Successions et droits patrimoniaux — `successions-droits-patrimoniaux-s6` (S6), rédigé le 2026-12-21
 - [x] Modes alternatifs de règlement des conflits — `modes-alternatifs-reglement-conflits-s6` (S6), rédigé le 2026-12-06
 - [ ] Déontologie des professions juridiques et judiciaires
@@ -166,7 +168,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] قانون البيئة (S3) — `droit-environnement-ar-s3`, rédigé le 2026-12-03 (version française : `droit-environnement-s3`)
 
 ### القانون الخاص — قانون الأعمال (S5 – S6)
-- [ ] المسطرة الجنائية
+- [x] المسطرة الجنائية — `procedure-penale-ar-s6` (S6, المهن القانونية والقضائية ; en S5 dans قانون الأعمال), rédigé le 2026-12-24 (version française : `procedure-penale-s6`)
 - [ ] قانون صعوبات المقاولة
 - [ ] وسائل الأداء والائتمان
 - [x] قانون الاستهلاك والمنافسة — `droit-concurrence-consommation-ar-s5` (S5, قانون المال والأعمال), rédigé le 2026-12-08 (version française : `droit-concurrence-consommation-s5`)

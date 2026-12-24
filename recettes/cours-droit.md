@@ -416,6 +416,19 @@ présenté comme règle marocaine.
   tribunal du lieu d'ouverture de la succession (art. 302). Successions : la gharrawayn ne joue pas avec l'aïeul ; dans le
   legs obligatoire, compter la mère et le conjoint de l'enfant prédécédé avant d'isoler la part de ses enfants. Un titre d'exercice arabe
   ne doit pas contenir « تصحيح » : `controle-cours.mjs` le prend pour un corrigé.
+- **Vingtième « ajoute 2 cours left »** (2026-12-24) : (1) `procedure-penale-s6` « Procédure pénale » (S6, `prive`, parcours
+  `metiers-droit-justice`), 7 ch. : sources et acteurs, action publique et civile, enquête et garde à vue, instruction et
+  détention, compétence et preuve, jugement, recours et exécution. (2) `procedure-penale-ar-s6` « المسطرة الجنائية » (S6,
+  `prive-ar`, `metiers-juridiques-judiciaires` ; la maquette la met en S5 dans قانون الأعمال), équivalent arabe, noms, dates et
+  montants différents. Texte lu article par article : CPP consolidé au 8 septembre 2025 (Adala). Aucun polycopié marocain en ligne.
+  À retenir (loi 03-23, en vigueur le 8 décembre 2025) : garde à vue 48 h + 24 h, six motifs (66-1), avocat dès la première heure ;
+  instruction **facultative** pour les crimes (83) ; détention pendant l'instruction : délit 1 + 1 mois (176), crime 2 + 2 + 2 mois
+  (177) ; conciliation sans homologation (41-1) ; délais **francs** (750) ; appel et cassation 10 j, procureur général 60 j (402) ;
+  jonction obligatoire pour l'indivisibilité, facultative pour la connexité (255) ; contrainte par corps dès 8 000 DH, exclue à 60 ans.
+  `droit-procedures-ar-s4` (ch. 5 à 7) enseigne encore l'ancien régime (détention, conciliation, instruction obligatoire) : à refaire ;
+  mentions d'instruction obligatoire aussi dans `droit-penal-general-s2`, `droit-penal-general-ar-s2`,
+  `droit-penal-special-ar-s3` et `organisation-judiciaire-s4`. Avant d'écrire, et de nouveau avant d'installer, vérifier
+  `git log` : deux sessions avaient choisi Procédure civile le même jour.
 - **Premier « refais le cours » de Droit** (2026-12-12, « refais le cours Théorie générale du droit constitutionnel (S1) ») :
   réécriture complète de `theorie-generale-droit-constitutionnel-s1` (K3 + §1.9). Plan fixé sur le descriptif national
   (`tcn_droit-prive_fr.pdf`, UMI : I. définition de l'État … VII. révision) : les 7 chapitres publiés gardent leur titre
