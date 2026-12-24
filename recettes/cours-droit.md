@@ -401,7 +401,21 @@ présenté comme règle marocaine.
   d'enregistrement). Parts calculées par un moteur en fractions exactes contrôlé sur les exemples du guide. À retenir : au
   Maroc le **radd profite aussi au conjoint** (art. 349) ; six héritiers jamais totalement évincés (art. 357) ; résultats algériens et
   français écartés. `droit-famille-s3` ch. 7 corrigé au passage (révocation du testament : art. **286**, pas 284 ; forme : art. 296) et
-  relié au nouveau cours. `MOTIFS_DROIT` : 4 sujets « Successions ». Pas encore de version arabe.
+  relié au nouveau cours. `MOTIFS_DROIT` : 4 sujets « Successions ». Version arabe : voir la note suivante.
+- **Dix-neuvième « ajoute 2 cours left »** (2026-12-24) : plus aucune case Économie-Gestion sans ↔, donc deux cours de Droit.
+  (1) `procedure-civile-s5` « Procédure civile » (S5, `prive`, parcours `droit-financier-affaires`), 7 ch. : sources et principes,
+  action, compétence, instance, preuve et incidents, voies de recours, procédures rapides et exécution. Écarté le 2026-12-05
+  faute de texte ; la **loi 58-25** a été lue article par article dans `docs/_textes/adm-58-25.txt`. (2)
+  `successions-droits-patrimoniaux-ar-s6` « المواريث والحقوق المالية » (S6, `prive-ar`, `metiers-juridiques-judiciaires`), 7 ch.,
+  équivalent arabe du cours français (lien et motifs automatiques), noms et montants différents, termes repris de la مدونة.
+  Aucun polycopié, TD ni examen marocain en ligne pour les deux (résultats français, algériens et irakiens écartés).
+  À retenir (58-25) : délais **francs** (art. 602 : notification + durée + 1, report au jour ouvrable) ; opposition 15 j, appel 30 j ;
+  la cour qui annule **juge le fond** (art. 221) ; cassation fermée jusqu'à 30 000 DH et pour les loyers (art. 375) ; petites affaires
+  commerciales au tribunal de première instance **seulement s'il n'y a pas de tribunal de commerce dans le ressort** (art. 31 ; Meknès
+  n'en a plus) ; justice de proximité : **moins de** 5 000 DH ; inventaire de succession dans l'année (art. 300) ; partage devant le
+  tribunal du lieu d'ouverture de la succession (art. 302). Successions : la gharrawayn ne joue pas avec l'aïeul ; dans le
+  legs obligatoire, compter la mère et le conjoint de l'enfant prédécédé avant d'isoler la part de ses enfants. Un titre d'exercice arabe
+  ne doit pas contenir « تصحيح » : `controle-cours.mjs` le prend pour un corrigé.
 - **Premier « refais le cours » de Droit** (2026-12-12, « refais le cours Théorie générale du droit constitutionnel (S1) ») :
   réécriture complète de `theorie-generale-droit-constitutionnel-s1` (K3 + §1.9). Plan fixé sur le descriptif national
   (`tcn_droit-prive_fr.pdf`, UMI : I. définition de l'État … VII. révision) : les 7 chapitres publiés gardent leur titre

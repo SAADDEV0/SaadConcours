@@ -8,7 +8,7 @@ Non comptés : modules transversaux (Français, Anglais, Langues étrangères, M
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-24) : 17 en Économie-Gestion (toutes ↔), 21 en Droit français, 39 en Droit arabe, soit 77 cases non cochées, dont 25 ↔ (≈ 52 vrais cours à écrire).**
+**Reste (2026-12-24) : 17 en Économie-Gestion (toutes ↔), 20 en Droit français, 38 en Droit arabe, soit 75 cases non cochées, dont 25 ↔ (≈ 50 vrais cours à écrire).**
 
 ---
 
@@ -124,7 +124,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] Droit de la propriété intellectuelle (S6, Droit privé — Droit des affaires) — `droit-propriete-intellectuelle-s6`, rédigé le 2026-12-05
 
 ### Droit privé — Droit des affaires (S5 – S6)
-- [ ] Procédure civile — écarté le 2026-12-05 : le nouveau Code (loi 58-25, en vigueur le 24 août 2026) n'a pas pu être relu article par article ; à écrire quand le texte officiel sera accessible
+- [x] Procédure civile — `procedure-civile-s5` (S5), rédigé le 2026-12-24 sur le texte officiel de la loi 58-25
 - [ ] Droit des entreprises en difficulté ↔ prévention, sauvegarde, redressement et liquidation déjà dans `droitaffaires_cours` (ch. 9-10) : renvoi possible
 - [ ] Instruments de paiement et de crédit ↔ lettre de change, billet à ordre et chèque déjà dans `droitaffaires_cours` (ch. 6-7) : renvoi possible
 - [x] Droit de la concurrence et de la consommation — `droit-concurrence-consommation-s5` (S5), rédigé le 2026-12-05
@@ -183,7 +183,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [ ] الحقوق العينية
 - [ ] التوثيق القانوني
 - [ ] فن المرافعة
-- [ ] المواريث والحقوق المالية
+- [x] المواريث والحقوق المالية — `successions-droits-patrimoniaux-ar-s6` (S6, المهن القانونية والقضائية), rédigé le 2026-12-24 (version française : `successions-droits-patrimoniaux-s6`)
 - [x] الوسائل البديلة لتسوية المنازعات — `modes-alternatifs-reglement-conflits-ar-s6` (S6, المهن القانونية والقضائية), rédigé le 2026-12-11 (version française : `modes-alternatifs-reglement-conflits-s6`)
 - [ ] أخلاقيات المهن القانونية والقضائية
 
