@@ -2078,3 +2078,6 @@ button.tf-opt:disabled{cursor:default; opacity:1;}
   .tf-carte .ico-badge{grid-row:auto; margin-bottom:4px;}
   .tf-etapes > div{grid-template-columns:minmax(0, 1fr);}
 }
+
+/* Guide rédigé d'une page d'accueil de matière (GuideHub.js, Bac et prépa). */
+.guide-hub{margin:48px 0; scroll-margin-top:calc(var(--header-h) + 24px);}

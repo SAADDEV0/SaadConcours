@@ -5,6 +5,7 @@ import ChromeInit from "../../_shared/ChromeInit";
 import { breadcrumbJsonLd } from "../../_shared/listingSchema";
 import JsonLd from "../../_shared/JsonLd";
 import ChaineWhatsapp from "../../_shared/ChaineWhatsapp";
+import GuideHub from "../../_shared/GuideHub";
 import { fitTitle, clampDescription } from "../../_shared/seoText";
 import { Icon } from "../../_shared/icons";
 import { PREPA_OPTIONS, prepaOption, prepaModule, prepaModuleHref, prepaOptionHref, prepaExamenPage, prepaOptionOuverte, isPrepaPublie, prepaModuleIcon } from "../../../lib/prepa";
@@ -164,6 +165,8 @@ export default async function PrepaOptionPage(props) {
                 <a href="/concours/cnaem">sujets du CNAEM</a>.
               </p>
             </section>
+
+            <GuideHub path={href} />
 
             <ChaineWhatsapp settings={settings} />
           </main>

@@ -223,7 +223,9 @@
         "lib/bacProgramme.js",
         "lib/bacNationaux.js",
         "lib/bacContenuEffectif.js",
-        "app/_shared/bacSeo.js"
+        "app/_shared/bacSeo.js",
+        "app/_shared/GuideHub.js",
+        "lib/guidesHubs.js"
       ],
       "admin": [
         "/admin/bac",

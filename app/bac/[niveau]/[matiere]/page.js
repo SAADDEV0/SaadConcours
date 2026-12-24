@@ -12,6 +12,7 @@ import BacFiliereChoix from "../../BacFiliereChoix";
 import { Bareme, Chiffres, Partie, PastilleMatiere } from "../../BacUi";
 import { bacMatStyle } from "../../../_shared/categoryStyle";
 import ChaineWhatsapp from "../../../_shared/ChaineWhatsapp";
+import GuideHub from "../../../_shared/GuideHub";
 import { getSettings } from "@/lib/store";
 
 const SITE_URL = "https://www.saadconcours.space";
@@ -187,6 +188,8 @@ export default async function BacMatierePage(props) {
                     </div>
                   </section>
                 ))}
+
+            <GuideHub path={bacMatiereHref(m)} />
 
             {nbExamens > 0 && (
               <section id="examens" className="b2-section">

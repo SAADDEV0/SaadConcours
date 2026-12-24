@@ -197,6 +197,8 @@ ECT économie-droit 2015.
    cours FSJES ne liste aucun sujet du CNAEM. En-tête, exemples et renvois propres à la prépa (pas de
    « voir le cours de Microéconomie du S2 »). Règle 1.6 : rédiger chaque cours à partir du programme et des
    sujets de la prépa, avec son propre plan et ses propres exemples, jamais en copiant un cours FSJES.
+   La page `/prepa/ecs` porte un guide (`lib/guidesHubs.js`, 2026-12-24) : y ajouter chaque nouveau cours ou
+   sujet ECS, et revoir ses coefficients à chaque notice du CNAEM.
    Précédent (2026-11-21) : `analyse-ect` (Mathématiques : Analyse, 4 chapitres : intégrales, deux
    variables, intégrales généralisées et suites d'intégrales, suites récurrentes et séries) et
    `informatique-gestion-ect` (8 chapitres : SI, Merise, relationnel, 3 chapitres SQL, tableur,

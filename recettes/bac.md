@@ -80,6 +80,13 @@ Elles priment sur les manuels et sur le cours FSJES :
 7. Contrôle SEO + système marocain [§1.9](controle-cours.md#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06) :
    `node scripts/controle-cours.mjs /bac/2bac/<slug-matière>` (programme officiel du ministère, barèmes
    et taux de l'année en cours).
+8. **Guide de la page matière** (2026-12-24) : une page matière maigre (moins d'environ 500 mots) reçoit un
+   guide rédigé dans `lib/guidesHubs.js` (clé = chemin de la page, affiché par `app/_shared/GuideHub.js`
+   sous les chapitres). Contenu : comment la matière est notée (source officielle), un exemple traité,
+   les pièges, les liens vers chaque chapitre. **Un plan propre à chaque matière**, jamais un gabarit
+   recopié (règle 1.6). Faits : droit, informatique de gestion, anglais, et `/prepa/ecs`. À tenir à jour :
+   les taux du guide de droit à chaque loi de finances, le tableau « 30 sujets relus » du guide d'anglais
+   quand une session s'ajoute (B2).
 
 ### B2 — Examens nationaux 2ème Bac
 Affichage : **pas de page par examen**. Les PDF sont listés en liens directs dans la section
