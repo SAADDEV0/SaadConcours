@@ -350,6 +350,16 @@ Chaque chapitre = cours → au moins un exercice → correction détaillée.
    `creditbancaire_cours` pour la grille de score, `logicielr_cours`). Chiffres du secteur : rapport 2025 sur la stabilité
    financière (BAM, ACAPS, AMMC). Barème officiel du bonus-malus non trouvé : exemple présenté comme « système d'école ».
    Tous les nombres recalculés par Node. `MOTIFS` : actuariat, séries chronologiques, scoring.
+
+   Précédent : `ajoute 2 cours left` (2026-12-24) → les deux derniers modules sans renvoi d'Économie-Gestion :
+   `techalgo_cours` « Technologies Algorithmiques et Logistiques » (`filiere: "eil"`, `category: "quant"`, 6 ch. : tri et
+   dichotomie, bin packing, SPT/EDD/Johnson, entrepôt, robots, simulation) et `mgtecommerce_cours` « Management du Commerce
+   Électronique » (`filiere: "mac"`, `category: "marketing"`, 6 ch. : stratégie, catalogue et prix, acquisition, opérations,
+   équipe et fraude, développement). Intitulés confirmés par la maquette de la FSJES Mohammedia ; aucun polycopié marocain
+   trouvé pour ces modules : plans bâtis sur ce que le site n'avait pas, avec renvois vers `rologistique_cours`,
+   `silogistique_cours`, `ecommerce_cours`, `marketingop_cours` ch. 8 et `crm_cours`. Chiffres : rapport BAM 2025 sur les
+   moyens de paiement, enquête ANRT 2024. **Il ne reste en Économie-Gestion que des cases ↔** : la prochaine demande
+   « ajoute N cours left » se sert en Droit, sauf si un angle propre est défini pour un ↔.
 2. Plan calqué sur le programme national du module (chapitres réellement enseignés en FSJES).
 3. Rédiger `content` selon la convention ci-dessus (cours complet, pas un résumé).
 4. Si demandé ou si c'est un module prioritaire : faire aussi [K2](#k2--compléter-un-cours-par-chapitres).

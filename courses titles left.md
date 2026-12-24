@@ -8,7 +8,7 @@ Non comptés : modules transversaux (Français, Anglais, Langues étrangères, M
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-24) : 18 en Économie-Gestion, 21 en Droit français, 39 en Droit arabe, soit 78 cases non cochées, dont 25 ↔ (≈ 53 vrais cours à écrire).**
+**Reste (2026-12-24) : 17 en Économie-Gestion (toutes ↔), 21 en Droit français, 39 en Droit arabe, soit 77 cases non cochées, dont 25 ↔ (≈ 52 vrais cours à écrire).**
 
 ---
 
@@ -16,6 +16,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 
 - [x] Technologies algorithmiques et logistiques (S6, Commerce international et logistique → filière EIL) — `techalgo_cours`, rédigé le 2026-12-24
 - [x] Introduction au commerce électronique (S5, Commerce et marketing) — `ecommerce_cours`, publié le 2026-11-25
+- [x] Management du commerce électronique (S6, Commerce et marketing) — `mgtecommerce_cours`, rédigé le 2026-12-24
 - [x] Étude de marché (S5, Commerce et marketing) — `etudemarche_cours`, publié le 2026-11-25
 - [x] CRM — Gestion de la relation client (S5, Commerce et marketing) — `crm_cours`, publié le 2026-11-25
 - [x] علم الإجرام (S4, القانون الخاص) — `criminologie-ar-s4`, publié le 2026-11-25
@@ -93,7 +94,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] Fintech and financial innovations (S6) — `fintech_cours`
 
 ### Commerce et marketing
-- [ ] Management du commerce électronique (S6)
+- [x] Management du commerce électronique (S6) — `mgtecommerce_cours`
 - [ ] Techniques du commerce international (S6, aussi S5 Banque et assurance) ↔ `logistiqueint_cours` : écarté le 2026-11-29
 - [ ] Marketing stratégique (S6) ↔ `marketing_cours` (ch. 3 et 8), `managementstrat_cours` (ch. 5-7) : écarté le 2026-11-29
 
