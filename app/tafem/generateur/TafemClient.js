@@ -307,7 +307,7 @@ export default function TafemClient({ stock, annees, manquantes = {} }) {
   const telecharger = async () => {
     setPdf("en-cours");
     try {
-      await avecFenetrePdf(fabriquerPdf);
+      await avecFenetrePdf(fabriquerPdf, { video: false });
       setPdf("");
     } catch {
       setPdf("erreur");

@@ -2,7 +2,15 @@
 
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { CHAINE_YOUTUBE, VIDEO_ANNONCE as V } from "../../lib/videoAnnonce";
+import {
+  annonceDejaTraitee,
+  EVT_VIDEO_VUE,
+  LECTEUR_VIDEO,
+  LIEN_ABONNEMENT,
+  marquerVideoFermee,
+  marquerVideoVue,
+  VIDEO_ANNONCE as V,
+} from "../../lib/videoAnnonce";
 
 // Annonce de la dernière vidéo YouTube, en bas à gauche de toutes les pages
 // publiques (demande de Saad, 2026-12-24). Le bouton WhatsApp reste à droite.
@@ -14,23 +22,23 @@ import { CHAINE_YOUTUBE, VIDEO_ANNONCE as V } from "../../lib/videoAnnonce";
 //   miniature est servie par le site ;
 // - rendue dans le navigateur, en position fixe : absente du HTML indexé,
 //   aucun décalage de mise en page.
-const CLE = `sc_video_vue:${V.id}`;
 const CLE_VISITE = "sc_video_montree";
 const DELAI_MS = 2500;
 const REPLI_PX = 260;
 
-function lire(stockage, cle) {
+// Une première page de visite, déjà passée ou non (mémoire de l'onglet).
+function visiteCommencee() {
   try {
-    return window[stockage].getItem(cle);
+    return Boolean(sessionStorage.getItem(CLE_VISITE));
   } catch {
-    return null;
+    return false;
   }
 }
-function ecrire(stockage, cle) {
+function commencerVisite() {
   try {
-    window[stockage].setItem(cle, "1");
+    sessionStorage.setItem(CLE_VISITE, "1");
   } catch {
-    // Stockage indisponible : l'annonce reviendra à la page suivante.
+    // Stockage indisponible : la grande carte reviendra à la page suivante.
   }
 }
 
@@ -52,12 +60,12 @@ export default function VideoAnnonce() {
   const cache = !V.actif || !pathname || pathname.startsWith("/admin");
 
   useEffect(() => {
-    if (cache || lire("localStorage", CLE)) return;
+    if (cache || annonceDejaTraitee()) return;
     // Première page de la visite : on laisse lire avant d'annoncer. Ensuite la
     // carte est déjà connue, elle est là tout de suite.
-    const dejaMontree = Boolean(lire("sessionStorage", CLE_VISITE));
+    const dejaMontree = visiteCommencee();
     const t = setTimeout(() => {
-      ecrire("sessionStorage", CLE_VISITE);
+      commencerVisite();
       setGrande(!dejaMontree);
       setReplie(window.scrollY > REPLI_PX);
       setVisible(true);
@@ -68,8 +76,14 @@ export default function VideoAnnonce() {
   useEffect(() => {
     if (!visible) return;
     const surDefilement = () => setReplie(window.scrollY > REPLI_PX);
+    // Vidéo regardée ailleurs (fenêtre du PDF) : la carte n'a plus de raison d'être.
+    const surVue = () => setVisible(false);
     window.addEventListener("scroll", surDefilement, { passive: true });
-    return () => window.removeEventListener("scroll", surDefilement);
+    window.addEventListener(EVT_VIDEO_VUE, surVue);
+    return () => {
+      window.removeEventListener("scroll", surDefilement);
+      window.removeEventListener(EVT_VIDEO_VUE, surVue);
+    };
   }, [visible]);
 
   useEffect(() => {
@@ -77,7 +91,7 @@ export default function VideoAnnonce() {
   }, [lecture]);
 
   const fermer = () => {
-    ecrire("localStorage", CLE);
+    marquerVideoFermee();
     setVisible(false);
   };
 
@@ -97,7 +111,7 @@ export default function VideoAnnonce() {
           <strong>{V.accroche}</strong>
           <div className="vid-actions">
             <button type="button" className="vid-voir" onClick={() => setLecture(true)}>Regarder</button>
-            <a className="vid-abo" href={`${CHAINE_YOUTUBE}?sub_confirmation=1`} target="_blank" rel="noopener">S&apos;abonner</a>
+            <a className="vid-abo" href={LIEN_ABONNEMENT} target="_blank" rel="noopener">S&apos;abonner</a>
           </div>
         </div>
         <button type="button" className="vid-fermer" aria-label="Fermer l'annonce" onClick={fermer}>×</button>
@@ -110,7 +124,7 @@ export default function VideoAnnonce() {
           aria-label="Vidéo SaadConcours"
           onClose={() => {
             setLecture(false);
-            fermer();
+            marquerVideoVue();
           }}
           onClick={(e) => {
             if (e.target === e.currentTarget) e.currentTarget.close();
@@ -119,7 +133,7 @@ export default function VideoAnnonce() {
           <div className="vid-boite">
             <div className="vid-cadre">
               <iframe
-                src={`https://www.youtube-nocookie.com/embed/${V.id}?autoplay=1&rel=0&playsinline=1`}
+                src={LECTEUR_VIDEO}
                 title={V.titre}
                 allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
                 allowFullScreen
@@ -127,7 +141,7 @@ export default function VideoAnnonce() {
               />
             </div>
             <div className="vid-pied">
-              <a className="vid-abo-plein" href={`${CHAINE_YOUTUBE}?sub_confirmation=1`} target="_blank" rel="noopener">S&apos;abonner à la chaîne</a>
+              <a className="vid-abo-plein" href={LIEN_ABONNEMENT} target="_blank" rel="noopener">S&apos;abonner à la chaîne</a>
               <button type="button" className="vid-quitter" onClick={() => dialogue.current?.close()}>Fermer</button>
             </div>
           </div>

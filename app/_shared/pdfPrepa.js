@@ -1,5 +1,6 @@
 import { iconHtml } from "./icons";
 import { formatPrix, produitImage } from "../../lib/boutique";
+import { LECTEUR_VIDEO, LIEN_ABONNEMENT, marquerVideoVue, proposerVideoPdf, VIDEO_ANNONCE } from "../../lib/videoAnnonce";
 
 // Fenêtre « Ton PDF se prépare… » (idée validée par Saad, 21 déc. 2026).
 // Le PDF est fabriqué dans le navigateur et prend quelques secondes : la
@@ -8,6 +9,10 @@ import { formatPrix, produitImage } from "../../lib/boutique";
 //   - le cahier de préparation, quand le module ou le Master en a un ;
 //   - sinon l'examen blanc du module (cours), ou le générateur de concours ;
 //   - pour un sujet du TAFEM, le même sujet à refaire avec chrono et note.
+// Sous cette suite, la dernière vidéo YouTube est proposée une seule fois par
+// élève (24 déc. 2026). Toujours libre : ne JAMAIS faire attendre le PDF contre
+// une vue, YouTube interdit de récompenser le visionnage (vidéo ou chaîne
+// retirée). Voir recettes/site.md, X6.
 // Règles (promotion discrète) : ouverte seulement après un clic sur
 // « Télécharger », jamais de pub dedans (interdit par AdSense/Ezoic dans une
 // fenêtre), le téléchargement n'attend jamais l'élève, et elle se ferme d'un
@@ -29,6 +34,9 @@ const TEXTES = {
     pages: "pages",
     testKicker: "Teste tes connaissances",
     commencer: "Commencer",
+    videoKicker: "Nouveau sur YouTube",
+    regarder: "Regarder",
+    abonner: "S'abonner",
   },
   ar: {
     prep: "ملف PDF قيد التحضير…",
@@ -43,6 +51,9 @@ const TEXTES = {
     pages: "صفحة",
     testKicker: "اختبر معلوماتك",
     commencer: "ابدأ",
+    videoKicker: "جديد على يوتيوب",
+    regarder: "شاهد",
+    abonner: "اشترك",
   },
 };
 
@@ -58,8 +69,8 @@ export function offreCahier(cahier) {
   return {
     type: "cahier",
     href: `/boutique/${encodeURIComponent(cahier.id)}`,
-    // Même titre que la carte du cahier sur la page (CahierCarte).
-    titre: cahier.matiere && !ar ? `Réussir le concours du ${cahier.matiere}` : cahier.titre,
+    // Cahier de Master : même titre que la carte sur la page (CahierCarte).
+    titre: /^Master\b/.test(cahier.matiere || "") && !ar ? `Réussir le concours du ${cahier.matiere}` : cahier.titre,
     contenu: String(cahier.sousTitre || "").split(",")[0].trim(),
     pages: cahier.pages || null,
     prix: formatPrix(cahier.prix, cahier.devise),
@@ -120,6 +131,24 @@ function offreHtml(o, t) {
   </a>`;
 }
 
+function videoHtml(t, ar) {
+  const v = VIDEO_ANNONCE;
+  return `<div class="pdfp-video">
+    <button type="button" class="pdfp-video-img" data-lire-video aria-label="${esc(`${t.regarder} (${v.duree})`)}">
+      <img src="${esc(v.image)}" alt="" width="560" height="315" decoding="async">
+      <span class="pdfp-video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>
+    </button>
+    <div class="pdfp-offre-txt">
+      <span class="pdfp-kicker">${esc(t.videoKicker)}</span>
+      <strong>${esc(v.invitePdf[ar ? "ar" : "fr"])}</strong>
+      <span class="pdfp-video-btns">
+        <button type="button" data-lire-video>${esc(t.regarder)}</button>
+        <a href="${esc(LIEN_ABONNEMENT)}" target="_blank" rel="noopener">${esc(t.abonner)}</a>
+      </span>
+    </div>
+  </div>`;
+}
+
 let ouverte = null;
 
 // Lance `tache` (la fabrication + l'enregistrement du PDF) sous la fenêtre.
@@ -127,7 +156,7 @@ let ouverte = null;
 // d'erreur et d'état « désactivé ». `offre` peut être une promesse (liste des
 // concours : le sujet n'est connu qu'après lecture de concours.json) : la
 // fenêtre s'ouvre tout de suite et la carte s'ajoute dès qu'elle est connue.
-export async function avecFenetrePdf(tache, { offre = null, ar = false } = {}) {
+export async function avecFenetrePdf(tache, { offre = null, ar = false, video = true } = {}) {
   if (typeof document === "undefined") return tache();
   ouverte?.fermer();
   const t = TEXTES[ar ? "ar" : "fr"];
@@ -145,6 +174,7 @@ export async function avecFenetrePdf(tache, { offre = null, ar = false } = {}) {
     </div>
     <div class="pdfp-barre" aria-hidden="true"><span></span></div>
     ${offre && typeof offre.then !== "function" ? offreHtml(offre, t) : ""}
+    ${video && proposerVideoPdf() ? videoHtml(t, ar) : ""}
   </div>`;
   document.body.appendChild(racine);
 
@@ -153,7 +183,9 @@ export async function avecFenetrePdf(tache, { offre = null, ar = false } = {}) {
   const sous = racine.querySelector(".pdfp-sub");
   const icone = racine.querySelector(".pdfp-ic");
   let minuterie = null;
+  const blocVideo = racine.querySelector(".pdfp-video");
   let survol = false;
+  let lecture = false;
 
   function fermer() {
     clearTimeout(minuterie);
@@ -167,19 +199,37 @@ export async function avecFenetrePdf(tache, { offre = null, ar = false } = {}) {
   }
   function armerFermeture() {
     clearTimeout(minuterie);
-    if (!survol) minuterie = setTimeout(fermer, AUTO_CLOSE_MS);
+    if (!survol && !lecture) minuterie = setTimeout(fermer, AUTO_CLOSE_MS);
   }
   const controle = { fermer };
   ouverte = controle;
   if (offre && typeof offre.then === "function") {
     offre
       .then((o) => {
-        if (o && racine.isConnected) boite.insertAdjacentHTML("beforeend", offreHtml(o, t));
+        if (!o || !racine.isConnected) return;
+        if (blocVideo) blocVideo.insertAdjacentHTML("beforebegin", offreHtml(o, t));
+        else boite.insertAdjacentHTML("beforeend", offreHtml(o, t));
       })
       .catch(() => {});
   }
 
+  // La vidéo se lit dans la fenêtre, pendant que le PDF se télécharge. Elle ne
+  // se ferme plus toute seule : l'élève la quitte quand il veut.
+  function lireVideo() {
+    lecture = true;
+    clearTimeout(minuterie);
+    boite.classList.add("pdfp-lecture");
+    blocVideo.innerHTML = `<div class="pdfp-video-cadre"><iframe src="${esc(LECTEUR_VIDEO)}" title="${esc(VIDEO_ANNONCE.titre)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      <span class="pdfp-video-btns"><a href="${esc(LIEN_ABONNEMENT)}" target="_blank" rel="noopener">${esc(t.abonner)}</a></span>`;
+    boite.focus({ preventScroll: true });
+    marquerVideoVue();
+  }
+
   racine.addEventListener("click", (e) => {
+    if (e.target.closest("[data-lire-video]")) {
+      lireVideo();
+      return;
+    }
     if (e.target === racine || e.target.closest(".pdfp-x")) fermer();
   });
   // Pas de fermeture automatique pendant que l'élève lit ou touche la fenêtre.

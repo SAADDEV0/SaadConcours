@@ -174,6 +174,9 @@ voulue à la règle X4 (pas de carte flottante) : ne pas en ajouter une deuxièm
   qui avaient fermé la précédente. `actif: false` la retire partout.
 - **Comportement** : grande carte sur l'accueil et la première page de la visite, vignette ailleurs et dès qu'on
   descend ; sur téléphone elle s'efface pendant la lecture. Fermée ou regardée = plus affichée pour cette vidéo.
+- **Fenêtre du PDF** (`app/_shared/pdfPrepa.js`) : la vidéo y est proposée une seule fois par élève, sous le cahier ou
+  l'examen blanc (texte : `invitePdf`). Le PDF part tout de suite. **Ne jamais obliger à regarder la vidéo pour avoir un
+  PDF** (idée de Saad écartée le 2026-12-24) : YouTube interdit d'échanger une vue contre quoi que ce soit.
 - Rien n'est chargé depuis YouTube avant le clic (lecteur `youtube-nocookie.com`) : la page `/confidentialite` le dit,
   garder les deux d'accord.
 - Fin : `npm run check`, puis P1.
