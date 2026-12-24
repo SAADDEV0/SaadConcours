@@ -425,10 +425,17 @@ présenté comme règle marocaine.
   instruction **facultative** pour les crimes (83) ; détention pendant l'instruction : délit 1 + 1 mois (176), crime 2 + 2 + 2 mois
   (177) ; conciliation sans homologation (41-1) ; délais **francs** (750) ; appel et cassation 10 j, procureur général 60 j (402) ;
   jonction obligatoire pour l'indivisibilité, facultative pour la connexité (255) ; contrainte par corps dès 8 000 DH, exclue à 60 ans.
-  `droit-procedures-ar-s4` (ch. 5 à 7) enseigne encore l'ancien régime (détention, conciliation, instruction obligatoire) : à refaire ;
-  mentions d'instruction obligatoire aussi dans `droit-penal-general-s2`, `droit-penal-general-ar-s2`,
-  `droit-penal-special-ar-s3` et `organisation-judiciaire-s4`. Avant d'écrire, et de nouveau avant d'installer, vérifier
+  L'ancien régime enseigné dans `droit-procedures-ar-s4` et l'instruction dite obligatoire dans quatre autres cours ont été
+  corrigés le même jour (note suivante). Avant d'écrire, et de nouveau avant d'installer, vérifier
   `git log` : deux sessions avaient choisi Procédure civile le même jour.
+- **قانون المساطر S4 refait** (2026-12-24) : `droit-procedures-ar-s4`, toujours 7 chapitres (adresses `chapitre-N` gardées),
+  42 exercices et 84 QCM ; ch. 1 à 4 sur la loi 58-25, ch. 5 à 7 sur la loi 22-01 modifiée par la 03-23. C'est un cours
+  d'**initiation** pour le droit public : renvoyer à `procedure-civile-s5` et `procedure-penale-ar-s6` sans les recopier. Aucun
+  polycopié, TD ni examen marocain en ligne pour ce module. Instruction **facultative** corrigée aussi dans `droit-penal-general-s2`,
+  `droit-penal-general-ar-s2`, `droit-penal-special-ar-s3` et `organisation-judiciaire-s4`. Le CPP consolidé garde à l'art. 73 un
+  renvoi aux crimes où l'instruction serait obligatoire : l'art. 83 n'en prévoit plus.
+  **Piège d'adresse** : un titre arabe de chapitre (`titre` du complément) ne doit contenir **ni chiffre ni lettre latine** ; « 03.23 »
+  avait transformé `/chapitre-5` en `/03-23`. `controle-cours.mjs` ne le signale pas : relire les adresses sur la page du module.
 - **Premier « refais le cours » de Droit** (2026-12-12, « refais le cours Théorie générale du droit constitutionnel (S1) ») :
   réécriture complète de `theorie-generale-droit-constitutionnel-s1` (K3 + §1.9). Plan fixé sur le descriptif national
   (`tcn_droit-prive_fr.pdf`, UMI : I. définition de l'État … VII. révision) : les 7 chapitres publiés gardent leur titre
