@@ -9,6 +9,7 @@ import MathScripts from "../../_shared/MathScripts";
 import CoursDetailClient from "./CoursDetailClient";
 import ConcoursLies from "../../_shared/ConcoursLies";
 import CahierCours, { CahierSide } from "../../_shared/CahierCours";
+import PlanDetaille from "../../_shared/PlanDetaille";
 import AdSlot from "../../_shared/AdSlot";
 import ChaineWhatsapp, { ICONE_WHATSAPP, lienChaine } from "../../_shared/ChaineWhatsapp";
 import { fitTitle, clampDescription, DESCRIPTION_MAX } from "../../_shared/seoText";
@@ -286,6 +287,12 @@ export default async function CoursModulePage(props) {
                 <a href="#chapitres" className="bac-side-link">
                   Chapitres <span>{chapitres.length}</span>
                 </a>
+                <a href="#plan" className="bac-side-link">
+                  Plan détaillé{" "}
+                  <span>
+                    <Icon name="book-open" size={16} />
+                  </span>
+                </a>
                 {annexe && (
                   <a href="#formulaire" className="bac-side-link">
                     Formulaire & conseils{" "}
@@ -391,6 +398,8 @@ export default async function CoursModulePage(props) {
                   </div>
                 </section>
               )}
+
+              <PlanDetaille chapitres={chapitres} hrefChapitre={(ch) => fsjesChapitreHref(c, ch)} />
 
               <ConcoursLies
                 id="concours"

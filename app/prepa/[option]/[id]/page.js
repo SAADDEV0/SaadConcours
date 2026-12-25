@@ -5,6 +5,7 @@ import { chromeHtml, footerHtml } from "../../../_shared/chrome";
 import { renderMarkdownWithMath } from "../../../_shared/mathMarkdown";
 import { breadcrumbJsonLd } from "../../../_shared/listingSchema";
 import JsonLd from "../../../_shared/JsonLd";
+import PlanDetaille from "../../../_shared/PlanDetaille";
 import MathScripts from "../../../_shared/MathScripts";
 import CoursDetailClient from "../../../cours/[id]/CoursDetailClient";
 import AdSlot from "../../../_shared/AdSlot";
@@ -147,6 +148,12 @@ export default async function PrepaModulePage(props) {
                 <a href="#chapitres" className="bac-side-link">
                   Chapitres <span>{chapitres.length}</span>
                 </a>
+                <a href="#plan" className="bac-side-link">
+                  Plan détaillé{" "}
+                  <span>
+                    <Icon name="book-open" size={16} />
+                  </span>
+                </a>
                 {annexe && (
                   <a href="#formulaire" className="bac-side-link">
                     Formulaire & conseils{" "}
@@ -225,6 +232,8 @@ export default async function PrepaModulePage(props) {
                   </div>
                 </section>
               )}
+
+              <PlanDetaille chapitres={chapitres} hrefChapitre={(ch) => prepaChapitreHref(c, ch)} />
 
               <ConcoursLies
                 id="concours"

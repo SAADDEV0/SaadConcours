@@ -15,6 +15,7 @@ import { Icon } from "../../_shared/icons";
 import { offreCahier, offreExamen } from "../../_shared/pdfPrepa";
 import ChaineWhatsapp from "../../_shared/ChaineWhatsapp";
 import CahierCours, { CahierSide } from "../../_shared/CahierCours";
+import PlanDetaille from "../../_shared/PlanDetaille";
 import { cahierDuCours, formatPrix } from "../../../lib/boutique";
 
 const SITE_URL = "https://www.saadconcours.space";
@@ -226,6 +227,12 @@ export default async function DroitModulePage(props) {
                 <a href="#chapitres" className="bac-side-link">
                   Chapitres <span>{chapitres.length}</span>
                 </a>
+                <a href="#plan" className="bac-side-link">
+                  Plan détaillé{" "}
+                  <span>
+                    <Icon name="book-open" size={16} />
+                  </span>
+                </a>
                 {annexe && (
                   <a href="#formulaire" className="bac-side-link">
                     Formulaire & conseils{" "}
@@ -324,6 +331,8 @@ export default async function DroitModulePage(props) {
                   </div>
                 </section>
               )}
+
+              <PlanDetaille chapitres={chapitres} hrefChapitre={(ch) => droitChapitreHref(c, ch)} ar={ar} />
 
               {related.length > 0 && (
                 <section className="bac-semestre">

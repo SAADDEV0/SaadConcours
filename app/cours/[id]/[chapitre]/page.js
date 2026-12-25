@@ -4,12 +4,13 @@ import { getAllBoutique, getAllCours, getSettings } from "@/lib/store";
 import { chromeHtml, footerHtml } from "../../../_shared/chrome";
 import { renderMarkdownWithMath } from "../../../_shared/mathMarkdown";
 import { breadcrumbJsonLd } from "../../../_shared/listingSchema";
+import { avecAncres } from "../../../_shared/ancresCours";
 import JsonLd from "../../../_shared/JsonLd";
 import MathScripts from "../../../_shared/MathScripts";
 import BacQcm from "../../../bac/BacQcm";
 import BacChapitreClient from "../../../bac/BacChapitreClient";
 import { coursCategoryInfo, licenceSemestreLabel } from "../../../../lib/coursTaxonomy";
-import { fsjesModule, fsjesModuleIcon, fsjesChapitreHref, fsjesExamenHref, slugifyTitre } from "../../../../lib/fsjesChapitres";
+import { fsjesModule, fsjesModuleIcon, fsjesChapitreHref, fsjesExamenHref } from "../../../../lib/fsjesChapitres";
 import { concoursDuModule, concoursDuChapitre } from "../../../../lib/concoursParModule";
 import { cahierDuCours } from "../../../../lib/boutique";
 import ConcoursLies from "../../../_shared/ConcoursLies";
@@ -93,27 +94,6 @@ function descriptionSeo(c, ch) {
   return clampDescription(
     `${c.module} (Licence FSJES${c.semestre ? `, ${licenceSemestreLabel(c.semestre)}` : ""}), chapitre ${ch.numero} : ${ch.titre}. Cours, exercices corrigés, résumé et QCM.`
   );
-}
-
-const ENTITES = { "&amp;": "&", "&#39;": "'", "&quot;": '"', "&lt;": "<", "&gt;": ">" };
-
-// Sommaire du chapitre : marked ne pose pas d'id sur les titres, on les ajoute
-// aux <h2> du cours pour des liens d'ancre (et des « Aller à » dans Google).
-function avecAncres(html) {
-  const sommaire = [];
-  const vus = new Set();
-  const out = html.replace(/<h2>([\s\S]*?)<\/h2>/g, (m, inner) => {
-    const texte = inner
-      .replace(/<[^>]+>/g, "")
-      .replace(/&(amp|#39|quot|lt|gt);/g, (e) => ENTITES[e])
-      .trim();
-    let ancre = slugifyTitre(texte) || `section-${sommaire.length + 1}`;
-    while (vus.has(ancre)) ancre = `${ancre}-${sommaire.length + 1}`;
-    vus.add(ancre);
-    sommaire.push({ ancre, texte });
-    return `<h2 id="${ancre}">${inner}</h2>`;
-  });
-  return { html: out, sommaire };
 }
 
 export async function generateMetadata(props) {

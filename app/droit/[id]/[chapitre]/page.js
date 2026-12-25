@@ -17,7 +17,7 @@ import { valeurChapitre } from "../../../../lib/datesContenu";
 import { fitTitle, clampDescription } from "../../../_shared/seoText";
 import { droitLangueInfo, droitRangLabel } from "../../../../lib/droitTaxonomy";
 import { droitModule, droitModuleHref, droitChapitreHref, droitExamenHref, droitModuleIcon, droitOuvert, isDroitPublie, droitEquivalent } from "../../../../lib/droit";
-import { slugifyTitre } from "../../../../lib/fsjesChapitres";
+import { avecAncres } from "../../../_shared/ancresCours";
 import { Icon } from "../../../_shared/icons";
 import CahierCours, { CahierLien, CahierSide } from "../../../_shared/CahierCours";
 import ChaineWhatsapp from "../../../_shared/ChaineWhatsapp";
@@ -108,26 +108,6 @@ function descriptionSeo(c, ch) {
   return clampDescription(
     `${c.module} (licence de Droit${c.semestre ? `, ${c.semestre}` : ""}), chapitre ${ch.numero} : ${ch.titre}. Cours expliqué et exercices corrigés.`
   );
-}
-
-const ENTITES = { "&amp;": "&", "&#39;": "'", "&quot;": '"', "&lt;": "<", "&gt;": ">" };
-
-// Ancres sur les <h2> du cours : sommaire du chapitre (même code que /cours).
-function avecAncres(html) {
-  const sommaire = [];
-  const vus = new Set();
-  const out = html.replace(/<h2>([\s\S]*?)<\/h2>/g, (m, inner) => {
-    const texte = inner
-      .replace(/<[^>]+>/g, "")
-      .replace(/&(amp|#39|quot|lt|gt);/g, (e) => ENTITES[e])
-      .trim();
-    let ancre = slugifyTitre(texte) || `section-${sommaire.length + 1}`;
-    while (vus.has(ancre)) ancre = `${ancre}-${sommaire.length + 1}`;
-    vus.add(ancre);
-    sommaire.push({ ancre, texte });
-    return `<h2 id="${ancre}">${inner}</h2>`;
-  });
-  return { html: out, sommaire };
 }
 
 export async function generateMetadata(props) {

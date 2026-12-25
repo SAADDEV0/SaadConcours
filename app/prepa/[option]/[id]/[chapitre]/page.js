@@ -4,6 +4,7 @@ import { getAllPrepa, getSettings } from "@/lib/store";
 import { chromeHtml, footerHtml } from "../../../../_shared/chrome";
 import { renderMarkdownWithMath } from "../../../../_shared/mathMarkdown";
 import { breadcrumbJsonLd } from "../../../../_shared/listingSchema";
+import { avecAncres } from "../../../../_shared/ancresCours";
 import JsonLd from "../../../../_shared/JsonLd";
 import MathScripts from "../../../../_shared/MathScripts";
 import BacQcm from "../../../../bac/BacQcm";
@@ -18,7 +19,6 @@ import ConcoursLies from "../../../../_shared/ConcoursLies";
 import ChaineWhatsapp from "../../../../_shared/ChaineWhatsapp";
 import { fitTitle, clampDescription } from "../../../../_shared/seoText";
 import { Icon } from "../../../../_shared/icons";
-import { slugifyTitre } from "../../../../../lib/fsjesChapitres";
 import { concoursDuModule, concoursDuChapitre } from "../../../../../lib/concoursParModule";
 import { prepaOption, prepaModule, prepaModuleHref, prepaChapitreHref, prepaExamenHref, prepaOptionHref, prepaOptionOuverte, prepaSlug, prepaModuleIcon, isPrepaPublie } from "../../../../../lib/prepa";
 
@@ -80,26 +80,6 @@ function descriptionSeo(c, ch) {
   if (ch.description) return clampDescription(ch.description);
   const o = prepaOption(c.option);
   return clampDescription(`${c.module} (prépa ${o.court}), chapitre ${ch.numero} : ${ch.titre}. Cours expliqué et exercices corrigés pour le CNAEM.`);
-}
-
-const ENTITES = { "&amp;": "&", "&#39;": "'", "&quot;": '"', "&lt;": "<", "&gt;": ">" };
-
-// Ancres sur les <h2> du cours : sommaire du chapitre (même code que /cours et /droit).
-function avecAncres(html) {
-  const sommaire = [];
-  const vus = new Set();
-  const out = html.replace(/<h2>([\s\S]*?)<\/h2>/g, (m, inner) => {
-    const texte = inner
-      .replace(/<[^>]+>/g, "")
-      .replace(/&(amp|#39|quot|lt|gt);/g, (e) => ENTITES[e])
-      .trim();
-    let ancre = slugifyTitre(texte) || `section-${sommaire.length + 1}`;
-    while (vus.has(ancre)) ancre = `${ancre}-${sommaire.length + 1}`;
-    vus.add(ancre);
-    sommaire.push({ ancre, texte });
-    return `<h2 id="${ancre}">${inner}</h2>`;
-  });
-  return { html: out, sommaire };
 }
 
 export async function generateMetadata(props) {

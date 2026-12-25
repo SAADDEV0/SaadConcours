@@ -2086,3 +2086,8 @@ button.tf-opt:disabled{cursor:default; opacity:1;}
 
 /* Guide rédigé d'une page d'accueil de matière (GuideHub.js, Bac et prépa). */
 .guide-hub{margin:48px 0; scroll-margin-top:calc(var(--header-h) + 24px);}
+
+/* Plan détaillé d'un module (app/_shared/PlanDetaille.js) : un volet par chapitre. */
+.plan-detaille details.fs-sommaire{margin:0 0 10px;}
+.plan-detaille summary{cursor:pointer; margin:0; font-size:.95rem; line-height:1.5;}
+.plan-detaille details[open] > summary{margin-bottom:8px;}
