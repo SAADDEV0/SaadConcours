@@ -67,7 +67,8 @@ Règles des champs :
   nulle part : ni dans `corrige_md`, ni sur la page du concours, ni dans le PDF. Le doublon a été
   retiré le 14 déc. 2026 (8e refus AdSense), puis la dernière ligne « Ce n'est pas la correction
   officielle de la faculté » le 15 déc. 2026 (demande de Saad) : un corrigé ne doute pas de lui-même.
-  Jamais non plus « vérifie avec ton professeur » ou « refais le calcul » dans une réponse. Une note en tête
+  Jamais non plus « vérifie avec ton professeur » ou « refais le calcul » dans une réponse : la formule cache souvent une
+  réponse fausse (2026-12-25 : sur 16 corrigés qui hésitaient, 16 réponses ont changé). Refaire la question, puis trancher. Une note en tête
   (`> …`) ne sert que pour une information utile : durée, sujet au choix, annotations d'un
   candidat sur le scan non reprises, faculté déduite.
 - QCM : pour chaque question, la bonne lettre en gras + justification courte (calcul ou règle).

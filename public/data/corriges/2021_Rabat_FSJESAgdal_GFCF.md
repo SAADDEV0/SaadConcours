@@ -49,7 +49,7 @@
 46. **b.** L'exigibilité de la TVA.
 47. **a.** Aucune réponse n'est valable — *SWOT/FFOM et PESTEL sont des outils d'analyse (respectivement diagnostic interne/externe et analyse macro-environnementale), pas des synonymes de la segmentation stratégique.*
 48. **c.** Des taux admis d'après les usages de chaque profession.
-49. **a.** Comptes de gestion — *la classe 8 porte sur les résultats (soldes de gestion, résultat net de l'exercice), rattachée par extension aux comptes de gestion des classes 6-7 dans certaines présentations pédagogiques ; à confirmer avec ton cours si une distinction plus fine est enseignée.*
+49. **a.** Comptes de gestion : le CGNC range dans les comptes de gestion les classes 6 (charges), 7 (produits) et 8 (résultats). Les comptes de situation occupent les classes 1 à 5.
 50. **b.** Comptes de gestion.
 51. **d.** Le degré d'homogénéité (une fonction homogène de degré 1 = rendements d'échelle constants, >1 = croissants, <1 = décroissants).
 52. **c.** Un financement permanent.

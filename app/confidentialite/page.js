@@ -38,7 +38,7 @@ export default async function ConfidentialitePage() {
         <a href="/">Accueil</a> <span>/</span> <span>Confidentialité</span>
       </nav>
       <h1 style={{ fontSize: "1.5rem" }}>Confidentialité</h1>
-      <p style={{ ...P, fontSize: ".85rem" }}>Dernière mise à jour : 24 décembre 2026</p>
+      <p style={{ ...P, fontSize: ".85rem" }}>Dernière mise à jour : 25 décembre 2026</p>
       <p style={P}>
         SaadConcours est un site indépendant, sans compte utilisateur, édité par Saad (voir les{" "}
         <a href="/mentions-legales">mentions légales</a>), responsable des données décrites ici. Voici, précisément, ce
@@ -173,8 +173,9 @@ export default async function ConfidentialitePage() {
 
       <h2 style={H2}>Contenu et corrigés</h2>
       <p style={P}>
-        Les énoncés sont retranscrits à partir de documents publics. Les corrigés, quand ils existent, sont signalés
-        comme indicatifs — à vérifier avant de s&apos;y fier pour réviser.
+        Les énoncés sont retranscrits à partir de documents publics. Les corrigés sont rédigés sujet par sujet pour
+        SaadConcours ; la méthode est expliquée sur la page <a href="/a-propos">À propos</a>.
+        Une erreur repérée ? Signale-la sur la page <a href="/contact">Contact</a>, elle sera corrigée.
       </p>
 
       <h2 style={H2}>Tes droits</h2>

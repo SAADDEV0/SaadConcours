@@ -267,7 +267,7 @@ L'**article 2 du DOC** exige quatre éléments.
 | **Objet** | Certain et licite : un immeuble et son terrain, pour un prix fixé. |
 | **Cause** | Licite : changer de logement pour l'un, devenir propriétaire pour l'autre. |
 
-**La forme compte aussi.** La vente d'un immeuble doit être écrite, avec date certaine (article 489 du DOC). Depuis la loi 39-08 (article 4), l'acte doit être **authentique** ou rédigé par un avocat agréé près la Cour de cassation, sous peine de nullité.
+**La forme compte aussi.** La vente d'un immeuble doit être écrite, avec date certaine (article 489 du DOC). La loi 39-08 (article 4) va plus loin : l'acte doit être **authentique**, sous peine de nullité. L'acte rédigé par un avocat agréé, encore admis à la date du sujet, ne l'est plus depuis la loi 041-25 (juillet 2026).
 
 **Conclusion.** Le contrat a l'apparence de la validité. Le consentement du vendeur semble toutefois **vicié**, ce qui le rend **annulable**.
 

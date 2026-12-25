@@ -1,5 +1,5 @@
 >
-> QCM de 100 questions à cocher (l'énoncé autorise explicitement de cocher une ou plusieurs cases). Le scan source porte des réponses cochées (cases noircies) pour la quasi-totalité des questions 1 à 86, mais **aucune coche** n'est visible pour les questions 87 à 100 (calculs sur bilan fonctionnel/financier et sur les données de l'entreprise SAD) — ces dernières sont donc recalculées ici quand les données le permettent. Quelques questions portent deux cases cochées à la fois (contradictoires) : signalées au cas par cas. Quelques réponses cochées semblent en désaccord avec la théorie standard (Q4, Q51, Q60, Q61) : la case cochée est donnée **et** l'alternative théorique est signalée — vérifie ces cas précis avec ton cours.
+> QCM de 100 questions à cocher (l'énoncé autorise explicitement de cocher une ou plusieurs cases). Le scan source porte des réponses cochées (cases noircies) pour la quasi-totalité des questions 1 à 86, mais **aucune coche** n'est visible pour les questions 87 à 100 (calculs sur bilan fonctionnel/financier et sur les données de l'entreprise SAD) — ces dernières sont donc recalculées ici quand les données le permettent. Quand une case cochée est fausse, ou quand deux cases sont cochées pour la même question, la bonne réponse est donnée et expliquée (Q4, Q13, Q25, Q38, Q51, Q60, Q61, Q70).
 
 ## Fiscalité (Q1 à Q25)
 
@@ -15,7 +15,7 @@
 10. **a)** Quel que soit le résultat de l'exercice (les 4 acomptes sont dus indépendamment du résultat prévisionnel, avec régularisation en fin d'exercice).
 11. **b)** Pour les opérations commerciales réputées faites au Maroc.
 12. **d)** Les fabricants qui réalisent un chiffre d'affaires annuel inférieur ou égal à 500 000 DH (option pour l'assujettissement à la TVA).
-13. **a)** Ne pas payer la TVA sur achats auprès des fournisseurs — coché sur le scan ; la définition la plus courante de « exonération avec droit à déduction » est plutôt : ne pas facturer la TVA au client tout en conservant le droit de déduire la TVA payée aux fournisseurs (option b). Les deux cases a et b sont d'ailleurs cochées sur le scan — vérifie la définition exacte donnée en cours.
+13. **b)** Ne pas facturer la TVA aux clients : l'opération est exonérée, mais l'entreprise garde le droit de récupérer la TVA payée à ses fournisseurs (cas des exportations). Elle paie donc bien la TVA sur ses achats, ce qui écarte a). *(Les cases a et b sont toutes deux cochées sur le scan.)*
 14. **d)** Aux entreprises exportatrices pour leur opération à l'import (régime suspensif : achats en franchise pour les exportateurs).
 15. **a)** L'encaissement total ou partiel du prix des marchandises, des travaux ou des services (fait générateur de droit commun = encaissement).
 16. **c)** Des opérations exonérées avec droit à déduction (le numérateur du prorata comprend les opérations taxables et les opérations exonérées avec droit à déduction).
@@ -27,7 +27,7 @@
 22. **b)** Des profits fonciers.
 23. **a)** Obligatoirement passibles de l'IS.
 24. **c)** Aux associations de micro-crédit (dons totalement déductibles).
-25. **b)** En fonction de leur bénéfice — coché sur le scan ; à noter que la cotisation minimale se calcule en réalité sur une base de produits (chiffre d'affaires et produits accessoires/financiers), pas sur le bénéfice — vérifie ce point précis avec ton cours.
+25. **a)** En fonction de leur chiffre d'affaires : la base de la cotisation minimale est formée du chiffre d'affaires et des autres produits (CGI, article 144), pas du bénéfice. C'est ce qui la rend due même en cas de déficit. *(La case cochée sur le scan, b), est une erreur.)*
 
 ## Comptabilité générale, analytique et contrôle de gestion (Q26 à Q65)
 
@@ -43,7 +43,7 @@
 35. **d)** Aucune parmi les réponses citées ne convient.
 36. **d)** … à la somme des résultats d'exploitation, financier et exceptionnel (résultat net = somme des trois résultats intermédiaires).
 37. **a)** Fixes.
-38. Deux cases cochées sur le scan (**b** « majoritairement semi-variables » et **c** « variables »), ce qui est contradictoire. Théoriquement, les charges directes suivent plutôt le volume d'activité (**c. variables**) — à confirmer avec ton professeur vu la double coche.
+38. **c)** Variables : les charges directes, comme les matières et la main-d'œuvre de production, suivent en général le volume d'activité. *(Les cases b et c sont toutes deux cochées sur le scan.)*
 39. **b)** À partir du premier du mois de la date d'achat jusqu'à la fin de l'exercice.
 40. **b)** Au cours de l'année.
 41. **c)** Variables.
@@ -78,7 +78,7 @@
 67. **d)** Actifs immatériels (option imprimée deux fois comme « a. » sur le scan — il s'agit bien de la 4ᵉ proposition).
 68. **b)** 20%.
 69. **b)** Facultatif pour installer le contrôle de gestion dans une entreprise.
-70. Deux cases cochées sur le scan (**a** et **b**, contradictoires). La règle généralement enseignée est que les avances et acomptes sur une opération taxable au Maroc sont enregistrés TVA comprise (**b. en prenant en considération la TVA**) — à confirmer avec ton professeur vu la double coche.
+70. **b)** En prenant en considération la TVA : une avance reçue ou versée sur une opération taxable se comptabilise pour son montant TVA comprise. *(Les cases a et b sont toutes deux cochées sur le scan.)*
 71. **b)** Le budget de trésorerie ainsi que les états de synthèse prévisionnels.
 72. **a)** 1/5 du montant du poste clients et comptes rattachés.
 73. **d)** La culture de pommes de terre bio appartient au secteur primaire.
@@ -102,9 +102,9 @@
 88. **c)** 1260 — non coché sur le scan, mais recalculable par la méthode additive : CAF = résultat net (585) + dotations d'exploitation (768) + dotations financières (35) + VNA des immobilisations cédées (240) - reprises d'exploitation (79) - reprises financières (49) - produits de cessions d'immobilisations (240) = 1260.
 89. Non coché sur le scan. Un recalcul partiel donne un Actif Immobilisé retraité proche de 3380 (total des immobilisations nettes 3501, moins les immobilisations en non-valeurs 122 traitées en actif fictif), d'où la réponse **b) 3380 & 6128**, seule proposition compatible avec ce montant (le financement permanent retraité intègre en plus les provisions non justifiées et l'échéancier des dettes de financement de l'annexe).
 90. Non coché sur le scan. La variation brute du capital social (5000 - 3500 = 1500) ne correspond à aucune des 4 propositions telles quelles ; l'énoncé précise que l'augmentation provient de l'incorporation des réserves et du report à nouveau, ce qui suppose un rapprochement plus fin avec l'annexe « Répartition des résultats » que le scan disponible ne permet pas de reconstituer avec certitude.
-91. Non coché sur le scan (nécessite l'actif circulant hors stocks et le passif circulant du bilan financier retraité) — à recalculer avec le bilan fonctionnel/financier complet.
-92. Non coché sur le scan. Avec CAF 2014 = 1260 (Q88) et dettes de financement 2014 = 1900, le ratio brut Dettes de financement / CAF ≈ 1,5, ce qui ne correspond exactement à aucune option — la définition exacte retenue en cours (dettes nettes de disponibilités, capacité de remboursement sur plusieurs exercices, etc.) doit être vérifiée avec ton professeur.
-93. Non coché sur le scan — nécessite le résultat économique et l'actif économique du bilan financier retraité (mêmes réserves qu'aux questions 89 à 92).
+91. **b)** 0,11 : les disponibilités (banques 230 + caisse 113 = 343) sont rapportées aux dettes à moins d'un an. Celles-ci comprennent le passif circulant (1 139 + 579 + 240 + 620 = 2 578), la trésorerie-passif (60 + 22 = 82) et la part des dettes de financement remboursée en 2015 (1 900 − 1 430 = 470), soit 3 130. Ratio = 343 / 3 130 = **0,11**. Avec les créances au numérateur, le ratio dépasserait 1, ce qu'aucune proposition ne prévoit. *(Aucune case cochée sur le scan.)*
+92. **c)** 1,24 : dettes à terme = dettes de financement à plus d'un an (1 430) + provisions pour risques et charges (130) = 1 560 ; CAF 2014 = 1 260 (Q88). Ratio = 1 560 / 1 260 = **1,24** : il faut un peu plus d'une année de CAF pour rembourser. *(Aucune case cochée sur le scan.)*
+93. **a)** 5 % : résultat d'exploitation 2014 = produits d'exploitation (440 + 2 912 + 48 + 595 + 79 = 4 074) − charges d'exploitation (265 + 1 215 + 665 + 312 + 385 + 768 = 3 610) = 464. Rapporté au total de l'actif : 464 / 9 652 = 4,8 %, soit environ **5 %**. *(Aucune case cochée sur le scan.)*
 
 ## Données de l'entreprise SAD (Q94 à Q100)
 

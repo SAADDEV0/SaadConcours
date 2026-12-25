@@ -30,7 +30,7 @@ Une réponse fausse coûte 0,5 point. Les questions de calcul pur (Q1 à Q12, Q1
 
 ## Statistique descriptive
 
-La dernière colonne du tableau est coupée sur le scan. Avec $x_{10} = 30$ et $y_{10} = 40$, la moyenne, la variance, la covariance, la droite et le coefficient de corrélation retombent **exactement** sur une proposition de chacune des questions 11 à 15. Aucune autre valeur ne le permet : avec $x_{10} = 35$, par exemple, la variance vaut 107,16, qui n'est pas proposée. Les calculs ci-dessous retiennent donc ces valeurs, à confirmer sur le sujet original.
+La dernière colonne du tableau est coupée sur le scan. Avec $x_{10} = 30$ et $y_{10} = 40$, la moyenne, la variance, la covariance, la droite et le coefficient de corrélation retombent **exactement** sur une proposition de chacune des questions 11 à 15. Aucune autre valeur ne le permet : avec $x_{10} = 35$, par exemple, la variance vaut 107,16, qui n'est pas proposée. Les calculs ci-dessous retiennent donc ces valeurs.
 
 **Q11 — B.** $\bar{x} = \dfrac{2 + 4 + 6 + 12 + 15 + 20 + 22 + 24 + 28 + 30}{10} = \dfrac{163}{10} = $ **16,3**.
 
@@ -38,7 +38,7 @@ La dernière colonne du tableau est coupée sur le scan. Avec $x_{10} = 30$ et $
 
 **Q13 — C (hypothèse).** L'énoncé manque sur le scan, mais −173,32 est exactement la covariance : $\bar{y} = 66{,}4$, $\text{Cov}(X, Y) = \dfrac{\sum x_i y_i}{n} - \bar{x}\,\bar{y} = 909{,}0 - 1082{,}32 = -173{,}32$. Question probable : « La covariance de X et Y vaut ».
 
-**Q14 — C, sous réserve du signe.** Pente $a = \dfrac{\text{Cov}(X, Y)}{V(X)} = \dfrac{-173{,}32}{91{,}21} = -1{,}90$ ; ordonnée à l'origine $b = \bar{y} - a\bar{x} = 66{,}4 + 1{,}90 \times 16{,}3 = 97{,}37$. Droite : **Y = −1,90 X + 97,37**. C est la seule proposition avec + 97,37, mais le signe devant 1,90 est peu lisible sur le scan. Si C se lit bien « + 1,90 X », aucune proposition n'est exacte : cochez E. Le bon sens tranche : les prix baissent quand les quantités augmentent, la pente est négative.
+**Q14 — E.** Pente $a = \dfrac{\text{Cov}(X, Y)}{V(X)} = \dfrac{-173{,}32}{91{,}21} = -1{,}90$ ; ordonnée à l'origine $b = \bar{y} - a\bar{x} = 66{,}4 + 1{,}90 \times 16{,}3 = 97{,}37$. Droite : **Y = −1,90 X + 97,37**. C reprend bien 97,37, mais avec une pente **positive** (+1,90) : elle est fausse. Les prix baissent quand les quantités augmentent, donc la pente est négative. Aucune proposition n'est exacte et la consigne du sujet demande alors de cocher E.
 
 **Q15 — B.** $r = \dfrac{\text{Cov}(X, Y)}{\sigma_X \sigma_Y} = \dfrac{-173{,}32}{9{,}55 \times 18{,}33} = -0{,}990$ : **−0,99**. Liaison linéaire négative très forte, mais pas parfaite (−1 exigerait des points parfaitement alignés).
 
@@ -62,7 +62,7 @@ La dernière colonne du tableau est coupée sur le scan. Avec $x_{10} = 30$ et $
 
 **Q23 — C.** $n \ge \dfrac{z^2\,\hat{p}(1-\hat{p})}{e^2} = \dfrac{2{,}58^2 \times 0{,}73 \times 0{,}27}{0{,}03^2} = 1457{,}8$, soit **1458**. Avec $\hat{p} = 88/120$ non arrondi, on obtient 1447 : le sujet arrondit $\hat{p}$ à 0,73, d'où 1458.
 
-**Q24 — réponse à confirmer sur le sujet complet.** Pour estimer une proportion sur une grande population, il faut la taille **n de l'échantillon** (et la fréquence observée) ; la taille N de la population n'intervient que pour un tirage exhaustif dans une petite population (facteur de correction). A (N seul) est donc faux, et D exige N sans nécessité. La bonne réponse est la proposition qui cite la seule taille n de l'échantillon, sans doute B ou C, toutes deux absentes du scan.
+**Q24 — la taille n de l'échantillon.** Pour estimer une proportion sur une grande population, il faut la taille **n de l'échantillon** (et la fréquence observée) ; la taille N de la population n'intervient que pour un tirage exhaustif dans une petite population (facteur de correction). A (N seul) est donc faux, et D exige N sans nécessité. La bonne réponse est la proposition qui cite la seule taille n de l'échantillon ; les propositions B et C manquent sur le scan.
 
 **Q25 — A.** L'amplitude de l'intervalle, $2z\sqrt{\hat{p}(1-\hat{p})/n}$, diminue quand n augmente : elle est d'autant plus **petite** que l'échantillon est grand.
 

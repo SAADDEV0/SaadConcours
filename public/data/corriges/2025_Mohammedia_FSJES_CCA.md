@@ -128,7 +128,7 @@ Total du passif hors capital :
 | Impôt sur les bénéfices | 1 350 | Non incorporable (charge fiscale sur le résultat) |
 | Rémunération conventionnelle des capitaux propres | 2 500 | **Charge supplétive** (500 000 × 6 % / 12) |
 
-> ⚠️ *Point à trancher selon la convention retenue par le professeur* : les « Charges d'intérêts » (5 300 DH) sont ici traitées comme incorporables (charge financière normale liée au financement du cycle d'exploitation), par opposition aux « Dotations — charges financières » qui, elles, sont exclues. Si ton cours retient plutôt l'exclusion systématique de toute charge financière (intérêts compris), retrancher 5 300 DH du total calculé au point 7.
+> ⚠️ **Convention retenue** : les « Charges d'intérêts » (5 300 DH) sont ici traitées comme incorporables (charge financière normale liée au financement du cycle d'exploitation), par opposition aux « Dotations — charges financières » qui, elles, sont exclues. Si l'énoncé excluait toutes les charges financières, il faudrait retrancher 5 300 DH du total calculé au point 7.
 
 **4. Montant des charges supplétives = 2 500 DH** (rémunération mensuelle des capitaux propres : 500 000 × 6 % / 12).
 

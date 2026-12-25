@@ -442,6 +442,9 @@ présenté comme règle marocaine.
   d'immeuble, droits réels, promesse de vente et procuration par **acte authentique** seulement ; l'acte à date certaine de l'avocat
   agréé ne suffit plus (de même loi 18-00 art. 12, DOC art. 618-3, loi 51-00 art. 4). Le bail commercial reste à date certaine
   (loi 49-16, art. 3). Leçon : avant de citer un article, chercher dans le BO s'il a été **modifié**, pas seulement si la loi est abrogée.
+  **Étendu à tout le site le 2026-12-25** : 14 cours, 4 corrigés de concours et un article de blog. Une **promesse de vente** ou une
+  **procuration** non authentique est nulle elle aussi : un écrit nul comme vente ne « vaut » donc plus promesse. Le contrat de
+  réservation d'une VEFA (art. 618-3 ter) n'a pas été touché : acte authentique ou à date certaine.
 - **Vingt-deuxième « ajoute 2 cours left »** (2026-12-25) : (1) `conflits-travail-ar-s6` « منازعات الشغل » (S6, `prive-ar`, parcours
   `""` : la maquette le met dans المستشار القانوني للمقاولة et العلاقات المهنية ومناخ الأعمال) ; (2)
   `droit-organisations-internationales-ar-s5` « قانون المنظمات الدولية » (S5, `public-ar`, parcours `""`). 7 chapitres, 42 exercices et

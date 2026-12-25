@@ -1,5 +1,5 @@
 >
-> QCM de 60 questions. Le scan source (`public/images/Agadir/2024_Agadir_FSJES_CCA/`) porte des réponses cochées (trait avant la lettre) pour une partie des questions — utilisées comme base ici, complétées par le raisonnement théorique/calcul pour les questions non cochées sur le scan disponible. Certaines coches semblent en désaccord avec la théorie standard (ex. Q22, Q34, Q41, Q47, Q53) : je donne la réponse cochée **et** signale l'alternative théorique quand il y a doute — vérifie ces cas précis avec ton cours.
+> QCM de 60 questions. Le scan porte des réponses cochées (trait avant la lettre) pour une partie des questions — utilisées comme base ici, complétées par le raisonnement théorique/calcul pour les questions non cochées sur le scan disponible. Quand une case cochée est fausse, la bonne réponse est donnée et l'erreur est expliquée (Q22, Q34, Q41, Q47, Q53).
 
 ## Section 1 — Comptabilité générale
 
@@ -52,7 +52,7 @@
 38. Non cochée — réponse théorique : **b)** Le taux de rentabilité économique.
 39. Coût de revient unitaire à 15 000 unités = 200 + 400 000/15 000 ≈ **c) 227 MAD** *(calcul vérifié).*
 40. **b)** Comparer les performances réelles aux performances prévues.
-41. **b) 200 000 MAD** *(réponse cochée — notre propre calcul, résultat réel 200 000 − résultat prévu 100 000, donne plutôt un écart de 100 000 MAD (option a) ; à repasser avec la méthode vue en cours).*
+41. **a) 100 000 MAD** : résultat prévu = 1 000 000 × 50 % − 400 000 = 100 000 ; résultat réel = 1 200 000 × 50 % − 400 000 = 200 000 ; écart = 200 000 − 100 000 = **100 000 MAD**, favorable. *(La case cochée sur le scan, b), est le résultat réel et non l'écart : c'est une erreur.)*
 42. **b)** (Quantité réelle − Quantité standard) × Coût unitaire standard *(formule standard de l'écart sur quantité).*
 43. Résultat = (5 000 000 × 30 %) − 1 200 000 = **a) 300 000 MAD** *(calcul vérifié).*
 44. **c)** Un écart défavorable (coûts réels supérieurs aux coûts standard).
@@ -61,13 +61,13 @@
 
 ## Section 5 — Management
 
-47. **c)** La méthode des coûts complets *(réponse cochée — mais la définition donnée dans l'énoncé, « coûts en fonction des activités réellement consommées », correspond littéralement à la méthode **d) ABC**, qui est l'objet même de la question ; probable erreur de correction sur le scan source).*
+47. **d)** La méthode ABC (*Activity-Based Costing*) : elle affecte les coûts aux produits selon les activités qu'ils consomment réellement, ce qui est la définition donnée par la question. *(La case cochée sur le scan, c), est une erreur.)*
 48. Non cochée — réponse théorique : **c)** Comme des individus paresseux et évitant les responsabilités (théorie X de McGregor).
 49. Non cochée — réponse théorique : **a)** Créer des conditions favorables pour que les employés s'épanouissent (théorie Y).
 50. **b)** Fixer des objectifs clairs et mesurables pour chaque employé (MPO/MBO de Peter Drucker).
 51. Non cochée — réponse théorique : **d)** Impliquer les employés dans la définition de leurs propres objectifs.
 52. Non cochée — réponse théorique : **c)** Besoins sociaux (d'appartenance) — étape suivante après les besoins de sécurité dans la pyramide de Maslow.
-53. **c)** Henri Fayol, avec une approche basée sur la planification et l'organisation *(réponse cochée — mais l'OST est historiquement attribuée à **a) Frederick Taylor** ; Fayol est associé au management administratif, pas à l'OST — probable erreur de correction sur le scan source).*
+53. **a)** Frederick Taylor, fondateur de l'OST : division du travail et standardisation des tâches pour augmenter la productivité. *(La case cochée sur le scan, c), est une erreur : Fayol a fondé l'administration générale, pas l'OST.)*
 54. **c)** Elle déshumanise les employés en les traitant comme des machines (critique classique de l'OST).
 55. Non cochée — réponse théorique : **a)** Elle guide les décisions de contrôle ou d'autonomie accordée aux employés selon la perception de leur motivation.
 56. Non cochée — réponse théorique : **b)** Influence sur les employés pour atteindre des objectifs communs (leadership transformationnel).

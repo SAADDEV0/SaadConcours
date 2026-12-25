@@ -29,9 +29,9 @@
 | 25 | **D** | Une avance reçue par le fournisseur avant livraison constitue une dette de ce dernier envers son client (obligation de livrer ou de rembourser). |
 | 26 | **C** | Le rabais est accordé sur le prix de vente pour tenir compte d'un défaut de qualité ou de non-conformité. |
 | 27 | **E** | Résultat avant IS = 100 − 34 = 66 ; IS = 66 × 33,33 % = 22 ; Résultat net = 44 ; CAF = 44 + 34 = **78**, absent des propositions (56/64/74/88) : réponse E. |
-| 28 | **E** | Stock moyen (valeur) = 30 j × 1 500 = 45 000 DH ; exprimé en jours de CA HT journalier (4 500) : 45 000 / 4 500 = **10 jours**, absent des propositions (6/12/17/32) — calcul à confronter à la méthode de ton cours. |
+| 28 | **E** | Stock moyen (valeur) = 30 j × 1 500 = 45 000 DH ; exprimé en jours de CA HT journalier (4 500) : 45 000 / 4 500 = **10 jours**, absent des propositions (6, 12, 17 et 32) : la réponse est donc E. |
 | 29 | **A** | Taux de marge brute d'exploitation = EBE / CA HT. |
-| 30 | **C + D** | Résultat courant avant impôt et résultat financier relèvent des SIG *périphériques* (liés au financement/à la fiscalité), pas des SIG centraux (marge commerciale, VA...) — classification à confirmer selon ton support de cours, ce découpage variant parfois d'un manuel à l'autre. |
+| 30 | **C + D** | Résultat courant avant impôt et résultat financier relèvent des SIG *périphériques* (liés au financement/à la fiscalité), pas des SIG centraux, qui décrivent l'exploitation (marge commerciale, valeur ajoutée). Les deux propositions sont donc fausses. |
 | 31 | **C + D** | Symétriquement à la Q30 : résultat courant avant impôt et résultat financier sont bien des SIG périphériques. |
 | 32 | **A + D** | BFR < FRNG ⇒ trésorerie nette (FRNG − BFR) positive ⇒ équilibre financier respecté : les deux formulations décrivent la même situation. |
 | 33 | **C** | Le seuil de rentabilité est un outil d'exploitation (calcul de la marge de sécurité), pas un critère de rentabilité d'un investissement (contrairement à la VAN, au TRI, au cash-flow). |

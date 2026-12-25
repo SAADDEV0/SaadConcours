@@ -63,7 +63,7 @@
 60. **A.** Impact négatif sur la valeur actionnariale (risque d'un contrôle interne défaillant).
 61. **B.** Un audit obligatoire (audit légal).
 62. **C.** Obligation de moyens (audit légal).
-63. **C.** Quatre années (durée du mandat CAC selon le scan — vérifie ce chiffre avec la loi en vigueur dans ton cours, certaines sources indiquent trois ans).
+63. **D.** Aucune bonne réponse : l'assemblée générale ordinaire nomme le commissaire aux comptes pour **trois exercices** (loi 17-95, article 163). Seul le premier commissaire, désigné à la création de la société, est limité à un exercice. *(La case cerclée sur le scan, C, est fausse.)*
 64. **B.** Des dirigeants : une confirmation **interne** s'obtient auprès de la direction (lettre d'affirmation) ; les clients et les fournisseurs sont des tiers, auprès desquels l'auditeur mène des confirmations **externes**. *(La case cerclée sur le scan, A, est fausse.)*
 65. **B.** Bilan et CPC (croisement d'informations pour détecter des anomalies).
 66. **D.** Le fait de déterminer scientifiquement la meilleure façon de procéder pour produire (« one best way »).

@@ -4,7 +4,7 @@
 ## Comptabilité générale et immobilisations (Q1 à Q20)
 
 1. **a.** La partie double est une règle comptable fondamentale.
-2. **a.** (réponse cochée sur le scan : leur date de facturation). *Attention, cette réponse est contestable : la théorie standard rattache plutôt la séparation des exercices, pour les biens, à leur date de livraison (transfert de propriété/risque), soit l'option **c** — vérifie avec ton cours.*
+2. **c.** Leur date de livraison : le principe de séparation des exercices rattache un bien à l'exercice où il est livré, même si la facture arrive plus tard (compte « factures non parvenues »). *(La réponse cochée sur le scan, a., est une erreur.)*
 3. **c.** Le principe de séparation des exercices.
 4. **c.** Les frais d'actes (composante des frais d'acquisition inscrits en non-valeurs) — le scan porte aussi une marque sur **b** (les frais de montage), qui est également une composante réelle des frais d'acquisition ; seule **c** est entourée d'un cercle.
 5. **c.** Les créances de l'actif immobilisé (les avances sur immobilisations sont des créances immobilisées).

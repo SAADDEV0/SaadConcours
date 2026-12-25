@@ -1,5 +1,5 @@
 >
-> QCM de 160 questions, une seule bonne réponse par question (barème : +1 point si juste, 0 sinon). Correction établie à partir d'un corrigé publié en ligne (réponses surlignées en jaune sur le scan). Sur 160 questions, 144 réponses surlignées sont cohérentes avec la théorie comptable/financière/économique standard et sont reprises telles quelles ci-dessous avec une brève justification. Une quinzaine de cas sont signalés explicitement : soit parce que le corrigé source lui-même indique une incertitude (« aucune réponse », note manuscrite ajoutée), soit parce que la case cochée semble contredire la théorie standard — dans ces cas, la case cochée est donnée **et** l'alternative théorique est signalée pour vérification avec le cours. Deux questions (101/102 et 59/60) sont de simples reformulations l'une de l'autre avec des lettres permutées : cohérentes entre elles.
+> QCM de 160 questions, une seule bonne réponse par question (barème : +1 point si juste, 0 sinon). Correction établie à partir d'un corrigé publié en ligne (réponses surlignées en jaune sur le scan). Sur 160 questions, 144 réponses surlignées sont cohérentes avec la théorie comptable/financière/économique standard et sont reprises telles quelles ci-dessous avec une brève justification. Une quinzaine de cas sont signalés explicitement : soit parce que le corrigé source lui-même indique une incertitude (« aucune réponse », note manuscrite ajoutée), soit parce que la case cochée semble contredire la théorie standard — dans ces cas, l'écart est expliqué dans la réponse. Deux questions (101/102 et 59/60) sont de simples reformulations l'une de l'autre avec des lettres permutées : cohérentes entre elles.
 
 ## Comptabilité générale, classes comptables et bilan (Q1 à Q46)
 
@@ -47,7 +47,7 @@
 42. **b.** Les créances envers les organismes sociaux relèvent de la classe 3 (autres débiteurs, actif circulant).
 43. **d.** La quasi-liquidité (titres et valeurs de placement) est classée en classe 3, pas en trésorerie.
 44. **c.** La variation des stocks de produits est un compte de produits (classe 7, compte 713).
-45. **b.** Réponse cochée : « Produits & charges ». **À nuancer** : dans le CGNC, la variation des stocks de marchandises (compte 6114) est en principe une charge soustractive isolée, alors que la variation des stocks de produits (compte 713) est un produit — la formulation « produits & charges » pour les marchandises spécifiquement est surprenante ; vérifie ce point avec ton cours.
+45. **d.** Charges : la variation des stocks de marchandises (compte 6114) corrige les achats revendus, c'est donc un compte de charges. C'est la variation des stocks de **produits** (compte 713) qui figure dans les produits. *(La réponse surlignée dans le corrigé publié en ligne, b., est une erreur.)*
 46. **d.** Les avances versées (à un fournisseur) sont des créances.
 
 ## Analyse financière, choix d'investissement, marché financier et trésorerie (Q47 à Q72)
@@ -91,7 +91,7 @@
 80. **b.** Numérateur du prorata de déduction = opérations taxables + opérations exonérées avec droit à déduction.
 81. **a.** Intérêts des comptes courants d'associés déductibles si le capital social est entièrement libéré.
 82. **c.** Les revenus des certificats de Sukuk sont soumis à la retenue à la source.
-83. **a.** Réponse cochée : « produits de placements à revenu variables » soumis à la retenue à la source. En droit fiscal marocain, la retenue à la source de l'art. 174 CGI vise historiquement en premier lieu les **produits de placements à revenu fixe** (comme les intérêts), les revenus d'actions (à rendement variable) faisant l'objet d'une retenue distincte sur les dividendes — la formulation reste discutable, à confirmer avec ton cours.
+83. **a.** Les produits de placements à revenu variable : les dividendes et revenus assimilés versés par une société soumise à l'IS supportent une retenue à la source (CGI, articles 13 et 158). Les plus-values, les profits sur terrains et le chiffre d'affaires à l'export n'en supportent pas.
 84. **c.** Le déficit lié à des amortissements est reportable sans limitation de durée (règle spéciale du CGI, à la différence du déficit d'exploitation ordinaire, limité à 4 exercices).
 85. **a.** Réponse cochée : « Obligatoirement passibles de l'IS », avec une note ajoutée sur le scan lui-même : **« (Non déductibles) »**. Cette annotation du corrigé source indique que la règle réelle est plutôt que ces charges à caractère de libéralité sont **non déductibles fiscalement** (réintégrées au résultat fiscal) — une formulation qu'aucune des 4 options ne reprend explicitement. Ambiguïté à signaler telle quelle.
 86. **c.** Les amendes pour infractions aux dispositions législatives ou réglementaires sont des charges non déductibles.
