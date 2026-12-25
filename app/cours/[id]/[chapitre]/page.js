@@ -77,6 +77,7 @@ function titreSeo(c, ch, list = []) {
   const unique = !fsjesModule(c).chapitres.some((k) => k.slug !== ch.slug && teteDe(k.titre) === tete);
   const court = tete.length >= 10 && tete !== ch.titre && unique ? tete : null;
   return fitTitle([
+    ch.titreGoogle,
     `${ch.titre} : cours et exercices corrigés — ${c.module}${sem}`,
     !partage && `${ch.titre} : cours et exercices corrigés`,
     `${ch.titre} — ${c.module}${sem}`,

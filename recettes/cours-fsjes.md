@@ -511,6 +511,17 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   `Analyse Financière S4 refaits et fais cahier de preparation` (2026-12-23) → `analysefin_cours` (commit 716a07f), 10 chapitres
   gardés avec leurs identifiants, puis le premier cahier du module (V2). Le cahier reprend les chapitres du cours et y renvoie,
   avec des entreprises et des chiffres nouveaux.
+- **Taux de l'année (loi de finances)** — passage au barème 2027 fait le 2026-12-25 (LF n° 60-26, BO 7568 bis du
+  11 décembre 2026). À refaire chaque décembre, dans cet ordre : `fiscalite_cours` (ch. 1, 4, 6, 7, formulaire),
+  `fiscalite2_cours` (tous les chapitres sauf 8), `grh_cours` ch. 5, `comptasoc_cours` ch. 3, `entrepreneuriat_cours` ch. 4,
+  `ecomaroc_cours` ch. 7, leurs compléments `lib/fsjesContenu/`, puis le Bac (`2bac/droit-1.js`), `lib/guidesHubs.js` et
+  `finances-publiques-ar-s3`. 2027 : IR 60 000 / 80 000 / 100 000 / 180 000 à 0, 10, 20, 34, 37 % (− 6 000, 14 000, 28 000,
+  33 400) ; charges de famille 700 DH, plafond 4 200 ; frais professionnels 45 %, plafond 35 000 ; intérêts d'un particulier
+  28 % (26 en 2028, 24, 22, puis 20 en 2031) ; même client CPU / auto-entrepreneur 20 % au-delà de 100 000 ; dispense de
+  retenue sur loyers 60 000 ; profits fonciers exonérés jusqu'à 200 000 ; retraite 18 % du RGI. Dividendes : le taux suit
+  l'**exercice d'origine** des bénéfices (10 % à partir de ceux de 2026), pas la date du versement. Barèmes différents déjà
+  votés pour 2028, 2029, 2030 et 2031. Le BO arabe s'extrait mal avec `pdftotext` : rendre les pages en images.
+  Titre Google d'un chapitre trop long : champ facultatif `titreGoogle` (≤ 65 caractères) dans `lib/fsjesContenu/`.
 - Modifier : éditer `content` (respecter la convention), ou le fichier de compléments, puis
   contrôle [§1.9](controle-cours.md#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06)
   (`node scripts/controle-cours.mjs <id>`) : une réécriture est l'occasion de remettre les chiffres
