@@ -213,7 +213,7 @@
   "ezoicDroitChapitrePlaceholder": "",
   "ezoicArticleBottomEnabled": false,
   "ezoicArticleBottomPlaceholder": "",
-  "exposesActif": true,
+  "exposesActif": false,
   "exposePrix": 250,
   "exposePages": 40
 }
