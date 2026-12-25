@@ -1,5 +1,6 @@
-import { getPublicConcours, getAllCours, getAllDroit, getAllPrepa, getAllMaster, getPublicQuiz, getAllBlog, getAllBoutique } from "@/lib/store";
+import { getPublicConcours, getAllCours, getAllDroit, getAllPrepa, getAllMaster, getPublicQuiz, getAllBlog, getAllBoutique, getSettings } from "@/lib/store";
 import { isProduitVisible } from "@/lib/boutique";
+import { EXPOSES_HREF, offreExposes } from "@/lib/exposes";
 import { findDuplicateBlogIds } from "@/lib/blogDuplicates";
 import { BAC_NIVEAUX, bacMatieres, bacMatiereHref, bacChapitreHref, bacFiliereHref } from "@/lib/bacProgramme";
 import { getBacMatiereEffectif } from "@/lib/bacContenuEffectif";
@@ -49,7 +50,7 @@ export default async function sitemap() {
   // Fetched up front because the listing routes below now carry a real
   // lastModified derived from the freshest item they actually list — same
   // rule as the per-item entries: only emit a date when it's true.
-  const [concours, cours, droit, prepa, master, quiz, blog, boutique] = await Promise.all([
+  const [concours, cours, droit, prepa, master, quiz, blog, boutique, settings] = await Promise.all([
     getPublicConcours().catch(() => []),
     getAllCours().catch(() => []),
     getAllDroit().catch(() => []),
@@ -58,6 +59,7 @@ export default async function sitemap() {
     getPublicQuiz().catch(() => []),
     getAllBlog().catch(() => []),
     getAllBoutique().catch(() => []),
+    getSettings().catch(() => null),
   ]);
 
   // Une liste change quand un sujet s'ajoute (date_ajout) ou qu'une de ses
@@ -99,6 +101,8 @@ export default async function sitemap() {
     ...(contenuOuvert("qcm") ? [{ path: "/evaluation", changeFrequency: "weekly", priority: 0.8 }] : []),
     // Boutique vide = page « bientôt » : hors sitemap tant qu'aucun cahier n'est publié.
     ...(produits.length ? [{ path: "/boutique", changeFrequency: "weekly", priority: 0.7, lastModified: latestDate(produits, "dateAjout") }] : []),
+    // Exposés sur commande : page fermée (404) quand le service est coupé dans la console.
+    ...(offreExposes(settings).actif ? [{ path: EXPOSES_HREF, changeFrequency: "monthly", priority: 0.5 }] : []),
     // Hubs par ville et par master (lib/concoursHubs.js) : aussi frais que le
     // plus récent de leurs sujets.
     ...villeHubs(concours).map((v) => ({ path: villeHref(v.ville), changeFrequency: "weekly", priority: 0.8, lastModified: concoursDate(v.sujets) })),

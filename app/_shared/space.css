@@ -703,6 +703,11 @@
   .shop-blocs strong{font-size:.9rem;}
   .shop-blocs li > span:not(.shop-bloc-head){grid-column:2;}
 }
+/* Exposés sur commande (app/boutique/exposes) : couverture au format A4, étapes sans liste. */
+.shop-expose-cover{aspect-ratio:1000/1414; background:#fff;}
+.shop-expose-etape h3{display:flex; align-items:center; gap:8px;}
+.shop-expose-etape h3 .ic-wrap{color:var(--accent);}
+.shop-expose-etape > p{margin:0;}
 /* Annonce du cahier sur les pages de cours (CahierCours.js). */
 .sp-cahier{display:flex; align-items:flex-start; gap:18px; padding:18px 20px; margin-bottom:28px; scroll-margin-top:calc(var(--header-h) + 20px); border-radius:var(--radius-lg); background:var(--accent-dim); border:1px solid color-mix(in srgb, var(--accent) 25%, transparent);}
 .sp-cahier.compact{margin-top:24px; padding:14px 16px; gap:14px;}

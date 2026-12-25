@@ -23,7 +23,7 @@ redemander ce qui est déjà défini ici.** Ne pose une question que si la recet
 > | [`recettes/evaluations.md`](recettes/evaluations.md) | E1, E2, E3 exercices corrigés |
 > | [`recettes/blog.md`](recettes/blog.md) | A1, A2, A3 |
 > | [`recettes/news.md`](recettes/news.md) | N1 |
-> | [`recettes/boutique.md`](recettes/boutique.md) | V1 fiche boutique, V3 posters |
+> | [`recettes/boutique.md`](recettes/boutique.md) | V1 fiche boutique, V3 posters, V5 exposés sur commande |
 > | [`recettes/cahier-pdf.md`](recettes/cahier-pdf.md) | V2 cahier de module en PDF |
 > | [`recettes/cahier-master.md`](recettes/cahier-master.md) | V4 cahier de concours de Master |
 > | [`recettes/reseaux.md`](recettes/reseaux.md) | R1 carrousels |
@@ -67,6 +67,7 @@ redemander ce qui est déjà défini ici.** Ne pose une question que si la recet
 | `fais un cahier de préparation de <module>` · `cahier à vendre` · `exemplaire au nom de X` | [V2](recettes/cahier-pdf.md#v2--cahier-payant-en-pdf) |
 | `fais le poster du cahier X` · `change le poster` | [V3](recettes/boutique.md#v3--posters-dun-cahier) |
 | `cahier de préparation au concours du Master X` · `fais le même cahier Master pour X` · `fais comme le cahier CCA pour le Master X` | [V4](recettes/cahier-master.md#v4--cahier-de-préparation-à-un-concours-de-master--cahier-master-cca---fais-le-même-pour-le-master-x-) |
+| `change le prix des exposés` · `ferme / rouvre les exposés` · `change l'exemple d'exposé` | [V5](recettes/boutique.md#v5--exposés-sur-commande) |
 | `poste les concours` · `prépare les posts Instagram / Facebook` · `carrousels de la semaine` | [R1](recettes/reseaux.md#r1--carrousels-instagram--facebook-des-concours) |
 | `on commence une vidéo sur …` · `voilà l'audio` · `idées de vidéos` · propriétés d'une vidéo | voir [`promo-video/BANQUE_PROMPTS_VIDEO.md`](promo-video/BANQUE_PROMPTS_VIDEO.md) (script ElevenLabs puis stop ; vidéo à l'arrivée de l'audio) |
 | `supprime X` (sans préciser le type) | [S1](recettes/site.md#s1--suppression-générique) |

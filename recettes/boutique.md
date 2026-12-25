@@ -1,5 +1,5 @@
 <!-- Partie de la banque de prompts. Sommaire et règles communes (§1) : ../BANQUE_PROMPTS.md (à lire d'abord). -->
-> V. Boutique : V1 (fiche boutique), V3 (posters). Le PDF d'un cahier de module : `recettes/cahier-pdf.md` (V2) ; cahier de concours de Master : `recettes/cahier-master.md` (V4).
+> V. Boutique : V1 (fiche boutique), V3 (posters), V5 (exposés sur commande). Le PDF d'un cahier de module : `recettes/cahier-pdf.md` (V2) ; cahier de concours de Master : `recettes/cahier-master.md` (V4).
 > Sommaire, règles communes (§1) et publication (P1) : [`BANQUE_PROMPTS.md`](../BANQUE_PROMPTS.md).
 
 ## V. BOUTIQUE (cahiers commandés sur WhatsApp)
@@ -32,3 +32,12 @@ Commande : « fais le poster du cahier X », « change le poster ». Fichier : `
 - Textes : livraison « PDF envoyé sur WhatsApp » (jamais « par e-mail »), pas d’emoji, pas de mention de l’IA.
 - Cahier Master (V4, `docs/cahier-master-cca/marketing/render.mjs`) : cases « N concours corrigés · 450 QCM corrigés · N QCM d'annales · N modules classés » (jamais « 450 QCM par module ») ; message du QR court, « Je veux le cahier Master X (130 DH) », sinon le QR est trop dense ; titre de la story à 84 px pour que « du » ne reste pas seul sur sa ligne (corrigé le 2026-12-02, couverture boutique passée en `couverture-v2.webp`).
 - Relire chaque image (chevauchement, texte coupé, QR qui touche le bord) ; Saad doit scanner le QR avec son téléphone avant de publier (non testable ici).
+
+### V5 — Exposés sur commande
+Commandes : « change le prix des exposés », « ferme / rouvre les exposés », « change l'exemple d'exposé ». Demande de Saad du 2026-12-25 : service sur le site et dans EnvoiPdf, **payé en deux fois**.
+- **Règle** : 1er paiement (moitié) → partie 1 (moitié des pages) → 2e paiement → partie 2. Base : 250 DH pour 40 pages, donc 125 DH / 20 pages puis 125 DH / 20 pages. **Le prix change d'un sujet à l'autre** : le site affiche la base, le prix exact se fixe sur WhatsApp.
+- **Site** : `/boutique/exposes` (`app/boutique/exposes/page.js`, statique), lien unique en bas de `/boutique`, réglages `exposePrix`, `exposePages`, `exposesActif` de `settings.json` (console › Contenu › Boutique, carte « Exposés sur commande »). Fermé = page en 404, lien et sitemap retirés. Vues et clics comptés comme une fiche, sous l'id `exposes`.
+- **Exemple** : 6 pages filigranées dans `public/images/exposes/` (`exemple-vN-k.webp` + `-mini`), listées dans `lib/exposes.js` ; nouvel exemple = nouveau numéro de version (cache immuable). Jamais l'exposé d'un client.
+- **App EnvoiPdf** : onglet « Exposés » (`web/exposes.js`, feuille « Exposés » du Sheet). Elle relit le message écrit par le site (`commandeExposeHref`) : changer un intitulé là = le changer dans `lireMessage`. Chaque paiement noté entre dans les statistiques à sa date.
+- **Textes** : document de travail que l'étudiant complète et présente lui-même. Ne jamais promettre une note, un travail « indétectable », ni la relecture d'un professeur.
+- **AdSense** : les règles Google pour les éditeurs citent les services de rédaction de devoirs (« Enabling dishonest behavior ») et interdisent les annonces sur les pages qui les vendent. Donc aucun emplacement publicitaire ici, pas de lien dans le menu ni le pied de page, et service fermé (`exposesActif: false`) avant une nouvelle demande AdSense.

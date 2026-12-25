@@ -5,6 +5,7 @@ import ChromeInit from "../_shared/ChromeInit";
 import { boutiqueCardHtml } from "../_shared/boutiqueCard";
 import { clampDescription } from "../_shared/seoText";
 import { BOUTIQUE_NIVEAUX, isProduitVisible, trierProduits } from "../../lib/boutique";
+import { EXPOSES_HREF, offreExposes } from "../../lib/exposes";
 import { LICENCE_SEMESTRES } from "../../lib/coursTaxonomy";
 import BoutiqueExplorer from "./BoutiqueExplorer";
 import { Icon } from "../_shared/icons";
@@ -58,6 +59,7 @@ const ETAPES = [
 
 export default async function BoutiquePage() {
   const [{ produits, groupes }, settings] = await Promise.all([donnees(), getSettings().catch(() => null)]);
+  const exposes = offreExposes(settings);
   // Une seule rangée de filtres : les semestres (S1…S6) et « Master » ; un
   // niveau n'y a sa propre puce que pour les cahiers rangés hors semestre
   // (Bac, Licence d'excellence…). Deux rangées commençant chacune par
@@ -163,6 +165,20 @@ export default async function BoutiquePage() {
               <br />
               En attendant, tous les sujets de concours et les cours restent en accès libre sur le site.
             </div>
+          )}
+
+          {exposes.actif && (
+            <section className="bac-group">
+              <h2 className="bac-section-title">Un exposé à préparer ?</h2>
+              <a className="bac-mat-card" href={EXPOSES_HREF}>
+                <span className="bac-mat-body">
+                  <span className="bac-mat-name">Exposé sur commande</span>
+                  <span className="bac-mat-desc">
+                    Envoie ton sujet : {exposes.pages} pages en PDF et Word à {exposes.prix} DH, payées en deux fois. Le prix change selon le sujet.
+                  </span>
+                </span>
+              </a>
+            </section>
           )}
 
           <section className="sp-about shop-faq">

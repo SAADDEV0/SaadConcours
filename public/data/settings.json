@@ -212,5 +212,8 @@
   "ezoicDroitChapitreEnabled": false,
   "ezoicDroitChapitrePlaceholder": "",
   "ezoicArticleBottomEnabled": false,
-  "ezoicArticleBottomPlaceholder": ""
+  "ezoicArticleBottomPlaceholder": "",
+  "exposesActif": true,
+  "exposePrix": 250,
+  "exposePages": 40
 }

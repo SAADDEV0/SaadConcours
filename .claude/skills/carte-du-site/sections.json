@@ -472,11 +472,14 @@
       "data": [
         "public/data/boutique.json",
         "lib/boutiqueApercus.json",
-        "public/images/boutique/**"
+        "public/images/boutique/**",
+        "public/images/exposes/**"
       ],
       "files": [
         "app/boutique/**",
         "lib/boutique.js",
+        "lib/exposes.js",
+        "app/admin/_features/ExposesReglages.js",
         "app/_shared/boutiqueCard.js",
         "scripts/apercu-cahiers.py",
         "scripts/cahier-pdf/**"
@@ -491,6 +494,7 @@
         "V2",
         "V3",
         "V4",
+        "V5",
         "A3"
       ],
       "external": [
@@ -513,6 +517,7 @@
         }
       ],
       "rules": [
+        "/boutique/exposes sells made-to-order exposés in two payments (V5): no ads, no menu link, closed before an AdSense request.",
         "Cahier update = notes-maj.js entry + cahier-drive.js + preview + APK rebuild."
       ]
     },
