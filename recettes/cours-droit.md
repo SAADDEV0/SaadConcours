@@ -517,3 +517,15 @@ présenté comme règle marocaine.
   tierce opposition sous un an (art. 346 et 403) ; astreinte par le juge de l'exécution (art. 470) ; délais francs (art. 602) ; prise à
   partie (art. 418 et suivants) ; rétractation (art. 429). Les exercices datés avant le 24 août 2026 gardent l'ancien délai (art. 643).
   Déclaration tardive de naissance : autorisation de l'autorité centrale, tribunal en cas de refus (loi 36-21, art. 21).
+- **Adouls (051-26) et experts judiciaires (01-24) corrigés dans 6 cours** (2026-12-25, corrections ponctuelles, titres et adresses
+  inchangés) : `sociologie-droit-s1`, `sociologie-juridique-ar-s1`, `organisation-judiciaire-s4` et `-ar-s4`, `introduction-etude-droit-ar-s1`,
+  `introdroit_cours`. Les deux lois sont au BO 7533 du 10 août 2026 et en vigueur 90 jours plus tard, le **9 novembre 2026** : la 051-26
+  (dahir 1-26-58) abroge la 16-03, la **01-24** (dahir 1-26-59) abroge la **45-00**. Texte arabe : `docs/_textes/lois-051-26-adouls-01-24-experts.txt`
+  (les deux colonnes du BO sont parfois mêlées : lire autour de l'article). À retenir, **051-26** : deux adouls ensemble, séparément sur
+  autorisation du juge (50) ; mariage et divorce dans le ressort du tribunal de première instance, immeuble immatriculé sans limite de
+  ressort (47) ; immeuble non immatriculé ou succession : cour d'appel du lieu de l'immeuble ou du domicile du défunt (48) ; lafif de
+  12 témoins au moins (67) ; khitab en 3 jours (77), sans lequel l'acte n'est pas authentique (78). **01-24** : avis technique, jamais
+  juridique, qui ne lie pas le juge (3) ; tableau de chaque cour d'appel et tableau national (4) ; l'expert se récuse d'office (45).
+  Le corrigé du concours `2014_Oujda_FSJES_Oujda_DCI` garde la 16-03, en vigueur à la date du sujet. Le même jour, `procedure-civile-s5`
+  a reçu l'article 389 de la loi 58-25 (pourvoi en 15 jours : famille, nationalité, élections, affaires sociales, et décisions
+  rendues au fond selon la procédure de référé).
