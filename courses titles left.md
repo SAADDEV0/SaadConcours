@@ -2,18 +2,20 @@
 
 Source : maquette Licence de la FSJES Mohammedia — https://fsjesm.ma/12367-2/
 (15 filières, S1 → S6). Comparaison faite le 2026-11-25 avec `public/data/cours.json` et `public/data/droit.json`.
-Mise à jour le 2026-12-24.
+Mise à jour le 2026-12-25.
 
 Non comptés : modules transversaux (Français, Anglais, Langues étrangères, MTU, Compétences numériques et IA,
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-24) : 17 en Économie-Gestion (toutes ↔), 19 en Droit français, 37 en Droit arabe, soit 73 cases non cochées, dont 25 ↔ (≈ 48 vrais cours à écrire).**
+**Reste (2026-12-25) : 17 en Économie-Gestion (toutes ↔), 18 en Droit français, 36 en Droit arabe, soit 71 cases non cochées, dont 26 ↔ (≈ 45 vrais cours à écrire).**
 
 ---
 
 ## ✅ Déjà ajoutés depuis la comparaison
 
+- [x] المسطرة المدنية (S5, القانون الخاص — المهن القانونية والقضائية ; S6 dans قانون الأعمال) — `procedure-civile-ar-s5`, rédigé le 2026-12-25 (équivalent arabe de `procedure-civile-s5`)
+- [x] Droit de la preuve et authentification (S5, Droit privé — Métiers du droit et de la justice) — `droit-preuve-authentification-s5`, rédigé le 2026-12-25
 - [x] Procédure pénale (S6, Droit privé — Métiers du droit et de la justice) — `procedure-penale-s6`, rédigé le 2026-12-24
 - [x] المسطرة الجنائية (S6, القانون الخاص — المهن القانونية والقضائية) — `procedure-penale-ar-s6`, rédigé le 2026-12-24 (équivalent arabe de `procedure-penale-s6`)
 - [x] Technologies algorithmiques et logistiques (S6, Commerce international et logistique → filière EIL) — `techalgo_cours`, rédigé le 2026-12-24
@@ -140,7 +142,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 ### Droit privé — Métiers du droit et de la justice (S5 – S6)
 - [x] Droit international privé — `droit-international-prive-s5` (S5), rédigé le 2026-12-04
 - [ ] Droits réels ↔ droits réels principaux et accessoires déjà dans `droit-foncier-s4` (ch. 4-7) : renvoi possible
-- [ ] Droit de la preuve et authentification
+- [x] Droit de la preuve et authentification — `droit-preuve-authentification-s5` (S5), rédigé le 2026-12-25 (DOC, lois 58-25, 43-20, 32-09 et 051-26)
 - [x] Procédure pénale — `procedure-penale-s6` (S6), rédigé le 2026-12-24 sur la loi 22-01 modifiée par la loi 03-23
 - [x] Successions et droits patrimoniaux — `successions-droits-patrimoniaux-s6` (S6), rédigé le 2026-12-21
 - [x] Modes alternatifs de règlement des conflits — `modes-alternatifs-reglement-conflits-s6` (S6), rédigé le 2026-12-06
@@ -174,7 +176,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] قانون الاستهلاك والمنافسة — `droit-concurrence-consommation-ar-s5` (S5, قانون المال والأعمال), rédigé le 2026-12-08 (version française : `droit-concurrence-consommation-s5`)
 - [x] قانون التأمين — `droit-assurances-ar-s5` (S5, قانون المال والأعمال), rédigé le 2026-12-13 (version française : `droitassurances_cours`, Économie-Gestion)
 - [ ] قانون الجنسية والمواطنة
-- [ ] المسطرة المدنية
+- [x] المسطرة المدنية — `procedure-civile-ar-s5` (S5, المهن القانونية والقضائية ; en S6 dans قانون الأعمال), rédigé le 2026-12-25 (version française : `procedure-civile-s5`)
 - [x] القانون البنكي — `droit-bancaire-ar-s6` (S6, قانون المال والأعمال), rédigé le 2026-12-12 (version française : `droitbancaire_cours`, Économie-Gestion)
 - [x] قانون الملكية الفكرية — `droit-propriete-intellectuelle-ar-s6` (S6, قانون المال والأعمال), rédigé le 2026-12-09 (version française : `droit-propriete-intellectuelle-s6`)
 - [ ] قانون الرقمنة والذكاء الاصطناعي
@@ -182,7 +184,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 
 ### القانون الخاص — المهن القانونية والقضائية (S5 – S6)
 - [x] القانون الدولي الخاص — `droit-international-prive-ar-s5` (S5, المهن القانونية والقضائية), rédigé le 2026-12-09 (version française : `droit-international-prive-s5`)
-- [ ] الحقوق العينية
+- [ ] الحقوق العينية ↔ droits réels principaux et accessoires déjà dans `droit-foncier-ar-s4` (ch. 4-7) : renvoi possible
 - [ ] التوثيق القانوني
 - [ ] فن المرافعة
 - [x] المواريث والحقوق المالية — `successions-droits-patrimoniaux-ar-s6` (S6, المهن القانونية والقضائية), rédigé le 2026-12-24 (version française : `successions-droits-patrimoniaux-s6`)

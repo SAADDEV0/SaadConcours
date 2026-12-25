@@ -428,6 +428,16 @@ présenté comme règle marocaine.
   L'ancien régime enseigné dans `droit-procedures-ar-s4` et l'instruction dite obligatoire dans quatre autres cours ont été
   corrigés le même jour (note suivante). Avant d'écrire, et de nouveau avant d'installer, vérifier
   `git log` : deux sessions avaient choisi Procédure civile le même jour.
+- **Vingt et unième « ajoute 2 cours left »** (2026-12-25) : (1) `procedure-civile-ar-s5` « المسطرة المدنية » (S5, `prive-ar`, parcours
+  `metiers-juridiques-judiciaires`), équivalent arabe de `procedure-civile-s5` (lien et concours automatiques par `droitIdArabe`) ;
+  (2) `droit-preuve-authentification-s5` « Droit de la preuve et authentification » (S5, `prive`, `metiers-droit-justice`, ligne dans
+  `MOTIFS_DROIT`). 7 chapitres, 42 exercices et 91 QCM chacun. Écarté : الحقوق العينية (déjà dans `droit-foncier-ar-s4`, ch. 4-7, case ↔).
+  Aucun polycopié ni TD marocain accessible en ligne sur ces deux modules : plan bâti sur la maquette de Mohammedia et les textes.
+  Textes à retenir : **loi 051-26** sur les adouls (dahir 1-26-58, BO 7533 du 10 août 2026, en vigueur le **9 novembre 2026**), qui
+  **abroge la 16-03** : lafif d'au moins 12 témoins (art. 66 et 67), khitab en 3 jours, sans lequel l'acte n'est pas authentique
+  (art. 77 et 78) ; loi 43-20 : signature **qualifiée**, plus « sécurisée » ; loi 32-09 : acte notarié authentique à la date de la
+  signature du **notaire** (art. 44). Loi 58-25, **art. 389** : pourvoi en cassation réduit à **15 jours** pour la famille, la
+  nationalité, les élections et les affaires sociales.
 - **قانون المساطر S4 refait** (2026-12-24) : `droit-procedures-ar-s4`, toujours 7 chapitres (adresses `chapitre-N` gardées),
   42 exercices et 84 QCM ; ch. 1 à 4 sur la loi 58-25, ch. 5 à 7 sur la loi 22-01 modifiée par la 03-23. C'est un cours
   d'**initiation** pour le droit public : renvoyer à `procedure-civile-s5` et `procedure-penale-ar-s6` sans les recopier. Aucun
