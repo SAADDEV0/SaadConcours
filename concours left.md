@@ -17,7 +17,7 @@ Règles de tenue :
   ajoutées depuis le 4 décembre) ; y chercher la même faculté et la même année avant de passer la ligne.
 - Nouvelle recherche (« cherche d'autres concours ») : ajouter les trouvailles ici, dans la bonne section.
 
-**Reste : 145 sujets** (36 de 2018 à 2024, 71 de 2014 à 2017, 27 avant 2014, 11 sans année)
+**Reste : 135 sujets** (27 de 2018 à 2024, 70 de 2014 à 2017, 27 avant 2014, 11 sans année)
 + 4 pages à rouvrir + 27 PDF economie-gestion à vérifier.
 
 ---
@@ -46,12 +46,22 @@ Règles de tenue :
 - [x] 2018-2019 · Finance Islamique · FSJES Agdal (Rabat) · 3 scans · https://www.wadifa-info.com/fr/modele-concours/5945/modele-de-concours-d-acces-au-master-finance-islamique-fsjes-agdal-universite-mohammed-v-d → `2018_Rabat_FSJESAgdal_FinanceIslamique` (2026-12-21)
 - [x] 2018-2019 · Economie Internationale · FSJES Aïn Chock (Casablanca) · 1 scan · https://www.wadifa-info.com/fr/modele-concours/6006/modele-de-concours-d-acces-au-master-economie-internationale-fsjes-ain-chock-universite-ha → `2018_Casablanca_FSJES_AinChock_EconomieInternationale` (2026-12-21)
 - [x] 2018-2019 · Sujet d'ordre général (épreuve commune) · FSJES Meknès · 1 scan · https://www.wadifa-info.com/fr/modele-concours/6080/modele-de-concours-d-acces-au-master-sujet-d-ordre-general-toutes-filieres-fsjes-meknes-un → `2018_Meknes_FSJES_Meknes_OrdreGeneral` (2026-12-21)
+- [x] 2018-2019 · Finance Publique et Fiscalité · FSJES Agdal (Rabat) · 5 scans · https://www.wadifa-info.com/fr/modele-concours/3284/modele-de-concours-d-acces-au-master-finances-publiques-fiscalite-master-specialise-fsje → `2018_Rabat_FSJESAgdal_MFPF` (2026-12-25) ; page 6 sur 6 absente
+- [x] 2018-2019 · Stratégie et Management des Ressources Humaines · FSJES Marrakech · 2 scans · https://www.wadifa-info.com/fr/modele-concours/1541/modele-examen-test-ecrit-d-acces-au-master-strategie-management-des-ressources-humaines-un → `2018_Marrakech_FSJES_SMRH` (2026-12-25)
+- [x] 2018-2019 · Finance Banque et Assurance · FSJES Meknès · 1 scan · https://www.wadifa-info.com/fr/modele-concours/6030/modele-de-concours-d-acces-au-master-finance-banque-et-assurance-fsjes-meknes-universite-m → `2018_Meknes_FSJES_Meknes_FBA` (2026-12-25)
+- [x] 2018-2019 · Finance et Fiscalité · FSJES Meknès · 2 scans · https://www.wadifa-info.com/fr/modele-concours/5966/modele-de-concours-d-acces-au-master-finance-et-fiscalite-fsjes-meknes-universite-moulay-i → `2018_Meknes_FSJES_Meknes_FinanceFiscalite` (2026-12-25)
+- [x] 2018-2019 · Économie et Ingénierie Financière (EIF) · FSJES Oujda · 2 scans · https://www.wadifa-info.com/fr/modele-concours/5997/modele-de-concours-d-acces-au-master-economie-et-ingenierie-financiere-eif-fsjes-oujda-uni → `2018_Oujda_FSJES_Oujda_EIF` (2026-12-25)
+- [x] 2018-2019 · Economie Finance et Développement (EFD) · FSJES Oujda · 1 scan · https://www.wadifa-info.com/fr/modele-concours/6032/modele-de-concours-d-acces-au-master-economie-finance-et-developpement-efd-fsjes-oujda-uni → `2018_Oujda_FSJES_Oujda_EFD` (2026-12-25)
+- [x] 2018-2019 · Financement Banques et Investissement (FBI) · FSJES Oujda · 1 scan · https://www.wadifa-info.com/fr/modele-concours/6029/modele-de-concours-d-acces-au-master-financement-banques-et-investissement-fbi-fsjes-oujda → `2018_Oujda_FSJES_Oujda_FBI` (2026-12-25)
+- [x] 2018-2019 · Finances de Marchés et de l'Entreprise (FME) · FSJES Souissi (Rabat) · 1 scan · https://www.wadifa-info.com/fr/modele-concours/6060/modele-de-concours-d-acces-au-master-finances-de-marches-et-de-l-entreprise-fme-fsjes-soui → `2018_Rabat_FSJESSouissi_FME` (2026-12-25)
+- [x] 2018-2019 · Ingénierie Touristique · FSJES Souissi (Rabat) · 1 scan · https://www.wadifa-info.com/fr/modele-concours/5936/modele-de-concours-d-acces-au-master-ingenierie-touristique-fsjes-souissi-universite-moham → `2018_Rabat_FSJESSouissi_IngenierieTouristique` (2026-12-25)
+- [x] 2017-2018 · Finance Islamique · FSJES Agdal (Rabat) · 1 scan · https://www.wadifa-info.com/fr/modele-concours/6064/modele-de-concours-d-acces-au-master-finance-islamique-fsjes-agdal-universite-mohammed-v-d → `2017_Rabat_FSJESAgdal_FinanceIslamique` (2026-12-25)
 
 ---
 
 ## 1. Sessions 2018 → 2024 (à faire en premier)
 
-- [ ] 2021-2022 · Economie Finance Et Emergence Economique · FSJES Oujda · 1 scan · https://www.fsjesmaster.com/2021/11/master-efee-2021-fsjes-oujda.html
+- [ ] 2021-2022 · Economie Finance Et Emergence Economique · FSJES Oujda · 1 scan · https://www.fsjesmaster.com/2021/11/master-efee-2021-fsjes-oujda.html · copie wadifa 5925 complète, mais datée de février 2021 (10 notions) : comparer avant de l'ajouter
 - [ ] 2020-2021 · Finances Audit et Contrôle de Gestion (FACG) · ENCG Kénitra · 1 scan · https://www.fsjesmaster.com/2022/10/master-facg-2020-encg-kenitra.html
 - [ ] 2020-2021 · Gestion Financière et Comptable · ENCG Kénitra · 1 scan · https://www.fsjesmaster.com/2021/07/master-gestion-financiere-et-comptable-2020-encg-kenitra.html
 - [ ] 2020-2021 · Finance Islamique · FSJES Agdal (Rabat) · 16 scans · https://www.fsjesmaster.com/2021/09/master-finance-islamique-2020.html
@@ -69,30 +79,20 @@ Règles de tenue :
 - [ ] 2019-2020 · Analyse Économique et Modélisation · FSJES Souissi (Rabat) · 2 scans · https://www.fsjesmaster.com/2023/09/concours-master-analyse-economique-et-modelisation-2019-fsjes-souissi.html
 - [ ] 2018-2019 · Finances Audit et Contrôle de Gestion (FACG) · ENCG Kénitra · 1 scan · https://www.fsjesmaster.com/2020/06/exemple-de-concours-master-facg-2018-2019-encg-kenitra.html
 - [ ] 2018-2019 · Economie et Finance Alternatives · FSJES Agadir · 2 scans · https://www.fsjesmaster.com/2020/06/exemple-concours-master-economie-et-finance-alternatives-2018-2019-fsjes-agadir.html
-- [ ] 2018-2019 · Finance Publique et Fiscalité · FSJES Agdal (Rabat) · 5 scans · https://www.fsjesmaster.com/2019/06/exemple-concours-MFPF-2018-2019.html
 - [ ] 2018-2019 · Management Stratégique des Ressources Humaines (MSRH) · FSJES Agdal (Rabat) · 2 scans · https://www.fsjesmaster.com/2020/05/master-management-strategique-des-ressources-humaines-2018-2019.html
 - [ ] 2018-2019 · Sciences Economiques · FSJES Agdal (Rabat) · 1 scan · https://www.fsjesmaster.com/2019/06/master-Sciences-Economiques-2018-2019.html
 - [ ] 2018-2019 · Comptabilité Contrôle Audit (CCA) · FSJES El Jadida · 3 scans · https://www.fsjesmaster.com/2022/10/blog-post_111.html
-- [ ] 2018-2019 · Management et Stratégie des Organisations (MSO) · FSJES Marrakech · 2 scans · https://www.fsjesmaster.com/2020/09/exemple-master-mso-2018-2019-fsjes-marrakech.html
-- [ ] 2018-2019 · Stratégie et Management des Ressources Humaines · FSJES Marrakech · 2 scans · https://www.fsjesmaster.com/2019/08/exemple-concours-master-SMRH-2018-2019.html
+- [ ] 2018-2019 · Management et Stratégie des Organisations (MSO) · FSJES Marrakech · 2 scans · https://www.fsjesmaster.com/2020/09/exemple-master-mso-2018-2019-fsjes-marrakech.html · copie wadifa 1544 sans le texte joint (« L'identité managériale ») : attendre fsjesmaster
 - [ ] 2018-2019 · Finance Audit et Contrôle de Gestion (FACG) · FSJES Meknès · 2 scans · https://www.fsjesmaster.com/2019/07/master-finance-audit-et-controle-de-gestion-2018-2019.html
-- [ ] 2018-2019 · Finance Banque et Assurance · FSJES Meknès · 2 scans · https://www.fsjesmaster.com/2019/03/master-finance-banque-et-assurance-2018-2019.html
-- [ ] 2018-2019 · Finance et Fiscalité · FSJES Meknès · 2 scans · https://www.fsjesmaster.com/2019/07/master-finance-et-fiscalite-2018-2019.html
-- [ ] 2018-2019 · Audit et Contrôle de Gestion · FSJES Mohammedia · 2 scans · https://www.fsjesmaster.com/2019/06/master-audit-et-controle-de-gestion-2018-2019.html
-- [ ] 2018-2019 · Économie et Ingénierie Financière (EIF) · FSJES Oujda · 2 scans · https://www.fsjesmaster.com/2020/06/exemple-de-concours-master-eif-2018-2019-fsjes-oujda.html
-- [ ] 2018-2019 · Economie Finance et Développement (EFD) · FSJES Oujda · 1 scan · https://www.fsjesmaster.com/2019/10/efd-2018.html
-- [ ] 2018-2019 · Financement Banques et Investissement (FBI) · FSJES Oujda · 1 scan · https://www.fsjesmaster.com/2019/10/fbi-2018.html
+- [ ] 2018-2019 · Audit et Contrôle de Gestion · FSJES Mohammedia · 2 scans · https://www.fsjesmaster.com/2019/06/master-audit-et-controle-de-gestion-2018-2019.html · copie wadifa 5993 : dates et montants illisibles : attendre fsjesmaster
 - [ ] 2018-2019 · Audit et Contrôle de Gestion (ACG) · FSJES Settat · 4 scans · https://www.fsjesmaster.com/2019/05/master-audit-et-controle-de-gestion-2018.html
-- [ ] 2018-2019 · Management Finance d'Entreprise · FSJES Settat · 7 scans · https://www.fsjesmaster.com/2019/07/master-management-finance-dentreprise-2018-2019.html
+- [ ] 2018-2019 · Management Finance d'Entreprise · FSJES Settat · 7 scans · https://www.fsjesmaster.com/2019/07/master-management-finance-dentreprise-2018-2019.html · copie wadifa 6062 : prix du robot effacé, exercice insoluble : attendre fsjesmaster
 - [ ] 2018-2019 · Comptabilité Contrôle Audit (CCA) · FSJES Souissi (Rabat) · 4 scans · https://www.fsjesmaster.com/2019/06/exemple-cca-souissi-2018-2019.html
-- [ ] 2018-2019 · Finances de Marchés et de l'Entreprise (FME) · FSJES Souissi (Rabat) · 1 scan · https://www.fsjesmaster.com/2018/07/master-fme-2018-2019.html
-- [ ] 2018-2019 · Ingénierie Touristique · FSJES Souissi (Rabat) · 1 scan · https://www.fsjesmaster.com/2023/09/master-ingenierie-touristique-2018-fsjes-souissi.html
 
 ## 2. Sessions 2014 → 2017
 
 - [ ] 2017-2018 · Comptabilité Contrôle Audit (CCA) · FP El Jadida · 3 scans · https://www.fsjesmaster.com/2018/06/cca-fp-el-jadida-2017-2018.html
 - [ ] 2017-2018 · CCA/ CGSI/ Finance d'Entreprise et Ingénierie Financière · FSJES Agadir · texte (QCM) · https://www.fsjesmaster.com/2020/04/exemple-concours-master-cgsi.html
-- [ ] 2017-2018 · Finance Islamique · FSJES Agdal (Rabat) · 1 scan · https://www.fsjesmaster.com/2018/06/finance-islamique-2017-2018.html
 - [ ] 2017-2018 · Sciences de gestion · FSJES Agdal (Rabat) · 4 scans · https://www.fsjesmaster.com/2019/03/-master-sciences-de-gestion-2017-2018.html
 - [ ] 2017-2018 · Gestion des Ressources Humaines · FSJES Aïn Chock (Casablanca) · 2 scans · https://www.fsjesmaster.com/2020/09/exemple-concours-master-grh-ain-chock.html
 - [ ] 2017-2018 · Management Touristique et Hôtelier · FSJES Aïn Chock (Casablanca) · 2 scans · https://www.fsjesmaster.com/2019/09/master-management-touristique-et-hotelier-2017-2018.html
