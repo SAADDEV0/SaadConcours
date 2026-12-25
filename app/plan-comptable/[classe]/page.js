@@ -6,6 +6,7 @@ import { breadcrumbJsonLd } from "../../_shared/listingSchema";
 import { fitTitle, clampDescription } from "../../_shared/seoText";
 import { PCGE, PCGE_HUB, NOTES, NOTES_PLUS, pcgeAncre, pcgeClasse, pcgeClasseHref, pcgeNbComptes } from "../../../lib/planComptable";
 import Ecriture from "../Ecriture";
+import GuideHub from "../../_shared/GuideHub";
 import "../pcge.css";
 
 // Une page par classe du plan comptable : rubriques, postes et comptes, avec
@@ -170,6 +171,8 @@ export default async function PcgeClassePage(props) {
                 ))}
               </section>
             ))}
+
+            <GuideHub path={href} />
 
             <nav className="pcge-nav" aria-label="Autres classes">
               {prev && (

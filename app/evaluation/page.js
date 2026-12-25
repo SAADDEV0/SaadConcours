@@ -1,5 +1,6 @@
 import { getPublicQuiz, getSettings } from "@/lib/store";
 import AdSlot from "../_shared/AdSlot";
+import GuideHub from "../_shared/GuideHub";
 import { chromeHtml, footerHtml } from "../_shared/chrome";
 import { evalCardHtml, estExercices } from "../_shared/evalCard";
 import { breadcrumbJsonLd, collectionJsonLd } from "../_shared/listingSchema";
@@ -116,6 +117,8 @@ export default async function EvaluationPage() {
               </a>
             </div>
           </section>
+
+          <GuideHub path="/evaluation" />
         </div>
       </div>
 
