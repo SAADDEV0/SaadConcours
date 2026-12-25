@@ -529,3 +529,14 @@ présenté comme règle marocaine.
   Le corrigé du concours `2014_Oujda_FSJES_Oujda_DCI` garde la 16-03, en vigueur à la date du sujet. Le même jour, `procedure-civile-s5`
   a reçu l'article 389 de la loi 58-25 (pourvoi en 15 jours : famille, nationalité, élections, affaires sociales, et décisions
   rendues au fond selon la procédure de référé).
+- **Avocats (66-23) corrigés dans 6 cours** (2026-12-25, corrections ponctuelles, titres et adresses inchangés) : les mêmes six cours que la note
+  précédente. La **loi 66-23** (dahir 1-26-75 du 18 août 2026, BO arabe 7536) est en vigueur le jour de sa publication, le **20 août 2026**, et
+  abroge la **28-08** (art. 146). Texte arabe : `docs/_textes/loi-66-23-avocats-ar.txt` (colonnes du BO parfois mêlées : lire autour de l'article ;
+  l'édition française du même numéro ne contient pas la loi). À retenir : accès par concours, master, 21 à 45 ans (5), un an d'institut (6), **stage de
+  24 mois** dont 20 en cabinet (7) ; monopole (33) et exceptions (38 : procédure orale, délits et contraventions, partie juge ou avocat) ;
+  cassation : 10 ans de tableau et formation spéciale (39) ; un barreau par cour d'appel (116) ; bâtonnier élu 3 ans non renouvelables (130) ;
+  honoraires liés au résultat nuls (69), litige tranché par le bâtonnier en un mois (58) ; sanctions (92), recours en 15 jours devant la chambre du
+  conseil (103) ; assistance judiciaire (51 et 53). **Transitoire (146)** : tant que l'institut ne fonctionne pas, candidature et examen
+  d'aptitude suivent la 28-08 (licence) ; stage de 3 ans pour les certificats obtenus avant le 20 août 2026 ; les art. 12, 39 et 121 (point 11)
+  attendent leurs textes réglementaires. **À revoir** quand l'institut ouvre ou que le texte de l'art. 39 paraît. Le numéro 28-08 ne
+  reste que comme loi remplacée ou comme mauvaise réponse de QCM.
