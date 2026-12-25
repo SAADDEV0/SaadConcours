@@ -8,12 +8,14 @@ Non comptés : modules transversaux (Français, Anglais, Langues étrangères, M
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-25) : 17 en Économie-Gestion (toutes ↔), 18 en Droit français, 36 en Droit arabe, soit 71 cases non cochées, dont 26 ↔ (≈ 45 vrais cours à écrire).**
+**Reste (2026-12-25) : 17 en Économie-Gestion (toutes ↔), 18 en Droit français, 34 en Droit arabe, soit 69 cases non cochées, dont 26 ↔ (≈ 43 vrais cours à écrire).**
 
 ---
 
 ## ✅ Déjà ajoutés depuis la comparaison
 
+- [x] منازعات الشغل (S6, القانون الخاص — المستشار القانوني للمقاولة ; aussi العلاقات المهنية ومناخ الأعمال) — `conflits-travail-ar-s6`, rédigé le 2026-12-25
+- [x] قانون المنظمات الدولية (S5, القانون العام — الدراسات القانونية والسياسية) — `droit-organisations-internationales-ar-s5`, rédigé le 2026-12-25
 - [x] المسطرة المدنية (S5, القانون الخاص — المهن القانونية والقضائية ; S6 dans قانون الأعمال) — `procedure-civile-ar-s5`, rédigé le 2026-12-25 (équivalent arabe de `procedure-civile-s5`)
 - [x] Droit de la preuve et authentification (S5, Droit privé — Métiers du droit et de la justice) — `droit-preuve-authentification-s5`, rédigé le 2026-12-25
 - [x] Procédure pénale (S6, Droit privé — Métiers du droit et de la justice) — `procedure-penale-s6`, rédigé le 2026-12-24
@@ -194,7 +196,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 ### القانون الخاص — المستشار القانوني للمقاولة (S5 – S6)
 - [ ] مدخل المحاسبة الخاصة بالمقاولة
 - [x] قانون الصفقات العمومية — `marches-publics-ar-s5` (S5, القانون الخاص, parcours `""`), rédigé le 2026-12-11 (version française : `marches-publics-s5`)
-- [ ] منازعات الشغل
+- [x] منازعات الشغل — `conflits-travail-ar-s6` (S6, القانون الخاص, parcours `""`), rédigé le 2026-12-25
 - [ ] تقنيات التعاقد
 - [ ] القانون الجنائي للأعمال
 
@@ -220,7 +222,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 
 ### القانون العام — الدراسات القانونية والسياسية (S5 – S6)
 - [ ] علم الاجتماع السياسي
-- [ ] قانون المنظمات الدولية
+- [x] قانون المنظمات الدولية — `droit-organisations-internationales-ar-s5` (S5, القانون العام, parcours `""`), rédigé le 2026-12-25
 - [ ] القانون البرلماني
 - [ ] نظريات العلاقات الدولية
 - [ ] التحليل السياسي

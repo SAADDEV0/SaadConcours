@@ -442,6 +442,18 @@ présenté comme règle marocaine.
   d'immeuble, droits réels, promesse de vente et procuration par **acte authentique** seulement ; l'acte à date certaine de l'avocat
   agréé ne suffit plus (de même loi 18-00 art. 12, DOC art. 618-3, loi 51-00 art. 4). Le bail commercial reste à date certaine
   (loi 49-16, art. 3). Leçon : avant de citer un article, chercher dans le BO s'il a été **modifié**, pas seulement si la loi est abrogée.
+- **Vingt-deuxième « ajoute 2 cours left »** (2026-12-25) : (1) `conflits-travail-ar-s6` « منازعات الشغل » (S6, `prive-ar`, parcours
+  `""` : la maquette le met dans المستشار القانوني للمقاولة et العلاقات المهنية ومناخ الأعمال) ; (2)
+  `droit-organisations-internationales-ar-s5` « قانون المنظمات الدولية » (S5, `public-ar`, parcours `""`). 7 chapitres, 42 exercices et
+  91 QCM chacun, deux lignes dans `MOTIFS_DROIT_AR`, pas d'équivalent français. Supports : polycopié de la FSJES de Fès (نادية الهواس,
+  S6, 2013-2014) pour le (2) ; aucun polycopié marocain trouvé pour le (1), bâti sur le Code du travail, la loi 58-25 et la loi
+  organique 97-15 (grève, en vigueur le 24 septembre 2025). Loi 58-25 en matière sociale : dernier ressort jusqu'à 10 000 DH (art. 34),
+  convocation 8 jours avant l'audience (312), conciliation préliminaire entamée = tribunal seulement après sa fin (313), appel 30 jours
+  (323), pourvoi 15 jours et au-dessus de 30 000 DH (389 et 375).
+  À **réviser** dans le (2), car l'actualité bouge : Secrétaire général de l'ONU (intérim recommandé le 21 décembre 2026, ch. 4),
+  MINURSO (mandat expiré le 31 octobre 2026, ch. 4), retrait américain de l'OMS (ch. 3).
+  Mots : `controle-cours.mjs` compte 3 à 16 mots de moins qu'un comptage du source ; viser 1 530. Gras : `بـ**«…»**` collé à une
+  lettre ne se rend pas, écrire « باسم **«…»** ».
 - **قانون المساطر S4 refait** (2026-12-24) : `droit-procedures-ar-s4`, toujours 7 chapitres (adresses `chapitre-N` gardées),
   42 exercices et 84 QCM ; ch. 1 à 4 sur la loi 58-25, ch. 5 à 7 sur la loi 22-01 modifiée par la 03-23. C'est un cours
   d'**initiation** pour le droit public : renvoyer à `procedure-civile-s5` et `procedure-penale-ar-s6` sans les recopier. Aucun
