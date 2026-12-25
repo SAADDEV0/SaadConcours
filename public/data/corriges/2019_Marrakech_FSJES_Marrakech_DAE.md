@@ -11,5 +11,5 @@
 
 - **Introduction :** la loi 73-17 (2018) a réformé le livre V du Code de commerce et créé la sauvegarde, inspirée du droit français.
 - **I. Ouverture :** demande du seul chef d'entreprise, entreprise non en cessation de paiements mais connaissant des difficultés qu'elle ne peut surmonter ; jugement d'ouverture, désignation du syndic, période d'observation.
-- **II. Déroulement et issue :** maintien du dirigeant à la tête de l'entreprise sous surveillance du syndic, gel du passif (arrêt des poursuites individuelles, déclaration des créances), assemblée des créanciers, plan de sauvegarde arrêté par le tribunal (délais, remises), résolution du plan en cas d'inexécution.
+- **II. Déroulement et issue :** maintien du dirigeant à la tête de l'entreprise sous surveillance du syndic, gel du passif (arrêt des poursuites individuelles, déclaration des créances), consultation des créanciers (l'assemblée des créanciers est propre au redressement, art. 606), plan de sauvegarde arrêté par le tribunal pour cinq ans au plus (délais, remises), résolution du plan en cas d'inexécution.
 - **Conclusion :** une procédure d'anticipation qui préserve l'entreprise, mais encore peu utilisée faute de culture de prévention.

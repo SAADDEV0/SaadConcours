@@ -457,6 +457,17 @@ présenté comme règle marocaine.
   MINURSO (mandat expiré le 31 octobre 2026, ch. 4), retrait américain de l'OMS (ch. 3).
   Mots : `controle-cours.mjs` compte 3 à 16 mots de moins qu'un comptage du source ; viser 1 530. Gras : `بـ**«…»**` collé à une
   lettre ne se rend pas, écrire « باسم **«…»** ».
+- **Vingt-troisième « ajoute un cours left »** (2026-12-25) : `droit-entreprises-difficulte-ar-s5` « قانون صعوبات المقاولة » (S5, `prive-ar`,
+  parcours قانون الأعمال), 7 chapitres, 42 exercices, 91 QCM, une ligne dans `MOTIFS_DROIT_AR`. Aucun polycopié marocain trouvé : bâti
+  sur le livre V du Code de commerce lu en entier (loi 73-17, art. 545 à 798) et le décret 2.23.716 sur le syndic (18 septembre 2025).
+  Pas de cours français équivalent : seuls les chapitres 9 et 10 de `droitaffaires_cours` en parlent. Ils ont été **corrigés** le même
+  jour, et les mêmes erreurs peuvent revenir ailleurs :
+  assemblée dans les 15 jours après une alerte sans résultat, pas « la prochaine assemblée » (547) ; conciliation de 3 mois
+  prorogeable **une fois**, pas « 3 mois + 1 mois » (553) ; plan de sauvegarde de **5 ans** au plus (571) ; le **syndic** surveille le
+  plan, pas de « commissaire à l'exécution » (673) ; intérêts arrêtés **sans exception** (692) ; assemblée des créanciers propre au
+  redressement (606) ; déclaration des créances en 2 mois depuis l'**avis du syndic** pour les créanciers connus, depuis le BO pour
+  les autres (720) ; nullité facultative sans condition de connaissance (715) ; champ limité au commerçant et à la société
+  commerciale, pas à tout artisan (546).
 - **قانون المساطر S4 refait** (2026-12-24) : `droit-procedures-ar-s4`, toujours 7 chapitres (adresses `chapitre-N` gardées),
   42 exercices et 84 QCM ; ch. 1 à 4 sur la loi 58-25, ch. 5 à 7 sur la loi 22-01 modifiée par la 03-23. C'est un cours
   d'**initiation** pour le droit public : renvoyer à `procedure-civile-s5` et `procedure-penale-ar-s6` sans les recopier. Aucun

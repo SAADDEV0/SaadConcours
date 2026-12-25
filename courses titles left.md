@@ -8,12 +8,13 @@ Non comptés : modules transversaux (Français, Anglais, Langues étrangères, M
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-25) : 17 en Économie-Gestion (toutes ↔), 18 en Droit français, 34 en Droit arabe, soit 69 cases non cochées, dont 26 ↔ (≈ 43 vrais cours à écrire).**
+**Reste (2026-12-25) : 17 en Économie-Gestion (toutes ↔), 18 en Droit français, 33 en Droit arabe, soit 68 cases non cochées, dont 26 ↔ (≈ 42 vrais cours à écrire).**
 
 ---
 
 ## ✅ Déjà ajoutés depuis la comparaison
 
+- [x] قانون صعوبات المقاولة (S5, القانون الخاص — قانون الأعمال) — `droit-entreprises-difficulte-ar-s5`, rédigé le 2026-12-25
 - [x] منازعات الشغل (S6, القانون الخاص — المستشار القانوني للمقاولة ; aussi العلاقات المهنية ومناخ الأعمال) — `conflits-travail-ar-s6`, rédigé le 2026-12-25
 - [x] قانون المنظمات الدولية (S5, القانون العام — الدراسات القانونية والسياسية) — `droit-organisations-internationales-ar-s5`, rédigé le 2026-12-25
 - [x] المسطرة المدنية (S5, القانون الخاص — المهن القانونية والقضائية ; S6 dans قانون الأعمال) — `procedure-civile-ar-s5`, rédigé le 2026-12-25 (équivalent arabe de `procedure-civile-s5`)
@@ -173,7 +174,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 
 ### القانون الخاص — قانون الأعمال (S5 – S6)
 - [x] المسطرة الجنائية — `procedure-penale-ar-s6` (S6, المهن القانونية والقضائية ; en S5 dans قانون الأعمال), rédigé le 2026-12-24 (version française : `procedure-penale-s6`)
-- [ ] قانون صعوبات المقاولة
+- [x] قانون صعوبات المقاولة
 - [ ] وسائل الأداء والائتمان
 - [x] قانون الاستهلاك والمنافسة — `droit-concurrence-consommation-ar-s5` (S5, قانون المال والأعمال), rédigé le 2026-12-08 (version française : `droit-concurrence-consommation-s5`)
 - [x] قانون التأمين — `droit-assurances-ar-s5` (S5, قانون المال والأعمال), rédigé le 2026-12-13 (version française : `droitassurances_cours`, Économie-Gestion)
