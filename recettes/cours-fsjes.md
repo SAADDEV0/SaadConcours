@@ -562,6 +562,10 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
 
 ---
 
+**Plan détaillé** (2026-12-25) : la page d'un cours (licence, droit, prépa) affiche le plan de chaque chapitre
+(`app/_shared/PlanDetaille.js`), tiré automatiquement des titres `##` / `###` de l'onglet Cours, avec un lien vers
+chaque section (`app/_shared/ancresCours.js`). Rien à écrire en plus : des titres précis suffisent.
+
 ### K4 — Cours ENCG — supprimé
 **Espaces ENCG et Taalim supprimés le 2026-10-29** (« delete ENCG and Taalim section, they are unused,
 keep Droit — la FSJES, c'est l'économie-gestion et le droit »). Pages, console, données (`encg.json`, les

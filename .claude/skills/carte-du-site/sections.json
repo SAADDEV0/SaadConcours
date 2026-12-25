@@ -113,6 +113,8 @@
         "lib/fsjesChapitres.js",
         "app/_shared/LicenceSwitch.js",
         "app/_shared/CahierCours.js",
+        "app/_shared/PlanDetaille.js",
+        "app/_shared/ancresCours.js",
         "scripts/banque-licence.mjs",
         "scripts/controle-cours.mjs"
       ],

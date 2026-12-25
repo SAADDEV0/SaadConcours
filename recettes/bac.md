@@ -84,7 +84,8 @@ Elles priment sur les manuels et sur le cours FSJES :
    guide rédigé dans `lib/guidesHubs.js` (clé = chemin de la page, affiché par `app/_shared/GuideHub.js`
    sous les chapitres). Contenu : comment la matière est notée (source officielle), un exemple traité,
    les pièges, les liens vers chaque chapitre. **Un plan propre à chaque matière**, jamais un gabarit
-   recopié (règle 1.6). Faits : droit, informatique de gestion, anglais, et `/prepa/ecs`. À tenir à jour :
+   recopié (règle 1.6). Faits : droit, informatique de gestion, anglais, mathématiques, `/prepa/ecs`, `/prepa/ect`,
+   `/plan-comptable/classe-8` et `/evaluation` (pour une autre page : y poser `<GuideHub path=… />`). À tenir à jour :
    les taux du guide de droit à chaque loi de finances, le tableau « 30 sujets relus » du guide d'anglais
    quand une session s'ajoute (B2).
 
