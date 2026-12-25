@@ -438,6 +438,10 @@ présenté comme règle marocaine.
   (art. 77 et 78) ; loi 43-20 : signature **qualifiée**, plus « sécurisée » ; loi 32-09 : acte notarié authentique à la date de la
   signature du **notaire** (art. 44). Loi 58-25, **art. 389** : pourvoi en cassation réduit à **15 jours** pour la famille, la
   nationalité, les élections et les affaires sociales.
+  **Corrigé le jour même** : la **loi 041-25** (dahir 1-26-30, BO 7526 du 16 juillet 2026) a réécrit l'article 4 de la loi 39-08 : vente
+  d'immeuble, droits réels, promesse de vente et procuration par **acte authentique** seulement ; l'acte à date certaine de l'avocat
+  agréé ne suffit plus (de même loi 18-00 art. 12, DOC art. 618-3, loi 51-00 art. 4). Le bail commercial reste à date certaine
+  (loi 49-16, art. 3). Leçon : avant de citer un article, chercher dans le BO s'il a été **modifié**, pas seulement si la loi est abrogée.
 - **قانون المساطر S4 refait** (2026-12-24) : `droit-procedures-ar-s4`, toujours 7 chapitres (adresses `chapitre-N` gardées),
   42 exercices et 84 QCM ; ch. 1 à 4 sur la loi 58-25, ch. 5 à 7 sur la loi 22-01 modifiée par la 03-23. C'est un cours
   d'**initiation** pour le droit public : renvoyer à `procedure-civile-s5` et `procedure-penale-ar-s6` sans les recopier. Aucun

@@ -142,7 +142,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 ### Droit privé — Métiers du droit et de la justice (S5 – S6)
 - [x] Droit international privé — `droit-international-prive-s5` (S5), rédigé le 2026-12-04
 - [ ] Droits réels ↔ droits réels principaux et accessoires déjà dans `droit-foncier-s4` (ch. 4-7) : renvoi possible
-- [x] Droit de la preuve et authentification — `droit-preuve-authentification-s5` (S5), rédigé le 2026-12-25 (DOC, lois 58-25, 43-20, 32-09 et 051-26)
+- [x] Droit de la preuve et authentification — `droit-preuve-authentification-s5` (S5), rédigé le 2026-12-25 (DOC, lois 58-25, 43-20, 32-09, 051-26 et 041-25)
 - [x] Procédure pénale — `procedure-penale-s6` (S6), rédigé le 2026-12-24 sur la loi 22-01 modifiée par la loi 03-23
 - [x] Successions et droits patrimoniaux — `successions-droits-patrimoniaux-s6` (S6), rédigé le 2026-12-21
 - [x] Modes alternatifs de règlement des conflits — `modes-alternatifs-reglement-conflits-s6` (S6), rédigé le 2026-12-06
