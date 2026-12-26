@@ -511,6 +511,14 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   `Analyse Financière S4 refaits et fais cahier de preparation` (2026-12-23) → `analysefin_cours` (commit 716a07f), 10 chapitres
   gardés avec leurs identifiants, puis le premier cahier du module (V2). Le cahier reprend les chapitres du cours et y renvoie,
   avec des entreprises et des chiffres nouveaux.
+  `refaits Statistique Descriptive` (2026-12-26) → `stats_cours` (S2), 6 chapitres gardés, enrichis (2-3 sections avant « Méthode »,
+  exercices 4-6, 3-4 QCM, résumés à 10-11 puces). Programme : descriptif de la licence de la FSJES Aïn Chock, « Statistique I »
+  (`fdc.ma/OLD_SITE/FDC/upLoadAvis/Descriptif.pdf` ; umi.ac.ma ne répondait pas). Sources : polycopiés Atmani et Daamouch (Aïn Chock),
+  Oukarfi (Aïn Sebaâ), TD et contrôles S2 corrigés du Pr El Merouani (Tétouan, elmerouani.jimdofree.com). Chiffres : IPC 2025 et
+  Gini 2022 du HCP. Deux pièges : (1) `✔`, `✅`, `❌` ou `⚠` **dans une formule** `$…$` devient une icône SVG et la formule
+  reste en texte brut (`EMOJI_TONE` de `mathMarkdown.js`) : mettre le symbole hors des `$` ; `.katex-error` ne le voit pas, il faut
+  aussi chercher les `$` restés dans le texte de la page ; (2) `controle-cours` ne compte pas un exercice dont le titre contient
+  « corrigé » (« effectifs corrigés ») : changer le titre.
 - **Taux de l'année (loi de finances)** — passage au barème 2027 fait le 2026-12-25 (LF n° 60-26, BO 7568 bis du
   11 décembre 2026). À refaire chaque décembre, dans cet ordre : `fiscalite_cours` (ch. 1, 4, 6, 7, formulaire),
   `fiscalite2_cours` (tous les chapitres sauf 8), `grh_cours` ch. 5, `comptasoc_cours` ch. 3, `entrepreneuriat_cours` ch. 4,
