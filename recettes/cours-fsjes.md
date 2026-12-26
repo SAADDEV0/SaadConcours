@@ -528,6 +528,11 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   reste en texte brut (`EMOJI_TONE` de `mathMarkdown.js`) : mettre le symbole hors des `$` ; `.katex-error` ne le voit pas, il faut
   aussi chercher les `$` restés dans le texte de la page ; (2) `controle-cours` ne compte pas un exercice dont le titre contient
   « corrigé » (« effectifs corrigés ») : changer le titre.
+  `refais le cours` Mathématiques Financières S2 (2026-12-26, 67fae62) → `mathfin_cours`, 9 chapitres et titres gardés, sections
+  ajoutées avant une section « Méthode », 54 exercices, 119 QCM. Sources : examen blanc et TD Aazi, cours Benomar et Nokairi (Aïn
+  Chock, fdc.ma), cours et TD corrigés de Tanger (a.fsjest.ma). Chiffres datés : taux maximum de Bank Al-Maghrib, 13,21 % jusqu'au
+  31/03/2027 (ch. 6, **à changer chaque 1er avril**, aussi dans le cahier) ; loi 31-08, articles 103 et 132. À refaire pour tout
+  cours chiffré : recalculer par script toutes les égalités des formules (429 contrôlées ici, quelques arrondis faux trouvés).
   `refais le cours Management Stratégique S6` (2026-12-26, cbc9a96) → `managementstrat_cours`, 8 chapitres et titres gardés, 2 à 5
   sections ajoutées par chapitre avant une section « Méthode », exercices 4-7, 14 QCM. Sources : Pr Driss Baakil (FSJES Aïn Sebaâ),
   résumé S6 2020-2021 (pdfcoffee), Benhida « Management II » (Aïn Chock), sujets de concours Master de la base. Notions demandées
