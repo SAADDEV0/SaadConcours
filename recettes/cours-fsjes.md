@@ -373,6 +373,15 @@ Chaque chapitre = cours → au moins un exercice → correction détaillée.
 8. **Contrôle SEO + système marocain** ([§1.9](controle-cours.md#19-contrôle-dun-cours-avant-publication--seo--système-marocain-2026-12-06)) :
    `node scripts/controle-cours.mjs <id>` jusqu'à zéro ❌, puis la checklist à la main.
 9. Fin de recette. Si un article de blog « valider le Sx » existe, y ajouter le lien.
+   Précédent : `ajoute informatique de gestion s3 economie` (2026-12-26) → `informatiquegestion_cours` (S3, `parcours: "economie"` ;
+   le module est au S4 en Gestion : l'en-tête et la description citent les deux semestres). Il avait été écarté à cause du
+   cours de prépa ; angle propre : ordinateur, réseaux et sécurité, Word et PowerPoint, quatre chapitres Excel,
+   Merise (un chapitre, exemples propres) et Access. SQL en détail reste en prépa, Solveur et VBA dans `infofinance_cours`. L'id `infogestion_cours` est pris par des 301.
+   Plan tiré du descriptif de la FSJES Aïn Sebaâ, d'un support Excel d'Aïn Chock et d'examens Access de Mohammedia ;
+   Merise ajouté car le module y est consacré dans d'autres facultés (Tétouan, Tanger) : le programme varie, l'en-tête le dit.
+   **Formules Excel dans le Markdown** : `$B$1` serait lu comme une formule KaTeX, donc `<code>&#36;B&#36;1</code>` avec
+   `&lt;`, `&gt;` et `&quot;` ; au-delà de 26 caractères, `<wbr>` après chaque point-virgule, sinon la page déborde
+   sur téléphone. Le script d'assemblage fait les deux à partir de brouillons où `§` remplace le dollar.
 
 ### K2 — Compléter un cours par chapitres
 Fichier `lib/fsjesContenu/<module>.js`, indexé par **numéro** de `# CHAPITRE N` :

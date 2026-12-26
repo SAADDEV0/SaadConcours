@@ -2,13 +2,13 @@
 
 Source : maquette Licence de la FSJES Mohammedia — https://fsjesm.ma/12367-2/
 (15 filières, S1 → S6). Comparaison faite le 2026-11-25 avec `public/data/cours.json` et `public/data/droit.json`.
-Mise à jour le 2026-12-25.
+Mise à jour le 2026-12-26.
 
 Non comptés : modules transversaux (Français, Anglais, Langues étrangères, MTU, Compétences numériques et IA,
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-25) : 17 en Économie-Gestion (toutes ↔), 18 en Droit français, 33 en Droit arabe, soit 68 cases non cochées, dont 26 ↔ (≈ 42 vrais cours à écrire).**
+**Reste (2026-12-26) : 16 en Économie-Gestion (toutes ↔), 18 en Droit français, 33 en Droit arabe, soit 67 cases non cochées, dont 25 ↔ (≈ 42 vrais cours à écrire).**
 
 ---
 
@@ -64,7 +64,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 ## 1. Économie et Gestion (en français) — ~36
 
 ### S3 – S4 (tronc commun)
-- [ ] Informatique de gestion (S3 Économie / S4 Gestion) ↔ le cours existe déjà dans l'espace Prépa ECT (`/prepa/ect/informatique-gestion` : SI, Merise, SQL, tableur) : ne pas le réécrire (règle 1.6), traiter par renvoi
+- [x] Informatique de gestion (S3 Économie / S4 Gestion) — `informatiquegestion_cours`, rédigé le 2026-12-26 à la demande de Saad : angle bureautique (matériel, réseaux et sécurité, Word, PowerPoint, Excel, Merise, Access) ; SQL en détail reste dans `/prepa/ect/informatique-gestion`
 - [x] Économie monétaire et financière (S4 Économie) — `ecomonetaire_cours`
 - [ ] Sociologie (S4 Économie) ↔ fondateurs et méthodes déjà traités dans `sociologieorg_cours` (S3 Gestion) et « Sociologie du droit » : n'écrire que l'angle propre (socialisation, stratification, mobilité…) avec renvois
 - [ ] Problèmes économiques et sociaux (S4 Économie) ↔ croissance, chômage, inflation, protection sociale déjà présents dans `ecomaroc_cours` (ch. 3, 7, 10), `macro_cours` (ch. 6) et `introeco_cours` (ch. 8) : angle à définir avant d'écrire
