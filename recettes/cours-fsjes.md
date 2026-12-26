@@ -528,6 +528,12 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   reste en texte brut (`EMOJI_TONE` de `mathMarkdown.js`) : mettre le symbole hors des `$` ; `.katex-error` ne le voit pas, il faut
   aussi chercher les `$` restés dans le texte de la page ; (2) `controle-cours` ne compte pas un exercice dont le titre contient
   « corrigé » (« effectifs corrigés ») : changer le titre.
+  `refais le cours Management Stratégique S6` (2026-12-26, cbc9a96) → `managementstrat_cours`, 8 chapitres et titres gardés, 2 à 5
+  sections ajoutées par chapitre avant une section « Méthode », exercices 4-7, 14 QCM. Sources : Pr Driss Baakil (FSJES Aïn Sebaâ),
+  résumé S6 2020-2021 (pdfcoffee), Benhida « Management II » (Aïn Chock), sujets de concours Master de la base. Notions demandées
+  aux concours et absentes de l'ancien cours : impartition, épuration et sophistication, DAS et FCS, dix écoles, seconde matrice du
+  BCG. Seuils de notification au Conseil de la concurrence : décret du 22 mai 2023 (1,2 Md DH dans le monde ; 400 MDH au Maroc,
+  deux parties à 50 MDH ; 40 % du marché), à revérifier à chaque reprise. Les seuils HHI (1 500 et 2 500) sont ceux des manuels.
 - **Taux de l'année (loi de finances)** — passage au barème 2027 fait le 2026-12-25 (LF n° 60-26, BO 7568 bis du
   11 décembre 2026). À refaire chaque décembre, dans cet ordre : `fiscalite_cours` (ch. 1, 4, 6, 7, formulaire),
   `fiscalite2_cours` (tous les chapitres sauf 8), `grh_cours` ch. 5, `comptasoc_cours` ch. 3, `entrepreneuriat_cours` ch. 4,
