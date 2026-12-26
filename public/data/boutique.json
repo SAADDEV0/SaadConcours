@@ -1925,7 +1925,7 @@
     "format": "PDF",
     "couverture": "images/boutique/cahier-introduction-etude-droit-arabe-s1/couverture-v1.webp",
     "apercu": "",
-    "badge": "Nouveau",
+    "badge": "",
     "vedette": true,
     "available": true,
     "dateAjout": "2026-12-22"
@@ -2198,5 +2198,50 @@
     "vedette": true,
     "available": true,
     "dateAjout": "2026-12-25"
+  },
+  {
+    "id": "cahier-informatique-gestion-s3",
+    "titre": "Cahier de préparation — Informatique de gestion (S3)",
+    "sousTitre": "Excel, Merise et Access en français simple : 48 exercices corrigés pas à pas, 60 QCM corrigés et 5 examens blancs pour réussir l'examen.",
+    "niveau": "licence",
+    "matiere": "Informatique de gestion",
+    "cours": "informatiquegestion_cours",
+    "description": "Ce cahier te prépare à l'examen d'**Informatique de gestion**, module du **semestre 3** en Économie et du **semestre 4** en Gestion dans les FSJES. Le piège est connu : on apprend devant un écran, mais on est souvent noté **sur papier**. Il faut donc savoir écrire une formule Excel sans aide, avec les bons dollars, et dire ce qu'elle affiche. Le cahier est fait pour cela.\n\nIl est écrit **en français simple** : phrases courtes, mots difficiles expliqués et traduits en arabe. Il suit l'ordre du cours, en neuf chapitres : l'ordinateur, les réseaux et la sécurité, Word et PowerPoint, quatre chapitres d'Excel, Merise, puis Access. Chaque chapitre suit le même plan : l'essentiel du cours, les définitions à réciter, les formules à connaître par cœur, un schéma, les pièges de l'examen, 5 QCM corrigés, 2 questions de cours avec réponse modèle, un **TD de 4 exercices** (du plus simple au niveau examen) et un bilan à cocher. Chaque corrigé donne la formule, son résultat et la raison, et renvoie au passage du cours gratuit.\n\nLes exercices ressemblent à ceux des TD et des examens du module : compléter une facture, placer les dollars d'une grille de tarifs, écrire des SI imbriqués, additionner sous condition, chercher un prix avec RECHERCHEV, comparer deux crédits avec VPM, réparer une feuille pleine d'erreurs, remplir un tableau croisé, dessiner un MCD à partir d'un texte, passer au MLD, décrire une requête Access avec son résultat. Les entreprises et leurs chiffres sont inventés.\n\nLe plan du module change d'une faculté à l'autre : certains professeurs insistent sur Excel, d'autres sur Merise et Access. Les deux sont traités. Le cahier se termine par la méthode des épreuves, **cinq examens blancs corrigés** avec barème (QCM et questions, une feuille Excel complète, trois exercices, un cas Merise et Access, un sujet final de deux heures) et un mémo de la veille avec toutes les formules.\n\nLe cours complet reste gratuit sur le site : [Informatique de gestion](/cours/informatiquegestion_cours). Le cahier y ajoute l'entraînement et la méthode, dans un seul PDF à lire sur ton téléphone ou à imprimer.",
+    "sommaire": [
+      "Bienvenue, plan de révision en 14 jours ou en 7 jours",
+      "Partie 0 · Les 61 mots de l'informatique de gestion (français-arabe)",
+      "Chapitre 1 · L'ordinateur, les données et le système",
+      "Chapitre 2 · Réseaux, Internet et sécurité",
+      "Chapitre 3 · Word et PowerPoint",
+      "Chapitre 4 · Excel : formules et références",
+      "Chapitre 5 · Excel : conditions, texte et dates",
+      "Chapitre 6 · Excel : recherche, emprunt, simulation",
+      "Chapitre 7 · Excel : listes, tableaux croisés, graphiques",
+      "Chapitre 8 · Merise : du MCD aux tables",
+      "Chapitre 9 · Access : tables et requêtes",
+      "Partie 10 · La méthodologie des épreuves",
+      "Partie 11 · Cinq examens blancs corrigés",
+      "Partie 12 · Le mémo de la veille"
+    ],
+    "pointsForts": [
+      "Cahier en français simple, 9 chapitres dans l'ordre du cours",
+      "48 exercices corrigés pas à pas, avec renvoi au cours",
+      "5 examens blancs corrigés avec barème, à faire sur papier",
+      "Un TD corrigé de 4 exercices par chapitre, du plus simple au niveau examen",
+      "Les formules Excel en français, avec leur résultat et leur explication",
+      "60 QCM corrigés et 18 questions de cours avec réponse modèle",
+      "Lexique de 61 mots français-arabe et mémo de toutes les formules"
+    ],
+    "prix": 50,
+    "prixBarre": null,
+    "devise": "MAD",
+    "pages": 96,
+    "format": "PDF",
+    "couverture": "images/boutique/cahier-informatique-gestion-s3/couverture-v1.webp",
+    "apercu": "",
+    "badge": "Nouveau",
+    "vedette": true,
+    "available": true,
+    "dateAjout": "2026-12-26"
   }
 ]
