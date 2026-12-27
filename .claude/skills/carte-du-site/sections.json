@@ -834,10 +834,13 @@
         "lib/loginRateLimit.js",
         "lib/githubGit.js",
         "lib/githubOidc.js",
-        "middleware.js"
+        "middleware.js",
+        "lib/nouvelleMethode.json",
+        "scripts/nouvelle-methode.mjs"
       ],
       "admin": [
         "/admin",
+        "/admin/nouvelle-methode",
         "/admin/login"
       ],
       "api": [
@@ -851,7 +854,8 @@
         }
       ],
       "rules": [
-        "Admin pages are prerendered client shells; never read cookies()/headers() server-side."
+        "Admin pages are prerendered client shells; never read cookies()/headers() server-side.",
+        "/admin/nouvelle-methode reads lib/nouvelleMethode.json: run `node scripts/nouvelle-methode.mjs` after a course or cahier is redone or added (sources: `cours nouvelle methode.md`, EnvoiPDF/web/notes-maj.js, boutique.json)."
       ]
     },
     {

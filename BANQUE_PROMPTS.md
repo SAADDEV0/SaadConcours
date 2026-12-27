@@ -170,6 +170,10 @@ Un nombre dans la commande (« 10 concours », « 3 articles ») = quantité à 
    recette de la banque (ce fichier ou `recettes/`)** : `node .claude/skills/carte-du-site/scan.mjs --check` ; s'il signale une
    dérive, compléter `.claude/skills/carte-du-site/sections.json`, relancer sans `--check` et ajouter
    `CARTE_DU_SITE.md` et `CARTE_DU_SITE.html` aux chemins du commit (skill `carte-du-site`).
+   **Cours refait ou ajouté, cahier refait ou ajouté** : mettre à jour `cours nouvelle methode.md` (cours) ou
+   `Desktop\EnvoiPDF\web\notes-maj.js` (cahier), puis `node scripts/nouvelle-methode.mjs` et ajouter
+   `lib/nouvelleMethode.json` aux chemins du commit : c'est ce que lit la page `/admin/nouvelle-methode`
+   (cours et cahiers refaits, nouveaux, pas refaits). Le script s'arrête s'il manque un cours ou un cahier.
 2. **Commit** sur `main`, **uniquement les chemins de la recette** : `git commit -F msg.txt -- <chemins>`
    (et non `git add` + `git commit`), car l'index peut déjà contenir des fichiers indexés par une
    autre tâche en cours — ils partiraient dans le commit. Vérifier ensuite

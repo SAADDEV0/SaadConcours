@@ -18,6 +18,7 @@ export const NAV = [
       { couleur: "gold", href: "/admin/blog", icon: "news", label: "Blog" },
       { couleur: "sky", href: "/admin/annonces", icon: "megaphone", label: "Concours ouverts", badge: "news" },
       { couleur: "green", href: "/admin/boutique", icon: "bag", label: "Boutique" },
+      { couleur: "violet", href: "/admin/nouvelle-methode", icon: "sparkles", label: "Nouvelle méthode" },
     ],
   },
   {
