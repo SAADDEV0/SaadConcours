@@ -23,6 +23,12 @@ function getRelatedQuiz(list, current, limit = 4) {
   return list.filter((x) => x.id !== current.id && x.module === current.module && x.available).slice(0, limit);
 }
 
+// Les autres séries d'exercices, quel que soit le module : une série n'est
+// sinon atteinte que depuis son cours et /evaluation.
+function autresSeries(list, current) {
+  return list.filter((x) => x.id !== current.id && x.available && estExercices(x));
+}
+
 const md = (texte) => renderMarkdownWithMath(marked, texte || "");
 const ETOILES = { 1: "★", 2: "★★", 3: "★★★" };
 
@@ -88,7 +94,7 @@ export default async function EvaluationDetailPage(props) {
   const params = await props.params;
   const { q, list } = await findQuiz(params.id);
   if (!q || !q.available) notFound();
-  if (estExercices(q)) return <SerieExercices q={q} related={getRelatedQuiz(list, q)} />;
+  if (estExercices(q)) return <SerieExercices q={q} related={getRelatedQuiz(list, q).filter((x) => !estExercices(x))} series={autresSeries(list, q)} />;
 
   const nb = (q.questions || []).length;
   const url = `${SITE_URL}/evaluation/${q.id}`;
@@ -211,7 +217,7 @@ export default async function EvaluationDetailPage(props) {
 // Série d'exercices corrigés (`type: "exercices"`) : page entièrement
 // statique, l'énoncé visible et le corrigé replié dans un <details> sous chaque
 // exercice (dans le HTML, donc lu par les moteurs de recherche).
-function SerieExercices({ q, related }) {
+function SerieExercices({ q, related, series }) {
   const url = `${SITE_URL}/evaluation/${q.id}`;
   const exercices = q.exercices || [];
 
@@ -273,11 +279,12 @@ function SerieExercices({ q, related }) {
 
             {exercices.map((e, i) => (
               <section key={i} className="eval-exo" id={`exercice-${i + 1}`}>
+                {/* Le thème dans le h2 (ce que l'étudiant cherche), le nom du cas dessous. */}
                 <h2>
-                  Exercice {i + 1} — {e.titre}
+                  Exercice {i + 1} : {e.theme || e.titre}
                 </h2>
                 <p className="eval-exo-meta">
-                  <span>{e.theme}</span>
+                  {e.theme && <strong>{e.titre}</strong>}
                   {ETOILES[e.niveau] && <span>Niveau {ETOILES[e.niveau]}</span>}
                   {e.revoir && (
                     <span>
@@ -308,22 +315,28 @@ function SerieExercices({ q, related }) {
 
           <Commentaires type="qcm" />
 
-          {related.length > 0 && (
-            <section className="bac-group">
-              <h2 className="bac-section-title">Autres évaluations — {q.module}</h2>
-              <div className="sp-rows">
-                {related.map((r) => (
-                  <a key={r.id} className="sp-row" href={`/evaluation/${r.id}`}>
-                    <span className="sp-row-main">
-                      <span className="sp-row-title">{r.title}</span>
-                      <span className="sp-row-meta">
-                        <span>{evalCompteLibelle(r)}</span>
-                      </span>
-                    </span>
-                  </a>
-                ))}
-              </div>
-            </section>
+          {[
+            [`Autres évaluations — ${q.module}`, related],
+            ["Exercices corrigés des autres modules", series],
+          ].map(
+            ([titre, liste]) =>
+              liste.length > 0 && (
+                <section key={titre} className="bac-group">
+                  <h2 className="bac-section-title">{titre}</h2>
+                  <div className="sp-rows">
+                    {liste.map((r) => (
+                      <a key={r.id} className="sp-row" href={`/evaluation/${r.id}`}>
+                        <span className="sp-row-main">
+                          <span className="sp-row-title">{r.title}</span>
+                          <span className="sp-row-meta">
+                            <span>{evalCompteLibelle(r)}</span>
+                          </span>
+                        </span>
+                      </a>
+                    ))}
+                  </div>
+                </section>
+              )
           )}
         </div>
       </div>

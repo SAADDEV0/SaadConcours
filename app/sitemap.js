@@ -192,6 +192,7 @@ export default async function sitemap() {
       url: `${SITE_URL}/evaluation/${q.id}`,
       changeFrequency: "monthly",
       priority: 0.6,
+      ...(q.updatedAt || q.publishedAt ? { lastModified: q.updatedAt || q.publishedAt } : {}),
     }));
 
   // Near-duplicate posts are noindex'd on their page (lib/blogDuplicates.js);

@@ -14212,7 +14212,7 @@
     "description": "20 exercices corrigés d'analyse financière S4 (FSJES), avec la logique de chaque question : bilan, SIG, CAF, FR, BFR, ratios, effet de levier.",
     "publishedAt": "2026-12-27",
     "available": true,
-    "intro": "En analyse financière, les formules s'apprennent vite. Ce qui bloque le jour de l'examen, c'est de savoir **laquelle utiliser, et pourquoi**. Voici **20 exercices corrigés et expliqués** d'Analyse financière S4, deux par chapitre du programme des FSJES du Maroc : documents financiers, soldes intermédiaires de gestion, CAF, bilan financier, fonds de roulement et BFR, ratios, tableau de financement, effet de levier et écritures types. Le dernier est un sujet complet noté sur 20.\n\nChaque question du corrigé suit le même ordre : **le chapitre nécessaire** pour y répondre, avec son lien, **la logique** (pourquoi on fait ce calcul), puis la réponse détaillée. Le corrigé est replié sous l'énoncé : cherchez d'abord sur une feuille, puis comparez. Les entreprises et les chiffres sont fictifs. Les étoiles indiquent la difficulté.\n\n| N° | Exercice | Thème | Chapitre | Niveau |\n|:--:|---|---|:--:|:--:|\n| 1 | [Amandes de Tafraout](#exercice-1) | Croissance en valeur, croissance réelle, commentaire | 1 | ★ |\n| 2 | [L'atelier de Bab Doukkala](#exercice-2) | Cycles financiers et utilisateurs du diagnostic | 1 | ★ |\n| 3 | [La reliure Al Maarif](#exercice-3) | Construction et lecture d'un bilan CGNC | 2 | ★★ |\n| 4 | [Quincaillerie d'Agdz](#exercice-4) | Liens entre bilan, CPC et ETIC | 2 | ★★ |\n| 5 | [Moulins d'Azilal](#exercice-5) | SIG complets d'une entreprise mixte | 3 | ★★ |\n| 6 | [Messagerie de Bouznika](#exercice-6) | TFR retraité et partage de la valeur ajoutée | 3 | ★★★ |\n| 7 | [Verrerie d'Aïn Harrouda](#exercice-7) | CAF additive et soustractive | 4 | ★★ |\n| 8 | [Taourirt Primeurs](#exercice-8) | Autofinancement, remboursement et trésorerie | 4 | ★★ |\n| 9 | [Robinor](#exercice-9) | Retraitements et liquidité | 5 | ★★★ |\n| 10 | [Laiterie de Zagora](#exercice-10) | Impôt latent, change, crédit-bail et actif net réel | 5 | ★★★ |\n| 11 | [Papeterie du Ziz](#exercice-11) | FRF, BFG et trésorerie nette sur deux ans | 6 | ★★ |\n| 12 | [Médina Épices](#exercice-12) | Prévision du BFR et plan d'action | 6 | ★★★ |\n| 13 | [Carrelages Oum Rabia](#exercice-13) | Ratios de rotation et BFR en jours | 7 | ★★ |\n| 14 | [Alu Gharb devant la banque](#exercice-14) | Ratios de structure et décision de crédit | 7 | ★★ |\n| 15 | [Filature d'Oued Laou](#exercice-15) | Reconstituer les flux de l'exercice | 8 | ★★ |\n| 16 | [Câpres de Mehdia](#exercice-16) | Synthèse des masses, emplois et ressources | 8 | ★★★ |\n| 17 | [Dar Lalla Zhor](#exercice-17) | Rentabilité économique, financière et effet de levier | 9 | ★★ |\n| 18 | [Deux blanchisseries](#exercice-18) | Seuil de rentabilité, levier opérationnel et combiné | 9 | ★★★ |\n| 19 | [Sept opérations, cinq colonnes](#exercice-19) | Incidence sur résultat, CAF, FRF, BFG et trésorerie | 10 | ★★★ |\n| 20 | [Sujet d'examen complet](#exercice-20) | Synthèse type examen (2 h, noté sur 20) | 10 | ★★★ |",
+    "intro": "En analyse financière, les formules s'apprennent vite. Ce qui bloque le jour de l'examen, c'est de savoir **laquelle utiliser, et pourquoi**. Voici **20 exercices corrigés et expliqués** d'Analyse financière S4, deux par chapitre du programme des FSJES du Maroc : documents financiers, soldes intermédiaires de gestion, CAF, bilan financier, fonds de roulement et BFR, ratios, tableau de financement, effet de levier et écritures types. Le dernier est un sujet complet noté sur 20.\n\nChaque question du corrigé suit le même ordre : **le chapitre nécessaire** pour y répondre, avec son lien, **la logique** (pourquoi on fait ce calcul), puis la réponse détaillée. Le corrigé est replié sous l'énoncé : cherchez d'abord sur une feuille, puis comparez. Les entreprises et les chiffres sont fictifs. Les étoiles indiquent la difficulté.\n\n| N° | Exercice | Thème | Chapitre | Niveau |\n|:--:|---|---|:--:|:--:|\n| 1 | [Amandes de Tafraout](#exercice-1) | Croissance en valeur, croissance réelle, commentaire | 1 | ★ |\n| 2 | [L'atelier de Bab Doukkala](#exercice-2) | Cycles financiers et utilisateurs du diagnostic | 1 | ★ |\n| 3 | [La reliure Al Maarif](#exercice-3) | Construction et lecture d'un bilan CGNC | 2 | ★★ |\n| 4 | [Quincaillerie d'Agdz](#exercice-4) | Liens entre bilan, CPC et ETIC | 2 | ★★ |\n| 5 | [Moulins d'Azilal](#exercice-5) | Soldes intermédiaires de gestion (SIG) complets | 3 | ★★ |\n| 6 | [Messagerie de Bouznika](#exercice-6) | SIG retraités (crédit-bail, intérim) et valeur ajoutée | 3 | ★★★ |\n| 7 | [Verrerie d'Aïn Harrouda](#exercice-7) | Calcul de la CAF : méthodes additive et soustractive | 4 | ★★ |\n| 8 | [Taourirt Primeurs](#exercice-8) | CAF, autofinancement et capacité de remboursement | 4 | ★★ |\n| 9 | [Robinor](#exercice-9) | Bilan financier : retraitements et liquidité | 5 | ★★★ |\n| 10 | [Laiterie de Zagora](#exercice-10) | Bilan financier : impôt latent, crédit-bail, actif net réel | 5 | ★★★ |\n| 11 | [Papeterie du Ziz](#exercice-11) | Fonds de roulement (FRF), BFG et trésorerie nette | 6 | ★★ |\n| 12 | [Médina Épices](#exercice-12) | Prévision du BFR et plan d'action | 6 | ★★★ |\n| 13 | [Carrelages Oum Rabia](#exercice-13) | Ratios de rotation et BFR en jours | 7 | ★★ |\n| 14 | [Alu Gharb devant la banque](#exercice-14) | Ratios de structure et décision de crédit | 7 | ★★ |\n| 15 | [Filature d'Oued Laou](#exercice-15) | Tableau de financement : reconstituer les flux | 8 | ★★ |\n| 16 | [Câpres de Mehdia](#exercice-16) | Tableau de financement complet | 8 | ★★★ |\n| 17 | [Dar Lalla Zhor](#exercice-17) | Effet de levier et rentabilité financière | 9 | ★★ |\n| 18 | [Deux blanchisseries](#exercice-18) | Seuil de rentabilité, levier opérationnel et combiné | 9 | ★★★ |\n| 19 | [Sept opérations, cinq colonnes](#exercice-19) | Incidence sur résultat, CAF, FRF, BFG et trésorerie | 10 | ★★★ |\n| 20 | [Sujet d'examen complet](#exercice-20) | Synthèse type examen (2 h, noté sur 20) | 10 | ★★★ |",
     "exercices": [
       {
         "titre": "Amandes de Tafraout : la croissance est-elle aussi belle qu'elle en a l'air ?",
@@ -14260,7 +14260,7 @@
       },
       {
         "titre": "Moulins d'Azilal : construire le tableau de formation des résultats",
-        "theme": "SIG complets d'une entreprise mixte",
+        "theme": "Soldes intermédiaires de gestion (SIG) complets",
         "niveau": 2,
         "revoir": {
           "label": "Les soldes intermédiaires de gestion (SIG)",
@@ -14271,7 +14271,7 @@
       },
       {
         "titre": "Messagerie de Bouznika : un camion loué, des chauffeurs intérimaires",
-        "theme": "TFR retraité et partage de la valeur ajoutée",
+        "theme": "SIG retraités (crédit-bail, intérim) et valeur ajoutée",
         "niveau": 3,
         "revoir": {
           "label": "Les soldes intermédiaires de gestion (SIG)",
@@ -14282,7 +14282,7 @@
       },
       {
         "titre": "Verrerie d'Aïn Harrouda : la CAF par les deux chemins",
-        "theme": "CAF additive et soustractive",
+        "theme": "Calcul de la CAF : méthodes additive et soustractive",
         "niveau": 2,
         "revoir": {
           "label": "La capacité d'autofinancement (CAF)",
@@ -14293,7 +14293,7 @@
       },
       {
         "titre": "Taourirt Primeurs : que peut-on faire avec 900 000 DH de CAF ?",
-        "theme": "Autofinancement, remboursement et trésorerie",
+        "theme": "CAF, autofinancement et capacité de remboursement",
         "niveau": 2,
         "revoir": {
           "label": "La capacité d'autofinancement (CAF)",
@@ -14304,7 +14304,7 @@
       },
       {
         "titre": "Robinor : du bilan comptable au bilan financier",
-        "theme": "Retraitements et liquidité",
+        "theme": "Bilan financier : retraitements et liquidité",
         "niveau": 3,
         "revoir": {
           "label": "Le bilan financier (analyse patrimoniale)",
@@ -14315,7 +14315,7 @@
       },
       {
         "titre": "Laiterie de Zagora : combien vaut vraiment une action ?",
-        "theme": "Impôt latent, change, crédit-bail et actif net réel",
+        "theme": "Bilan financier : impôt latent, crédit-bail, actif net réel",
         "niveau": 3,
         "revoir": {
           "label": "Le bilan financier (analyse patrimoniale)",
@@ -14326,7 +14326,7 @@
       },
       {
         "titre": "Papeterie du Ziz : bénéficiaire et pourtant à découvert",
-        "theme": "FRF, BFG et trésorerie nette sur deux ans",
+        "theme": "Fonds de roulement (FRF), BFG et trésorerie nette",
         "niveau": 2,
         "revoir": {
           "label": "L'équilibre financier : FR, BFR et trésorerie nette",
@@ -14370,7 +14370,7 @@
       },
       {
         "titre": "Filature d'Oued Laou : les flux cachés derrière les soldes",
-        "theme": "Reconstituer les flux de l'exercice",
+        "theme": "Tableau de financement : reconstituer les flux",
         "niveau": 2,
         "revoir": {
           "label": "Le tableau de financement",
@@ -14381,7 +14381,7 @@
       },
       {
         "titre": "Câpres de Mehdia : le tableau de financement complet",
-        "theme": "Synthèse des masses, emplois et ressources",
+        "theme": "Tableau de financement complet",
         "niveau": 3,
         "revoir": {
           "label": "Le tableau de financement",
@@ -14392,7 +14392,7 @@
       },
       {
         "titre": "Dar Lalla Zhor : trois façons de financer le même riad",
-        "theme": "Rentabilité économique, financière et effet de levier",
+        "theme": "Effet de levier et rentabilité financière",
         "niveau": 2,
         "revoir": {
           "label": "La rentabilité et l'effet de levier",
@@ -14447,7 +14447,7 @@
     "description": "20 exercices corrigés de mathématiques financières S2 (FSJES) avec la logique de chaque question : intérêts, escompte, annuités, emprunts, VAN et TRI.",
     "publishedAt": "2026-12-27",
     "available": true,
-    "intro": "En mathématiques financières, tout tient dans une idée : **un dirham d'aujourd'hui ne vaut pas un dirham de demain**. La difficulté est de choisir la bonne formule. Voici **20 exercices corrigés et expliqués** de Mathématiques financières S2, dans l'ordre du programme des FSJES du Maroc : intérêt simple, escompte, intérêt composé, actualisation, annuités, emprunts indivis, choix d'investissement et emprunts obligataires. Le dernier est un sujet complet noté sur 20.\n\nChaque question du corrigé suit le même ordre : **le chapitre nécessaire** pour y répondre, avec son lien, **la logique** (pourquoi on fait ce calcul), puis la réponse détaillée. Le corrigé est replié sous l'énoncé : cherchez d'abord sur une feuille, puis comparez. Les entreprises et les chiffres sont fictifs. Les étoiles indiquent la difficulté.\n\n| N° | Exercice | Thème | Chapitre | Niveau |\n|:--:|---|---|:--:|:--:|\n| 1 | [Le dépôt de Salma](#exercice-1) | Intérêt simple, jours, durée et taux | 1 | ★ |\n| 2 | [Trois livrets et un prêt](#exercice-2) | Taux moyen et intérêt précompté | 1 | ★★ |\n| 3 | [L'échelle d'intérêts d'un traiteur](#exercice-3) | Compte courant, nombres débiteurs et créditeurs | 1 | ★★ |\n| 4 | [Bordereau d'un grossiste en tissus](#exercice-4) | Agios, valeur nette et coût réel | 2 | ★★ |\n| 5 | [La demande d'un pharmacien](#exercice-5) | Équivalence d'effets et échéance moyenne | 2 | ★★ |\n| 6 | [L'argent du verger](#exercice-6) | Valeur acquise, durée et taux | 3 | ★ |\n| 7 | [Quatre banques, quatre taux](#exercice-7) | Taux équivalents, taux effectif et taux réel | 3 | ★★ |\n| 8 | [Trois échéances à réorganiser](#exercice-8) | Équivalence de capitaux à intérêts composés | 4 | ★★ |\n| 9 | [« Trois fois sans frais »](#exercice-9) | Taux caché et comparaison d'offres | 4 | ★★★ |\n| 10 | [800 dirhams par mois](#exercice-10) | Valeur acquise de versements mensuels | 5 | ★ |\n| 11 | [Le minibus de l'école](#exercice-11) | Début de période, paliers et nombre de versements | 5 | ★★★ |\n| 12 | [La camionnette de Rachid](#exercice-12) | Mensualité, coût et capital restant dû | 6 | ★★ |\n| 13 | [Le four du boulanger](#exercice-13) | Taux effectif, différé et perpétuité | 6 | ★★★ |\n| 14 | [L'extension du hammam](#exercice-14) | Amortissements constants et annuités constantes | 7 | ★★ |\n| 15 | [Le contrat retrouvé](#exercice-15) | Reconstitution, remboursement anticipé, dette en cours d'année | 7 | ★★★ |\n| 16 | [La machine à glace](#exercice-16) | VAN, TRI, indice de profitabilité et délai de récupération | 8 | ★★ |\n| 17 | [Le pari de la clinique](#exercice-17) | Emprunt in fine et fonds d'amortissement | 8 | ★★★ |\n| 18 | [Une obligation, deux points de vue](#exercice-18) | Rendement du souscripteur et coût de l'émetteur | 9 | ★★ |\n| 19 | [6 000 obligations à tirer au sort](#exercice-19) | Remboursement par séries, prix de marché et zéro-coupon | 9 | ★★★ |\n| 20 | [Sujet d'examen complet](#exercice-20) | Synthèse type examen (2 h, noté sur 20) | 9 | ★★★ |",
+    "intro": "En mathématiques financières, tout tient dans une idée : **un dirham d'aujourd'hui ne vaut pas un dirham de demain**. La difficulté est de choisir la bonne formule. Voici **20 exercices corrigés et expliqués** de Mathématiques financières S2, dans l'ordre du programme des FSJES du Maroc : intérêt simple, escompte, intérêt composé, actualisation, annuités, emprunts indivis, choix d'investissement et emprunts obligataires. Le dernier est un sujet complet noté sur 20.\n\nChaque question du corrigé suit le même ordre : **le chapitre nécessaire** pour y répondre, avec son lien, **la logique** (pourquoi on fait ce calcul), puis la réponse détaillée. Le corrigé est replié sous l'énoncé : cherchez d'abord sur une feuille, puis comparez. Les entreprises et les chiffres sont fictifs. Les étoiles indiquent la difficulté.\n\n| N° | Exercice | Thème | Chapitre | Niveau |\n|:--:|---|---|:--:|:--:|\n| 1 | [Le dépôt de Salma](#exercice-1) | Intérêt simple, jours, durée et taux | 1 | ★ |\n| 2 | [Trois livrets et un prêt](#exercice-2) | Taux moyen et intérêt précompté | 1 | ★★ |\n| 3 | [L'échelle d'intérêts d'un traiteur](#exercice-3) | Compte courant, nombres débiteurs et créditeurs | 1 | ★★ |\n| 4 | [Bordereau d'un grossiste en tissus](#exercice-4) | Escompte : agios, valeur nette et coût réel | 2 | ★★ |\n| 5 | [La demande d'un pharmacien](#exercice-5) | Équivalence d'effets et échéance moyenne | 2 | ★★ |\n| 6 | [L'argent du verger](#exercice-6) | Intérêt composé : valeur acquise, durée et taux | 3 | ★ |\n| 7 | [Quatre banques, quatre taux](#exercice-7) | Taux équivalents, taux effectif et taux réel | 3 | ★★ |\n| 8 | [Trois échéances à réorganiser](#exercice-8) | Équivalence de capitaux à intérêts composés | 4 | ★★ |\n| 9 | [« Trois fois sans frais »](#exercice-9) | Taux caché et comparaison d'offres | 4 | ★★★ |\n| 10 | [800 dirhams par mois](#exercice-10) | Annuités : valeur acquise de versements mensuels | 5 | ★ |\n| 11 | [Le minibus de l'école](#exercice-11) | Annuités de début de période, paliers et durée | 5 | ★★★ |\n| 12 | [La camionnette de Rachid](#exercice-12) | Emprunt : mensualité, coût et capital restant dû | 6 | ★★ |\n| 13 | [Le four du boulanger](#exercice-13) | Taux effectif d'un crédit, différé et perpétuité | 6 | ★★★ |\n| 14 | [L'extension du hammam](#exercice-14) | Tableau d'amortissement : amortissements et annuités constants | 7 | ★★ |\n| 15 | [Le contrat retrouvé](#exercice-15) | Emprunt indivis : reconstitution et remboursement anticipé | 7 | ★★★ |\n| 16 | [La machine à glace](#exercice-16) | VAN, TRI, indice de profitabilité et délai de récupération | 8 | ★★ |\n| 17 | [Le pari de la clinique](#exercice-17) | Emprunt in fine et fonds d'amortissement | 8 | ★★★ |\n| 18 | [Une obligation, deux points de vue](#exercice-18) | Emprunt obligataire : rendement et coût de l'émetteur | 9 | ★★ |\n| 19 | [6 000 obligations à tirer au sort](#exercice-19) | Emprunt obligataire : séries, prix de marché, zéro-coupon | 9 | ★★★ |\n| 20 | [Sujet d'examen complet](#exercice-20) | Synthèse type examen (2 h, noté sur 20) | 9 | ★★★ |",
     "exercices": [
       {
         "titre": "Le dépôt de Salma : compter les jours avant de compter l'argent",
@@ -14484,7 +14484,7 @@
       },
       {
         "titre": "Le bordereau d'escompte d'un grossiste en tissus",
-        "theme": "Agios, valeur nette et coût réel",
+        "theme": "Escompte : agios, valeur nette et coût réel",
         "niveau": 2,
         "revoir": {
           "label": "L'escompte commercial",
@@ -14506,7 +14506,7 @@
       },
       {
         "titre": "L'argent du verger : six ans de patience",
-        "theme": "Valeur acquise, durée et taux",
+        "theme": "Intérêt composé : valeur acquise, durée et taux",
         "niveau": 1,
         "revoir": {
           "label": "L'intérêt composé",
@@ -14550,7 +14550,7 @@
       },
       {
         "titre": "800 dirhams par mois : l'apport d'un premier appartement",
-        "theme": "Valeur acquise de versements mensuels",
+        "theme": "Annuités : valeur acquise de versements mensuels",
         "niveau": 1,
         "revoir": {
           "label": "Les annuités constantes : valeur acquise",
@@ -14561,7 +14561,7 @@
       },
       {
         "titre": "Le minibus de l'école : épargner tôt, épargner plus, épargner longtemps",
-        "theme": "Début de période, paliers et nombre de versements",
+        "theme": "Annuités de début de période, paliers et durée",
         "niveau": 3,
         "revoir": {
           "label": "Les annuités constantes : valeur acquise",
@@ -14572,7 +14572,7 @@
       },
       {
         "titre": "La camionnette de Rachid : cinq ans ou sept ans ?",
-        "theme": "Mensualité, coût et capital restant dû",
+        "theme": "Emprunt : mensualité, coût et capital restant dû",
         "niveau": 2,
         "revoir": {
           "label": "Les annuités constantes : valeur actuelle",
@@ -14583,7 +14583,7 @@
       },
       {
         "titre": "Le four du boulanger : le vrai taux d'un crédit avec frais",
-        "theme": "Taux effectif, différé et perpétuité",
+        "theme": "Taux effectif d'un crédit, différé et perpétuité",
         "niveau": 3,
         "revoir": {
           "label": "Les annuités constantes : valeur actuelle",
@@ -14594,7 +14594,7 @@
       },
       {
         "titre": "L'extension du hammam : deux tableaux pour une même dette",
-        "theme": "Amortissements constants et annuités constantes",
+        "theme": "Tableau d'amortissement : amortissements et annuités constants",
         "niveau": 2,
         "revoir": {
           "label": "Les emprunts indivis : amortissements et annuités constants",
@@ -14605,7 +14605,7 @@
       },
       {
         "titre": "Le contrat retrouvé dans un tiroir : reconstituer un emprunt",
-        "theme": "Reconstitution, remboursement anticipé, dette en cours d'année",
+        "theme": "Emprunt indivis : reconstitution et remboursement anticipé",
         "niveau": 3,
         "revoir": {
           "label": "Les emprunts indivis : amortissements et annuités constants",
@@ -14638,7 +14638,7 @@
       },
       {
         "titre": "Souscrire ou émettre : une obligation vue des deux côtés",
-        "theme": "Rendement du souscripteur et coût de l'émetteur",
+        "theme": "Emprunt obligataire : rendement et coût de l'émetteur",
         "niveau": 2,
         "revoir": {
           "label": "Les emprunts obligataires",
@@ -14649,7 +14649,7 @@
       },
       {
         "titre": "6 000 obligations à tirer au sort",
-        "theme": "Remboursement par séries, prix de marché et zéro-coupon",
+        "theme": "Emprunt obligataire : séries, prix de marché, zéro-coupon",
         "niveau": 3,
         "revoir": {
           "label": "Les emprunts obligataires",
@@ -14682,7 +14682,7 @@
     "description": "20 exercices corrigés de comptabilité générale S2 (CGNC) avec la logique de chaque question : amortissements, cessions, provisions, régularisations.",
     "publishedAt": "2026-12-27",
     "available": true,
-    "intro": "La Comptabilité générale 2 ne demande pas de réciter des écritures, mais de répondre à une question : **quel est le vrai résultat de l'année ?** Voici **20 exercices corrigés et expliqués** sur les travaux d'inventaire selon le CGNC, dans l'ordre du programme S2 des FSJES du Maroc : amortissements linéaire et dégressif, cessions, provisions, stocks, créances douteuses, régularisations, puis passage au CPC et au bilan. Le dernier est un sujet complet noté sur 20.\n\nChaque question du corrigé suit le même ordre : **le chapitre nécessaire** pour y répondre, avec son lien, **la logique** (pourquoi on fait ce calcul), puis la réponse détaillée. Le corrigé est replié sous l'énoncé : cherchez d'abord sur une feuille, puis comparez. Les entreprises et les chiffres sont fictifs. Les étoiles indiquent la difficulté.\n\n| N° | Exercice | Thème | Chapitre | Niveau |\n|:--:|---|---|:--:|:--:|\n| 1 | [Vélos Mogador](#exercice-1) | Du résultat provisoire au résultat définitif | 1 | ★ |\n| 2 | [Le marchand de tapis](#exercice-2) | Principes comptables et correction d'erreurs | 1 | ★★ |\n| 3 | [Atelier Sfifa](#exercice-3) | Coût d'acquisition et amortissement linéaire | 2 | ★ |\n| 4 | [Le compte Matériel de transport](#exercice-4) | Retrouver une date, bien totalement amorti, non-valeurs | 2 | ★★★ |\n| 5 | [La brodeuse de Salé](#exercice-5) | Plan dégressif et avantage fiscal | 3 | ★★ |\n| 6 | [Le four de Safi](#exercice-6) | Dégressif avec prorata, méthode des mois restants | 3 | ★★★ |\n| 7 | [Khzana Fêtes](#exercice-7) | Cession et mise au rebut | 4 | ★★ |\n| 8 | [Le serveur vendu en juillet](#exercice-8) | Cession incomplète dans la balance | 4 | ★★★ |\n| 9 | [Terrain, participation, actions](#exercice-9) | Ajustement des provisions pour dépréciation | 5 | ★★ |\n| 10 | [Deux ventes de titres](#exercice-10) | Cession de TVP et de titres de participation | 5 | ★★★ |\n| 11 | [Cires de Tétouan](#exercice-11) | Variation des stocks et dépréciation | 6 | ★★ |\n| 12 | [Quatre flacons cassés](#exercice-12) | CMUP, PEPS et stock réellement compté | 6 | ★★ |\n| 13 | [Quatre clients, quatre situations](#exercice-13) | Tableau des créances douteuses | 7 | ★★ |\n| 14 | [Une créance sur quatre ans](#exercice-14) | Suivi d'un client jusqu'à la rentrée inattendue | 7 | ★★★ |\n| 15 | [Frais Doukkala](#exercice-15) | Provisions pour risques et charges | 8 | ★★★ |\n| 16 | [Pièces auto de Derb Ghallef](#exercice-16) | Régularisation des charges | 9 | ★★ |\n| 17 | [Intérêts à cheval, camions en route](#exercice-17) | Intérêts courus et achats de fin d'année | 9 | ★★★ |\n| 18 | [Judo Rif](#exercice-18) | Régularisation des produits | 10 | ★★ |\n| 19 | [Herboristerie Talassemtane](#exercice-19) | CPC, impôt sur les sociétés et bilan | 11 | ★★ |\n| 20 | [Sujet d'examen complet](#exercice-20) | Synthèse type examen (2 h, noté sur 20) | 11 | ★★★ |",
+    "intro": "La Comptabilité générale 2 ne demande pas de réciter des écritures, mais de répondre à une question : **quel est le vrai résultat de l'année ?** Voici **20 exercices corrigés et expliqués** sur les travaux d'inventaire selon le CGNC, dans l'ordre du programme S2 des FSJES du Maroc : amortissements linéaire et dégressif, cessions, provisions, stocks, créances douteuses, régularisations, puis passage au CPC et au bilan. Le dernier est un sujet complet noté sur 20.\n\nChaque question du corrigé suit le même ordre : **le chapitre nécessaire** pour y répondre, avec son lien, **la logique** (pourquoi on fait ce calcul), puis la réponse détaillée. Le corrigé est replié sous l'énoncé : cherchez d'abord sur une feuille, puis comparez. Les entreprises et les chiffres sont fictifs. Les étoiles indiquent la difficulté.\n\n| N° | Exercice | Thème | Chapitre | Niveau |\n|:--:|---|---|:--:|:--:|\n| 1 | [Vélos Mogador](#exercice-1) | Du résultat provisoire au résultat définitif | 1 | ★ |\n| 2 | [Le marchand de tapis](#exercice-2) | Principes comptables et correction d'erreurs | 1 | ★★ |\n| 3 | [Atelier Sfifa](#exercice-3) | Coût d'acquisition et amortissement linéaire | 2 | ★ |\n| 4 | [Le compte Matériel de transport](#exercice-4) | Amortissement linéaire : date, bien totalement amorti, non-valeurs | 2 | ★★★ |\n| 5 | [La brodeuse de Salé](#exercice-5) | Amortissement dégressif : plan et avantage fiscal | 3 | ★★ |\n| 6 | [Le four de Safi](#exercice-6) | Amortissement dégressif avec prorata et mois restants | 3 | ★★★ |\n| 7 | [Khzana Fêtes](#exercice-7) | Cession d'immobilisation et mise au rebut | 4 | ★★ |\n| 8 | [Le serveur vendu en juillet](#exercice-8) | Cession d'immobilisation incomplète dans la balance | 4 | ★★★ |\n| 9 | [Terrain, participation, actions](#exercice-9) | Provisions pour dépréciation : terrain et titres | 5 | ★★ |\n| 10 | [Deux ventes de titres](#exercice-10) | Cession de TVP et de titres de participation | 5 | ★★★ |\n| 11 | [Cires de Tétouan](#exercice-11) | Variation des stocks et dépréciation | 6 | ★★ |\n| 12 | [Quatre flacons cassés](#exercice-12) | CMUP, PEPS et stock réellement compté | 6 | ★★ |\n| 13 | [Quatre clients, quatre situations](#exercice-13) | Tableau des créances douteuses | 7 | ★★ |\n| 14 | [Une créance sur quatre ans](#exercice-14) | Créance douteuse : perte et rentrée inattendue | 7 | ★★★ |\n| 15 | [Frais Doukkala](#exercice-15) | Provisions pour risques et charges | 8 | ★★★ |\n| 16 | [Pièces auto de Derb Ghallef](#exercice-16) | Régularisation des charges | 9 | ★★ |\n| 17 | [Intérêts à cheval, camions en route](#exercice-17) | Intérêts courus et achats de fin d'année | 9 | ★★★ |\n| 18 | [Judo Rif](#exercice-18) | Régularisation des produits | 10 | ★★ |\n| 19 | [Herboristerie Talassemtane](#exercice-19) | CPC, impôt sur les sociétés et bilan | 11 | ★★ |\n| 20 | [Sujet d'examen complet](#exercice-20) | Synthèse type examen (2 h, noté sur 20) | 11 | ★★★ |",
     "exercices": [
       {
         "titre": "Vélos Mogador : un bénéfice de 86 000 DH qui n'en est pas un",
@@ -14719,7 +14719,7 @@
       },
       {
         "titre": "Ce que le compte « Matériel de transport » ne dit pas",
-        "theme": "Retrouver une date, bien totalement amorti, non-valeurs",
+        "theme": "Amortissement linéaire : date, bien totalement amorti, non-valeurs",
         "niveau": 3,
         "revoir": {
           "label": "L'amortissement des immobilisations : notion et mode linéaire",
@@ -14730,7 +14730,7 @@
       },
       {
         "titre": "La brodeuse de Salé : payer moins d'impôt maintenant, plus tard ou jamais ?",
-        "theme": "Plan dégressif et avantage fiscal",
+        "theme": "Amortissement dégressif : plan et avantage fiscal",
         "niveau": 2,
         "revoir": {
           "label": "L'amortissement dégressif",
@@ -14741,7 +14741,7 @@
       },
       {
         "titre": "Le four de Safi acheté au milieu de l'été",
-        "theme": "Dégressif avec prorata, méthode des mois restants",
+        "theme": "Amortissement dégressif avec prorata et mois restants",
         "niveau": 3,
         "revoir": {
           "label": "L'amortissement dégressif",
@@ -14752,7 +14752,7 @@
       },
       {
         "titre": "Khzana Fêtes vend son camion et jette son groupe électrogène",
-        "theme": "Cession et mise au rebut",
+        "theme": "Cession d'immobilisation et mise au rebut",
         "niveau": 2,
         "revoir": {
           "label": "Les cessions d'immobilisations",
@@ -14763,7 +14763,7 @@
       },
       {
         "titre": "Le serveur vendu en juillet, à moitié enregistré",
-        "theme": "Cession incomplète dans la balance",
+        "theme": "Cession d'immobilisation incomplète dans la balance",
         "niveau": 3,
         "revoir": {
           "label": "Les cessions d'immobilisations",
@@ -14774,7 +14774,7 @@
       },
       {
         "titre": "Terrain, participation, actions : trois actifs, trois comptes",
-        "theme": "Ajustement des provisions pour dépréciation",
+        "theme": "Provisions pour dépréciation : terrain et titres",
         "niveau": 2,
         "revoir": {
           "label": "Les provisions pour dépréciation des immobilisations et des titres",
@@ -14829,7 +14829,7 @@
       },
       {
         "titre": "L'hôtel qui paie par petits morceaux : une créance sur quatre ans",
-        "theme": "Suivi d'un client jusqu'à la rentrée inattendue",
+        "theme": "Créance douteuse : perte et rentrée inattendue",
         "niveau": 3,
         "revoir": {
           "label": "Les créances douteuses et irrécouvrables",

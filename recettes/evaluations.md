@@ -57,6 +57,8 @@ Séries en ligne ou prêtes : `comptagen1_exercices` (12), `micro_exercices` (Mi
 **Format demandé par Saad le 2026-12-27** (à suivre pour toute nouvelle série, tous les chapitres couverts) : dans le corrigé, chaque
 question donne dans l'ordre `**1) Titre**`, `*Chapitre nécessaire : [6. Titre](/cours/<id>/<chapitre>)*`, `**La logique :** pourquoi
 on fait ce calcul`, puis la réponse. Le tableau de l'intro a une colonne Chapitre.
+**SEO** : `theme` est le h2 de l'exercice (« Exercice 7 : Cession d'immobilisation… ») : y écrire la notion comme un étudiant la
+cherche, sans abréviation seule ; le nom du cas (`titre`) s'affiche dessous. `publishedAt` / `updatedAt` datent la page dans le sitemap.
 **Générateur** : `scripts/banque-licence.mjs` ajoute de lui-même toute série publiée à l'examen blanc du module
 (`/cours/examen-blanc?m=<slug>`), sous le chapitre du lien `revoir` : y mettre le **dernier** chapitre nécessaire. Pas de lien
 `#exercice-N` dans un énoncé ou un corrigé (il ne marcherait pas dans le générateur).

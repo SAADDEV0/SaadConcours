@@ -50,9 +50,9 @@ export default async function EvaluationPage() {
         data={[
           breadcrumbJsonLd([{ name: "Évaluation", path: "/evaluation" }]),
           collectionJsonLd({
-            name: "QCM d'auto-évaluation — Concours Master Maroc",
+            name: "QCM et exercices corrigés par module — Licence et concours Master Maroc",
             description:
-              "QCM d'entraînement corrigés par module pour s'auto-évaluer en conditions concours avant les épreuves d'accès aux Masters marocains.",
+              "Séries d'exercices corrigés pour les examens de licence et QCM corrigés par module pour s'entraîner aux épreuves d'accès aux Masters marocains.",
             path: "/evaluation",
             items: quiz
               .filter((q) => q.available)
