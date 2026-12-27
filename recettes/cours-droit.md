@@ -536,6 +536,14 @@ présenté comme règle marocaine.
   montants de la loi de finances (2026 : n° 50-25 ; 2027 : n° 60-26). **Erreurs fréquentes des polycopiés** : **5** catégories de comptes
   spéciaux du Trésor, pas 6 (art. 27) ; pas de virement entre chapitres (art. 45) ; la réquisition du comptable n'est refusée que dans
   **3** cas (décret royal 330-66, fasl 93) ; bons de commande jusqu'à **500 000 DH** TTC par an.
+- **Introduction à l'économie et à la gestion S1 refait** (2026-12-27, « refais Introduction à l'économie et à la gestion ») :
+  `introduction-economie-gestion-s1` (Droit public), 7 chapitres, titres et adresses gardés, 22 sections ajoutées avant « Le regard du
+  juriste », 42 exercices et 98 QCM (réponses réparties par script). Sources : support du Pr M. Abdellaoui (FSJES Fès, archive.org), TD de
+  Management II d'Aïn Chock (Benhida), plans d'étudiants de Souissi et d'Agadir. Programmes en PDF **inaccessibles** ce jour-là : UMI (403),
+  Agadir (la faculté est scindée, l'adresse renvoie une annonce). Erreurs corrigées : les niveaux stratégique / administratif / opérationnel
+  de la décision sont d'**Ansoff** (1965), pas de Simon ; la loi 39-89 est promulguée en **1990**. **À mettre à jour chaque année** : taux
+  directeur (ch. 5, 2,25 % au 15 décembre 2026), inflation et chômage (ch. 3 et 5), PIB et RNB du HCP (ch. 3), auto-entrepreneur et
+  loi de finances (ch. 5 et 6), seuils de notification des concentrations (ch. 4). Le cahier suit encore l'ancien cours : ne pas reprendre ses cas.
 - **Textes abrogés corrigés dans 30 cours** (2026-12-22, corrections ponctuelles, titres et adresses inchangés) : loi 58-25 à la
   place du CPC de 1974, des lois 53-95, 41-90, 80-03 et de la procédure de la 42-10 ; loi 36-21 à la place de la 37-99. Attention,
   changer le numéro ne suffit pas, **des règles ont changé** : tribunal de commerce au-delà de **80 000 DH** (art. 35, avant 20 000) ;
