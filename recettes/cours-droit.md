@@ -536,6 +536,18 @@ présenté comme règle marocaine.
   montants de la loi de finances (2026 : n° 50-25 ; 2027 : n° 60-26). **Erreurs fréquentes des polycopiés** : **5** catégories de comptes
   spéciaux du Trésor, pas 6 (art. 27) ; pas de virement entre chapitres (art. 45) ; la réquisition du comptable n'est refusée que dans
   **3** cas (décret royal 330-66, fasl 93) ; bons de commande jusqu'à **500 000 DH** TTC par an.
+- **Droit pénal général S2 refait** (2026-12-27, « refaire Droit pénal général ») : `droit-penal-general-s2`, 7 chapitres, titres et
+  adresses gardés, 42 exercices et 98 QCM (réponses réparties par script). Sources : cours de la Pr N. Azddou (Aïn Chock, S2, 2019-2020,
+  fdc.ma, de nouveau accessible), `docs/_textes/code-penal.txt` (articles 1 à 162 lus), `cp-ar-articles.json` (loi 43-22, tout le chapitre
+  est dans la clé « 35 »), Code de procédure pénale (version de 2019 et projet 03-23). Programme UMI inaccessible, aucun TD ni examen
+  marocain trouvé. **Erreurs corrigées, sans doute aussi dans `droit-penal-general-ar-s2`** : loi 43-22, seuil de 5 ans sur la peine
+  **prononcée** (35-1) ; récidive de délit, minimum = double de la peine précédente (157) ; prescription de la peine criminelle
+  **15 ans**, pas 20 (art. 649 CPP) ; art. 19 à 23 abrogés ; pas de double incrimination pour l'art. 708 CPP ; mineurs, peine
+  possible après 14 ans (crime) ou 16 ans (délit) (482) ; le Code dit peines « accessoires », pas « additionnelles » (36) ; délit de
+  police = maximum de 2 ans (111) ; loi temporaire (7) ; auteur médiat (131). **À revoir** : art. 710 CPP (extension aux délits, lue dans
+  le projet de loi 03-23) sur le texte du BO 7437 ; tout le cours si le nouveau Code pénal est adopté ; nombre de peines alternatives
+  (ch. 6, 5 300 en décembre 2026). Pièges du script : un titre d'exercice qui contient « correction(nel) » n'est pas compté, et
+  « en préparation » est refusé.
 - **Introduction à l'économie et à la gestion S1 refait** (2026-12-27, « refais Introduction à l'économie et à la gestion ») :
   `introduction-economie-gestion-s1` (Droit public), 7 chapitres, titres et adresses gardés, 22 sections ajoutées avant « Le regard du
   juriste », 42 exercices et 98 QCM (réponses réparties par script). Sources : support du Pr M. Abdellaoui (FSJES Fès, archive.org), TD de
