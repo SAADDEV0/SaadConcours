@@ -450,7 +450,8 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   exercices 4 à 6 et QCM ajoutés aux compléments, résumés refaits si moins de 8 puces. Chiffres
   marocains récents : la note du HCP « Comptes nationaux des secteurs institutionnels » (décembre) donne
   PIB, RNBD, épargne, FBCF et capacités de financement par secteur. Pièges : le serveur local garde
-  `cours.json` en mémoire (`lib/store.js`) → `touch lib/store.js` avant de relancer `controle-cours` ;
+  `cours.json` en mémoire (`lib/store.js`) → relancer `npm run dev` avant
+  `controle-cours` (depuis le 2026-12-27, un simple `touch lib/store.js` ne suffit plus) ;
   un chapitre dont le titre existe aussi dans un autre module reçoit un titre SEO « partagé » qui peut
   dépasser 65 caractères → champ `moduleCourt` dans `cours.json` (ex. « Sciences de gestion »).
   Plusieurs cours refaits dans la même tâche : un commit par cours, `cours.json` et
@@ -539,6 +540,14 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   aux concours et absentes de l'ancien cours : impartition, épuration et sophistication, DAS et FCS, dix écoles, seconde matrice du
   BCG. Seuils de notification au Conseil de la concurrence : décret du 22 mai 2023 (1,2 Md DH dans le monde ; 400 MDH au Maroc,
   deux parties à 50 MDH ; 40 % du marché), à revérifier à chaque reprise. Les seuils HHI (1 500 et 2 500) sont ceux des manuels.
+  `refais Sociologie des Organisations S3` (2026-12-27) → `sociologieorg_cours` : 7 chapitres et titres gardés, enrichis (2-3 sections avant
+  « Méthode », exercices 4-6, 3 QCM), et 3 chapitres **ajoutés** d'après le programme de la Faculté d'Économie et de Gestion de Fès (sommaire
+  du support S3 2026-2027, Studocu ; le reste est payant) : 6 attitudes et comportements, 7 motivation et personnalité, 10 conflits et risques
+  psychosociaux ; les anciens 6 et 7 deviennent 8 et 9 (URL inchangées). Le leadership et la décision restent dans `managementorg_cours` (lien).
+  Autres sources : e-learning d'Oujda, Toulouse (Roggero), Tizi Ouzou, examen blanc de Management II sur fdc.ma. `www.umi.ac.ma` : certificat
+  refusé ce jour-là. Droit relu dans `docs/_textes` : Code du travail (art. 9, 24, 40, 549 à 581), loi organique 97-15 sur la grève, loi 55-19.
+  QCM : l'ancien fichier avait presque toujours la réponse B → bonnes réponses réparties par script. Cas à ne pas refaire : centre d'appels
+  Bab Rayan, Rabat (cahier Management des organisations).
 - **Taux de l'année (loi de finances)** — passage au barème 2027 fait le 2026-12-25 (LF n° 60-26, BO 7568 bis du
   11 décembre 2026). À refaire chaque décembre, dans cet ordre : `fiscalite_cours` (ch. 1, 4, 6, 7, formulaire),
   `fiscalite2_cours` (tous les chapitres sauf 8), `grh_cours` ch. 5, `comptasoc_cours` ch. 3, `entrepreneuriat_cours` ch. 4,
