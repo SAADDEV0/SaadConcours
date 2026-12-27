@@ -134,7 +134,7 @@ const cahiers = data("boutique").map((p) => {
     remarque: (etatCahier === "ancien" && anciens.get(cle(nom))) || undefined,
     changements: neuve?.changements,
     pages: p.pages,
-    cours: lie ? { nom: lie.nom, etat: lie.etat } : undefined,
+    cours: lie ? { id: lie.id, nom: lie.nom, etat: lie.etat } : undefined,
     href: `/boutique/${encodeURIComponent(p.id)}`,
     edit: editer("boutique", p.id),
   };

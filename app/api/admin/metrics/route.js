@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import {
   getRangeMetrics,
   getRangeBreakdown,
+  getCourseViews,
   getLive,
   getTotals,
   getTopPaths,
@@ -54,7 +55,7 @@ function memoSet(key, value) {
 //
 // ?preset=7d|30d|90d|12m|today  ou  ?from=AAAA-MM-JJ&to=AAAA-MM-JJ
 // ?scope=summary  → ce que le tableau de bord affiche
-// ?scope=ads | shop | journal | page | live → un seul écran / onglet
+// ?scope=ads | shop | courses | journal | page | live → un seul écran / onglet
 export async function GET(req) {
   const sp = req.nextUrl.searchParams;
   const scope = sp.get("scope") || "full";
@@ -86,6 +87,15 @@ export async function GET(req) {
   if (scope === "shop") {
     const shop = await safe(getShopStats(), { views: {}, clicks: {} });
     return NextResponse.json({ shop }, { headers: CACHE });
+  }
+
+  // Vues par cours (écran Nouvelle méthode : ordre des cours et cahiers à faire).
+  if (scope === "courses") {
+    const key = `courses|${range.from}|${range.to}`;
+    const views = memoGet(key) || (await safe(getCourseViews(range), null));
+    if (!views) return unavailable();
+    memoSet(key, views);
+    return NextResponse.json({ range, views }, { headers: CACHE });
   }
 
   // Derniers évènements (onglet Journal), 200 au plus (MAX_LOG).

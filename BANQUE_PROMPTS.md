@@ -174,6 +174,8 @@ Un nombre dans la commande (« 10 concours », « 3 articles ») = quantité à 
    `Desktop\EnvoiPDF\web\notes-maj.js` (cahier), puis `node scripts/nouvelle-methode.mjs` et ajouter
    `lib/nouvelleMethode.json` aux chemins du commit : c'est ce que lit la page `/admin/nouvelle-methode`
    (cours et cahiers refaits, nouveaux, pas refaits). Le script s'arrête s'il manque un cours ou un cahier.
+   Ses onglets « Cours à refaire » et « Cahiers à faire » donnent l'ordre à suivre : du plus vu au moins vu sur 30 jours
+   (cours + chapitres, `/api/admin/metrics?scope=courses`), pour « refais le cours le plus visité » et « ajoute un cahier ».
 2. **Commit** sur `main`, **uniquement les chemins de la recette** : `git commit -F msg.txt -- <chemins>`
    (et non `git add` + `git commit`), car l'index peut déjà contenir des fichiers indexés par une
    autre tâche en cours — ils partiraient dans le commit. Vérifier ensuite

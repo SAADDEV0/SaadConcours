@@ -1,14 +1,17 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import Icon from "../_ui/Icon";
-import { Empty, Hero, Seg, Stat, Tabs, useTab } from "../_ui/kit";
+import { Empty, ErrorState, Hero, Seg, Skeleton, Stat, Tabs, useTab } from "../_ui/kit";
+import { api } from "../_lib/api";
 import { dateFr, matchQuery, num } from "../_lib/format";
 
 // Où en est chaque cours et chaque cahier par rapport à la nouvelle méthode
 // (décembre 2026). Lecture seule : les données viennent de
-// lib/nouvelleMethode.json, écrit par scripts/nouvelle-methode.mjs.
+// lib/nouvelleMethode.json, écrit par scripts/nouvelle-methode.mjs. Les deux
+// listes de priorités (« Cours à refaire », « Cahiers à faire ») sont classées
+// avec les vues des 30 derniers jours, lues en direct.
 
 const ETATS = {
   refait: { label: "Refait", tone: "green" },
@@ -42,10 +45,24 @@ function Etat({ etat }) {
   );
 }
 
+// Cahiers à faire : les cours de licence. La 2ème Bac et la Prépa n'ont pas de
+// cahier dans la boutique.
+const AVEC_CAHIER = ["Économie-Gestion", "Droit FR", "Droit AR"];
+
 export default function NouvelleMethode({ cours, cahiers }) {
+  const { aRefaire, aFaire } = useMemo(() => {
+    const couverts = new Set(cahiers.map((c) => c.cours?.id).filter(Boolean));
+    const avecCahier = cours.map((c) => ({ ...c, cahier: couverts.has(c.id) }));
+    return {
+      aRefaire: avecCahier.filter((c) => c.etat === "ancien"),
+      aFaire: avecCahier.filter((c) => !c.cahier && AVEC_CAHIER.includes(c.espace)),
+    };
+  }, [cours, cahiers]);
   const tabs = [
     { key: "cours", label: "Cours", icon: "notebook", count: cours.length },
     { key: "cahiers", label: "Cahiers", icon: "bag", count: cahiers.length },
+    { key: "cours-a-refaire", label: "Cours à refaire", icon: "refresh", count: aRefaire.length },
+    { key: "cahiers-a-faire", label: "Cahiers à faire", icon: "plus", count: aFaire.length },
   ];
   const [tab, setTab] = useTab(tabs);
   const [filtre, setFiltre] = useState("refaits");
@@ -79,6 +96,18 @@ export default function NouvelleMethode({ cours, cahiers }) {
 
       <Tabs tabs={tabs} value={tab} onChange={changerOnglet} />
 
+      {tab === "cours-a-refaire" || tab === "cahiers-a-faire" ? (
+        <Priorites key={tab} type={tab} list={tab === "cours-a-refaire" ? aRefaire : aFaire} />
+      ) : (
+        <Suivi {...{ tab, list, espaces, visibles, filtre, setFiltre, espace, setEspace, q, setQ }} />
+      )}
+    </>
+  );
+}
+
+function Suivi({ tab, list, espaces, visibles, filtre, setFiltre, espace, setEspace, q, setQ }) {
+  return (
+    <>
       <div className="ax-toolbar">
         <Seg ariaLabel="État" value={filtre} onChange={setFiltre} options={FILTRES.map((f) => ({ value: f.value, label: `${f.label} (${num(compte(list, f.value))})` }))} />
         <div className="ax-search">
@@ -160,6 +189,127 @@ export default function NouvelleMethode({ cours, cahiers }) {
       {tab === "cours" && filtre !== "nouveaux" && (
         <p className="ax-hint ax-mt">Mots, exercices et QCM : valeurs du chapitre le plus faible. Objectif par chapitre : 1 500 mots (1 200 en maths, stats et informatique), 6 exercices, 12 QCM.</p>
       )}
+    </>
+  );
+}
+
+// Choix proposés au-dessus de chaque liste de priorités.
+const CHOIX = {
+  "cours-a-refaire": [
+    { value: "tous", label: "Tous", garde: () => true },
+    { value: "avec", label: "Cahier existant", garde: (c) => c.cahier },
+    { value: "sans", label: "Sans cahier", garde: (c) => !c.cahier },
+  ],
+  "cahiers-a-faire": [
+    { value: "tous", label: "Tous", garde: () => true },
+    { value: "prets", label: "Cours au point", garde: (c) => c.etat !== "ancien" },
+    { value: "attente", label: "Cours à refaire d'abord", garde: (c) => c.etat === "ancien" },
+  ],
+};
+
+// Liste classée du cours le plus vu au moins vu (cours + chapitres, 30 jours).
+// Le rang est celui de la liste entière : un filtre ne le change pas.
+function Priorites({ type, list }) {
+  const [vues, setVues] = useState(null);
+  const [erreur, setErreur] = useState(null);
+  const [choix, setChoix] = useState("tous");
+  const [espace, setEspace] = useState("");
+  const [q, setQ] = useState("");
+
+  const charger = useCallback(() => {
+    api("/api/admin/metrics?scope=courses&preset=30d")
+      .then((d) => {
+        setVues(d.views);
+        setErreur(null);
+      })
+      .catch((err) => setErreur(err.message));
+  }, []);
+  useEffect(charger, [charger]);
+
+  const classes = useMemo(
+    () =>
+      list
+        .map((c) => ({ ...c, vues: vues?.[c.href] || 0 }))
+        .sort((a, b) => b.vues - a.vues || (a.semestre || "S9").localeCompare(b.semestre || "S9") || a.nom.localeCompare(b.nom, "fr"))
+        .map((c, i) => ({ ...c, rang: i + 1 })),
+    [list, vues]
+  );
+  if (erreur) return <ErrorState error={erreur} onRetry={charger} />;
+  if (!vues) return <Skeleton rows={8} />;
+
+  const options = CHOIX[type];
+  const garde = options.find((o) => o.value === choix).garde;
+  const visibles = classes.filter((c) => garde(c) && (!espace || c.espace === espace) && matchQuery(`${c.nom} ${c.id} ${c.semestre} ${c.espace}`, q));
+  const refaire = type === "cours-a-refaire";
+
+  return (
+    <>
+      <div className="ax-toolbar">
+        <Seg ariaLabel="Filtre" value={choix} onChange={setChoix} options={options.map((o) => ({ value: o.value, label: `${o.label} (${num(list.filter(o.garde).length)})` }))} />
+        <div className="ax-search">
+          <Icon name="search" size="sm" />
+          <input className="ax-input" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Rechercher un cours…" aria-label="Rechercher" />
+        </div>
+        <select className="ax-select" value={espace} onChange={(e) => setEspace(e.target.value)} aria-label="Espace">
+          <option value="">Espace : tous</option>
+          {[...new Set(list.map((c) => c.espace))].map((e) => (
+            <option key={e} value={e}>
+              {e}
+            </option>
+          ))}
+        </select>
+        <span className="ax-count ax-right">{`${num(visibles.length)} résultat${visibles.length > 1 ? "s" : ""}`}</span>
+      </div>
+
+      {!visibles.length ? (
+        <Empty icon="search" title="Aucun résultat">
+          Change le filtre ou la recherche.
+        </Empty>
+      ) : (
+        <div className="ax-table-wrap">
+          <table className="ax-table">
+            <thead>
+              <tr>
+                <th>Rang</th>
+                <th>Cours</th>
+                <th>Vues (30 j)</th>
+                <th>{refaire ? "Cahier" : "État du cours"}</th>
+                {refaire && <th className="ax-hide-sm">Contenu</th>}
+              </tr>
+            </thead>
+            <tbody>
+              {visibles.map((c) => (
+                <tr key={c.id}>
+                  <td className="ax-num">{c.rang}</td>
+                  <td style={{ maxWidth: 520 }}>
+                    <a className="ax-cell-title" style={{ whiteSpace: "normal" }} href={c.href} target="_blank" rel="noreferrer">
+                      <bdi>{c.nom}</bdi>
+                    </a>
+                    <span className="ax-cell-sub">{[c.espace, c.semestre].filter(Boolean).join(" · ")}</span>
+                  </td>
+                  <td className="ax-num">{num(c.vues)}</td>
+                  <td>
+                    {refaire ? (
+                      <span className={`ax-pill ${c.cahier ? "green" : "amber"}`}>{c.cahier ? "Existe" : "À faire"}</span>
+                    ) : (
+                      <span className={`ax-pill ${c.etat === "ancien" ? "amber" : "green"}`}>{c.etat === "ancien" ? "À refaire d'abord" : "Au point"}</span>
+                    )}
+                  </td>
+                  {refaire && (
+                    <td className="ax-hide-sm">
+                      <ContenuCours c={c} />
+                    </td>
+                  )}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+      <p className="ax-hint ax-mt">
+        Classement en direct : vues du cours et de tous ses chapitres sur les 30 derniers jours.
+        {refaire ? " Mots, exercices et QCM : valeurs du chapitre le plus faible." : " Cours de licence sans cahier dans la boutique (ni 2ème Bac, ni Prépa)."}
+      </p>
     </>
   );
 }
