@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { marked } from "marked";
-import { getAllBoutique, getAllCours, getSettings } from "@/lib/store";
+import { getAllBoutique, getAllCours, getSettings, getPublicQuiz } from "@/lib/store";
+import { exercicesDuChapitre, serieDuCours } from "../../../_shared/evalCard";
 import { chromeHtml, footerHtml } from "../../../_shared/chrome";
 import { renderMarkdownWithMath } from "../../../_shared/mathMarkdown";
 import { breadcrumbJsonLd } from "../../../_shared/listingSchema";
@@ -131,6 +132,8 @@ export default async function CoursChapitrePage(props) {
   const nbSujets = concoursDuModule(c.id).length;
   const sujets = concoursDuChapitre(c.id, i);
   const cahier = cahierDuCours(await getAllBoutique(), c.id);
+  const serie = serieDuCours(await getPublicQuiz().catch(() => []), c.id);
+  const exosSerie = exercicesDuChapitre(serie, fsjesChapitreHref(c, ch));
   const url = `${SITE_URL}${fsjesChapitreHref(c, ch)}`;
   const coursRendu = ch.cours ? avecAncres(md(ch.cours)) : null;
   const settings = await getSettings().catch(() => null);
@@ -279,7 +282,26 @@ export default async function CoursChapitrePage(props) {
                       </>
                     );
                   } else {
-                    corps = <div className="cours-content bac-md" dangerouslySetInnerHTML={{ __html: md(valeur) }} />;
+                    corps = (
+                      <>
+                        <div className="cours-content bac-md" dangerouslySetInnerHTML={{ __html: md(valeur) }} />
+                        {/* Sous les exercices du chapitre : ceux de la série du module qui portent sur lui. */}
+                        {o.code === "exercices" && exosSerie.length > 0 && (
+                          <a className="exb-lien-qcm" href={`/evaluation/${serie.id}#exercice-${exosSerie[0]}`}>
+                            <span className="exb-lien-ic" aria-hidden="true">
+                              <Icon name="file-pen" size={18} />
+                            </span>
+                            <span className="exb-lien-body">
+                              <strong>
+                                {exosSerie.length > 1 ? `${exosSerie.length} autres exercices corrigés` : "Un autre exercice corrigé"} sur ce chapitre
+                              </strong>
+                              <span>{serie.title}</span>
+                            </span>
+                            <Icon name="arrow-right" size={17} />
+                          </a>
+                        )}
+                      </>
+                    );
                   }
                   return (
                     <section key={o.code} className={`bac-tab-panel bac-tab-panel-${o.code}`}>

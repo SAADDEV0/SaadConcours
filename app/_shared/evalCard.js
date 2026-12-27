@@ -23,6 +23,18 @@ export function evalCompteLibelle(q) {
   return estExercices(q) ? `${n} exercices corrigés` : `${n} questions`;
 }
 
+// La série d'exercices corrigés d'un module FSJES (champ `cours` de quiz.json), à
+// lier depuis la page du module et ses chapitres : sans ces liens, la série
+// n'est atteinte que depuis /evaluation.
+export function serieDuCours(quiz, coursId) {
+  return (quiz || []).find((q) => estExercices(q) && q.available && q.cours === coursId) || null;
+}
+
+// Numéros des exercices de la série qui portent sur un chapitre (leur lien « À revoir »).
+export function exercicesDuChapitre(serie, href) {
+  return (serie?.exercices || []).flatMap((e, i) => (e.revoir?.href === href ? [i + 1] : []));
+}
+
 // Une ligne par module (liste à filets .sp-rows), comme les sujets.
 export function evalCardHtml(m) {
   const exercices = estExercices(m);

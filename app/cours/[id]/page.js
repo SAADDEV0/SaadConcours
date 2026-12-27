@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import { marked } from "marked";
-import { getAllBoutique, getAllCours, getSettings } from "@/lib/store";
+import { getAllBoutique, getAllCours, getSettings, getPublicQuiz } from "@/lib/store";
+import { serieDuCours } from "../../_shared/evalCard";
 import { chromeHtml, footerHtml } from "../../_shared/chrome";
 import { renderMarkdownWithMath } from "../../_shared/mathMarkdown";
 import { breadcrumbJsonLd } from "../../_shared/listingSchema";
@@ -197,6 +198,7 @@ export default async function CoursModulePage(props) {
   const related = getRelatedCours(list, c);
   const sujets = concoursDuModule(c.id);
   const cahier = cahierDuCours(await getAllBoutique(), c.id);
+  const serie = serieDuCours(await getPublicQuiz().catch(() => []), c.id);
   const nbExercices = chapitres.reduce((n, x) => n + x.nbExercices, 0);
   const nbQcm = chapitres.reduce((n, x) => n + x.qcm.length, 0);
   // Titres de l'annexe décalés d'un niveau quand elle commence en "# " : la
@@ -368,6 +370,18 @@ export default async function CoursModulePage(props) {
                     </ol>
                   </div>
                 ))}
+                {serie && (
+                  <a className="exb-lien-module" href={`/evaluation/${serie.id}`}>
+                    <span className="exb-lien-ic" aria-hidden="true">
+                      <Icon name="file-pen" size={18} />
+                    </span>
+                    <span className="exb-lien-body">
+                      <strong>{serie.title}</strong>
+                      <span>En plus des exercices des chapitres, avec le corrigé détaillé sous chaque énoncé</span>
+                    </span>
+                    <Icon name="arrow-right" size={17} />
+                  </a>
+                )}
                 {/* Dernière étape du module : l'examen blanc (app/cours/examen-blanc). */}
                 <a className="exb-lien-module" href={fsjesExamenHref(c)}>
                   <span className="exb-lien-ic" aria-hidden="true">

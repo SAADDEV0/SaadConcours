@@ -52,6 +52,7 @@
 ---
 
 ### E3 — Ajouter une série d'exercices corrigés (`ajoute des exercices corrigés de <module>`)
+Séries en ligne ou prêtes : `comptagen1_exercices` (12), `micro_exercices` (Microéconomie S1, 20 exercices expliqués, 2026-12-27).
 Première série : `comptagen1_exercices` (Comptabilité générale S1, 12 exercices, 2026-12-12), pour la requête
 « comptabilité générale s1 exercices corrigés » où le site n'apparaissait pas. Même fichier `quiz.json`, avec
 `type: "exercices"` : la page (`app/evaluation/[id]/page.js`, `SerieExercices`) est statique, énoncé visible,
@@ -62,6 +63,7 @@ corrigé replié dans un `<details>` sous chaque exercice (dans le HTML, donc in
   "id": "<module_court>_exercices",
   "type": "exercices",
   "module": "Comptabilité générale 1",
+  "cours": "comptagen1_cours",
   "title": "Comptabilité générale S1 : 12 exercices corrigés",
   "seoTitle": "(facultatif, ≤ 65 caractères)",
   "description": "≤ 155 caractères, dit ce que couvrent les exercices",
@@ -83,5 +85,7 @@ corrigé replié dans un `<details>` sous chaque exercice (dans le HTML, donc in
    conventions **du cours** du module (ex. comptabilité : 71275, 61317, 63115, TVA 10 % sur commissions).
 3. Chaque calcul refait avec Node, chaque écriture équilibrée ; `niveau` 1 à 3 (★ à ★★★).
 4. Liens : `revoir` vers le chapitre du cours, une seule mention discrète du cahier en fin de `conclusion`.
+   `cours` = id du module dans `cours.json` : la page du module et l'onglet Exercices de chaque chapitre lient alors
+   la série d'eux-mêmes (`serieDuCours`, `exercicesDuChapitre`, 27/12/2026). Ajouter la série à `public/llms.txt`.
 5. Contrôles : `npm run check` ; sur `next dev`, `.katex-error` = 0 et aucun `$` brut sur la page.
 
