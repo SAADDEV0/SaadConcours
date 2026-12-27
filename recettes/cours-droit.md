@@ -544,10 +544,23 @@ présenté comme règle marocaine.
   **prononcée** (35-1) ; récidive de délit, minimum = double de la peine précédente (157) ; prescription de la peine criminelle
   **15 ans**, pas 20 (art. 649 CPP) ; art. 19 à 23 abrogés ; pas de double incrimination pour l'art. 708 CPP ; mineurs, peine
   possible après 14 ans (crime) ou 16 ans (délit) (482) ; le Code dit peines « accessoires », pas « additionnelles » (36) ; délit de
-  police = maximum de 2 ans (111) ; loi temporaire (7) ; auteur médiat (131). **À revoir** : art. 710 CPP (extension aux délits, lue dans
-  le projet de loi 03-23) sur le texte du BO 7437 ; tout le cours si le nouveau Code pénal est adopté ; nombre de peines alternatives
+  police = maximum de 2 ans (111) ; loi temporaire (7) ; auteur médiat (131). Art. 710 CPP (extension aux délits) :
+  confirmé au BO 7437. **À revoir** : art. 14 (trois catégories de peines depuis la loi 43-22, le cours n'en cite que deux) ; minimum de
+  l'art. 157, absent du texte arabe (note suivante) ; tout le cours si le nouveau Code pénal est adopté ; nombre de peines alternatives
   (ch. 6, 5 300 en décembre 2026). Pièges du script : un titre d'exercice qui contient « correction(nel) » n'est pas compté, et
   « en préparation » est refusé.
+- **القانون الجنائي العام S2 refait** (2026-12-27, « refaire le cours arabe droit-penal-general-ar-s2 ») :
+  `droit-penal-general-ar-s2`, 7 chapitres, titres et adresses gardés, 42 exercices et 98 QCM (réponses réparties par script), villes,
+  noms, dates et montants différents du cours français. Textes relus en arabe : Code pénal d'août 2024 (`docs/_textes/code-penal-ar.txt` ;
+  dans `cp-ar-articles.json`, les clés 1 à 24 sont décalées par les notes de bas de page) et de 1963 (legal-tools.org), CPP consolidé de
+  2019 (Adala), loi 03.23 au BO 7437 du 8/9/2025 (sgg.gov.ma) ; `cpp-ar-articles.json` est presque vide. Aucun TD ni examen marocain
+  trouvé en arabe (surtout des cours algériens et irakiens, écartés). **Erreurs corrigées** : prescription de la peine criminelle
+  **15 ans** (649) ; exécution capitale : art. 602 CPP, plus le fasl 19 ; récidive criminelle = échelon supérieur, pas doublement (155) ;
+  pas de double incrimination (708) ; 14 et 16 ans (482) ; **trois** catégories de peines (fasl 14) ; réhabilitation judiciaire prononcée
+  par le **juge de l'application des peines** (690) et nouveaux délais (688 et 692) ; libération conditionnelle : moitié ou deux tiers (622),
+  pas « primaire ou récidiviste ». **Fasl 157, attention** : le texte arabe ne fixe que le plafond (double du maximum) ; le minimum (double
+  de la peine précédente) n'existe que dans la version française. Le cours arabe enseigne le plafond et signale l'écart. « العقوبات
+  الإضافية » est le terme officiel : ne pas le changer.
 - **Introduction à l'économie et à la gestion S1 refait** (2026-12-27, « refais Introduction à l'économie et à la gestion ») :
   `introduction-economie-gestion-s1` (Droit public), 7 chapitres, titres et adresses gardés, 22 sections ajoutées avant « Le regard du
   juriste », 42 exercices et 98 QCM (réponses réparties par script). Sources : support du Pr M. Abdellaoui (FSJES Fès, archive.org), TD de
