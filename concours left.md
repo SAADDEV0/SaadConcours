@@ -257,8 +257,8 @@ intégré ; certains peuvent déjà être en base sous une autre source.
 
 ## ❌ Écartés (ne pas reprendre)
 
-- CCA / CGSI / FEIF FSJES Agadir 2017-2018 (wadifa 3287) : même QCM que `2016_Agadir_ENCG_FSJES_CCA`, déjà en base sans
-  scans et datée 2016. L'épreuve est du 23/09/2017 et ces 7 pages permettent de compléter et redater la fiche (2026-12-27).
+- CCA / CGSI / FEIF FSJES Agadir 2017-2018 (wadifa 3287) : même QCM que `2016_Agadir_ENCG_FSJES_CCA`, déjà en base ;
+  fiche redatée au 23/09/2017 et complétée avec ces 7 scans (2026-12-27).
 - Sciences de Gestion FSJES Agdal « 2012-2013 » (wadifa 2939) : même sujet (cas KOGIMA) que
   `2014_Rabat_FSJES_Agdal_SciencesGestion`, déjà en base mais sans la page 2 ni corrigé : ces 2 scans
   permettent de compléter la fiche (2026-12-21).

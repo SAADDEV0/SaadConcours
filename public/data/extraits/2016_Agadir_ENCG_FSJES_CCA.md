@@ -1,6 +1,6 @@
 **Université Ibn Zohr — ENCG / FSJES Agadir**
 
-**Concours d'accès au cycle Master « CCA / CGSI / Finance d'entreprise et ingénierie financière » — Année universitaire 2016/2017**
+**Concours d'accès au cycle Master « CCA / CGSI / Finance d'entreprise et ingénierie financière » — 23 septembre 2017 (durée : 2 heures)**
 
 *QCM de 68 questions à réponses multiples (une ou plusieurs réponses possibles), en trois parties.*
 
