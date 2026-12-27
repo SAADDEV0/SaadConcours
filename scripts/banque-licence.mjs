@@ -10,7 +10,9 @@
 // gratuitement (lib/fsjesChapitres.js, même découpage pour les trois espaces) :
 //   - qcm      : les QCM du chapitre (lib/fsjesContenu, { q, choix, bonne, explication }) ;
 //   - exercice : chaque « ### Exercice N » du chapitre avec son corrigé
-//                (<details>…</details>). Un exercice sans corrigé est écarté.
+//                (<details>…</details>). Un exercice sans corrigé est écarté ;
+//   - exercice : les séries d'exercices de /evaluation (quiz.json, type "exercices",
+//                recette E3), rangées sous le chapitre de leur lien « À revoir ».
 // Jamais d'exercice des cahiers : ils restent exclusifs à la boutique.
 //
 // Sorties, dans chaque dossier :
@@ -33,6 +35,9 @@ const lireListe = (p) => {
   }
 };
 const cours = read("public/data/cours.json");
+// Séries d'exercices corrigés par module : `cours` = id du module, et le lien
+// `revoir` de chaque exercice donne son chapitre (le dernier nécessaire).
+const series = read("public/data/quiz.json").filter((q) => q.type === "exercices" && q.available !== false && q.cours);
 const boutique = (() => {
   try {
     const b = read("public/data/boutique.json");
@@ -94,6 +99,7 @@ function construire(dossier, fiches) {
   for (const { cours: c, slug, mod, extra } of fiches) {
     const questions = [];
     const chapitres = [];
+    const serie = series.filter((s) => s.cours === c.id).flatMap((s) => s.exercices);
     for (const ch of mod.chapitres) {
       let nq = 0;
       let ne = 0;
@@ -115,6 +121,11 @@ function construire(dossier, fiches) {
       });
       exercices(ch.exercices).forEach((e, i) => {
         questions.push({ id: `${slug}-c${ch.numero}-e${i + 1}`, type: "exercice", chap: ch.numero, ...e });
+        ne++;
+      });
+      serie.forEach((e, i) => {
+        if (e.revoir?.href !== `${extra.href}/${ch.slug}`) return;
+        questions.push({ id: `${slug}-c${ch.numero}-s${i + 1}`, type: "exercice", chap: ch.numero, titre: e.titre, enonce: e.enonce, corrige: e.corrige });
         ne++;
       });
       // Lien du chapitre : href du module + « / » + slug (fsjesChapitreHref et ses pareils).

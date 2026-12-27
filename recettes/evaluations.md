@@ -52,7 +52,14 @@
 ---
 
 ### E3 — Ajouter une série d'exercices corrigés (`ajoute des exercices corrigés de <module>`)
-Séries en ligne ou prêtes : `comptagen1_exercices` (12), `micro_exercices` (Microéconomie S1, 20 exercices expliqués, 2026-12-27).
+Séries en ligne ou prêtes : `comptagen1_exercices` (12), `micro_exercices` (Microéconomie S1, 20 exercices expliqués, 2026-12-27),
+`analysefin_exercices` (S4), `mathfin_exercices` (S2), `comptagen2_exercices` (S2) : 20 chacune, 2026-12-27.
+**Format demandé par Saad le 2026-12-27** (à suivre pour toute nouvelle série, tous les chapitres couverts) : dans le corrigé, chaque
+question donne dans l'ordre `**1) Titre**`, `*Chapitre nécessaire : [6. Titre](/cours/<id>/<chapitre>)*`, `**La logique :** pourquoi
+on fait ce calcul`, puis la réponse. Le tableau de l'intro a une colonne Chapitre.
+**Générateur** : `scripts/banque-licence.mjs` ajoute de lui-même toute série publiée à l'examen blanc du module
+(`/cours/examen-blanc?m=<slug>`), sous le chapitre du lien `revoir` : y mettre le **dernier** chapitre nécessaire. Pas de lien
+`#exercice-N` dans un énoncé ou un corrigé (il ne marcherait pas dans le générateur).
 Première série : `comptagen1_exercices` (Comptabilité générale S1, 12 exercices, 2026-12-12), pour la requête
 « comptabilité générale s1 exercices corrigés » où le site n'apparaissait pas. Même fichier `quiz.json`, avec
 `type: "exercices"` : la page (`app/evaluation/[id]/page.js`, `SerieExercices`) est statique, énoncé visible,

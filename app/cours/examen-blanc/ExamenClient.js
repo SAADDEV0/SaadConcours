@@ -558,7 +558,9 @@ export default function ExamenClient({ modules, espace = "licence" }) {
         co.push(t, "", q.corrige, "");
       }
     }
-    return { enonce: en.join("\n"), corrige: avecCorr ? co.join("\n") : "" };
+    // Le PDF n'a pas de liens : garder le texte seul (« [6. L'équilibre…](/cours/…) »).
+    const sansLiens = (md) => md.replace(/\[([^\]]+)\]\((?:\/|#|https?:)[^)\s]*\)/g, "$1");
+    return { enonce: sansLiens(en.join("\n")), corrige: avecCorr ? sansLiens(co.join("\n")) : "" };
   };
 
   const telecharger = async (e) => {
