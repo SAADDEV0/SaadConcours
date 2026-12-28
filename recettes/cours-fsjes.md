@@ -548,6 +548,13 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   refusé ce jour-là. Droit relu dans `docs/_textes` : Code du travail (art. 9, 24, 40, 549 à 581), loi organique 97-15 sur la grève, loi 55-19.
   QCM : l'ancien fichier avait presque toujours la réponse B → bonnes réponses réparties par script. Cas à ne pas refaire : centre d'appels
   Bab Rayan, Rabat (cahier Management des organisations).
+  `refaits controle de gestion avec son cahier` (2026-12-28) → `controlegestion_cours` : 9 chapitres et titres gardés, enrichis (3-4 sections avant
+  « Méthode », exercices 4-6, 3 QCM), et 2 chapitres **ajoutés** : 10 approvisionnements et investissements, 11 états de synthèse prévisionnels et
+  critique du budget (programmes S6 de Casablanca et de Tanger). Sources : Pr Lotfi et Pr Nokairi (FSJES Aïn Chock, fdc.ma : `curl` expire, l'agent
+  web-fetch enregistre le PDF), Pr Bencheikh (FSJES Tanger, `a.fsjest.ma`), OFPPT M207. L'exemple d'Atlas Distribution (ex. 6) continue au
+  chapitre 11 : ne pas changer ses chiffres d'un seul côté. Contrôles : un script qui réévalue chaque égalité écrite en LaTeX (622) et chaque ligne
+  « Total » des tableaux ; formules testées d'un coup dans l'onglet local avec `katex.renderToString` sur le HTML des chapitres (plus rapide que des
+  iframes). Simplexe et graphique : renvoi vers `iaro_cours` ; dates de valeur : `tresorerie_cours` ; VAN : `choixinvest_cours`.
 - **Taux de l'année (loi de finances)** — passage au barème 2027 fait le 2026-12-25 (LF n° 60-26, BO 7568 bis du
   11 décembre 2026). À refaire chaque décembre, dans cet ordre : `fiscalite_cours` (ch. 1, 4, 6, 7, formulaire),
   `fiscalite2_cours` (tous les chapitres sauf 8), `grh_cours` ch. 5, `comptasoc_cours` ch. 3, `entrepreneuriat_cours` ch. 4,
