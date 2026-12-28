@@ -468,6 +468,17 @@ présenté comme règle marocaine.
   redressement (606) ; déclaration des créances en 2 mois depuis l'**avis du syndic** pour les créanciers connus, depuis le BO pour
   les autres (720) ; nullité facultative sans condition de connaissance (715) ; champ limité au commerçant et à la société
   commerciale, pas à tout artisan (546).
+- **Vingt-quatrième « ajoute 2 cours left »** (2026-12-28) : (1) `droit-penal-affaires-ar-s6` « القانون الجنائي للأعمال » (S6, `prive-ar`,
+  parcours `""`, pas d'équivalent français) ; (2) `deontologie-professions-juridiques-s6` « Déontologie des professions juridiques et
+  judiciaires » (S6, `prive`, Métiers du droit et de la justice). 7 chapitres, 42 exercices et 91 QCM chacun, une ligne dans
+  `MOTIFS_DROIT_AR` et une dans `MOTIFS_DROIT`. « وسائل الأداء والائتمان » écarté : déjà dans `droit-commercial-fondamental-ar-s2` (ch. 6-7).
+  Aucun polycopié marocain trouvé pour le (2), bâti sur les textes : LO 106-13, Code de déontologie judiciaire (CSPJ, 2021), lois 66-23,
+  32-09, 051-26, 46-21, 01-24, 43-05. Pièges : la parenté interdite à l'adoul (3e degré, art. 40) se compte aussi depuis son conjoint, ses
+  ascendants et ses descendants, donc un cousin germain est exclu ; suspension maximale 3 ans (avocat), 1 an (notaire), 6 mois
+  (adoul, commissaire judiciaire, expert) ; prescription 3, 5 et 4 ans. À **réviser** : loi 32-09 si le projet 058-24 est publié, ouverture de
+  l'institut des avocats, codes de conduite des adouls et des commissaires judiciaires.
+  Mots : en français, `controle-cours.mjs` compte environ 120 mots de moins qu'un comptage du source ; viser 1 650. Nom de module trop
+  long pour un titre Google avec le semestre : `NOM_COURT` dans `app/droit/[id]/page.js`.
 - **قانون المساطر S4 refait** (2026-12-24) : `droit-procedures-ar-s4`, toujours 7 chapitres (adresses `chapitre-N` gardées),
   42 exercices et 84 QCM ; ch. 1 à 4 sur la loi 58-25, ch. 5 à 7 sur la loi 22-01 modifiée par la 03-23. C'est un cours
   d'**initiation** pour le droit public : renvoyer à `procedure-civile-s5` et `procedure-penale-ar-s6` sans les recopier. Aucun

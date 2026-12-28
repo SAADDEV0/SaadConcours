@@ -48,11 +48,18 @@ function getRelated(list, current, limit = 4) {
     .slice(0, limit);
 }
 
+// Nom court pour le titre Google quand le nom officiel du module ne laisse pas
+// la place du semestre (60 caractères) ; la page garde le nom complet.
+const NOM_COURT = {
+  "deontologie-professions-juridiques-s6": "Déontologie des professions juridiques",
+};
+
 export async function generateMetadata(props) {
   const params = await props.params;
   const { c, list } = await findModule(params.id);
   if (!c) return {};
   const sem = c.semestre ? `${c.semestre} ` : "";
+  const nom = NOM_COURT[c.id] || c.module;
   // Module en arabe : titre et description en arabe, la langue de la
   // recherche de ses étudiants (la description de la fiche l'est déjà).
   const title =
@@ -65,7 +72,7 @@ export async function generateMetadata(props) {
           `${c.module} ${sem}— دروس وتمارين مصححة`,
           c.module,
         ])
-      : fitTitle([`${c.module} — Cours de Droit ${sem}par chapitre`, `${c.module} — Cours de Droit ${sem}`.trim(), `${c.module} — Droit`]);
+      : fitTitle([`${nom} — Cours de Droit ${sem}par chapitre`, `${nom} — Cours de Droit ${sem}`.trim(), `${nom} — Droit`]);
   const description = clampDescription(
     c.langue === "ar"
       ? c.description || `${c.module} ${sem}: دروس الإجازة في القانون مع تمارين مصححة.`

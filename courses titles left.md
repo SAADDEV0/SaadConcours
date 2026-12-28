@@ -2,18 +2,20 @@
 
 Source : maquette Licence de la FSJES Mohammedia — https://fsjesm.ma/12367-2/
 (15 filières, S1 → S6). Comparaison faite le 2026-11-25 avec `public/data/cours.json` et `public/data/droit.json`.
-Mise à jour le 2026-12-26.
+Mise à jour le 2026-12-28.
 
 Non comptés : modules transversaux (Français, Anglais, Langues étrangères, MTU, Compétences numériques et IA,
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-26) : 16 en Économie-Gestion (toutes ↔), 18 en Droit français, 33 en Droit arabe, soit 67 cases non cochées, dont 25 ↔ (≈ 42 vrais cours à écrire).**
+**Reste (2026-12-28) : 16 en Économie-Gestion (toutes ↔), 17 en Droit français, 32 en Droit arabe, soit 65 cases non cochées, dont 26 ↔ (≈ 39 vrais cours à écrire).**
 
 ---
 
 ## ✅ Déjà ajoutés depuis la comparaison
 
+- [x] القانون الجنائي للأعمال (S6, القانون الخاص — المستشار القانوني للمقاولة) — `droit-penal-affaires-ar-s6`, rédigé le 2026-12-28
+- [x] Déontologie des professions juridiques et judiciaires (S6, Droit privé — Métiers du droit et de la justice) — `deontologie-professions-juridiques-s6`, rédigé le 2026-12-28
 - [x] قانون صعوبات المقاولة (S5, القانون الخاص — قانون الأعمال) — `droit-entreprises-difficulte-ar-s5`, rédigé le 2026-12-25
 - [x] منازعات الشغل (S6, القانون الخاص — المستشار القانوني للمقاولة ; aussi العلاقات المهنية ومناخ الأعمال) — `conflits-travail-ar-s6`, rédigé le 2026-12-25
 - [x] قانون المنظمات الدولية (S5, القانون العام — الدراسات القانونية والسياسية) — `droit-organisations-internationales-ar-s5`, rédigé le 2026-12-25
@@ -149,7 +151,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] Procédure pénale — `procedure-penale-s6` (S6), rédigé le 2026-12-24 sur la loi 22-01 modifiée par la loi 03-23
 - [x] Successions et droits patrimoniaux — `successions-droits-patrimoniaux-s6` (S6), rédigé le 2026-12-21
 - [x] Modes alternatifs de règlement des conflits — `modes-alternatifs-reglement-conflits-s6` (S6), rédigé le 2026-12-06
-- [ ] Déontologie des professions juridiques et judiciaires
+- [x] Déontologie des professions juridiques et judiciaires — `deontologie-professions-juridiques-s6` (S6), rédigé le 2026-12-28 (LO 106-13, lois 66-23, 32-09, 051-26, 46-21 et 01-24)
 
 ### Droit public — Études juridiques, administratives et financières (S5 – S6)
 - [x] Marchés publics — `marches-publics-s5` (S5, Droit public), rédigé le 2026-12-06
@@ -175,7 +177,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 ### القانون الخاص — قانون الأعمال (S5 – S6)
 - [x] المسطرة الجنائية — `procedure-penale-ar-s6` (S6, المهن القانونية والقضائية ; en S5 dans قانون الأعمال), rédigé le 2026-12-24 (version française : `procedure-penale-s6`)
 - [x] قانون صعوبات المقاولة
-- [ ] وسائل الأداء والائتمان
+- [ ] وسائل الأداء والائتمان ↔ الكمبيالة والسند لأمر والشيك déjà dans `droit-commercial-fondamental-ar-s2` (ch. 6-7) : renvoi possible
 - [x] قانون الاستهلاك والمنافسة — `droit-concurrence-consommation-ar-s5` (S5, قانون المال والأعمال), rédigé le 2026-12-08 (version française : `droit-concurrence-consommation-s5`)
 - [x] قانون التأمين — `droit-assurances-ar-s5` (S5, قانون المال والأعمال), rédigé le 2026-12-13 (version française : `droitassurances_cours`, Économie-Gestion)
 - [ ] قانون الجنسية والمواطنة
@@ -199,7 +201,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] قانون الصفقات العمومية — `marches-publics-ar-s5` (S5, القانون الخاص, parcours `""`), rédigé le 2026-12-11 (version française : `marches-publics-s5`)
 - [x] منازعات الشغل — `conflits-travail-ar-s6` (S6, القانون الخاص, parcours `""`), rédigé le 2026-12-25
 - [ ] تقنيات التعاقد
-- [ ] القانون الجنائي للأعمال
+- [x] القانون الجنائي للأعمال — `droit-penal-affaires-ar-s6` (S6, القانون الخاص, parcours `""`), rédigé le 2026-12-28
 
 ### القانون الخاص — العلاقات المهنية ومناخ الأعمال (S5 – S6)
 - [ ] أنظمة الحماية الاجتماعية
