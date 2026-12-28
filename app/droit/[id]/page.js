@@ -15,6 +15,7 @@ import { Icon } from "../../_shared/icons";
 import { offreCahier, offreExamen } from "../../_shared/pdfPrepa";
 import ChaineWhatsapp from "../../_shared/ChaineWhatsapp";
 import CahierCours, { CahierSide } from "../../_shared/CahierCours";
+import { ExposeSide } from "../../_shared/ExposeCours";
 import PlanDetaille from "../../_shared/PlanDetaille";
 import { cahierDuCours, formatPrix } from "../../../lib/boutique";
 
@@ -261,6 +262,7 @@ export default async function DroitModulePage(props) {
                   </a>
                 )}
               </div>
+              <ExposeSide settings={settings} ar={ar} />
             </aside>
 
             <main className="bac-main">

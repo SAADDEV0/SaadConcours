@@ -481,6 +481,7 @@
         "app/boutique/**",
         "lib/boutique.js",
         "lib/exposes.js",
+        "app/_shared/ExposeCours.js",
         "app/admin/_features/ExposesReglages.js",
         "app/_shared/boutiqueCard.js",
         "scripts/apercu-cahiers.py",

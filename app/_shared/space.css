@@ -768,6 +768,13 @@
 .sp-cahier-side:hover .sp-cahier-side-cta .ic{transform:translateX(2px);}
 .sp-cahier-side[dir="rtl"]:hover .sp-cahier-side-cta .ic{transform:translateX(-2px);}
 .sp-cahier-side-cta .ic{transition:transform .15s ease;}
+/* Exposés sur commande dans la colonne des cours de Droit (ExposeSide) : carte
+   neutre, plus effacée que celle du cahier. */
+.bac-side-card.sp-expose-side{display:flex; flex-direction:column; gap:5px; text-decoration:none; color:var(--text-dim); font-size:.82rem; line-height:1.5;}
+.sp-expose-side strong{display:flex; align-items:center; gap:7px; font-size:.88rem; font-weight:650; color:var(--text);}
+.sp-expose-side strong .ic{flex:none; color:var(--text-faint);}
+.sp-expose-side em{display:inline-flex; align-items:center; gap:5px; font-style:normal; font-weight:600; color:var(--accent);}
+.sp-expose-side:hover em{text-decoration:underline;}
 @media (max-width:560px){
   .sp-cahier{gap:12px; padding:14px;}
   .sp-cahier-cover, .sp-cahier.compact .sp-cahier-cover{width:64px;}

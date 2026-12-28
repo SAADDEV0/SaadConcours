@@ -21,7 +21,7 @@
 // Usage : node scripts/banque-licence.mjs
 import fs from "node:fs";
 import { fsjesModule, examenSlug } from "../lib/fsjesChapitres.js";
-import { droitModule, droitModuleHref, isDroitPublie } from "../lib/droit.js";
+import { droitModule, droitModuleHref, droitRenvois, isDroitPublie } from "../lib/droit.js";
 import { PREPA_OPTIONS, prepaModule, prepaModuleHref, prepaSlug, isPrepaPublie } from "../lib/prepa.js";
 import { cahierDuCours } from "../lib/boutique.js";
 
@@ -180,19 +180,23 @@ construire(
     }))
 );
 
-// Droit : modules publiés (isDroitPublie écarte les fiches qui renvoient à un
-// cours FSJES, déjà dans la banque Licence). Français et arabe dans la même banque.
-construire(
-  "banque-droit",
-  lireListe("public/data/droit.json")
-    .filter(isDroitPublie)
-    .map((c) => ({
-      cours: c,
-      slug: c.id,
-      mod: droitModule(c),
-      extra: { semestre: c.semestre || "", langue: c.langue === "ar" ? "ar" : "fr", href: droitModuleHref(c) },
+// Droit : modules publiés, français et arabe dans la même banque, plus les fiches
+// en renvoi (2026-12-28, « ajoute tous les modules ») : un étudiant en Droit y
+// cherche aussi son Droit commercial. Leurs questions et leurs liens « à revoir »
+// viennent du cours FSJES visé (une entrée par cours si la fiche en vise plusieurs).
+const droit = lireListe("public/data/droit.json");
+const droitExtra = (c, href) => ({ semestre: c.semestre || "", langue: c.langue === "ar" ? "ar" : "fr", href });
+construire("banque-droit", [
+  ...droit.filter(isDroitPublie).map((c) => ({ cours: c, slug: c.id, mod: droitModule(c), extra: droitExtra(c, droitModuleHref(c)) })),
+  ...droitRenvois(droit, cours).flatMap((c) =>
+    c.cibles.map((cible, i) => ({
+      cours: { id: cible.id, module: c.cibles.length > 1 ? cible.module : c.module },
+      slug: c.cibles.length > 1 ? `${c.id}-${i + 1}` : c.id,
+      mod: fsjesModule(cible),
+      extra: droitExtra(c, `/cours/${encodeURIComponent(cible.id)}`),
     }))
-);
+  ),
+]);
 
 // Prépa : une banque par option.
 const prepa = lireListe("public/data/prepa.json").filter(isPrepaPublie);

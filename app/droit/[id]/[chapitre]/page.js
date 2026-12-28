@@ -20,6 +20,7 @@ import { droitModule, droitModuleHref, droitChapitreHref, droitExamenHref, droit
 import { avecAncres } from "../../../_shared/ancresCours";
 import { Icon } from "../../../_shared/icons";
 import CahierCours, { CahierLien, CahierSide } from "../../../_shared/CahierCours";
+import { ExposeSide } from "../../../_shared/ExposeCours";
 import ChaineWhatsapp from "../../../_shared/ChaineWhatsapp";
 import { cahierDuCours } from "../../../../lib/boutique";
 
@@ -220,6 +221,7 @@ export default async function DroitChapitrePage(props) {
                   </a>
                 )}
               </div>
+              <ExposeSide settings={settings} ar={ar} />
             </aside>
 
             <main className="bac-main">
