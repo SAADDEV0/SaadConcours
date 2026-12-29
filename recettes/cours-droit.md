@@ -479,6 +479,16 @@ présenté comme règle marocaine.
   l'institut des avocats, codes de conduite des adouls et des commissaires judiciaires.
   Mots : en français, `controle-cours.mjs` compte environ 120 mots de moins qu'un comptage du source ; viser 1 650. Nom de module trop
   long pour un titre Google avec le semestre : `NOM_COURT` dans `app/droit/[id]/page.js`.
+- **Vingt-cinquième « ajoute 2 cours left »** (2026-12-29) : (1) `deontologie-professions-juridiques-ar-s6` « أخلاقيات المهن القانونية
+  والقضائية » (S6, `prive-ar`, équivalent arabe automatique du cours français, cas pratiques différents) ; (2) `droit-diplomatique-consulaire-ar-s5`
+  « القانون الدبلوماسي والقنصلي » (S5, `public-ar`, parcours `""`, pas d'équivalent français, une ligne dans `MOTIFS_DROIT_AR`). 7 chapitres,
+  42 exercices et 91 QCM chacun. Aucun polycopié marocain trouvé ; module confirmé par la maquette de la FSJES Tanger (M28). Textes du (2) :
+  conventions de Vienne de 1961 (le Maroc écarte l'art. 37 § 2) et de 1963 (il écarte les art. 62 et 65), dahir 421-66, décrets 2-66-646,
+  2-70-646 et 2-04-534 (statut du personnel diplomatique), Constitution art. 16, 49 et 55. Pièges : un accident de voiture ne lève pas
+  l'immunité d'un diplomate (1961) mais lève celle d'un consul au civil (1963, art. 43) ; pas d'exception d'incendie pour l'ambassade ; rompre
+  les relations diplomatiques ne ferme pas les consulats. À **réviser** si l'actualité bouge : relations avec l'Algérie (rompues le 24 août 2021)
+  et l'Iran (1er mai 2018), nombre de consulats à Laâyoune et Dakhla (29 en août 2024), décret 2-04-534.
+  Mots : en arabe, un premier jet « complet » fait 1 250 à 1 400 mots ; viser 1 600 au compteur dès l'écriture.
 - **قانون المساطر S4 refait** (2026-12-24) : `droit-procedures-ar-s4`, toujours 7 chapitres (adresses `chapitre-N` gardées),
   42 exercices et 84 QCM ; ch. 1 à 4 sur la loi 58-25, ch. 5 à 7 sur la loi 22-01 modifiée par la 03-23. C'est un cours
   d'**initiation** pour le droit public : renvoyer à `procedure-civile-s5` et `procedure-penale-ar-s6` sans les recopier. Aucun

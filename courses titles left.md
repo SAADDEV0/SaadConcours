@@ -2,18 +2,20 @@
 
 Source : maquette Licence de la FSJES Mohammedia — https://fsjesm.ma/12367-2/
 (15 filières, S1 → S6). Comparaison faite le 2026-11-25 avec `public/data/cours.json` et `public/data/droit.json`.
-Mise à jour le 2026-12-28.
+Mise à jour le 2026-12-29.
 
 Non comptés : modules transversaux (Français, Anglais, Langues étrangères, MTU, Compétences numériques et IA,
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-28) : 16 en Économie-Gestion (toutes ↔), 17 en Droit français, 32 en Droit arabe, soit 65 cases non cochées, dont 26 ↔ (≈ 39 vrais cours à écrire).**
+**Reste (2026-12-29) : 16 en Économie-Gestion (toutes ↔), 17 en Droit français, 30 en Droit arabe, soit 63 cases non cochées, dont 26 ↔ (≈ 37 vrais cours à écrire).**
 
 ---
 
 ## ✅ Déjà ajoutés depuis la comparaison
 
+- [x] أخلاقيات المهن القانونية والقضائية (S6, القانون الخاص — المهن القانونية والقضائية) — `deontologie-professions-juridiques-ar-s6`, rédigé le 2026-12-29 (équivalent arabe de `deontologie-professions-juridiques-s6`)
+- [x] القانون الدبلوماسي والقنصلي (S5, القانون العام — الدراسات القانونية والسياسية) — `droit-diplomatique-consulaire-ar-s5`, rédigé le 2026-12-29
 - [x] القانون الجنائي للأعمال (S6, القانون الخاص — المستشار القانوني للمقاولة) — `droit-penal-affaires-ar-s6`, rédigé le 2026-12-28
 - [x] Déontologie des professions juridiques et judiciaires (S6, Droit privé — Métiers du droit et de la justice) — `deontologie-professions-juridiques-s6`, rédigé le 2026-12-28
 - [x] قانون صعوبات المقاولة (S5, القانون الخاص — قانون الأعمال) — `droit-entreprises-difficulte-ar-s5`, rédigé le 2026-12-25
@@ -194,7 +196,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [ ] فن المرافعة
 - [x] المواريث والحقوق المالية — `successions-droits-patrimoniaux-ar-s6` (S6, المهن القانونية والقضائية), rédigé le 2026-12-24 (version française : `successions-droits-patrimoniaux-s6`)
 - [x] الوسائل البديلة لتسوية المنازعات — `modes-alternatifs-reglement-conflits-ar-s6` (S6, المهن القانونية والقضائية), rédigé le 2026-12-11 (version française : `modes-alternatifs-reglement-conflits-s6`)
-- [ ] أخلاقيات المهن القانونية والقضائية
+- [x] أخلاقيات المهن القانونية والقضائية — `deontologie-professions-juridiques-ar-s6` (S6, المهن القانونية والقضائية), rédigé le 2026-12-29 (version française : `deontologie-professions-juridiques-s6`)
 
 ### القانون الخاص — المستشار القانوني للمقاولة (S5 – S6)
 - [ ] مدخل المحاسبة الخاصة بالمقاولة
@@ -231,7 +233,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [ ] التحليل السياسي
 - [ ] القضاء الدستوري
 - [ ] السياسة الخارجية
-- [ ] القانون الدبلوماسي والقنصلي
+- [x] القانون الدبلوماسي والقنصلي — `droit-diplomatique-consulaire-ar-s5` (S5, القانون العام, parcours `""`), rédigé le 2026-12-29
 - [ ] القانون الدولي الاقتصادي
 - [ ] السياسات العمومية والذكاء الاصطناعي
 
