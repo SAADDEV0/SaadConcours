@@ -8,12 +8,14 @@ Non comptés : modules transversaux (Français, Anglais, Langues étrangères, M
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-29) : 16 en Économie-Gestion (toutes ↔), 17 en Droit français, 30 en Droit arabe, soit 63 cases non cochées, dont 26 ↔ (≈ 37 vrais cours à écrire).**
+**Reste (2026-12-29) : 16 en Économie-Gestion (toutes ↔), 17 en Droit français, 28 en Droit arabe, soit 61 cases non cochées, dont 26 ↔ (≈ 35 vrais cours à écrire).**
 
 ---
 
 ## ✅ Déjà ajoutés depuis la comparaison
 
+- [x] حوادث الشغل والأمراض المهنية (S6, القانون الخاص — العلاقات المهنية ومناخ الأعمال) — `accidents-travail-maladies-professionnelles-ar-s6`, rédigé le 2026-12-29
+- [x] القضاء الدستوري (S6, القانون العام — الدراسات القانونية والسياسية) — `justice-constitutionnelle-ar-s6`, rédigé le 2026-12-29
 - [x] أخلاقيات المهن القانونية والقضائية (S6, القانون الخاص — المهن القانونية والقضائية) — `deontologie-professions-juridiques-ar-s6`, rédigé le 2026-12-29 (équivalent arabe de `deontologie-professions-juridiques-s6`)
 - [x] القانون الدبلوماسي والقنصلي (S5, القانون العام — الدراسات القانونية والسياسية) — `droit-diplomatique-consulaire-ar-s5`, rédigé le 2026-12-29
 - [x] القانون الجنائي للأعمال (S6, القانون الخاص — المستشار القانوني للمقاولة) — `droit-penal-affaires-ar-s6`, rédigé le 2026-12-28
@@ -212,7 +214,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [ ] المسؤولية الاجتماعية للمقاولة
 - [ ] المؤسسات التمثيلية للأجراء والحوار الاجتماعي
 - [ ] القانون الجمركي
-- [ ] حوادث الشغل والأمراض المهنية
+- [x] حوادث الشغل والأمراض المهنية — `accidents-travail-maladies-professionnelles-ar-s6` (S6, القانون الخاص, parcours `""`), rédigé le 2026-12-29
 
 ### القانون العام — الدراسات القانونية والإدارية والمالية (S5 – S6)
 - [ ] القانون الضريبي
@@ -231,7 +233,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [ ] القانون البرلماني
 - [ ] نظريات العلاقات الدولية
 - [ ] التحليل السياسي
-- [ ] القضاء الدستوري
+- [x] القضاء الدستوري — `justice-constitutionnelle-ar-s6` (S6, القانون العام, parcours `""`), rédigé le 2026-12-29
 - [ ] السياسة الخارجية
 - [x] القانون الدبلوماسي والقنصلي — `droit-diplomatique-consulaire-ar-s5` (S5, القانون العام, parcours `""`), rédigé le 2026-12-29
 - [ ] القانون الدولي الاقتصادي

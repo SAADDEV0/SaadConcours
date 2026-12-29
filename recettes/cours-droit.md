@@ -489,6 +489,17 @@ présenté comme règle marocaine.
   les relations diplomatiques ne ferme pas les consulats. À **réviser** si l'actualité bouge : relations avec l'Algérie (rompues le 24 août 2021)
   et l'Iran (1er mai 2018), nombre de consulats à Laâyoune et Dakhla (29 en août 2024), décret 2-04-534.
   Mots : en arabe, un premier jet « complet » fait 1 250 à 1 400 mots ; viser 1 600 au compteur dès l'écriture.
+- **Vingt-sixième « ajoute 2 cours left »** (2026-12-29) : (1) `accidents-travail-maladies-professionnelles-ar-s6` « حوادث الشغل والأمراض المهنية »
+  (S6, `prive-ar`, parcours `""`) ; (2) `justice-constitutionnelle-ar-s6` « القضاء الدستوري » (S6, `public-ar`, parcours `""`). Pas d'équivalent français :
+  une ligne chacun dans `MOTIFS_DROIT_AR`. 7 chapitres, 42 exercices et 91 QCM chacun. Aucun polycopié marocain trouvé (seulement des
+  algériens, écartés). Textes du (1) : loi 18-12 dans sa version à jour de la loi 27-23 (dahir du 20 février 2025). Textes du (2) :
+  Constitution, loi organique 066-13 modifiée, loi organique 35-24 (exception d'inconstitutionnalité, en vigueur en juillet 2028) et une quinzaine de
+  décisions ; le site cour-constitutionnelle.ma publie aussi un recueil PDF 2019-2023, à lire avec `pdftotext -layout` (`-raw` inverse l'arabe).
+  Pièges : le filtre de la Cour de cassation n'a que **deux** conditions (lien avec un droit garanti, pas de décision antérieure de
+  conformité), jamais le « caractère sérieux » (corrigé dans les deux cours de droit constitutionnel S1) ; un parti n'a pas qualité pour contester
+  une élection (décision 168/2022) ; art. 79 = pendant le débat, art. 73 = après. À **réviser** si l'actualité bouge : décrets et barèmes de
+  la loi 18-12, nouvelles décisions de la Cour, entrée en vigueur de la loi organique 35-24.
+  Contrôle : après une modification de `droit.json`, le serveur `npm run dev` garde l'ancien contenu ; le relancer avant `controle-cours.mjs`.
 - **قانون المساطر S4 refait** (2026-12-24) : `droit-procedures-ar-s4`, toujours 7 chapitres (adresses `chapitre-N` gardées),
   42 exercices et 84 QCM ; ch. 1 à 4 sur la loi 58-25, ch. 5 à 7 sur la loi 22-01 modifiée par la 03-23. C'est un cours
   d'**initiation** pour le droit public : renvoyer à `procedure-civile-s5` et `procedure-penale-ar-s6` sans les recopier. Aucun
