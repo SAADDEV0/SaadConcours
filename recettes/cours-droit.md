@@ -500,6 +500,15 @@ présenté comme règle marocaine.
   une élection (décision 168/2022) ; art. 79 = pendant le débat, art. 73 = après. À **réviser** si l'actualité bouge : décrets et barèmes de
   la loi 18-12, nouvelles décisions de la Cour, entrée en vigueur de la loi organique 35-24.
   Contrôle : après une modification de `droit.json`, le serveur `npm run dev` garde l'ancien contenu ; le relancer avant `controle-cours.mjs`.
+- **Vingt-septième « ajoute 2 cours left »** (2026-12-29) : (1) `droit-parlementaire-ar-s5` « القانون البرلماني » (S5, `public-ar`, parcours `""`,
+  pas d'équivalent français : une ligne dans `MOTIFS_DROIT_AR`) ; (2) `comptabilite-publique-s6` « Comptabilité publique » (S6, `public`, parcours `""`,
+  une ligne dans `MOTIFS_DROIT`). 7 chapitres, 42 exercices et 91 QCM chacun. Aucun polycopié marocain trouvé pour ces deux modules.
+  Textes du (1) : Constitution, règlement intérieur de la Chambre des représentants (2025), lois organiques 085-13 et 27-11.
+  Textes du (2) : décret royal 330-66, décrets 2-07-1235 et 2-16-344, lois 61-99, 62-99 (à jour de la 55-24), 15-97 et 56-03, loi organique 130-13.
+  Pièges : l'année d'interdiction après une motion de censure ne suit que la motion **adoptée** (art. 105) ; à la confiance, ce sont les opposants
+  qui cherchent 198 voix ; passer outre (visa) ≠ réquisition (paiement) ; l'État a un « compte de résultat » (l'alerte CPC du contrôle est
+  normale). À **réviser** si l'actualité bouge : règlement intérieur de la nouvelle législature, seuils du décret 2-07-1235, nouveau
+  règlement général de comptabilité publique.
 - **قانون المساطر S4 refait** (2026-12-24) : `droit-procedures-ar-s4`, toujours 7 chapitres (adresses `chapitre-N` gardées),
   42 exercices et 84 QCM ; ch. 1 à 4 sur la loi 58-25, ch. 5 à 7 sur la loi 22-01 modifiée par la 03-23. C'est un cours
   d'**initiation** pour le droit public : renvoyer à `procedure-civile-s5` et `procedure-penale-ar-s6` sans les recopier. Aucun

@@ -8,12 +8,14 @@ Non comptés : modules transversaux (Français, Anglais, Langues étrangères, M
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-29) : 16 en Économie-Gestion (toutes ↔), 17 en Droit français, 28 en Droit arabe, soit 61 cases non cochées, dont 26 ↔ (≈ 35 vrais cours à écrire).**
+**Reste (2026-12-29) : 16 en Économie-Gestion (toutes ↔), 16 en Droit français, 27 en Droit arabe, soit 59 cases non cochées, dont 26 ↔ (≈ 33 vrais cours à écrire).**
 
 ---
 
 ## ✅ Déjà ajoutés depuis la comparaison
 
+- [x] القانون البرلماني (S5, القانون العام) — `droit-parlementaire-ar-s5`, rédigé le 2026-12-29
+- [x] Comptabilité publique (S6, droit public) — `comptabilite-publique-s6`, rédigé le 2026-12-29
 - [x] حوادث الشغل والأمراض المهنية (S6, القانون الخاص — العلاقات المهنية ومناخ الأعمال) — `accidents-travail-maladies-professionnelles-ar-s6`, rédigé le 2026-12-29
 - [x] القضاء الدستوري (S6, القانون العام — الدراسات القانونية والسياسية) — `justice-constitutionnelle-ar-s6`, rédigé le 2026-12-29
 - [x] أخلاقيات المهن القانونية والقضائية (S6, القانون الخاص — المهن القانونية والقضائية) — `deontologie-professions-juridiques-ar-s6`, rédigé le 2026-12-29 (équivalent arabe de `deontologie-professions-juridiques-s6`)
@@ -164,7 +166,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [ ] Gouvernance territoriale ↔ voir `mgtpublic_cours` (Économie) : traiter par renvoi
 - [ ] Finance locale ↔ voir `finlocales_cours` (Économie) : traiter par renvoi
 - [ ] Gestion des entreprises publiques
-- [ ] Comptabilité publique
+- [x] Comptabilité publique — `comptabilite-publique-s6` (S6, droit public, parcours `""`), rédigé le 2026-12-29
 - [ ] Droit de l'urbanisme et de l'environnement
 - [ ] Gestion des biens publics
 - [ ] Audit et contrôle des finances publiques
@@ -230,7 +232,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 ### القانون العام — الدراسات القانونية والسياسية (S5 – S6)
 - [ ] علم الاجتماع السياسي
 - [x] قانون المنظمات الدولية — `droit-organisations-internationales-ar-s5` (S5, القانون العام, parcours `""`), rédigé le 2026-12-25
-- [ ] القانون البرلماني
+- [x] القانون البرلماني — `droit-parlementaire-ar-s5` (S5, القانون العام, parcours `""`), rédigé le 2026-12-29
 - [ ] نظريات العلاقات الدولية
 - [ ] التحليل السياسي
 - [x] القضاء الدستوري — `justice-constitutionnelle-ar-s6` (S6, القانون العام, parcours `""`), rédigé le 2026-12-29
