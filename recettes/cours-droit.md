@@ -509,6 +509,18 @@ présenté comme règle marocaine.
   qui cherchent 198 voix ; passer outre (visa) ≠ réquisition (paiement) ; l'État a un « compte de résultat » (l'alerte CPC du contrôle est
   normale). À **réviser** si l'actualité bouge : règlement intérieur de la nouvelle législature, seuils du décret 2-07-1235, nouveau
   règlement général de comptabilité publique.
+- **Vingt-huitième « ajoute 2 cours left »** (2026-12-30) : (1) `comptabilite-publique-ar-s6` « قانون المحاسبة العمومية » (S6, `public-ar`, parcours `""`),
+  équivalent arabe de `comptabilite-publique-s6` : cas et montants différents, motifs de concours repris du français ; (2) `protection-sociale-ar-s5`
+  « أنظمة الحماية الاجتماعية » (S5, `prive-ar`, parcours `""`, pas d'équivalent français : une ligne dans `MOTIFS_DROIT_AR`). 7 chapitres,
+  42 exercices et 91 QCM chacun. Aucun polycopié marocain trouvé pour ces deux modules.
+  Textes du (2) : dahir 1-72-184 (à jour de la 02-24), loi-cadre 09-21, lois 65-00, 98-15, 99-15, 60-22, 58-23, 54-23, 41-26, 011-71, 43-95,
+  décrets 2-25-265, 2-23-1067, 2-23-690, 2-22-923, 2-23-715 et 2-26-838.
+  Pièges : 600 à 1 000 DH est un **minimum** de pension, pas un forfait (Pn = 50 % × jours/3 240 × salaire moyen) ; le 4e enfant vaut 100 DH à la
+  CNSS mais 36 DH en aide directe ; deux seuils différents (9,3264284 Tadamon, 9,743001 aide directe) ; pas de plafond pour l'AMO ;
+  fasl 93 du décret royal 330-66 (réquisition) abrogé : citer le décret 2-07-1235. À **réviser** : pensions au 1er janvier 2027 (lois issues des
+  projets 067-26, 069-26 et 070-26, votées le 23 décembre 2026, publication au BO non vue), aide directe minimale à 600 DH au 1er janvier 2027,
+  passage de l'AMO publique à la CNSS au 1er février 2027, SMIG et taux CNSS chaque année.
+  Titre du résumé final : `# 🧾 ملخص نهائي` (un autre émoji crée un 2e H1 au dernier chapitre).
 - **قانون المساطر S4 refait** (2026-12-24) : `droit-procedures-ar-s4`, toujours 7 chapitres (adresses `chapitre-N` gardées),
   42 exercices et 84 QCM ; ch. 1 à 4 sur la loi 58-25, ch. 5 à 7 sur la loi 22-01 modifiée par la 03-23. C'est un cours
   d'**initiation** pour le droit public : renvoyer à `procedure-civile-s5` et `procedure-penale-ar-s6` sans les recopier. Aucun

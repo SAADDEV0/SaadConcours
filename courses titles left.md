@@ -2,18 +2,20 @@
 
 Source : maquette Licence de la FSJES Mohammedia — https://fsjesm.ma/12367-2/
 (15 filières, S1 → S6). Comparaison faite le 2026-11-25 avec `public/data/cours.json` et `public/data/droit.json`.
-Mise à jour le 2026-12-29.
+Mise à jour le 2026-12-30.
 
 Non comptés : modules transversaux (Français, Anglais, Langues étrangères, MTU, Compétences numériques et IA,
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-29) : 16 en Économie-Gestion (toutes ↔), 16 en Droit français, 27 en Droit arabe, soit 59 cases non cochées, dont 26 ↔ (≈ 33 vrais cours à écrire).**
+**Reste (2026-12-30) : 16 en Économie-Gestion (toutes ↔), 16 en Droit français, 25 en Droit arabe, soit 57 cases non cochées, dont 26 ↔ (≈ 31 vrais cours à écrire).**
 
 ---
 
 ## ✅ Déjà ajoutés depuis la comparaison
 
+- [x] قانون المحاسبة العمومية (S6, القانون العام — الدراسات القانونية والإدارية والمالية) — `comptabilite-publique-ar-s6`, rédigé le 2026-12-30 (équivalent arabe de `comptabilite-publique-s6`)
+- [x] أنظمة الحماية الاجتماعية (S5, القانون الخاص — العلاقات المهنية ومناخ الأعمال) — `protection-sociale-ar-s5`, rédigé le 2026-12-30
 - [x] القانون البرلماني (S5, القانون العام) — `droit-parlementaire-ar-s5`, rédigé le 2026-12-29
 - [x] Comptabilité publique (S6, droit public) — `comptabilite-publique-s6`, rédigé le 2026-12-29
 - [x] حوادث الشغل والأمراض المهنية (S6, القانون الخاص — العلاقات المهنية ومناخ الأعمال) — `accidents-travail-maladies-professionnelles-ar-s6`, rédigé le 2026-12-29
@@ -210,7 +212,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] القانون الجنائي للأعمال — `droit-penal-affaires-ar-s6` (S6, القانون الخاص, parcours `""`), rédigé le 2026-12-28
 
 ### القانون الخاص — العلاقات المهنية ومناخ الأعمال (S5 – S6)
-- [ ] أنظمة الحماية الاجتماعية
+- [x] أنظمة الحماية الاجتماعية — `protection-sociale-ar-s5` (S5, القانون الخاص, parcours `""`), rédigé le 2026-12-30
 - [ ] تدبير الموارد البشرية ↔ le cours FSJES `grh_cours` existe (en français)
 - [ ] قانون الاستثمار
 - [ ] المسؤولية الاجتماعية للمقاولة
@@ -223,7 +225,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [ ] حكامة المرافق العمومية
 - [x] الحكامة الترابية — `gouvernance-territoriale-ar-s5` (S5), rédigé le 2026-12-13 (version française, orientée management : `mgtpublic_cours`)
 - [x] المالية المحلية — `finances-locales-ar-s5` (S5), rédigé le 2026-12-13 (version française, orientée économie : `finlocales_cours`)
-- [ ] قانون المحاسبة العمومية
+- [x] قانون المحاسبة العمومية — `comptabilite-publique-ar-s6` (S6, القانون العام, parcours `""`), rédigé le 2026-12-30 (version française : `comptabilite-publique-s6`)
 - [ ] قانون التعمير والبيئة
 - [ ] تدبير الممتلكات العامة
 - [ ] تدقيق ومراقبة المالية العامة
