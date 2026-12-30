@@ -622,6 +622,15 @@ présenté comme règle marocaine.
   de la décision sont d'**Ansoff** (1965), pas de Simon ; la loi 39-89 est promulguée en **1990**. **À mettre à jour chaque année** : taux
   directeur (ch. 5, 2,25 % au 15 décembre 2026), inflation et chômage (ch. 3 et 5), PIB et RNB du HCP (ch. 3), auto-entrepreneur et
   loi de finances (ch. 5 et 6), seuils de notification des concentrations (ch. 4). Le cahier suit encore l'ancien cours : ne pas reprendre ses cas.
+- **مدخل لدراسة الشريعة et مدخل إلى علم السياسة S1 refaits** (2026-12-30, « refais 2 cours » : les deux cours de Droit les plus vus
+  sur 30 jours et pas encore refaits) : `introduction-etude-charia-ar-s1` et `introduction-science-politique-ar-s1`, 7 → **8 chapitres**
+  (adresses `chapitre-1` à `chapitre-7` gardées, le nouveau est à la fin : « الجنايات والعقوبات والعلاقات الدولية في الفقه » et
+  « الدولة والمؤسسات السياسية »). Vérifié pour **science politique** : législatives du 23 septembre 2026 (PAM 97, RNI 66, Istiqlal 65,
+  PJD 54, MP 29, USFP 26, PPS 19, UC 17 ; participation 38,02 % ; coalition de 207 sièges) ; loi organique **97-15** sur la grève
+  promulguée le 18 mars 2025 ; pétition nationale **4 000** signatures et motion législative **20 000** (seuils baissés en 2021) ; sondages
+  électoraux interdits dès le 15e jour avant la campagne (loi 57-11, art. 115) ; loi des partis 29-11 modifiée par la 54-25 (2026).
+  Pour la **charia** : terres mortes = domaine de l'État (loi 39-08, art. 222), autorisation de mise en valeur (223).
+  À reprendre à chaque élection : ch. 4 (sièges, nombre effectif de partis), ch. 6 (participation, volatilité), ch. 7.
 - **Textes abrogés corrigés dans 30 cours** (2026-12-22, corrections ponctuelles, titres et adresses inchangés) : loi 58-25 à la
   place du CPC de 1974, des lois 53-95, 41-90, 80-03 et de la procédure de la 42-10 ; loi 36-21 à la place de la 37-99. Attention,
   changer le numéro ne suffit pas, **des règles ont changé** : tribunal de commerce au-delà de **80 000 DH** (art. 35, avant 20 000) ;
