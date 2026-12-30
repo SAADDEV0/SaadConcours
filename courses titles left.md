@@ -8,12 +8,14 @@ Non comptés : modules transversaux (Français, Anglais, Langues étrangères, M
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-30) : 16 en Économie-Gestion (toutes ↔), 16 en Droit français, 25 en Droit arabe, soit 57 cases non cochées, dont 26 ↔ (≈ 31 vrais cours à écrire).**
+**Reste (2026-12-30) : 16 en Économie-Gestion (toutes ↔), 15 en Droit français, 24 en Droit arabe, soit 55 cases non cochées, dont 26 ↔ (≈ 29 vrais cours à écrire).**
 
 ---
 
 ## ✅ Déjà ajoutés depuis la comparaison
 
+- [x] Droit de l'urbanisme et de l'environnement (S5, droit public) — `droit-urbanisme-environnement-s5`, rédigé le 2026-12-30
+- [x] قانون التعمير والبيئة (S5, القانون العام — الدراسات القانونية والإدارية والمالية) — `droit-urbanisme-environnement-ar-s5`, rédigé le 2026-12-30 (équivalent arabe de `droit-urbanisme-environnement-s5`)
 - [x] قانون المحاسبة العمومية (S6, القانون العام — الدراسات القانونية والإدارية والمالية) — `comptabilite-publique-ar-s6`, rédigé le 2026-12-30 (équivalent arabe de `comptabilite-publique-s6`)
 - [x] أنظمة الحماية الاجتماعية (S5, القانون الخاص — العلاقات المهنية ومناخ الأعمال) — `protection-sociale-ar-s5`, rédigé le 2026-12-30
 - [x] القانون البرلماني (S5, القانون العام) — `droit-parlementaire-ar-s5`, rédigé le 2026-12-29
@@ -169,7 +171,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [ ] Finance locale ↔ voir `finlocales_cours` (Économie) : traiter par renvoi
 - [ ] Gestion des entreprises publiques
 - [x] Comptabilité publique — `comptabilite-publique-s6` (S6, droit public, parcours `""`), rédigé le 2026-12-29
-- [ ] Droit de l'urbanisme et de l'environnement
+- [x] Droit de l'urbanisme et de l'environnement — `droit-urbanisme-environnement-s5` (S5, droit public, parcours `""`), rédigé le 2026-12-30
 - [ ] Gestion des biens publics
 - [ ] Audit et contrôle des finances publiques
 - [ ] Intelligence artificielle et administration numérique
@@ -226,7 +228,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] الحكامة الترابية — `gouvernance-territoriale-ar-s5` (S5), rédigé le 2026-12-13 (version française, orientée management : `mgtpublic_cours`)
 - [x] المالية المحلية — `finances-locales-ar-s5` (S5), rédigé le 2026-12-13 (version française, orientée économie : `finlocales_cours`)
 - [x] قانون المحاسبة العمومية — `comptabilite-publique-ar-s6` (S6, القانون العام, parcours `""`), rédigé le 2026-12-30 (version française : `comptabilite-publique-s6`)
-- [ ] قانون التعمير والبيئة
+- [x] قانون التعمير والبيئة — `droit-urbanisme-environnement-ar-s5` (S5, القانون العام, parcours `""`), rédigé le 2026-12-30 (version française : `droit-urbanisme-environnement-s5`)
 - [ ] تدبير الممتلكات العامة
 - [ ] تدقيق ومراقبة المالية العامة
 - [ ] الإدارة الرقمية والذكاء الاصطناعي

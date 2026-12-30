@@ -521,6 +521,19 @@ présenté comme règle marocaine.
   projets 067-26, 069-26 et 070-26, votées le 23 décembre 2026, publication au BO non vue), aide directe minimale à 600 DH au 1er janvier 2027,
   passage de l'AMO publique à la CNSS au 1er février 2027, SMIG et taux CNSS chaque année.
   Titre du résumé final : `# 🧾 ملخص نهائي` (un autre émoji crée un 2e H1 au dernier chapitre).
+- **Vingt-neuvième « ajoute 2 cours left »** (2026-12-30) : (1) `droit-urbanisme-environnement-s5` « Droit de l'urbanisme et de l'environnement »
+  (S5, `public`, parcours `""`, une ligne dans `MOTIFS_DROIT`, `NOM_COURT` « Droit de l'urbanisme ») ; (2) `droit-urbanisme-environnement-ar-s5`
+  « قانون التعمير والبيئة » (S5, `public-ar`), équivalent arabe avec ses propres cas, villes et montants. 7 chapitres, 42 exercices et 91 QCM
+  chacun. Aucun polycopié marocain trouvé. L'eau, les déchets et le pollueur restent dans `droit-environnement-s3` et `-ar-s3` : ici, seulement
+  le lien entre bâtir et nature (littoral, risques, patrimoine, bâtiments en ruine).
+  Textes (dans `docs/_textes/`) : loi 12-90 consolidée (ar, fr), lois 34-21 et 64-23 (BO 7533), 81-12, 94-12, décrets 2-18-577 et 2-18-475, dahir 1-60-063.
+  Le PDF français de la 12-90 est **antérieur à la 66-12** pour une partie des articles : prendre l'arabe consolidé pour les sanctions (64 à 80-1).
+  Pièges : durée d'un lotissement de 3 à 15 ans selon la surface (plus « 3 ans » pour tous) ; réception provisoire en 30 jours (plus 45) ;
+  étage ajouté = prison d'un à trois mois **et/ou** amende ; ordre de démolition par l'autorité locale (12-90) mais par le président du conseil
+  communal pour un bâtiment en ruine (94-12) ; les agences urbaines restent compétentes tant que l'agence régionale n'a pas démarré (64-23, art. 24) ;
+  permis d'habiter non délivré en un mois : gouverneur, après l'article 76 de la LO 113-14. Compteur : `controle-cours.mjs` compte « l'urbanisme »
+  pour un mot, viser 1 750 mots avec un compteur simple. À **réviser** : textes d'application de la 34-21 (attendus d'ici août 2027), démarrage des
+  agences régionales, révision de la 12-90 annoncée pour 2027, nouvelle fenêtre de régularisation, entrée en vigueur de la 49-17.
 - **قانون المساطر S4 refait** (2026-12-24) : `droit-procedures-ar-s4`, toujours 7 chapitres (adresses `chapitre-N` gardées),
   42 exercices et 84 QCM ; ch. 1 à 4 sur la loi 58-25, ch. 5 à 7 sur la loi 22-01 modifiée par la 03-23. C'est un cours
   d'**initiation** pour le droit public : renvoyer à `procedure-civile-s5` et `procedure-penale-ar-s6` sans les recopier. Aucun

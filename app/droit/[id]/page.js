@@ -52,6 +52,7 @@ function getRelated(list, current, limit = 4) {
 // la place du semestre (60 caractères) ; la page garde le nom complet.
 const NOM_COURT = {
   "deontologie-professions-juridiques-s6": "Déontologie des professions juridiques",
+  "droit-urbanisme-environnement-s5": "Droit de l'urbanisme",
 };
 
 export async function generateMetadata(props) {
