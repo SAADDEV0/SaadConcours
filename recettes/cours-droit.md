@@ -534,6 +534,14 @@ présenté comme règle marocaine.
   permis d'habiter non délivré en un mois : gouverneur, après l'article 76 de la LO 113-14. Compteur : `controle-cours.mjs` compte « l'urbanisme »
   pour un mot, viser 1 750 mots avec un compteur simple. À **réviser** : textes d'application de la 34-21 (attendus d'ici août 2027), démarrage des
   agences régionales, révision de la 12-90 annoncée pour 2027, nouvelle fenêtre de régularisation, entrée en vigueur de la 49-17.
+- **Trente et unième « ajoute 2 cours left »** (2026-12-31) : (1) `gouvernance-services-publics-s5` « Gouvernance des services publics » (S5, `public`, parcours `""`) ;
+  (2) `gouvernance-services-publics-ar-s5` « حكامة المرافق العمومية » (S5, `public-ar`, parcours `""`), équivalent automatique par `droitIdArabe`
+  (une seule ligne, dans `MOTIFS_DROIT`). 7 chapitres chacun, cas et chiffres propres à chaque langue. Plan tiré du support « GSP2 »
+  (Droit public S5, Scribd) et des textes : 54-19, 55-19, 31-13, décret 2-17-265, 54-05, 86-12, loi-cadre 50-21, 83-21, 14-16, 46-19.
+  Le cours renvoie à `action-administrative` pour la théorie du service public et les modes de gestion : ne pas la réécrire ici.
+  À revoir chaque année : chiffres du Médiateur, de l'INPPLC et de l'IPC, nombre d'EEP (rapport du PLF), Observatoire national (art. 35 de
+  la 54-19, pas encore en fonction fin 2026), révision de la 31-13. Un chapitre arabe rédigé comme le français sort 15 à 25 % plus court
+  au compteur : prévoir un ou deux blocs de plus.
 - **Trentième « ajoute 2 cours left »** (2026-12-31) : (1) `droit-fiscal-ar-s5` « القانون الضريبي » (S5, `public-ar`, parcours `""`) ;
   (2) `theories-relations-internationales-ar-s5` « نظريات العلاقات الدولية » (S5, `public-ar`, parcours `""`). 7 chapitres, 42 exercices et 91 QCM
   chacun, une ligne chacun dans `MOTIFS_DROIT_AR`. Le premier traite surtout les règles et les garanties (contrôle, rectification, contentieux,

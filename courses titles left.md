@@ -8,12 +8,14 @@ Non comptés : modules transversaux (Français, Anglais, Langues étrangères, M
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-31) : 16 en Économie-Gestion (toutes ↔), 15 en Droit français, 22 en Droit arabe, soit 53 cases non cochées, dont 26 ↔ (≈ 27 vrais cours à écrire).**
+**Reste (2026-12-31) : 16 en Économie-Gestion (toutes ↔), 14 en Droit français, 21 en Droit arabe, soit 51 cases non cochées, dont 26 ↔ (≈ 25 vrais cours à écrire).**
 
 ---
 
 ## ✅ Déjà ajoutés depuis la comparaison
 
+- [x] Gouvernance des services publics (S5, Droit public) — `gouvernance-services-publics-s5`, rédigé le 2026-12-31
+- [x] حكامة المرافق العمومية (S5, القانون العام) — `gouvernance-services-publics-ar-s5`, rédigé le 2026-12-31
 - [x] القانون الضريبي (S5, القانون العام — الدراسات القانونية والإدارية والمالية) — `droit-fiscal-ar-s5`, rédigé le 2026-12-31
 - [x] نظريات العلاقات الدولية (S5, القانون العام — الدراسات القانونية والسياسية) — `theories-relations-internationales-ar-s5`, rédigé le 2026-12-31
 - [x] Droit de l'urbanisme et de l'environnement (S5, droit public) — `droit-urbanisme-environnement-s5`, rédigé le 2026-12-30
@@ -168,7 +170,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 ### Droit public — Études juridiques, administratives et financières (S5 – S6)
 - [x] Marchés publics — `marches-publics-s5` (S5, Droit public), rédigé le 2026-12-06
 - [ ] Droit fiscal
-- [ ] Gouvernance des services publics
+- [x] Gouvernance des services publics → `gouvernance-services-publics-s5` (2026-12-31)
 - [ ] Gouvernance territoriale ↔ voir `mgtpublic_cours` (Économie) : traiter par renvoi
 - [ ] Finance locale ↔ voir `finlocales_cours` (Économie) : traiter par renvoi
 - [ ] Gestion des entreprises publiques
@@ -226,7 +228,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 
 ### القانون العام — الدراسات القانونية والإدارية والمالية (S5 – S6)
 - [x] القانون الضريبي — `droit-fiscal-ar-s5` (S5, القانون العام, parcours `""`), rédigé le 2026-12-31 (versions françaises, orientées calcul : `fiscalite_cours`, `fiscalite2_cours`)
-- [ ] حكامة المرافق العمومية
+- [x] حكامة المرافق العمومية → `gouvernance-services-publics-ar-s5` (2026-12-31)
 - [x] الحكامة الترابية — `gouvernance-territoriale-ar-s5` (S5), rédigé le 2026-12-13 (version française, orientée management : `mgtpublic_cours`)
 - [x] المالية المحلية — `finances-locales-ar-s5` (S5), rédigé le 2026-12-13 (version française, orientée économie : `finlocales_cours`)
 - [x] قانون المحاسبة العمومية — `comptabilite-publique-ar-s6` (S6, القانون العام, parcours `""`), rédigé le 2026-12-30 (version française : `comptabilite-publique-s6`)
