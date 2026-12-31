@@ -33,6 +33,11 @@
 		"binding": "ASSETS"
 	},
 
+	// Cloudflare refuse le déploiement si les sourcemaps dépassent 60 Mio (erreur 10021,
+	// 2026-12-31 : 61 628 Kio). wrangler les envoie par défaut ; elles ne servent qu'à lire
+	// les traces d'erreur de ce Worker, et grossissent avec chaque cours ajouté.
+	"upload_source_maps": false,
+
 	// Joignable seulement par la liaison de service du Worker d'entrée.
 	"workers_dev": false,
 	"preview_urls": false,
