@@ -534,6 +534,18 @@ présenté comme règle marocaine.
   permis d'habiter non délivré en un mois : gouverneur, après l'article 76 de la LO 113-14. Compteur : `controle-cours.mjs` compte « l'urbanisme »
   pour un mot, viser 1 750 mots avec un compteur simple. À **réviser** : textes d'application de la 34-21 (attendus d'ici août 2027), démarrage des
   agences régionales, révision de la 12-90 annoncée pour 2027, nouvelle fenêtre de régularisation, entrée en vigueur de la 49-17.
+- **Trentième « ajoute 2 cours left »** (2026-12-31) : (1) `droit-fiscal-ar-s5` « القانون الضريبي » (S5, `public-ar`, parcours `""`) ;
+  (2) `theories-relations-internationales-ar-s5` « نظريات العلاقات الدولية » (S5, `public-ar`, parcours `""`). 7 chapitres, 42 exercices et 91 QCM
+  chacun, une ligne chacun dans `MOTIFS_DROIT_AR`. Le premier traite surtout les règles et les garanties (contrôle, rectification, contentieux,
+  recouvrement) ; les calculs détaillés restent dans `fiscalite_cours` et `fiscalite2_cours`. Le second va plus loin que le chapitre 3 de
+  `introduction-relations-internationales-ar-s2` et n'a pas de polycopié marocain S5 : la partie théorique d'un cours de S2 (FSJES Kelâa) a servi de base.
+  Sources du premier : deux cours de Aïn Chock (fdc.ma), CGI, loi-cadre 69-19 (BO 7007), loi 15-97, LF 2026 et 2027 (loi 60-26).
+  Pièges : مكررة = bis, مكررة مرتين = ter, ثلاث مرات = quater ; le droit de communication ne cède pas devant le secret professionnel des
+  administrations, seul le dossier global des professions juridiques, fiscales et comptables est exclu (art. 214) ; un nouveau contrôle de la même période
+  est possible mais ne change plus les bases (art. 212) ; projet de résolution sur le Sahara rejeté par veto russe le 30/10/2026, MINURSO échue le 31/10/2026.
+  Une page neuve répond 404 tant que le serveur local n'est pas **redémarré** (`touch lib/store.js` ne suffit pas) : borner toute boucle d'attente.
+  À **réviser** : taux et procédures à chaque loi de finances (les articles de procédure viennent du CGI 2023, sauf changements 2026-2027 repérés),
+  suite du dossier du Sahara au Conseil de sécurité.
 - **قانون المساطر S4 refait** (2026-12-24) : `droit-procedures-ar-s4`, toujours 7 chapitres (adresses `chapitre-N` gardées),
   42 exercices et 84 QCM ; ch. 1 à 4 sur la loi 58-25, ch. 5 à 7 sur la loi 22-01 modifiée par la 03-23. C'est un cours
   d'**initiation** pour le droit public : renvoyer à `procedure-civile-s5` et `procedure-penale-ar-s6` sans les recopier. Aucun

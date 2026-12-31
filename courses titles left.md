@@ -8,12 +8,14 @@ Non comptés : modules transversaux (Français, Anglais, Langues étrangères, M
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-30) : 16 en Économie-Gestion (toutes ↔), 15 en Droit français, 24 en Droit arabe, soit 55 cases non cochées, dont 26 ↔ (≈ 29 vrais cours à écrire).**
+**Reste (2026-12-31) : 16 en Économie-Gestion (toutes ↔), 15 en Droit français, 22 en Droit arabe, soit 53 cases non cochées, dont 26 ↔ (≈ 27 vrais cours à écrire).**
 
 ---
 
 ## ✅ Déjà ajoutés depuis la comparaison
 
+- [x] القانون الضريبي (S5, القانون العام — الدراسات القانونية والإدارية والمالية) — `droit-fiscal-ar-s5`, rédigé le 2026-12-31
+- [x] نظريات العلاقات الدولية (S5, القانون العام — الدراسات القانونية والسياسية) — `theories-relations-internationales-ar-s5`, rédigé le 2026-12-31
 - [x] Droit de l'urbanisme et de l'environnement (S5, droit public) — `droit-urbanisme-environnement-s5`, rédigé le 2026-12-30
 - [x] قانون التعمير والبيئة (S5, القانون العام — الدراسات القانونية والإدارية والمالية) — `droit-urbanisme-environnement-ar-s5`, rédigé le 2026-12-30 (équivalent arabe de `droit-urbanisme-environnement-s5`)
 - [x] قانون المحاسبة العمومية (S6, القانون العام — الدراسات القانونية والإدارية والمالية) — `comptabilite-publique-ar-s6`, rédigé le 2026-12-30 (équivalent arabe de `comptabilite-publique-s6`)
@@ -223,7 +225,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] حوادث الشغل والأمراض المهنية — `accidents-travail-maladies-professionnelles-ar-s6` (S6, القانون الخاص, parcours `""`), rédigé le 2026-12-29
 
 ### القانون العام — الدراسات القانونية والإدارية والمالية (S5 – S6)
-- [ ] القانون الضريبي
+- [x] القانون الضريبي — `droit-fiscal-ar-s5` (S5, القانون العام, parcours `""`), rédigé le 2026-12-31 (versions françaises, orientées calcul : `fiscalite_cours`, `fiscalite2_cours`)
 - [ ] حكامة المرافق العمومية
 - [x] الحكامة الترابية — `gouvernance-territoriale-ar-s5` (S5), rédigé le 2026-12-13 (version française, orientée management : `mgtpublic_cours`)
 - [x] المالية المحلية — `finances-locales-ar-s5` (S5), rédigé le 2026-12-13 (version française, orientée économie : `finlocales_cours`)
@@ -237,7 +239,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [ ] علم الاجتماع السياسي
 - [x] قانون المنظمات الدولية — `droit-organisations-internationales-ar-s5` (S5, القانون العام, parcours `""`), rédigé le 2026-12-25
 - [x] القانون البرلماني — `droit-parlementaire-ar-s5` (S5, القانون العام, parcours `""`), rédigé le 2026-12-29
-- [ ] نظريات العلاقات الدولية
+- [x] نظريات العلاقات الدولية — `theories-relations-internationales-ar-s5` (S5, القانون العام, parcours `""`), rédigé le 2026-12-31
 - [ ] التحليل السياسي
 - [x] القضاء الدستوري — `justice-constitutionnelle-ar-s6` (S6, القانون العام, parcours `""`), rédigé le 2026-12-29
 - [ ] السياسة الخارجية
