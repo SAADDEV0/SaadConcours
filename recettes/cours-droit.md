@@ -534,6 +534,17 @@ présenté comme règle marocaine.
   permis d'habiter non délivré en un mois : gouverneur, après l'article 76 de la LO 113-14. Compteur : `controle-cours.mjs` compte « l'urbanisme »
   pour un mot, viser 1 750 mots avec un compteur simple. À **réviser** : textes d'application de la 34-21 (attendus d'ici août 2027), démarrage des
   agences régionales, révision de la 12-90 annoncée pour 2027, nouvelle fenêtre de régularisation, entrée en vigueur de la 49-17.
+- **Trente-troisième « ajoute 2 cours left »** (2027-01-01) : (1) `audit-controle-finances-publiques-s6` « Audit et contrôle des finances publiques » (S6, `public`, parcours `""`) ;
+  (2) `audit-controle-finances-publiques-ar-s6` « تدقيق ومراقبة المالية العامة » (S6, `public-ar`, parcours `""`), équivalent automatique par `droitIdArabe`
+  (une seule ligne, dans `MOTIFS_DROIT`). 7 chapitres chacun, cas et chiffres propres à chaque langue. Aucun polycopié de ce module précis
+  trouvé en ligne ; plan construit sur « L'audit général » (M. Abou El Jaouad, S6, Aïn Chock, fdc.ma), la norme ISSAI 100, les lois 69-00 et 62-99,
+  les décrets 2-11-112, 2-22-580, 2-22-381 et 2-22-431 (art. 159), l'arrêté 740-18 et le rapport de la Cour des comptes 2025-2026.
+  Textes dans `docs/_textes/audit-*`. Le décret 2-22-381 (contrôle interne des ministères, 23 juillet 2026) est un scan : `pdftotext` ne donne rien
+  d'utilisable, rendre les pages en images avec pymupdf et les lire.
+  Angle : l'**audit** ; visa, débet, réquisition et gestion de fait restent dans `comptabilite-publique-*`.
+  À revoir chaque année : chiffres du rapport de la Cour (recommandations, certification des comptes de l'État), projet de loi sur la gouvernance
+  et le contrôle financier des entreprises publiques (il touchera la loi 69-00).
+  Un chapitre arabe écrit sur le plan du français donne environ 1 200 mots : prévoir dès le départ une section et un exemple chiffré de plus.
 - **Trente-deuxième « ajoute 2 cours left »** (2027-01-01) : (1) `gestion-biens-publics-s6` « Gestion des biens publics » (S6, `public`, parcours `""`) ;
   (2) `gestion-biens-publics-ar-s6` « تدبير الممتلكات العامة » (S6, `public-ar`, parcours `""`), équivalent automatique par `droitIdArabe`
   (une seule ligne, dans `MOTIFS_DROIT`). 7 chapitres chacun, cas et chiffres propres à chaque langue. Aucun polycopié, TD ou sujet marocain
