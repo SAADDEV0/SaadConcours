@@ -53,7 +53,7 @@
 
 ### E3 — Ajouter une série d'exercices corrigés (`ajoute des exercices corrigés de <module>`)
 Séries en ligne ou prêtes : `comptagen1_exercices` (12), `micro_exercices` (Microéconomie S1, 20 exercices expliqués, 2026-12-27),
-`analysefin_exercices` (S4), `mathfin_exercices` (S2), `comptagen2_exercices` (S2) : 20 chacune, 2026-12-27.
+`analysefin_exercices` (S4), `mathfin_exercices` (S2), `comptagen2_exercices` (S2) : 20 chacune, 2026-12-27 ; `macro1_exercices` (Macroéconomie S1, 20, 2027-01-01).
 **Format demandé par Saad le 2026-12-27** (à suivre pour toute nouvelle série, tous les chapitres couverts) : dans le corrigé, chaque
 question donne dans l'ordre `**1) Titre**`, `*Chapitre nécessaire : [6. Titre](/cours/<id>/<chapitre>)*`, `**La logique :** pourquoi
 on fait ce calcul`, puis la réponse. Le tableau de l'intro a une colonne Chapitre.
@@ -62,6 +62,9 @@ cherche, sans abréviation seule ; le nom du cas (`titre`) s'affiche dessous. `p
 **Générateur** : `scripts/banque-licence.mjs` ajoute de lui-même toute série publiée à l'examen blanc du module
 (`/cours/examen-blanc?m=<slug>`), sous le chapitre du lien `revoir` : y mettre le **dernier** chapitre nécessaire. Pas de lien
 `#exercice-N` dans un énoncé ou un corrigé (il ne marcherait pas dans le générateur).
+**Pages d'examen blanc ouvertes à Google depuis le 2027-01-01** : `/cours`, `/droit` et `/prepa/ect` + `/examen-blanc` (guides dans
+`lib/guidesHubs.js`, liste des modules dans `app/_shared/ExamenModules.js`). Une option de prépa n'est indexée qu'à partir de
+`PREPA_EXAMEN_MIN` cours publiés (`lib/prepa.js`) : l'ECS s'ouvrira seule au 3e cours.
 Première série : `comptagen1_exercices` (Comptabilité générale S1, 12 exercices, 2026-12-12), pour la requête
 « comptabilité générale s1 exercices corrigés » où le site n'apparaissait pas. Même fichier `quiz.json`, avec
 `type: "exercices"` : la page (`app/evaluation/[id]/page.js`, `SerieExercices`) est statique, énoncé visible,

@@ -8,7 +8,7 @@ import { fsjesModule, fsjesChapitreHref } from "@/lib/fsjesChapitres";
 import { isCnaem, isLicenceExcellence, isMaster, isMasterDroit } from "@/lib/concoursNiveaux";
 import { contenuOuvert } from "@/lib/espaces";
 import { droitModule, droitModuleHref, droitChapitreHref, droitOuvert, droitRenvois, isDroitPublie } from "@/lib/droit";
-import { PREPA_OPTIONS, prepaModule, prepaModuleHref, prepaChapitreHref, prepaOptionHref, prepaOptionOuverte, isPrepaPublie } from "@/lib/prepa";
+import { PREPA_EXAMEN_MIN, PREPA_OPTIONS, prepaExamenPage, prepaModule, prepaModuleHref, prepaChapitreHref, prepaOptionHref, prepaOptionOuverte, isPrepaPublie } from "@/lib/prepa";
 import { MASTER_COURS_HREF, masterCoursModule, masterCoursHref, masterChapitreHref, masterCoursVisibles } from "@/lib/master";
 import { masterHref, masterHubs, villeHref, villeHubs } from "@/lib/concoursHubs";
 import { dateContenu, plusRecente, valeurChapitre, valeurModule, valeurBac, valeurPcgeHub, valeurPcgeClasse } from "@/lib/datesContenu";
@@ -97,6 +97,9 @@ export default async function sitemap() {
     ...(droitPublies.length || (droitOuvert() && droitRenvois(droit, cours).length) ? [{ path: "/droit", changeFrequency: "weekly", priority: 0.8 }] : []),
     { path: "/blog", changeFrequency: "weekly", priority: 0.8, lastModified: blogUpdated },
     { path: "/cours", changeFrequency: "weekly", priority: 0.8 },
+    // Examens blancs (app/cours/examen-blanc et ses pareils) : datés par les cours dont ils tirent les questions.
+    { path: "/cours/examen-blanc", changeFrequency: "weekly", priority: 0.8 },
+    ...(droitPublies.length ? [{ path: "/droit/examen-blanc", changeFrequency: "weekly", priority: 0.8 }] : []),
     // Section QCM cachée (QCM_LANCE) : ni /evaluation ni ses fiches.
     ...(contenuOuvert("qcm") ? [{ path: "/evaluation", changeFrequency: "weekly", priority: 0.8 }] : []),
     // Boutique vide = page « bientôt » : hors sitemap tant qu'aucun cahier n'est publié.
@@ -165,6 +168,7 @@ export default async function sitemap() {
   const prepaPublies = prepa.filter((c) => isPrepaPublie(c) && prepaOptionOuverte(c.option));
   const prepaRoutes = [
     ...PREPA_OPTIONS.filter((o) => prepaPublies.some((c) => c.option === o.code)).map((o) => ({ url: `${SITE_URL}${prepaOptionHref(o.code)}`, changeFrequency: "weekly", priority: 0.7 })),
+    ...PREPA_OPTIONS.filter((o) => prepaPublies.filter((c) => c.option === o.code).length >= PREPA_EXAMEN_MIN).map((o) => route(prepaExamenPage(o.code), 0.7)),
     ...prepaPublies.flatMap((c) => moduleRoutes(c, prepaModule(c), prepaModuleHref(c), prepaChapitreHref)),
   ];
 
@@ -240,10 +244,16 @@ export default async function sitemap() {
   const dateDe = (routes) => plusRecenteConnue(routes.map((r) => r.lastModified));
   const datesListes = {
     [`${SITE_URL}/cours`]: dateDe(coursRoutes),
+    [`${SITE_URL}/cours/examen-blanc`]: dateDe(coursRoutes),
     [`${SITE_URL}/droit`]: dateDe(droitRoutes),
+    [`${SITE_URL}/droit/examen-blanc`]: dateDe(droitRoutes),
     [`${SITE_URL}${MASTER_COURS_HREF}`]: dateDe(masterRoutes),
   };
-  for (const o of PREPA_OPTIONS) datesListes[`${SITE_URL}${prepaOptionHref(o.code)}`] = dateDe(prepaRoutes.filter((r) => r.url.startsWith(`${SITE_URL}${prepaOptionHref(o.code)}/`)));
+  for (const o of PREPA_OPTIONS) {
+    const date = dateDe(prepaRoutes.filter((r) => r.url.startsWith(`${SITE_URL}${prepaOptionHref(o.code)}/`)));
+    datesListes[`${SITE_URL}${prepaOptionHref(o.code)}`] = date;
+    datesListes[`${SITE_URL}${prepaExamenPage(o.code)}`] = date;
+  }
   for (const n of BAC_NIVEAUX) datesListes[`${SITE_URL}/bac/${n.code}`] = dateDe(bacRoutes.filter((r) => r.url.startsWith(`${SITE_URL}/bac/${n.code}/`)));
   for (const n of BAC_NIVEAUX) for (const f of n.filieres.filter((x) => x.slug)) datesListes[`${SITE_URL}${bacFiliereHref(n.code, f.code)}`] = datesListes[`${SITE_URL}/bac/${n.code}`];
   for (const r of [...staticRoutes, ...prepaRoutes, ...masterRoutes, ...bacRoutes]) {

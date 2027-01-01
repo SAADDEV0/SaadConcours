@@ -2093,6 +2093,14 @@ button.tf-opt:disabled{cursor:default; opacity:1;}
 
 /* Guide rédigé d'une page d'accueil de matière (GuideHub.js, Bac et prépa). */
 .guide-hub{margin:48px 0; scroll-margin-top:calc(var(--header-h) + 24px);}
+.guide-hub div[dir="rtl"]{max-width:700px;}
+/* Liste des modules d'un examen blanc (app/_shared/ExamenModules.js) */
+.exb-liste h2{margin:0 0 6px; font-size:1.25rem;}
+.exb-liste > p{margin:0; color:var(--text-dim); font-size:.9375rem;}
+.exb-liste h3{margin:24px 0 8px; font-size:1rem;}
+.exb-liste ul{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:0 24px;}
+.exb-liste li{display:flex; flex-direction:column; gap:2px; padding:9px 0; border-top:1px solid var(--border); font-size:.9375rem;}
+.exb-liste li span{font-size:.8125rem; color:var(--text-dim);}
 
 /* Plan détaillé d'un module (app/_shared/PlanDetaille.js) : un volet par chapitre. */
 .plan-detaille details.fs-sommaire{margin:0 0 10px;}
