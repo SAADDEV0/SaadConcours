@@ -719,3 +719,12 @@ présenté comme règle marocaine.
   d'aptitude suivent la 28-08 (licence) ; stage de 3 ans pour les certificats obtenus avant le 20 août 2026 ; les art. 12, 39 et 121 (point 11)
   attendent leurs textes réglementaires. **À revoir** quand l'institut ouvre ou que le texte de l'art. 39 paraît. Le numéro 28-08 ne
   reste que comme loi remplacée ou comme mauvaise réponse de QCM.
+- **Chèque (71-24) et droit pénal spécial français corrigés** (2027-01-01, corrections ponctuelles, titres et adresses inchangés ; les deux
+  cours restent à refaire à la nouvelle méthode) : `droit-commercial-fondamental-ar-s2` et `droit-penal-special-s3`. Chèque (71-24, dahir 1-26-03,
+  BO 7478 du 29 janvier **2026**) : prescription 1 an / 1 an / 2 ans (art. 295), interdiction 5 ans (313), amende 0,5 / 1 / 1,5 % (314), mise en
+  demeure de 30 jours prolongeable **avec l'accord du bénéficiaire** et amende de 2 % (325, qui ne couvre **pas** l'opposition irrégulière) ;
+  étranger majeur à **18 ans** (art. 15). Code pénal, erreurs fréquentes : rançon = **437** (438 = tortures) ; détournement de moins de
+  100 000 DH = **241 al. 2** (242 = destruction de documents) ; corruption du salarié privé = **249** ; objet trouvé = **527** et énergie = **521**,
+  délits distincts du vol ; vol avec arme = perpétuité (**507**), même pour le coauteur qui l'ignorait (**130**) ; fils qui vole son père =
+  plainte (**535**), immunité pour l'époux et l'ascendant (**534**) ; extorsion = signature ou écrit (**537**) ; faux public = 10 à 20 ans (352 à 354).
+  Le texte français du disque (2021) est parfois en retard : comparer avec `cp-ar-articles.json` (amendes des art. 248 et 249).
