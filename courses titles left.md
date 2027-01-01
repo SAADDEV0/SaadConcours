@@ -8,12 +8,14 @@ Non comptés : modules transversaux (Français, Anglais, Langues étrangères, M
 Culture digitale, Culture entrepreneuriale, Powerskills, المهارات…). Une matière qui existe déjà dans un autre
 espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQUE_PROMPTS.md`) : ces cas sont marqués ↔.
 
-**Reste (2026-12-31) : 16 en Économie-Gestion (toutes ↔), 14 en Droit français, 21 en Droit arabe, soit 51 cases non cochées, dont 26 ↔ (≈ 25 vrais cours à écrire).**
+**Reste (2027-01-01) : 16 en Économie-Gestion (toutes ↔), 13 en Droit français, 20 en Droit arabe, soit 49 cases non cochées, dont 26 ↔ (≈ 23 vrais cours à écrire).**
 
 ---
 
 ## ✅ Déjà ajoutés depuis la comparaison
 
+- [x] Gestion des biens publics (S6, Droit public) — `gestion-biens-publics-s6`, rédigé le 2027-01-01
+- [x] تدبير الممتلكات العامة (S6, القانون العام) — `gestion-biens-publics-ar-s6`, rédigé le 2027-01-01
 - [x] Gouvernance des services publics (S5, Droit public) — `gouvernance-services-publics-s5`, rédigé le 2026-12-31
 - [x] حكامة المرافق العمومية (S5, القانون العام) — `gouvernance-services-publics-ar-s5`, rédigé le 2026-12-31
 - [x] القانون الضريبي (S5, القانون العام — الدراسات القانونية والإدارية والمالية) — `droit-fiscal-ar-s5`, rédigé le 2026-12-31
@@ -176,7 +178,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [ ] Gestion des entreprises publiques
 - [x] Comptabilité publique — `comptabilite-publique-s6` (S6, droit public, parcours `""`), rédigé le 2026-12-29
 - [x] Droit de l'urbanisme et de l'environnement — `droit-urbanisme-environnement-s5` (S5, droit public, parcours `""`), rédigé le 2026-12-30
-- [ ] Gestion des biens publics
+- [x] Gestion des biens publics → `gestion-biens-publics-s6` (2027-01-01)
 - [ ] Audit et contrôle des finances publiques
 - [ ] Intelligence artificielle et administration numérique
 
@@ -233,7 +235,7 @@ espace du site se traite par renvoi, pas par un 2ᵉ cours (règle 1.6 de `BANQU
 - [x] المالية المحلية — `finances-locales-ar-s5` (S5), rédigé le 2026-12-13 (version française, orientée économie : `finlocales_cours`)
 - [x] قانون المحاسبة العمومية — `comptabilite-publique-ar-s6` (S6, القانون العام, parcours `""`), rédigé le 2026-12-30 (version française : `comptabilite-publique-s6`)
 - [x] قانون التعمير والبيئة — `droit-urbanisme-environnement-ar-s5` (S5, القانون العام, parcours `""`), rédigé le 2026-12-30 (version française : `droit-urbanisme-environnement-s5`)
-- [ ] تدبير الممتلكات العامة
+- [x] تدبير الممتلكات العامة → `gestion-biens-publics-ar-s6` (2027-01-01)
 - [ ] تدقيق ومراقبة المالية العامة
 - [ ] الإدارة الرقمية والذكاء الاصطناعي
 

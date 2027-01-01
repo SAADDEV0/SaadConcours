@@ -534,6 +534,14 @@ présenté comme règle marocaine.
   permis d'habiter non délivré en un mois : gouverneur, après l'article 76 de la LO 113-14. Compteur : `controle-cours.mjs` compte « l'urbanisme »
   pour un mot, viser 1 750 mots avec un compteur simple. À **réviser** : textes d'application de la 34-21 (attendus d'ici août 2027), démarrage des
   agences régionales, révision de la 12-90 annoncée pour 2027, nouvelle fenêtre de régularisation, entrée en vigueur de la 49-17.
+- **Trente-deuxième « ajoute 2 cours left »** (2027-01-01) : (1) `gestion-biens-publics-s6` « Gestion des biens publics » (S6, `public`, parcours `""`) ;
+  (2) `gestion-biens-publics-ar-s6` « تدبير الممتلكات العامة » (S6, `public-ar`, parcours `""`), équivalent automatique par `droitIdArabe`
+  (une seule ligne, dans `MOTIFS_DROIT`). 7 chapitres chacun, cas et chiffres propres à chaque langue. Aucun polycopié, TD ou sujet marocain
+  trouvé en ligne pour ce module : plan construit sur les textes (dahirs de 1914, 1916 et 1918, décret 2-22-150, décret royal 330-66, lois 7-81,
+  39-08, 81-12, 57-19), les rapports de la Direction des domaines et du PLF, la mission 2015 de la Cour des comptes. Textes dans `docs/_textes/biens-*.txt`.
+  Ne pas confondre : occupation sans titre = triple redevance (État, 1918) mais cinq fois (collectivités, loi 57-19, art. 27).
+  À revoir chaque année : code domanial (encore en projet fin 2026), loi qui doit remplacer le dahir de 1918, chiffres de la Direction des domaines.
+  Deux sessions dans le même dossier : `git commit -- public/data/droit.json` prend aussi les fiches de l'autre ; commiter vite après l'installation.
 - **Trente et unième « ajoute 2 cours left »** (2026-12-31) : (1) `gouvernance-services-publics-s5` « Gouvernance des services publics » (S5, `public`, parcours `""`) ;
   (2) `gouvernance-services-publics-ar-s5` « حكامة المرافق العمومية » (S5, `public-ar`, parcours `""`), équivalent automatique par `droitIdArabe`
   (une seule ligne, dans `MOTIFS_DROIT`). 7 chapitres chacun, cas et chiffres propres à chaque langue. Plan tiré du support « GSP2 »
