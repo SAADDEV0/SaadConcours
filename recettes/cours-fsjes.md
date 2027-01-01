@@ -561,6 +561,10 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   associé unique décédé ; la loi 5-96 se lit sur la version arabe consolidée du 22 août 2024 (adala.justice.gov.ma). Sources : Pr Hilani,
   Pr Zouhri et Pr Seffar (FSJES Aïn Chock, fdc.ma), FSJES Mohammedia ; aucun TD ni examen de professeur trouvé. Les autres cours qui parlent
   de la SARL (`droitaffaires_cours` surtout) n'ont pas été relus sur ces deux lois.
+  `refais 2 cours avec cahier` (2027-01-01, 2e série) → même méthode : `droitaffaires_cours` (d60805b, 10 chapitres, 60 exercices) et
+  `introduction-etude-droit-musulman-s1` (8cebe0d, détail dans `cours-droit.md`). Droit des affaires : loi 71-24 sur le chèque (interdiction
+  de 5 ans, amendes de 0,5 à 1,5 %), loi 58-25, 21-18 (sûretés mobilières), 69-21 (délais de paiement). Le Code de commerce se lit sur la
+  version arabe consolidée de 2026 (adala.justice.gov.ma) : extraction avec PyMuPDF, puis `docs/_outils/article-ar.mjs`.
 - **Taux de l'année (loi de finances)** — passage au barème 2027 fait le 2026-12-25 (LF n° 60-26, BO 7568 bis du
   11 décembre 2026). À refaire chaque décembre, dans cet ordre : `fiscalite_cours` (ch. 1, 4, 6, 7, formulaire),
   `fiscalite2_cours` (tous les chapitres sauf 8), `grh_cours` ch. 5, `comptasoc_cours` ch. 3, `entrepreneuriat_cours` ch. 4,

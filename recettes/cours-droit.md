@@ -680,6 +680,11 @@ présenté comme règle marocaine.
   31 décembre 2026, à revoir). Cassation n° 433 du 21 septembre 2010 : pas de متعة quand l'épouse demande le شقاق. Arrêt du
   29 septembre 2020 sur l'ADN : citer la date, pas le numéro (les sources se contredisent). Le cours français `droit-famille-s3` n'est pas refait :
   son legs obligatoire et sa règle du voyage à l'étranger (179) sont trop rapides.
+- **Introduction à l'étude du droit musulman S1 refait** (2027-01-01, « refais 2 cours avec cahier ») : 7 → 8 chapitres (nouveau : infractions,
+  sanctions et règles internationales, demandé par le programme UMI), 48 exercices, 104 QCM. Programme : descriptif de la licence de droit privé
+  en français de l'UMI (umi.ac.ma, `tcn_droit-prive_fr.pdf`, 9 parties) ; aucun polycopié de professeur trouvé pour ce module.
+  Code des habous lu sur la version consolidée d'adala : `docs/_textes/code-habous-2026.txt`. Toujours séparer « dans le fiqh classique »
+  et « en droit marocain actuel », surtout pour les peines.
 - **Textes abrogés corrigés dans 30 cours** (2026-12-22, corrections ponctuelles, titres et adresses inchangés) : loi 58-25 à la
   place du CPC de 1974, des lois 53-95, 41-90, 80-03 et de la procédure de la 42-10 ; loi 36-21 à la place de la 37-99. Attention,
   changer le numéro ne suffit pas, **des règles ont changé** : tribunal de commerce au-delà de **80 000 DH** (art. 35, avant 20 000) ;
