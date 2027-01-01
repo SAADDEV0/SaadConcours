@@ -672,6 +672,14 @@ présenté comme règle marocaine.
   électoraux interdits dès le 15e jour avant la campagne (loi 57-11, art. 115) ; loi des partis 29-11 modifiée par la 54-25 (2026).
   Pour la **charia** : terres mortes = domaine de l'État (loi 39-08, art. 222), autorisation de mise en valeur (223).
   À reprendre à chaque élection : ch. 4 (sièges, nombre effectif de partis), ch. 6 (participation, volatilité), ch. 7.
+- **قانون الأسرة S3 refait** (2027-01-01, « refaits 2 cours avec cahier ») : `droit-famille-ar-s3`, 7 chapitres et titres gardés, 2 à 3 sections
+  ajoutées par chapitre, 42 exercices, au moins 12 QCM par chapitre. Articles relus un par un sur `docs/_textes/moudawana-ar-articles.json` (399 articles du
+  texte officiel ; le 248 manque, ne pas le citer). Erreurs corrigées : effets du mariage vicié (64), succession (321 et 323),
+  remariage de la mère (175), pension (102, 190, 191), legs obligatoire (369 à 372 : la part du petit-enfant **dans** la part de son
+  parent, pas toute la part). Droit en vigueur = loi 70.03 : les propositions du 24 décembre 2024 ne sont pas une loi (encore vrai le
+  31 décembre 2026, à revoir). Cassation n° 433 du 21 septembre 2010 : pas de متعة quand l'épouse demande le شقاق. Arrêt du
+  29 septembre 2020 sur l'ADN : citer la date, pas le numéro (les sources se contredisent). Le cours français `droit-famille-s3` n'est pas refait :
+  son legs obligatoire et sa règle du voyage à l'étranger (179) sont trop rapides.
 - **Textes abrogés corrigés dans 30 cours** (2026-12-22, corrections ponctuelles, titres et adresses inchangés) : loi 58-25 à la
   place du CPC de 1974, des lois 53-95, 41-90, 80-03 et de la procédure de la 42-10 ; loi 36-21 à la place de la 37-99. Attention,
   changer le numéro ne suffit pas, **des règles ont changé** : tribunal de commerce au-delà de **80 000 DH** (art. 35, avant 20 000) ;

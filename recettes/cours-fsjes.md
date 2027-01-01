@@ -555,6 +555,12 @@ Tous les cours sont réécrits sur ce modèle ; tout nouveau cours doit le suivr
   chapitre 11 : ne pas changer ses chiffres d'un seul côté. Contrôles : un script qui réévalue chaque égalité écrite en LaTeX (622) et chaque ligne
   « Total » des tableaux ; formules testées d'un coup dans l'onglet local avec `katex.renderToString` sur le HTML des chapitres (plus rapide que des
   iframes). Simplexe et graphique : renvoi vers `iaro_cours` ; dates de valeur : `tresorerie_cours` ; VAN : `choixinvest_cours`.
+  `refaits 2 cours avec cahier` (2027-01-01) → choix fait dans l'onglet « Cours à refaire » de `/admin/nouvelle-methode` (vues sur 30 jours),
+  en gardant les modules qui ont déjà un vieux cahier : `droitsocietes_cours` (383216a) et `droit-famille-ar-s3` (détail dans `cours-droit.md`).
+  Droit des sociétés : 8 chapitres, 48 exercices, 112 QCM. Lois 44.24 (modifie la 17-95) et 45.24 (modifie la 5-96) de 2024 intégrées : gérant ou
+  associé unique décédé ; la loi 5-96 se lit sur la version arabe consolidée du 22 août 2024 (adala.justice.gov.ma). Sources : Pr Hilani,
+  Pr Zouhri et Pr Seffar (FSJES Aïn Chock, fdc.ma), FSJES Mohammedia ; aucun TD ni examen de professeur trouvé. Les autres cours qui parlent
+  de la SARL (`droitaffaires_cours` surtout) n'ont pas été relus sur ces deux lois.
 - **Taux de l'année (loi de finances)** — passage au barème 2027 fait le 2026-12-25 (LF n° 60-26, BO 7568 bis du
   11 décembre 2026). À refaire chaque décembre, dans cet ordre : `fiscalite_cours` (ch. 1, 4, 6, 7, formulaire),
   `fiscalite2_cours` (tous les chapitres sauf 8), `grh_cours` ch. 5, `comptasoc_cours` ch. 3, `entrepreneuriat_cours` ch. 4,
